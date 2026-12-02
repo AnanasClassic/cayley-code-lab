@@ -136,5 +136,14 @@
       "mixed"
     ],
     "selection": "fixed 16 learned and 16 uniformly sampled from remainder; no tuning"
+  },
+  "mixed_ablation": {
+    "test_forms": [
+      876000,
+      876031
+    ],
+    "anchors_per_form": 8,
+    "repeats": 3,
+    "test": "fixed 16+16 learned vs initial vs fully random, same full guard and same random seed; primary paired hit difference, secondary 10 ms; no tuning"
   }
 }

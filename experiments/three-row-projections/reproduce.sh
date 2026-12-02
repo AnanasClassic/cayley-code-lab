@@ -20,5 +20,6 @@ if [ "${1:-}" = "--fresh" ]; then
     "$py" cayley/beam_policy.py
     "$py" cayley/beam_policy.py --replicate
     "$py" cayley/diversity.py
+    "$py" cayley/mixed_ablation.py
     "$py" report.py
 fi

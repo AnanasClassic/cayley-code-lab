@@ -576,6 +576,66 @@
       "n": 1024
     }
   },
+  "mixed_ablation": {
+    "metrics": {
+      "mixed": {
+        "hits": 231,
+        "hits_10ms": 210,
+        "hits_30us": 0,
+        "mean_checks": 633193.51953125,
+        "median_ms": 6.5263335,
+        "n": 256
+      },
+      "mixed_initial": {
+        "hits": 222,
+        "hits_10ms": 207,
+        "hits_30us": 0,
+        "mean_checks": 650894.82421875,
+        "median_ms": 6.5376665,
+        "n": 256
+      },
+      "random": {
+        "hits": 215,
+        "hits_10ms": 200,
+        "hits_30us": 0,
+        "mean_checks": 634893.359375,
+        "median_ms": 6.4126455,
+        "n": 256
+      }
+    },
+    "paired": {
+      "mixed-mixed_initial": {
+        "basis_bootstrap_95_pp": [
+          -0.78125,
+          7.421875
+        ],
+        "difference_pp": 3.515625,
+        "different_words": 118,
+        "lost": 14,
+        "won": 23
+      },
+      "mixed-random": {
+        "basis_bootstrap_95_pp": [
+          1.171875,
+          11.71875
+        ],
+        "difference_pp": 6.25,
+        "different_words": 147,
+        "lost": 13,
+        "won": 29
+      },
+      "mixed_initial-random": {
+        "basis_bootstrap_95_pp": [
+          -2.34375,
+          8.203125
+        ],
+        "difference_pp": 2.734375,
+        "different_words": 146,
+        "lost": 20,
+        "won": 27
+      }
+    }
+  },
   "native": {
     "pairs": {
       "hits_us": {

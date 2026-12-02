@@ -49,7 +49,7 @@ def graph(filename):
         elif t['word']:assert witness(t['word'])>>perm(key[0])[a]&1
         rows[name][key]=t
     assert len({tuple(sorted(arm)) for arm in rows.values()})==1
-    exp={'anchor':64,'followup_anchor':64,'syndrome':64,'beam_test':128,'beam_replication':256,'diversity_test':256}[filename]
+    exp={'anchor':64,'followup_anchor':64,'syndrome':64,'beam_test':128,'beam_replication':256,'diversity_test':256,'mixed_ablation':256}[filename]
     assert all(len(arm)==exp for arm in rows.values())
     metrics={}
     for m,arm in rows.items():
@@ -60,7 +60,7 @@ def graph(filename):
                     'hits_10ms':sum(bool(v['word']) and v['ns']<=10000000 for v in values),
                     'hits_30us':sum(bool(v['word']) and v['ns']<=30000 for v in values)}
     pairs={}
-    for m,n in [('mixed','trained'),('mixed','random'),('trained','initial'),('trained','p0'),('trained','random'),('rl','random'),('safe1','fullguard1'),('p1','p0'),('fullguard1','p0')]:
+    for m,n in [('mixed','mixed_initial'),('mixed_initial','random'),('mixed','trained'),('mixed','random'),('trained','initial'),('trained','p0'),('trained','random'),('rl','random'),('safe1','fullguard1'),('p1','p0'),('fullguard1','p0')]:
         if m not in rows or n not in rows:continue
         groups=collections.defaultdict(int);diff=[];different_words=0
         for key,x in rows[m].items():
@@ -83,7 +83,7 @@ def audit():
                      'hits':sum(int(r[1+2*i])==32 for r in rows)} for i in range(7)],
             'counts':[{'kept':sum(int(r[15+2*q]) for r in rows),'hit':sum(int(r[16+2*q]) for r in rows)} for q in range(6)]}
 if __name__=='__main__':
-    out={f:graph(f) for f in ['anchor','followup_anchor','syndrome','beam_test','beam_replication','diversity_test']}
+    out={f:graph(f) for f in ['anchor','followup_anchor','syndrome','beam_test','beam_replication','diversity_test','mixed_ablation']}
     out.update(native=native('native',C['native']),followup_native=native('followup_native',C['followup']),audit=audit())
     diag=collections.defaultdict(list)
     for line in (R/'diversity_diagnosis.jsonl').read_text().splitlines():
