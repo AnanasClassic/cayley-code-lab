@@ -1,0 +1,140 @@
+{
+  "native": {
+    "seeds": [
+      863000,
+      864023
+    ],
+    "methods": [
+      "pairs",
+      "stern8",
+      "pairs_stern",
+      "pairs_triples",
+      "pairs_proj1",
+      "pairs_proj2",
+      "pairs_proj3",
+      "pairs_proj4",
+      "pairs_shift2"
+    ],
+    "repeats": 9,
+    "order": 7305,
+    "budgets_us": [
+      10,
+      30,
+      100
+    ],
+    "primary_us": 30
+  },
+  "cayley": {
+    "train_forms": [
+      865000,
+      865031
+    ],
+    "validation_forms": [
+      866000,
+      866003
+    ],
+    "test_forms": [
+      867000,
+      867007
+    ],
+    "anchors_per_test_form": 8,
+    "beam_width": 32,
+    "max_expanded_layers": 3,
+    "finish_budget": 31,
+    "actions": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "training_epochs": 2,
+    "train_anchors_per_form": 4,
+    "gamma": 0.95,
+    "alpha": 0.2,
+    "reward": "verified feasible completion +1, minus 0.0000005 per full candidate weight evaluated (including direct completion)",
+    "selection": "largest validation hits, then fewest full weight checks",
+    "seeds": 17841
+  },
+  "followup": {
+    "seeds": [
+      868000,
+      869023
+    ],
+    "methods": [
+      "pairs",
+      "stern8",
+      "pairs_stern",
+      "pairs_triples",
+      "pairs_proj1",
+      "pairs_proj2",
+      "pairs_proj3",
+      "pairs_proj4",
+      "pairs_shift2",
+      "pairs_safe",
+      "pairs_soft1"
+    ],
+    "graph_test_forms": [
+      870000,
+      870007
+    ],
+    "native_timer": "same as native",
+    "diagnostic_first_bases": 128,
+    "graph_methods": [
+      "p0",
+      "p1",
+      "fullguard1",
+      "safe1",
+      "rl"
+    ],
+    "frozen_policy": "results/frozen.json"
+  },
+  "beam_policy": {
+    "train": [
+      871000,
+      871031
+    ],
+    "validation": [
+      872000,
+      872003
+    ],
+    "test": [
+      873000,
+      873015
+    ],
+    "train_anchors": 4,
+    "epochs": 3,
+    "seed": 93147,
+    "lr": 0.003,
+    "reward": "one for verified target word within 3 expansions, zero otherwise; first-layer terminal successes require no action",
+    "selection": "maximum validation success, ties earliest epoch",
+    "controls": "same full completion for every arm; untrained reference ranks by full bound, random ranks by uniform hash-independent RNG; trained score initially equals full-bound order up to ties",
+    "replication": {
+      "forms": [
+        874000,
+        874031
+      ],
+      "anchors_per_form": 8,
+      "repeats": 3,
+      "primary": "paired hit differences trained vs initial and random, fixed three expanded layers",
+      "secondary": "median per-start time and 10 ms and 30 us deadlines"
+    }
+  },
+  "diversity": {
+    "diagnostic": "replay 35 random-only and 20 learned-only starts of beam replication; count first-layer parents that allow a certificate on layer 2 and distinct certifiable child syndromes",
+    "test_forms": [
+      875000,
+      875031
+    ],
+    "anchors_per_form": 8,
+    "q": 16,
+    "repeats": 3,
+    "controls": [
+      "trained",
+      "p0",
+      "random",
+      "mixed"
+    ],
+    "selection": "fixed 16 learned and 16 uniformly sampled from remainder; no tuning"
+  }
+}

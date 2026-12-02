@@ -53,3 +53,7 @@
 - [QR200-CayleyPy-Pilgrim.zip](QR200-CayleyPy-Pilgrim.zip)
 - [QR200-CayleyPy-completion.md](QR200-CayleyPy-completion.md)
 - [QR200-CayleyPy-completion.zip](QR200-CayleyPy-completion.zip)
+
+## Проекции и обучение с подкреплением
+
+[QR200-three-row-projections.zip](QR200-three-row-projections.zip) · [разбор и результаты](../experiments/three-row-projections/README.md).

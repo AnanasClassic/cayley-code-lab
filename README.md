@@ -37,3 +37,7 @@ PYTHONPATH=upstream python solve.py --seed 73141 --anchor 194
 Первая команда reproduce.sh проверяет комплект и пересчитывает таблицы по сохранённым данным. Для нового обучения и замеров запустите в отдельной копии комплекта `PYTHON=python sh reproduce.sh --fresh`. Полная процедура и границы хронометража описаны в [протоколе](artifacts/QR200-CayleyPy-completion.md). Аппаратные времена относятся к исходной машине Apple M4.
 
 Чтобы собрать препринт, выполните два прохода XeLaTeX из каталога manuscript (шрифты Times New Roman, Arial и Menlo). Для презентации требуются Node.js и pptxgenjs 4.x. Скрипт slides/weekly.cjs сохраняет PPTX в docs/files. PDF презентации экспортирован из PPTX в LibreOffice.
+
+## Эксперимент с трёхстрочными проекциями и RL
+
+[Алгоритм, группа синдромов, проверки на QR200 и две RL-политики](experiments/three-row-projections/README.md) · [код и источники измерений](experiments/three-row-projections) · [автономный архив](artifacts/QR200-three-row-projections.zip).

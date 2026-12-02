@@ -1,0 +1,1 @@
+Полный комплект ZIP содержит исходный CayleyPy, включая лицензию. Для запуска из этого каталога распакуйте в него папку cayley/upstream из комплекта. [Полный ZIP](../../artifacts/QR200-three-row-projections.zip) · [Закреплённая версия CayleyPy](https://github.com/cayleypy/cayleypy/tree/c3a7fbee5eca7586d60ef2b83cc645e958bd6f06).
