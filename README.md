@@ -19,7 +19,7 @@
 - [Статьи, методы и происхождение матриц](LITERATURE.md). Семь CALGO, три расширенных QR, LDPC MacKay, отдельная серия обычных QR и синтетические матрицы.
 - [Архивы экспериментов, отчёты и таблицы](artifacts/README.md). В полных комплектах находятся исходники, генераторы или матрицы, параметры, журналы и процедуры проверки.
 - [Исходники последнего опыта](experiments/completion) и [опыта с Pilgrim](experiments/pilgrim).
-- [Ранняя интерактивная лаборатория](legacy/lab/README.md), [данные и веса ранних серий](legacy/README.md), [релиз с контрольными суммами](https://github.com/AnanasClassic/cayley-code-lab/releases/tag/v1.0).
+- [Интерактивная лаборатория на Pages с четырьмя сохранёнными сериями](https://ananasclassic.github.io/cayley-code-lab/lab.html), [локальная лаборатория для обучения и новых запусков](legacy/lab/README.md), [данные и веса ранних серий](legacy/README.md), [релиз с контрольными суммами](https://github.com/AnanasClassic/cayley-code-lab/releases/tag/v1.0).
 - [Исходник препринта](manuscript/preprint.tex), [исходник презентации с заметками докладчика](slides/weekly.cjs), [исходники GitHub Pages](docs).
 
 ## Воспроизведение QR200

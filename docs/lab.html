@@ -1,0 +1,68 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cayley Lab · лаборатория кодов</title><link rel="stylesheet" href="assets/lab.css"></head><body><div class="shell">
+  <header class="top">
+    <div>
+      <div class="mast">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45">
+            <path d="m12 2.7 8 4.6v9.4l-8 4.6-8-4.6V7.3zM4 7.3l8 4.7 8-4.7m-8 4.7v9.3M8 5l8 4.7v9.4"/>
+          </svg>
+        </span>
+        <div><p class="eyebrow">CAYLEY · SEARCH LAB</p><h1>Лаборатория кодов</h1></div>
+      </div>
+      <p class="subtitle">Минимальное расстояние кода и декодирование заданного синдрома.</p>
+    </div>
+    <div class="top-actions">
+      <a class="button" href="./">К препринту и QR200</a>
+    </div>
+  </header>
+<main class="layout"><aside class="panel controls"><section class="step"><div class="step-head"><h2>Сохранённый эксперимент</h2></div><p class="step-summary">Матрица 40 × 80, seed 7. Для каждой из 40 свободных координат поиск фиксирует единицу. Все эталоны вычислены точно.</p></section><section class="step"><div class="grid-fields"><label class="field full">Ранжирование<select id="method"><option value="popcount">По весу синдрома</option><option value="resmlp">ResMLP Pilgrim</option></select></label><label class="field full">Ширина луча<select id="width"><option>4096</option><option>16384</option></select></label></div><p class="step-summary">Выберите одну из четырёх измеренных серий. В таблице под графиком доступны вес, время и слово для каждой координаты.</p></section><section class="step"><a class="button" href="https://github.com/AnanasClassic/cayley-code-lab/tree/main/legacy/lab">Локальная версия для обучения</a></section></aside><div class="content"><section class="panel matrix-panel" aria-labelledby="matrix-title">
+        <div class="panel-heading">
+          <div><h2 id="matrix-title">Проверочная матрица H</h2><p id="matrix-meta">Двоичный линейный код</p></div>
+          <p class="matrix-density" id="matrix-density" hidden></p>
+        </div>
+        <p class="problem-formula" id="problem-formula">d(C) = min{wt(c) | Hc = 0, c ≠ 0}</p>
+        <p class="problem-note" id="problem-note">C = ker H. Все операции выполняются над F₂.</p>
+        <p class="problem-note"><a href="files/theory.pdf" target="_blank" rel="noopener noreferrer">Математический конспект · PDF, 2 с.</a></p>
+        <p class="matrix-empty" id="matrix-empty">Сгенерируйте матрицу, чтобы увидеть её структуру.</p>
+        <div class="matrix-body" id="matrix-body" hidden>
+          <canvas class="matrix-canvas" id="matrix-canvas" role="img" aria-label="Карта двоичной матрицы H"></canvas>
+          <div class="matrix-key" aria-label="Легенда карты"><span><i class="one" aria-hidden="true"></i>1</span><span><i aria-hidden="true"></i>0</span></div>
+        </div>
+      </section>
+<section class="panel chart-panel" aria-labelledby="chart-title">
+        <div class="chart-head">
+          <div>
+            <h2 id="chart-title">Вес решения при фиксации координаты</h2>
+            <p class="chart-note" id="chart-note">Один результат на каждую свободную координату.</p>
+          </div>
+          <div class="chart-legend" aria-label="Легенда">
+            <span class="legend-item"><span class="legend-swatch exact" aria-hidden="true"></span>Точный эталон</span>
+            <span class="legend-item"><span class="legend-swatch found" aria-hidden="true"></span><span id="found-legend">Найдено поиском</span></span>
+          </div>
+        </div>
+        <div class="metrics" aria-label="Итоги эксперимента">
+          <div class="metric"><p class="metric-name" id="exact-metric-label">Доказанный минимум</p><p class="metric-value" id="exact-min">—</p><p class="metric-sub" id="exact-meta">Эталон ожидается</p></div>
+          <div class="metric"><p class="metric-name" id="found-metric-label">Лучший найденный</p><p class="metric-value" id="found-min">—</p><p class="metric-sub" id="found-meta">Поиск ещё не запущен</p></div>
+          <div class="metric"><p class="metric-name">Совпадения с минимумом</p><p class="metric-value" id="hits">—</p><p class="metric-sub" id="hit-meta">Среди запросов с доказанным эталоном</p></div>
+        </div>
+        <p class="axis-caption vertical" id="count-axis-label">Число координат</p>
+        <div class="chart-stage" aria-label="Наложенные гистограммы весов">
+          <div class="y-labels" id="y-labels" aria-hidden="true"></div>
+          <div class="chart-scroll" tabindex="0" aria-label="Гистограмма весов">
+            <div class="chart" id="chart">
+              <div class="grids" id="grids" aria-hidden="true"></div>
+              <div class="bins" id="bins"></div>
+              <div class="empty" id="empty"><span>Здесь появится распределение</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="axis-caption horizontal">Вес вектора</p>
+        <footer class="chart-foot">
+          <span id="chart-footnote">Архив измерений · по 40 стартов на каждую серию.</span>
+          <div class="downloads" id="downloads">
+            <a class="download" href="assets/matrix_40x80.json" download="matrix.json">Матрица ↓</a>
+            <a class="download" href="assets/replay.json" download="cayley-results.json">Результаты ↓</a>
+          </div>
+        </footer>
+      </section>
+<details class="panel details"><summary>Результаты по координатам</summary><div class="table-wrap"><table><thead><tr><th>Координата</th><th>Эталон</th><th>Найдено</th><th>Время</th><th>Слово (hex)</th></tr></thead><tbody id="results"></tbody></table></div></details><p><a class="button" href="./#cube-trace">Посмотреть маршрут на матрице 48 × 96</a></p></div></main></div><script src="assets/replay.js"></script></body></html>
