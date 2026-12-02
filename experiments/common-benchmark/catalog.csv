@@ -1,0 +1,32 @@
+matrix,panel,family,n,k,rank_H,reference_distance,H_sha256,source
+mat014,development,CALGO,150,50,100,28,4fde98fa44d3777eb46652136ee2399a026aee6335f90d1479631fc17657b3bb,https://doi.org/10.1145/3302389
+mat015,development,CALGO,150,77,73,17,afe43d91b416f6fefa39642f8ecc0be0ee5cb1217698db8473636bed3756c2be,https://doi.org/10.1145/3302389
+mat016,development,CALGO,130,67,63,15,106026ffe14f2bdb6265afcd13eac50c22c69bf7558ca05dffcd5f956d2756bf,https://doi.org/10.1145/3302389
+mat017,development,CALGO,102,62,40,12,4b39d1beaca9172ac68ce51e18f786a2b1ac7ade22459aeff00655292ae8af75,https://doi.org/10.1145/3302389
+mat025,development,CALGO,115,63,52,11,6adb377b5af31f0e9e6059747bff7162ab5f6d3de3d855b353895c349872e913,https://doi.org/10.1145/3302389
+mat026,development,CALGO,120,45,75,21,81071a878ecc4aeea6aaa3f5a701dc19b5c2dc28fe565ed1ca999a102be9f0ea,https://doi.org/10.1145/3302389
+mat027,development,CALGO,150,50,100,34,cdcf60f7e2fb23033db75f41115bdbd0843c5372b5a74a06c2fb4bd850240189,https://doi.org/10.1145/3302389
+MacKay204,development,MacKay,204,102,102,8,b8c7ebd263f04798493769ed2c9430e03e04a4bb2d18339f8897234d00ed059a,https://www.inference.org.uk/mackay/codes/EN/C/204.33.484
+QR192,development,QR,192,96,96,28,078fde12349672564709ee76bbb9e9e44947349411306c811c030c619609c57b,https://www.researchgate.net/publication/224398855_On_the_minimum_weights_of_binary_extended_quadratic_residue_codes
+QR194,development,QR,194,97,97,28,bece8f04983e9fb5b2dc435870e471f4776724ede239368fc072db4afcefea30,https://www.researchgate.net/publication/224398855_On_the_minimum_weights_of_binary_extended_quadratic_residue_codes
+QR200,development,QR,200,100,100,32,a2372216c4a668e126adc9fb1ad8f5bf20a666732d2b4fae654cee1bbb964df9,https://www.researchgate.net/publication/224398855_On_the_minimum_weights_of_binary_extended_quadratic_residue_codes
+H-100,development,Synthetic,200,100,100,24,735ff568854aa7cae73bf774de94891c9b3ac00a2b4fd5fb4da0dab15daf68e1,https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/Random-100x200-distance-check.zip
+H-102,development,Synthetic,200,100,100,23,e8619d67dc099a345f4c4c8c189786b6fd395f2e4d1e2dde63869773a1625266,https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/Random-100x200-distance-check.zip
+H-111,development,Synthetic,200,100,100,22,4696efed352b03e64cbefe1cd6dd8f885717e6dac8eec1a5f4b134c9443ee560,https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/Random-100x200-distance-check.zip
+H-206,development,Synthetic,200,100,100,22,b339729fea43b3d610d3b6213545fc1eaf5f3476212fc0c81ed3d20aa027ebdc,https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/Random-100x200-distance-check.zip
+H-208,development,Synthetic,200,100,100,22,16e08849990ee41c97468f93de35a618121fd12b90e241ee698f162b0b34b745,https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/Random-100x200-distance-check.zip
+mat018,external,CALGO,234,51,183,63,a65728b8e9c59cc497e6d03aaea4a124174280976b8b45caed75efeeb0ba3ab6,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat018_234x51x63.in
+mat019,external,CALGO,234,52,182,62,de08e01c719feb72d912a641d0640fa1720136f9c9958a0c6b9337d8dab0bec7,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat019_234x52x62.in
+mat020,external,CALGO,235,51,184,64,026536452fa0df2268dded03144aa24c5155bb3c44135574db8debbc8efef304,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat020_235x51x64.in
+mat021,external,CALGO,236,51,185,64,0db0f55e14fa727b0dbec5fde411b36e4b1e933a272a1748d32438a3c6501c5c,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat021_236x51x64.in
+mat022,external,CALGO,233,51,182,62,fd77a3ee0d4b0510452f8b3a6199b3cb438c290d0e8b478dfef98378057ca1af,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat022_233x51x62.in
+mat023,external,CALGO,232,51,181,61,74126dbf7bb6642e3fa5b4f0f40a191f192c6c60731f91956db4caa578bdc35f,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat023_232x51x61.in
+mat024,external,CALGO,233,52,181,61,9a17f6088a4b2cd0921079fd6503b374c87fdd542058f9b302950dd362dcb541,https://raw.githubusercontent.com/ACM-TOMS/CALGO/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf/mat024_233x52x61.in
+dense-882000,new_dense,Fresh dense,200,100,100,,a3ecda14093084f3f01386c5595d515db38d849c88bf4173d9e5abebc55f6a61,add_random.py
+dense-882001,new_dense,Fresh dense,200,100,100,,8e76bf306bf5a17bb492350b2e8ea50d9427666c1709574e47917f5da905d6ec,add_random.py
+dense-882002,new_dense,Fresh dense,200,100,100,,9d86a43284bd4ae481641249fe3c0156887699e8b44c55a1589233923615beb7,add_random.py
+dense-882003,new_dense,Fresh dense,200,100,100,,487920e5c36b88513399f328f652d67c17c56446185e8ea4a37198fae3965fb5,add_random.py
+dense-882004,new_dense,Fresh dense,200,100,100,,4f5dc73e8636176f5bbfcc9f2ff39f27517a25d00af3a7cb9e3b9ccb64ddcbd1,add_random.py
+dense-882005,new_dense,Fresh dense,200,100,100,,60bd5c4fc0ede374d0d2838cc4b7cc4b197c29cefefb449ee5250547c30b6511,add_random.py
+dense-882006,new_dense,Fresh dense,200,100,100,,dfcd0ee6b4c80b8c1b62c195496ea7e728adb7f157cb4f2cca8f4b975c8fc03c,add_random.py
+dense-882007,new_dense,Fresh dense,200,100,100,,bc1d1e194e872c549a96ead28ab430f4bad0bbf98823f2b979af2a4cf7b1451a,add_random.py

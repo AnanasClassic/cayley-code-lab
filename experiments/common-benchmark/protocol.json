@@ -1,0 +1,37 @@
+{
+  "seed_start": 881000,
+  "starts": 12,
+  "order_seed": 6271,
+  "primary_ms": 20,
+  "other_ms": [
+    5,
+    100
+  ],
+  "methods": [
+    "singles",
+    "pairs",
+    "stern_only",
+    "stern4",
+    "lookbeam",
+    "netbeam"
+  ],
+  "development_selection": "Mean exact-hit fraction per matrix at 20 ms, then smallest mean excess weight at 20 ms, then method order. Fix winner before external panel.",
+  "external": "CALGO mat018 to mat024 inclusive. No refit or parameter selection on these seven. They are a single family of closely sized matrices.",
+  "known_d_in_search": false,
+  "beam_width": 32,
+  "beam_depth": 7,
+  "stern_window": 8,
+  "exchanges_per_basis": 12,
+  "timer": "First systematic basis and random coordinate order prepared before the search. Record timestamp of each improving verified word and score only words found within deadline. Evaluate time from prepared basis. One serial CPU job at a time.",
+  "dense_transfer": {
+    "count": 8,
+    "matrix_seeds": [
+      882000,
+      882007
+    ],
+    "n": 200,
+    "k": 100,
+    "primary": "average lowest verified nonzero word weight per start at 20 ms, smaller is better; no distance labels supplied",
+    "generation": "[I|A] with independent uniform 100-bit rows in A; then randomly permuted for each start"
+  }
+}

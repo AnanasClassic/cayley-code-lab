@@ -57,3 +57,7 @@
 ## Проекции и обучение с подкреплением
 
 [QR200-three-row-projections.zip](QR200-three-row-projections.zip) · [разбор и результаты](../experiments/three-row-projections/README.md).
+
+## Общий бенчмарк
+
+[Комплект на 31 матрице](Linear-codes-common-benchmark.zip) · [каталог и результаты](../experiments/common-benchmark/README.md).
