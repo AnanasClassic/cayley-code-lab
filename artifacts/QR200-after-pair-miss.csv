@@ -1,0 +1,4 @@
+method,hard_starts,hit_10us,hit_20us,hit_30us,hit_50us,hit_100us,median_us,beam_hits
+pairs,1024,545,825,924,999,1024,9.167,0
+random,1024,44,278,457,650,943,33.354,759
+learned,1024,0,90,308,609,909,41.8745,766

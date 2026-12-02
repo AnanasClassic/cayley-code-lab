@@ -1,0 +1,4 @@
+method,starts,reps,majority_hits,hits_all_reps,in_budget_calls,calls_per_rep
+pairs,2048,9,1757,15691,0,0 0 0 0 0 0 0 0 0
+gate,2048,9,1728,15325,180,20 22 20 20 21 21 19 18 19
+random,2048,9,1751,15611,180,20 22 20 20 21 21 19 18 19

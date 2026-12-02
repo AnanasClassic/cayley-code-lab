@@ -1,0 +1,8 @@
+part,method,starts,hits_30us,calls,calls_before_30us,decisions_reached,median_us,first_rep_hits,hits_among_all_reps
+conditional,pairs,2048,1802,0,0,2048,10.271,1778,16079
+conditional,always,2048,683,2048,2048,2048,42.958,537,5926
+conditional,gate,2048,1778,19,19,2048,10.958,1748,15875
+conditional,random,2048,1790,19,19,2048,10.375,1765,15999
+full,pairs,2048,1829,0,0,2359,8.875,1781,16316
+full,gate,2048,1798,26,20,2334,9.417,1751,16047
+full,random,2048,1813,26,22,2334,8.833,1764,16197

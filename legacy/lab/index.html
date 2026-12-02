@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Лаборатория кодов</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0c141c; --panel: #111d27; --panel-top: #15232f;
+  --line: #273847; --line-quiet: #22313e; --text: #eff5fa; --muted: #a6b6c5;
+  --quiet: #8599ab; --ice: #8cdbff; --mint: #a5e5cc;
+  --warm: #ffc098; --danger: #ff9e9e;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-width: 300px; color: var(--text); font: 14px/1.48 var(--sans);
+  background: radial-gradient(ellipse at 60% -10%, #1b3344 0, transparent 58%), var(--bg);
+  min-height: 100vh;
+}
+h1,h2,h3,p { margin: 0; }
+button,input,select { font: inherit; }
+button, a.download { transition: background .18s, border-color .18s, color .18s, opacity .18s; }
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,.bin:focus-visible {
+  outline: 2px solid var(--ice); outline-offset: 3px;
+}
+button:disabled { cursor: not-allowed; opacity: .45; }
+button:not(:disabled),a,summary { cursor: pointer; }
+[hidden] { display: none !important; }
+.shell { width: min(1472px, 100%); margin: 0 auto; padding: 42px clamp(16px, 4vw, 58px) 42px; }
+.top { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
+.mast { display: flex; align-items: center; gap: 15px; }
+.brand-mark {
+  position: relative; flex: 0 0 43px; height: 43px; border: 1px solid #527788; border-radius: 11px;
+  background: linear-gradient(155deg, #214050, #132633 75%); display: grid; place-items: center;
+}
+.brand-mark svg { width: 25px; height: 25px; color: var(--ice); }
+.eyebrow,.section-num,.axis-caption,.metric-name,.run-status,.download {
+  text-transform: uppercase; letter-spacing: .105em; font: 500 11px/1.3 var(--mono);
+}
+.eyebrow { color: var(--ice); letter-spacing: .17em; margin-bottom: 5px; }
+h1 { font-weight: 650; font-size: clamp(31px, 4vw, 49px); letter-spacing: -.056em; line-height: .99; }
+.subtitle { color: var(--muted); margin-top: 12px; max-width: 52ch; }
+.top-actions { display: flex; align-items: center; justify-content: flex-end; gap: 12px; flex-wrap: wrap; }
+.run-status {
+  display: inline-flex; gap: 7px; align-items: center; color: var(--mint);
+  white-space: nowrap; min-height: 34px;
+}
+.run-status::before { content: ""; width: 7px; height: 7px; background: var(--mint); border-radius: 50%; box-shadow: 0 0 11px #a5e5cc65; }
+.run-status[data-mode="busy"] { color: var(--ice); }
+.run-status[data-mode="busy"]::before { background: var(--ice); box-shadow: 0 0 11px #8cdbff66; }
+.run-status[data-mode="error"] { color: var(--danger); }
+.run-status[data-mode="error"]::before { background: var(--danger); box-shadow: none; }
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px;
+  padding: 8px 14px; color: var(--text); border: 1px solid #3d5363; border-radius: 8px;
+  background: #1b2c39; font-weight: 590; white-space: nowrap; text-decoration: none;
+}
+.button:not(:disabled):hover { background: #263b4b; border-color: #608395; }
+.button.primary { background: #a0ddf4; color: #0d2330; border-color: #a0ddf4; }
+.button.primary:not(:disabled):hover { background: #c1eaff; border-color: #c1eaff; }
+.button.warm { background: #ffc4a0; color: #2d1d17; border-color: #ffc4a0; }
+.button.warm:not(:disabled):hover { background: #ffd8bd; border-color: #ffd8bd; }
+.layout { display: grid; grid-template-columns: minmax(290px, 340px) minmax(0, 1fr); gap: 18px; align-items: start; }
+.panel {
+  min-width: 0; border: 1px solid var(--line); border-radius: 15px;
+  background: linear-gradient(165deg, var(--panel-top), var(--panel) 62%);
+  box-shadow: 0 14px 36px #02090d24;
+}
+.controls { padding: 0 19px; }
+.step { padding: 18px 0 16px; }
+.step + .step { border-top: 1px solid var(--line); }
+.step-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 11px; }
+.step-head h2 { font-size: 17px; font-weight: 640; letter-spacing: -.022em; }
+.section-num { color: var(--ice); margin-right: 8px; letter-spacing: .04em; }
+.grid-fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px 10px; }
+.field { display: grid; align-content: start; gap: 4px; min-width: 0; color: var(--muted); font-size: 12px; }
+.field.full { grid-column: 1 / -1; }
+input,select {
+  color: var(--text); background: #0d1822; border: 1px solid #304454;
+  border-radius: 7px; min-height: 34px; width: 100%; padding: 6px 8px; font-size: 14px;
+}
+input[type=number] { font-variant-numeric: tabular-nums; }
+input:disabled,select:disabled { opacity: .43; }
+.step-foot { display: flex; gap: 8px; align-items: center; margin-top: 11px; }
+.step-foot .button { flex: 1; }
+.step-summary { color: var(--quiet); font-size: 11px; margin-top: 8px; min-height: 16px; overflow-wrap: anywhere; }
+.method-note { color: var(--muted); font-size: 11px; margin-top: 8px; }
+.method-note a,.method-notes a { color: var(--ice); text-underline-offset: 3px; }
+.problem-formula { font-family: var(--mono); font-size: 13px; margin-top: 12px; overflow-wrap: anywhere; }
+.problem-note { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.method-notes { padding: 13px clamp(16px, 3vw, 25px); color: var(--muted); font-size: .9rem; line-height: 1.55; }
+.method-notes p { max-width: 85ch; }
+.problem-note a { color: var(--ice); text-underline-offset: 3px; }
+.method-notes summary { color: var(--text); font-weight: 590; }
+.method-notes p { margin-top: 10px; }
+.method-notes strong { color: var(--text); font-weight: 590; }
+.content { display: grid; gap: 13px; }
+.matrix-panel,.status-strip { padding: 15px clamp(16px, 3vw, 25px); }
+.panel-heading { display: flex; justify-content: space-between; align-items: start; gap: 8px 18px; flex-wrap: wrap; }
+.panel-heading h2 { font-size: 17px; font-weight: 640; letter-spacing: -.022em; }
+.panel-heading p,.matrix-density,.loss-head { color: var(--muted); font-size: 12px; }
+.matrix-density,.loss-value { font-variant-numeric: tabular-nums; }
+.matrix-body { display: flex; align-items: end; justify-content: center; gap: 17px; margin-top: 12px; }
+.matrix-canvas { display: block; min-width: 0; max-width: 100%; max-height: 172px; object-fit: contain; image-rendering: pixelated; }
+.matrix-key { display: grid; gap: 5px; align-self: end; padding-bottom: 1px; color: var(--muted); font: 11px/1.3 var(--mono); }
+.matrix-key span { display: flex; gap: 6px; align-items: center; }
+.matrix-key i { display: block; width: 11px; height: 11px; border-radius: 3px; background: #694994; }
+.matrix-key .one { background: #ffd36e; }
+.matrix-empty { margin-top: 12px; color: var(--quiet); padding: 12px 0; text-align: center; }
+.status-label { color: var(--muted); font-size: 12px; }
+.status-amount { color: var(--ice); font: 500 12px/1 var(--mono); white-space: nowrap; }
+.status-track { height: 5px; margin-top: 8px; border-radius: 10px; background: #263a4a; overflow: hidden; }
+.status-fill { height: 100%; width: 0%; border-radius: inherit; background: #a88bf3; transition: width .28s ease; }
+.phases { display: flex; flex-wrap: wrap; gap: 3px 15px; list-style: none; padding: 0; margin: 10px 0 0; font-size: 11px; color: var(--quiet); }
+.phases li { display: inline-flex; align-items: center; gap: 6px; }
+.phases li::before { content: ""; display: block; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.phases li[data-stage="active"] { color: #c5affc; }
+.phases li[data-stage="done"] { color: var(--mint); }
+.loss { margin-top: 11px; }
+.loss-head { display: flex; justify-content: space-between; gap: 8px; }
+.loss-plot { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 5px; margin-top: 5px; }
+.loss-axis { display: flex; flex-direction: column; justify-content: space-between; align-items: end; color: var(--quiet); font: 10px/1 var(--mono); }
+.loss svg { display: block; width: 100%; height: 64px; overflow: visible; }
+.loss-grid { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.loss-line { fill: none; stroke: #ac8cf2; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.loss-point { fill: #c0a7fa; }
+.run-controls { grid-column: 1 / -1; margin-top: 8px; padding-bottom: 15px; }
+.run-controls .primary { background: #aa8ef1; border-color: #aa8ef1; color: #221539; }
+.run-controls .primary:not(:disabled):hover { background: #c7b1ff; border-color: #c7b1ff; }
+.error { border: 1px solid #8d4b51; color: #ffc0c3; background: #38232b; border-radius: 9px; padding: 9px 12px; }
+.chart-panel { padding: clamp(16px, 3vw, 28px); }
+.chart-head { display: flex; align-items: start; justify-content: space-between; gap: 13px; flex-wrap: wrap; }
+.chart-head h2 { font-size: clamp(21px, 3vw, 29px); letter-spacing: -.038em; font-weight: 640; line-height: 1.1; }
+.chart-note { color: var(--muted); font-size: 12px; margin-top: 6px; }
+.chart-legend { display: flex; gap: 10px 16px; flex-wrap: wrap; color: var(--muted); font-size: 12px; padding-top: 3px; }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.legend-swatch { width: 13px; height: 12px; border-radius: 3px 3px 1px 1px; }
+.legend-swatch.exact { background: #64bbeb56; box-shadow: inset 0 0 0 1px #a0e5ff90; }
+.legend-swatch.found { background: #f6af7d; }
+.metrics {
+  margin: 19px 0 17px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+  border-block: 1px solid var(--line); padding: 11px 0 12px;
+}
+.metric { min-width: 0; padding: 0 clamp(5px, 2vw, 17px); }
+.metric:first-child { padding-left: 0; }
+.metric + .metric { border-left: 1px solid var(--line); }
+.metric-name { color: var(--quiet); font-size: 10px; }
+.metric-value {
+  font-size: clamp(19px, 2.5vw, 30px); font-weight: 600; letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums; line-height: 1.05; margin-top: 4px; white-space: nowrap;
+}
+.metric-sub { color: var(--muted); font-size: 11px; margin-top: 4px; overflow-wrap: anywhere; }
+.metric:first-child .metric-value { color: var(--ice); }
+.metric:nth-child(2) .metric-value { color: var(--warm); }
+.axis-caption { color: var(--quiet); font-size: 10px; letter-spacing: .075em; }
+.axis-caption.vertical { margin-bottom: 10px; }
+.axis-caption.horizontal { margin-top: 8px; text-align: right; }
+.chart-stage { position: relative; }
+.y-labels {
+  pointer-events: none; position: absolute; top: 0; left: 0; width: 25px; height: 246px;
+  color: var(--quiet); font: 11px/1 var(--mono); font-variant-numeric: tabular-nums;
+}
+.y-label { position: absolute; right: 5px; transform: translateY(50%); }
+.chart-scroll { margin-left: 27px; overflow-x: auto; scrollbar-color: #385163 transparent; }
+.chart { position: relative; min-width: 100%; height: 274px; }
+.grids { position: absolute; top: 0; bottom: 28px; left: 0; right: 0; pointer-events: none; }
+.grid-line { position: absolute; height: 1px; width: 100%; background: var(--line-quiet); }
+.grid-line:first-child { background: #3a5262; }
+.bins {
+  position: absolute; inset: 0; display: grid; grid-template-columns: repeat(var(--bins, 1), minmax(0,1fr));
+  gap: clamp(2px, 1vw, 10px); padding-inline: clamp(1px, 1vw, 8px);
+}
+.bin { position: relative; min-width: 0; height: 100%; }
+.bin:hover,.bin:focus-visible { background: #233a4a40; border-radius: 6px; }
+.bin-bars { position: absolute; inset: 0 0 28px; overflow: visible; }
+.bar { position: absolute; bottom: 0; height: 0; transition: height .38s cubic-bezier(.2,.75,.2,1); }
+.bar.exact {
+  left: 12%; right: 12%; border-radius: 8px 8px 1px 1px;
+  background: linear-gradient(90deg, #a7e8ff4f 0%, #5ca7d150 16%, #51a6dc2b 76%, #81d7fe44 96%);
+  border: 1px solid #95d6f678; border-bottom: 0; box-shadow: inset 0 1px #bbf1ff42, 0 0 17px #5dbce512;
+}
+.bar.exact::before {
+  content: ""; position: absolute; inset: 4px 0 0 9%; width: 1px; border-radius: 50%;
+  background: linear-gradient(#c3f1ff60, #c3f1ff06);
+}
+.bar.found {
+  left: 31%; right: 31%; border-radius: 5px 5px 0 0;
+  background: linear-gradient(180deg,#ffccaa,#dd895e); box-shadow: inset 0 1px #fff1d89c, 0 0 14px #fcb48430;
+}
+.bar.is-zero { visibility: hidden; }
+.bar-num {
+  position: absolute; top: -17px; font: 500 10px/1 var(--mono); color: var(--ice); white-space: nowrap;
+}
+.exact .bar-num { left: 0; }
+.found .bar-num { right: 0; color: var(--warm); }
+.bin-tick {
+  position: absolute; bottom: 4px; width: 100%; text-align: center; color: var(--muted);
+  font: 11px/1.25 var(--mono); font-variant-numeric: tabular-nums;
+}
+.empty {
+  position: absolute; inset: 0 0 28px; display: grid; place-items: center; text-align: center;
+  pointer-events: none; font-size: 13px; color: var(--muted); padding-inline: 15px;
+}
+.empty span { background: #152531; border: 1px solid #2d4353; border-radius: 20px; padding: 7px 12px; }
+.chart-foot {
+  margin-top: 14px; min-height: 16px; color: var(--quiet); font-size: 11px;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap;
+}
+.downloads { display: flex; gap: 8px 14px; flex-wrap: wrap; }
+.download { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; letter-spacing: .05em; }
+.download:hover { color: var(--ice); }
+.details { padding: 0 15px; }
+.details summary {
+  color: var(--muted); padding: 11px 0; font-weight: 550; list-style: none;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.details summary::-webkit-details-marker { display:none; }
+.details summary::after { content: "+"; color: var(--ice); font: 16px/1 var(--mono); }
+.details[open] summary::after { content: "−"; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 360px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th,td { text-align: left; padding: 7px 8px 7px 0; border-top: 1px solid var(--line-quiet); font-size: 12px; }
+th { color: var(--quiet); font-weight: 550; }
+td.last { color: var(--muted); white-space: nowrap; }
+.good { color: var(--mint); }
+.chart-scroll:focus-visible { outline: 1px solid var(--ice); outline-offset: 2px; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+@media (max-width: 840px) {
+  .shell { padding-top: 28px; }
+  .layout { grid-template-columns: minmax(225px, 285px) minmax(0,1fr); gap: 13px; }
+  .controls { padding: 0 13px; }
+  .top { margin-bottom: 20px; }
+}
+@media (max-width: 650px) {
+  .layout { grid-template-columns: minmax(0,1fr); }
+  .controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 0 10px; }
+  .step { padding: 12px 9px; }
+  .step + .step { border-top: 0; border-left: 1px solid var(--line); }
+  .grid-fields { grid-template-columns: 1fr; }
+  .top { align-items: start; flex-direction: column; gap: 13px; }
+  .top-actions { justify-content: start; }
+}
+@media (max-width: 550px) {
+  .controls { display: block; padding: 0 14px; }
+  .step { padding: 12px 0; }
+  .step + .step { border-left: 0; border-top: 1px solid var(--line); }
+  .grid-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .brand-mark { display: none; }
+  .metric-sub { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { transition: none !important; }
+}
+.trace-panel {padding:20px;display:grid;gap:12px;scroll-margin-top:16px}
+.trace-panel h2,.trace-panel p {margin:0}
+.trace-panel h2 {font-size:20px}
+.trace-note,.trace-readout p,.trace-legend {color:var(--muted);font-size:14px;line-height:1.45}
+.trace-head,.trace-controls,.trace-play,.trace-legend {display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap}
+.trace-head {justify-content:space-between;align-items:start}
+.trace-controls label,.trace-inspector label {display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px}
+.trace-controls select,.trace-inspector select {width:auto;max-width:100%;min-height:34px;padding:4px 8px}
+.trace-main {display:grid;grid-template-columns:minmax(220px,1.65fr) minmax(160px,1fr);align-items:start;gap:18px}
+.trace-graph {min-width:0;overflow:auto;background:#0b1720;border:1px solid var(--line-quiet);border-radius:9px}
+.trace-picture {display:block;width:100%;min-width:280px}
+.trace-picture [data-word] {cursor:pointer}
+.trace-legend {font-size:12px;gap:8px 14px}
+.trace-legend span {display:inline-flex;align-items:center;gap:6px}
+.trace-legend i {display:inline-block;width:19px;border-top:2px solid #5b7082}
+.trace-legend .route {border-color:var(--mint);border-top-width:3px}
+.trace-legend .sample {border:0;width:8px;height:8px;background:var(--ice);border-radius:100%}
+.trace-play input {flex:1;min-width:65px;width:60px;accent-color:var(--ice)}
+.trace-readout {display:grid;gap:8px;overflow-wrap:anywhere}
+.trace-readout strong {font:600 18px var(--sans)}
+.trace-readout .trace-equation {font:13px/1.6 var(--mono);color:var(--text)}
+.trace-play .button {min-height:34px;padding:4px 11px}
+.trace-inspector {border-top:1px solid var(--line-quiet);padding-top:12px;display:grid;gap:10px}
+.trace-bits {display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:9px 12px}
+.trace-byte {max-width:180px;min-width:0}
+.trace-byte small {display:block;font:11px/1.6 var(--mono);color:var(--muted)}
+.trace-byte div {display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1px}
+.trace-byte b {border:1px solid var(--line-quiet);border-radius:2px;text-align:center;font:12px/1.75 var(--mono);color:var(--quiet)}
+.trace-byte b.one {color:var(--mint);background:#19362e}
+.trace-byte b.changed {color:#121a20;background:var(--warm);border-color:var(--warm);font-weight:700}
+@media(max-width:700px) {.trace-main {grid-template-columns:1fr}.trace-panel {padding:14px}.trace-inspector select {min-width:0}.trace-readout {gap:4px}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <div>
+      <div class="mast">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45">
+            <path d="m12 2.7 8 4.6v9.4l-8 4.6-8-4.6V7.3zM4 7.3l8 4.7 8-4.7m-8 4.7v9.3M8 5l8 4.7v9.4"/>
+          </svg>
+        </span>
+        <div><p class="eyebrow">CAYLEY · SEARCH LAB</p><h1>Лаборатория кодов</h1></div>
+      </div>
+      <p class="subtitle">Минимальное расстояние кода и декодирование заданного синдрома.</p>
+    </div>
+    <div class="top-actions">
+      <span class="run-status" id="run-status" data-mode="busy">Подключение</span>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="panel controls" aria-label="Настройки эксперимента">
+      <form class="step" id="matrix-form">
+        <div class="step-head"><h2><span class="section-num">01</span>Матрица</h2></div>
+        <div class="grid-fields">
+          <label class="field full">Задача
+            <select name="task"><option value="distance">Минимальное расстояние</option><option value="syndrome">Декодирование синдрома</option></select>
+          </label>
+          <label class="field">Ранг r<input type="number" name="rows" min="4" max="48" value="40" required></label>
+          <label class="field">Длина n<input type="number" name="columns" min="42" max="88" value="80" required></label>
+          <label class="field full">Seed матрицы<input type="number" name="seed" min="0" max="2147483647" value="7" required></label>
+          <label class="field" data-syndrome-query hidden>Число запросов<input type="number" name="query_count" min="1" max="100" value="8" required disabled></label>
+          <label class="field" data-syndrome-query hidden>Seed запросов<input type="number" name="query_seed" min="0" max="2147483647" value="7" required disabled></label>
+          <label class="field full">Семейство
+            <select name="generator"><option value="random">Случайная систематическая матрица</option><option value="plotkin">Конструкция Плоткина</option></select>
+          </label>
+          <label class="field full" id="exact-method-field">Метод вычисления границ
+            <select name="exact_method"><option value="systematic">Систематический перебор</option><option value="bz">Brouwer–Zimmermann</option></select>
+          </label>
+          <label class="field full" id="exact-budget-field" hidden>Лимит комбинаций BZ
+            <input type="number" name="exact_budget" min="1" max="5000000" value="2000000" required disabled>
+          </label>
+        </div>
+        <div class="step-foot"><button class="button" id="generate" type="submit">Сгенерировать</button></div>
+        <div class="step-foot"><button class="button" id="recheck" type="button" disabled>Пересчитать эталон</button></div>
+        <p class="step-summary" id="matrix-summary">Матрица ещё не загружена</p>
+      </form>
+      <form class="step" id="train-form">
+        <div class="step-head"><h2><span class="section-num">02</span>Обучение</h2></div>
+        <div class="grid-fields">
+          <label class="field full">Архитектура
+            <select name="architecture"><option value="resmlp">ResMLP Pilgrim · с остаточными блоками</option><option value="mlp">MLP Pilgrim · без остаточных блоков</option></select>
+          </label>
+          <label class="field">Ширина слоёв<input type="number" name="hidden" min="16" max="256" value="128" required></label>
+          <label class="field">Res-блоки<input type="number" name="blocks" min="1" max="4" value="1" required></label>
+          <label class="field full">Бюджет на CPU, с<input type="number" name="seconds" min="1" max="600" value="60" required></label>
+          <label class="field full">Seed обучения<input type="number" name="train_seed" min="0" max="2147483647" value="7" required></label>
+          <label class="field full" data-syndrome-training hidden>Учебные состояния
+            <select name="sampling" disabled><option value="walks">Состояния из прогулок</option><option value="uniform">Равномерные случайные синдромы</option></select>
+          </label>
+          <label class="field full" data-syndrome-training hidden>Учебная метка
+            <select name="target_policy" disabled><option value="walk">Длина прогулки</option><option value="min_bounds">Минимум доступных верхних оценок</option></select>
+          </label>
+          <label class="field" data-teacher-setting hidden>Базисов учителя<input type="number" name="teacher_trials" min="0" max="8" value="0" required disabled></label>
+          <label class="field" data-teacher-setting hidden>Порядок учителя p<input type="number" name="teacher_order" min="0" max="1" value="0" required disabled></label>
+        </div>
+        <p class="method-note" id="target-note" hidden>Метка — минимум длины прогулки, веса синдрома и весов поправок учителя. Это верхняя оценка расстояния.</p>
+        <div class="step-foot"><button class="button primary" id="train" type="submit">Обучить модель</button></div>
+        <p class="step-summary" id="model-summary">Сохранённой модели пока нет</p>
+      </form>
+      <form class="step" id="search-form">
+        <div class="step-head"><h2><span class="section-num">03</span>Поиск</h2></div>
+        <div class="grid-fields">
+          <label class="field full">Метод поиска
+            <select name="method"><option value="resmlp_isd">Случайные базисы + луч с сетью</option><option value="resmlp">Луч по прогнозу сети</option><option value="popcount">Луч по весу синдрома</option><option value="isd">Случайные базисы ядра</option><option value="evolution">QDistEvol · эволюция базиса</option></select>
+          </label>
+          <label class="field" data-beam-setting>Ширина луча<input type="number" name="width" min="1" max="16384" value="4096" required></label>
+          <label class="field" data-beam-setting>Лимит шагов<input type="number" name="depth" min="1" max="32" value="16" required></label>
+          <label class="field full" id="isd-trials-field"><span id="trials-label">Число базисов</span>
+            <input type="number" name="trials" min="1" max="1000" value="32" required>
+          </label>
+        </div>
+        <p class="method-note"><span id="search-method-note"></span> <a id="search-method-source" target="_blank" rel="noopener noreferrer">Описание метода ↗</a></p>
+        <div class="step-foot"><button class="button warm" id="search" type="submit">Запустить поиск</button></div>
+        <p class="step-summary" id="search-summary">Сначала нужна матрица</p>
+      </form>
+      <div class="step-foot run-controls">
+        <button class="button primary" id="run" type="button">Запустить всё</button>
+        <button class="button" id="stop" type="button" disabled>Стоп</button>
+      </div>
+    </aside>
+    <div class="content">
+      <section class="panel matrix-panel" aria-labelledby="matrix-title">
+        <div class="panel-heading">
+          <div><h2 id="matrix-title">Проверочная матрица H</h2><p id="matrix-meta">Двоичный линейный код</p></div>
+          <p class="matrix-density" id="matrix-density" hidden></p>
+        </div>
+        <p class="problem-formula" id="problem-formula">d(C) = min{wt(c) | Hc = 0, c ≠ 0}</p>
+        <p class="problem-note" id="problem-note">C = ker H. Все операции выполняются над F₂.</p>
+        <p class="problem-note"><a href="/theory.pdf" target="_blank" rel="noopener noreferrer">Математический конспект · PDF, 2 с.</a></p>
+        <p class="matrix-empty" id="matrix-empty">Сгенерируйте матрицу, чтобы увидеть её структуру.</p>
+        <div class="matrix-body" id="matrix-body" hidden>
+          <canvas class="matrix-canvas" id="matrix-canvas" role="img" aria-label="Карта двоичной матрицы H"></canvas>
+          <div class="matrix-key" aria-label="Легенда карты"><span><i class="one" aria-hidden="true"></i>1</span><span><i aria-hidden="true"></i>0</span></div>
+        </div>
+      </section>
+      <details class="panel method-notes">
+        <summary>Как читать названия методов и откуда они взяты</summary>
+        <p><strong>H = [Iᵣ | A], C = ker H, k = n − r.</strong> Вес wt(x) — число единиц в x. Результат проверяется по исходной матрице.</p>
+        <p><strong>Декодирование.</strong> Для синдрома s ищем поправку e с He = s. Ход по координате j переводит s в s ⊕ hⱼ, где hⱼ — столбец H. <a href="https://arxiv.org/html/2507.17893v2#S4.SS1" target="_blank" rel="noopener noreferrer">Постановка, §IV-A ↗</a></p>
+        <p><strong>Луч по весу синдрома.</strong> На каждом слое остаются до W состояний с наименьшим числом единиц в синдроме. Для H = [Iᵣ | A] поправка (s, 0) имеет вес wt(s), поэтому Dₕ(s) ≤ wt(s). Этот выбор оценки служит контролем в наших опытах. <a href="https://arxiv.org/html/2502.13266v1#S4.SS4" target="_blank" rel="noopener noreferrer">Схема лучевого поиска в CayleyPy, §IV.4</a></p>
+        <p><strong>Луч по прогнозу сети.</strong> Тот же отбор по слоям использует одно число fθ(s). Чем оно меньше, тем выше место кандидата. Pilgrim — модель CayleyPy. В варианте ResMLP каждый остаточный блок прибавляет свой вход к результату преобразования. <a href="https://arxiv.org/html/2502.13266v1#S4.SS3" target="_blank" rel="noopener noreferrer">Архитектура, §IV.3</a> · <a href="https://github.com/khoruzhii/cayleypy-cube/blob/main/pilgrim/model.py" target="_blank" rel="noopener noreferrer">Исходный код Pilgrim</a></p>
+        <p><strong>Как различать наши ResMLP.</strong> После имени модели указываем учебную метку. Для прогулок это наименьшая встреченная длина пути к синдрому. На равномерных синдромах одну сеть учили предсказывать wt(s). Ещё две учили предсказывать минимум из wt(s) и весов поправок Lee–Brickell по 2 и 8 базисам соответственно. Декодер вычисляет метки до обучения. Во время поиска кандидатов оценивает сохранённая сеть.</p>
+        <p><strong>ResMLP с точными расстояниями.</strong> В отдельном эксперименте берём кратчайшую поправку и выбираем часть её координат. Число выбранных координат — точное расстояние для полученного синдрома. В одном варианте исходные поправки фиксированы, в другом каждую эпоху выбираются 256 новых. Архитектура сети одинакова. Эти режимы относятся к пакетным экспериментам.</p>
+        <p><strong>Lee–Brickell.</strong> Для каждого базиса столбцов H проверяем поправки с нулём или одной единицей вне базиса. Оставшуюся часть поправки восстанавливаем из He = s. Вариант с нулём единиц вне базиса соответствует методу Prange. <a href="https://doi.org/10.1007/3-540-45961-8_25" target="_blank" rel="noopener noreferrer">Lee и Brickell</a> · <a href="https://doi.org/10.1109/TIT.1962.1057777" target="_blank" rel="noopener noreferrer">Prange</a> · <a href="https://www.mdpi.com/1999-4893/12/10/209#sec3-algorithms-12-00209" target="_blank" rel="noopener noreferrer">Анализ декодирования по информационным множествам, §3</a></p>
+        <p><strong>Случайные базисы ядра.</strong> Для поиска ненулевого кодового слова берём строки систематического базиса ядра и суммы пар строк. В режиме «Случайные базисы + луч с сетью» оба поиска выполняются независимо. Из результатов для каждой координаты выбирается меньший вес. Это комбинация методов лаборатории. <a href="https://arxiv.org/html/2603.22532v2#S4.SS2.SSS3" target="_blank" rel="noopener noreferrer">Метод случайных информационных множеств, §4.2.3</a></p>
+        <p><strong>QDistEvol.</strong> Отбор и мутации перестановок направляют поиск к базисам с лёгкими строками. В лаборатории эта схема адаптирована для классического двоичного кода. <a href="https://arxiv.org/html/2603.22532v2#S4.SS2.SSS4" target="_blank" rel="noopener noreferrer">Webster, Jacob и Higgott, §4.2.4, алгоритм 6</a></p>
+        <p><strong>Систематический перебор.</strong> При H = [Iᵣ | A] все поправки для s имеют вид (s ⊕ Au, u). На малых матрицах перебираем все значения u. Для минимального расстояния берём s = 0 и исключаем u = 0. На больших матрицах в этом режиме перебор может дать границу. <a href="https://arxiv.org/html/2603.22532v2#S4.SS2.SSS1" target="_blank" rel="noopener noreferrer">Перебор кодовых слов, §4.2.1</a></p>
+        <p><strong>Brouwer–Zimmermann.</strong> Перебор сумм строк в систематических базисах даёт верхние и нижние границы минимального расстояния. Лимит комбинаций может остановить перебор до их совпадения. <a href="https://doi.org/10.1145/3302389" target="_blank" rel="noopener noreferrer">Hernando и др., Algorithm 994</a></p>
+        <p><strong>Конструкция Плоткина.</strong> Для слов (u, u + v) с u ∈ U и v ∈ V глобальное минимальное расстояние равно min(2d(U), d(V)). <a href="https://doi.org/10.1109/TIT.1960.1057584" target="_blank" rel="noopener noreferrer">Plotkin, Binary Codes with Specified Minimum Distance</a></p>
+        <p><strong>Верхняя граница U.</strong> Её подтверждает найденный вектор. Нижняя граница L получается доказательным поиском. При L = U минимум доказан.</p>
+      </details>
+      <section class="panel status-strip" id="status-strip" aria-labelledby="progress-title">
+        <div class="panel-heading">
+          <div><h2 id="progress-title">Прогресс эксперимента</h2><p class="status-label" id="status-label" aria-live="polite">Готово к запуску</p></div>
+          <span class="status-amount" id="status-amount">—</span>
+        </div>
+        <ol class="phases" aria-label="Этапы эксперимента">
+          <li id="stage-matrix">Матрица</li><li id="stage-train">Обучение</li><li id="stage-search">Поиск</li>
+        </ol>
+        <div class="status-track" id="status-track" role="progressbar" aria-label="Прогресс текущего этапа" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="status-fill" id="status-fill"></div></div>
+        <div class="loss" id="loss" hidden>
+          <div class="loss-head"><span>Ошибка обучения · MSE</span><span class="loss-value" id="loss-value">—</span></div>
+          <div class="loss-plot">
+            <div class="loss-axis" aria-hidden="true"><span id="loss-top"></span><span id="loss-middle"></span><span>0</span></div>
+            <svg id="loss-svg" viewBox="0 0 600 64" preserveAspectRatio="none" role="img" aria-label="График ошибки обучения по времени">
+              <path class="loss-grid" d="M0 1H600 M0 32H600 M0 63H600"></path>
+              <path class="loss-line" id="loss-line"></path><circle class="loss-point" id="loss-point" r="2" hidden></circle>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <p class="error" id="error" role="alert" hidden></p>
+      <section class="panel chart-panel" aria-labelledby="chart-title">
+        <div class="chart-head">
+          <div>
+            <h2 id="chart-title">Вес решения при фиксации координаты</h2>
+            <p class="chart-note" id="chart-note">Один результат на каждую свободную координату.</p>
+          </div>
+          <div class="chart-legend" aria-label="Легенда">
+            <span class="legend-item"><span class="legend-swatch exact" aria-hidden="true"></span>Точный эталон</span>
+            <span class="legend-item"><span class="legend-swatch found" aria-hidden="true"></span><span id="found-legend">Найдено поиском</span></span>
+          </div>
+        </div>
+        <div class="metrics" aria-label="Итоги эксперимента">
+          <div class="metric"><p class="metric-name" id="exact-metric-label">Доказанный минимум</p><p class="metric-value" id="exact-min">—</p><p class="metric-sub" id="exact-meta">Эталон ожидается</p></div>
+          <div class="metric"><p class="metric-name" id="found-metric-label">Лучший найденный</p><p class="metric-value" id="found-min">—</p><p class="metric-sub" id="found-meta">Поиск ещё не запущен</p></div>
+          <div class="metric"><p class="metric-name">Совпадения с минимумом</p><p class="metric-value" id="hits">—</p><p class="metric-sub" id="hit-meta">Среди запросов с доказанным эталоном</p></div>
+        </div>
+        <p class="axis-caption vertical" id="count-axis-label">Число координат</p>
+        <div class="chart-stage" aria-label="Наложенные гистограммы весов">
+          <div class="y-labels" id="y-labels" aria-hidden="true"></div>
+          <div class="chart-scroll" tabindex="0" aria-label="Гистограмма весов">
+            <div class="chart" id="chart">
+              <div class="grids" id="grids" aria-hidden="true"></div>
+              <div class="bins" id="bins"></div>
+              <div class="empty" id="empty"><span>Здесь появится распределение</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="axis-caption horizontal">Вес вектора</p>
+        <footer class="chart-foot">
+          <span id="chart-footnote">Гистограмма обновляется по мере завершения стартов.</span>
+          <div class="downloads" id="downloads" hidden>
+            <a class="download" href="/api/matrix" download="matrix.json">Матрица ↓</a>
+            <a class="download" href="/api/export" download="cayley-results.json">Результаты ↓</a>
+            <a class="download" id="checkpoint-download" href="/api/checkpoint" download="cayley-model.pt" hidden>Веса ↓</a>
+          </div>
+        </footer>
+      </section>
+      <section class="panel trace-panel" id="cube-trace" aria-labelledby="trace-title">
+        <div class="trace-head">
+          <div><h2 id="trace-title">Путь в булевом кубе</h2><p class="trace-note" id="trace-source"></p></div>
+          <div class="trace-controls"><label>Маршрут <select id="trace-case"></select></label></div>
+        </div>
+        <p class="trace-note" id="trace-description">Вершина задаёт поправку x. Один ход меняет одну её координату.</p>
+        <div class="trace-legend" aria-label="Обозначения графа">
+          <span><i class="route"></i>Пройденный путь</span><span><i class="sample"></i>Выборка текущего слоя</span><span><i></i>Соседство в кубе</span>
+        </div>
+        <div class="trace-main">
+          <div class="trace-graph"><svg id="trace-picture" class="trace-picture" role="img" aria-label="Вершины булева куба по весу Хэмминга"></svg></div>
+          <div class="trace-readout" aria-live="polite">
+            <strong id="trace-step"></strong><p id="trace-move"></p><p id="trace-residual" class="trace-equation"></p>
+            <p id="trace-counts"></p><p id="trace-outcome"></p>
+          </div>
+        </div>
+        <div class="trace-play">
+          <button type="button" class="button" id="trace-prev" aria-label="Предыдущий шаг">←</button>
+          <input type="range" id="trace-range" min="0" max="0" value="0" aria-label="Шаг маршрута">
+          <button type="button" class="button" id="trace-next" aria-label="Следующий шаг">→</button>
+        </div>
+        <div class="trace-inspector">
+          <label>Координаты вершины <select id="trace-inspect"></select></label>
+          <div class="trace-bits" id="trace-bits"></div>
+        </div>
+      </section>
+      <details class="panel details" id="details" hidden>
+        <summary id="details-summary">Результаты по координатам</summary>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col" id="query-head">Координата</th><th scope="col">Эталон</th><th scope="col" id="isd-weight-head" hidden>Вес по базисам</th><th scope="col" id="beam-weight-head" hidden>Вес луча</th><th scope="col">Найдено</th><th scope="col" id="search-time-head">Время</th></tr></thead>
+            <tbody id="detail-rows"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </main>
+</div>
+<script src="/beam_trace.js"></script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const matrixForm = byId("matrix-form"), trainForm = byId("train-form"), searchForm = byId("search-form");
+const matrixInputs = matrixForm.elements, trainInputs = trainForm.elements, searchInputs = searchForm.elements;
+const language = "ru-RU";
+const number = new Intl.NumberFormat(language);
+const short = new Intl.NumberFormat(language, {maximumFractionDigits: 2});
+const ms = new Intl.NumberFormat(language, {maximumFractionDigits: 1});
+const integer = value => Number.isInteger(value);
+const finite = value => Number.isFinite(value);
+const duration = seconds => !finite(seconds) ? "—" : seconds < 0.1 ? `${ms.format(seconds * 1000)} мс` : `${short.format(seconds)} с`;
+const archLabel = value => String(value || "").toLowerCase() === "mlp" ? "MLP" : "ResMLP";
+function trainingLabel(model) {
+  if (model.target_policy !== "min_bounds") return "кратчайшая наблюдавшаяся прогулка";
+  const terms = model.sampling === "uniform" ? ["вес синдрома"] : ["длина прогулки", "вес синдрома"];
+  const teacher = model.target_statistics;
+  if (teacher?.trials) {
+    terms.push(`вес поправки ${teacher.order ? "Lee–Brickell" : "Prange"}, базисов ${teacher.trials}`);
+  }
+  return terms.length === 1 ? terms[0] : `минимум (${terms.join(", ")})`;
+}
+const usesModel = method => method === "resmlp" || method === "resmlp_isd";
+const selectedTask = () => matrixInputs.namedItem("task").value;
+const isSyndrome = () => state.matrix ? state.matrix.task === "syndrome" : selectedTask() === "syndrome";
+const resultIndex = result => integer(result.query) ? result.query - 1 : result.bit - state.matrix.rows - 1;
+const formNumber = (inputs, name) => Number(inputs.namedItem(name).value);
+const set = (id, content) => {
+  const node = byId(id);
+  if (node.textContent !== String(content)) node.textContent = content;
+};
+
+let state = {};
+let connected = false;
+let actionPending = false;
+let localError = null;
+let matrixKey = null;
+let heatmapKey = null;
+let lossKey = null;
+let axisKey = null;
+let renderedDetails = null;
+let previousSearch = null;
+let visibleSearchResults = [];
+let revealTimer = null;
+let lastFormTask = "distance";
+const chartBins = new Map();
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function syncFormLimits() {
+  const rows = formNumber(matrixInputs, "rows");
+  const columns = matrixInputs.namedItem("columns");
+  if (integer(rows) && rows >= 4 && rows <= 48) {
+    columns.min = rows + 2;
+    columns.max = rows + 48;
+    matrixInputs.namedItem("query_count").max = Math.min(100, 2 ** rows - 3);
+  }
+  const needsEven = matrixInputs.namedItem("generator").value === "plotkin";
+  columns.setCustomValidity(needsEven && Number(columns.value) % 2 ? "Для конструкции Плоткина нужна чётная длина." : "");
+  const bz = matrixInputs.namedItem("exact_method").value === "bz";
+  const syndrome = selectedTask() === "syndrome";
+  byId("exact-method-field").hidden = syndrome;
+  matrixInputs.namedItem("exact_method").disabled = syndrome;
+  byId("exact-budget-field").hidden = !bz || syndrome;
+  matrixInputs.namedItem("exact_budget").disabled = !bz || syndrome;
+  for (const field of document.querySelectorAll("[data-syndrome-query]")) {
+    field.hidden = !syndrome;
+    field.querySelector("input").disabled = !syndrome;
+  }
+  if (lastFormTask !== selectedTask()) {
+    trainInputs.namedItem("target_policy").value = "walk";
+    trainInputs.namedItem("sampling").value = "walks";
+    lastFormTask = selectedTask();
+  }
+  for (const option of searchInputs.namedItem("method").options) {
+    const unavailable = syndrome && (option.value === "resmlp_isd" || option.value === "evolution");
+    option.disabled = unavailable;
+    option.hidden = unavailable;
+  }
+  if (searchInputs.namedItem("method").selectedOptions[0].disabled) searchInputs.namedItem("method").value = "resmlp";
+  searchInputs.namedItem("method").querySelector('option[value="isd"]').textContent = syndrome
+    ? "Lee–Brickell · до одной свободной единицы" : "Случайные базисы ядра";
+  const method = searchInputs.namedItem("method").value;
+  const basisOnly = method === "isd" || method === "evolution";
+  const usesIsd = basisOnly || method === "resmlp_isd";
+  byId("isd-trials-field").hidden = !usesIsd;
+  searchInputs.namedItem("trials").disabled = !usesIsd;
+  for (const field of document.querySelectorAll("[data-beam-setting]")) {
+    field.hidden = basisOnly;
+    field.querySelector("input").disabled = basisOnly;
+  }
+  set("trials-label", method === "evolution" ? "Бюджет приведений матрицы" : "Число базисов");
+  searchInputs.namedItem("trials").max = method === "evolution" ? 10000 : 1000;
+  for (const field of document.querySelectorAll("[data-syndrome-training]")) {
+    field.hidden = !syndrome;
+    field.querySelector("select").disabled = !syndrome;
+  }
+  const uniform = syndrome && trainInputs.namedItem("sampling").value === "uniform";
+  trainInputs.namedItem("target_policy").querySelector('option[value="walk"]').disabled = uniform;
+  if (uniform) trainInputs.namedItem("target_policy").value = "min_bounds";
+  const teacher = syndrome && trainInputs.namedItem("target_policy").value === "min_bounds";
+  for (const field of document.querySelectorAll("[data-teacher-setting]")) {
+    field.hidden = !teacher;
+    field.querySelector("input").disabled = !teacher;
+  }
+  trainInputs.namedItem("teacher_order").disabled = !teacher || formNumber(trainInputs, "teacher_trials") === 0;
+  byId("target-note").hidden = !teacher;
+  set("target-note", uniform
+    ? "Метка — минимум веса синдрома и весов доступных поправок учителя. Это верхняя оценка расстояния."
+    : "Метка — минимум длины прогулки, веса синдрома и весов доступных поправок учителя. Это верхняя оценка расстояния.");
+  paintMethodNote(method, syndrome);
+  trainInputs.namedItem("blocks").disabled = trainInputs.namedItem("architecture").value !== "resmlp";
+}
+
+function paintMethodNote(method, syndrome) {
+  const descriptions = {
+    resmlp: ["Луч сохраняет до W синдромов с наименьшим прогнозом сети fθ(s).", "https://arxiv.org/html/2502.13266v1#S4.SS4", "Лучевой поиск в CayleyPy, §IV.4"],
+    popcount: ["Луч сохраняет до W синдромов с наименьшим числом единиц. Так задана контрольная эвристика лаборатории.", "https://arxiv.org/html/2502.13266v1#S4.SS4", "Схема лучевого поиска, §IV.4"],
+    isd: syndrome
+      ? ["В каждом базисе перебираются поправки с нулём или одной единицей вне базиса.", "https://doi.org/10.1007/3-540-45961-8_25", "Алгоритм Lee–Brickell"]
+      : ["В случайных систематических базисах ядра проверяются строки и суммы пар строк.", "https://arxiv.org/html/2603.22532v2#S4.SS2.SSS3", "Поиск по базисам, §4.2.3"],
+    resmlp_isd: ["Для каждой координаты независимо запускаются поиск по базисам и луч по прогнозу сети. Берётся лучший найденный вес.", "https://arxiv.org/html/2603.22532v2#S4.SS2.SSS3", "Поиск по базисам, §4.2.3"],
+    evolution: ["Отбор и мутации перестановок ищут базис с лёгкими строками. Здесь адаптация для классического кода.", "https://arxiv.org/html/2603.22532v2#S4.SS2.SSS4", "QDistEvol, §4.2.4, алгоритм 6"]
+  };
+  const [description, href, label] = descriptions[method];
+  set("search-method-note", description);
+  const link = byId("search-method-source");
+  link.href = href;
+  link.textContent = label;
+}
+
+function syncMatrixFields(matrix) {
+  const key = matrix ? `${matrix.sha256 || `${matrix.rows}/${matrix.columns}/${matrix.seed}`}/${matrix.task || "distance"}/${matrix.query_count || ""}/${matrix.query_seed ?? ""}` : null;
+  if (key === matrixKey) return;
+  matrixKey = key;
+  if (matrix) {
+    matrixInputs.namedItem("rows").value = matrix.rows;
+    matrixInputs.namedItem("columns").value = matrix.columns;
+    matrixInputs.namedItem("seed").value = matrix.seed;
+    matrixInputs.namedItem("generator").value = matrix.generator || "random";
+    matrixInputs.namedItem("task").value = matrix.task || "distance";
+    if (integer(matrix.query_count)) matrixInputs.namedItem("query_count").value = matrix.query_count;
+    if (integer(matrix.query_seed)) matrixInputs.namedItem("query_seed").value = matrix.query_seed;
+    syncFormLimits();
+  }
+}
+
+function paintMatrix(matrix, values) {
+  const ready = Boolean(matrix && Array.isArray(values) && values.length === matrix.rows);
+  byId("matrix-body").hidden = !ready;
+  byId("matrix-empty").hidden = ready;
+  byId("matrix-density").hidden = !ready;
+  if (!ready) {
+    heatmapKey = null;
+    set("matrix-meta", "Двоичный линейный код");
+    return;
+  }
+  const key = matrix.sha256 || `${matrix.rows}/${matrix.columns}/${matrix.seed}`;
+  if (key === heatmapKey) return;
+  heatmapKey = key;
+  const {rows, columns} = matrix;
+  const canvas = byId("matrix-canvas");
+  const cell = 7;
+  canvas.width = columns * cell;
+  canvas.height = rows * cell;
+  canvas.style.width = `min(90%, ${columns*19}px, ${172*columns/rows}px)`;
+  const context = canvas.getContext("2d");
+  let ones = 0;
+  if (context) {
+    context.fillStyle = "#131725";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+  }
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < columns; c++) {
+      const bit = values[r][c];
+      ones += bit;
+      if (!context) continue;
+      context.fillStyle = bit ? "#ffd36e" : "#694994";
+      context.fillRect(c*cell, r*cell, cell-1, cell-1);
+    }
+  }
+  const density = new Intl.NumberFormat(language, {style:"percent", maximumFractionDigits:1}).format(ones/(rows*columns));
+  set("matrix-meta", `${rows} × ${columns} · F₂ · код [${columns}, ${columns-rows}]`);
+  set("matrix-density", `Плотность ${density}`);
+  canvas.setAttribute("aria-label", `Матрица H, ${rows} строк, ${columns} столбцов, единиц ${ones}`);
+}
+
+function paintLoss(samples) {
+  const points = (samples || []).filter(p => finite(p.seconds) && finite(p.loss) && p.loss >= 0);
+  byId("loss").hidden = points.length === 0;
+  if (!points.length) {
+    lossKey = null;
+    return;
+  }
+  const latest = points.at(-1);
+  const key = `${points.length}/${latest.seconds}/${latest.loss}`;
+  if (lossKey === key) return;
+  lossKey = key;
+  const peak = Math.max(...points.map(p => p.loss));
+  const scale = Math.max(.001, peak * 1.07);
+  const end = Math.max(latest.seconds, .001);
+  const xy = p => [600*p.seconds/end, 63 - 61*p.loss/scale];
+  byId("loss-line").setAttribute("d", points.map((point, i) => {
+    const [x,y] = xy(point);
+    return `${i ? "L" : "M"}${x.toFixed(2)} ${y.toFixed(2)}`;
+  }).join(" "));
+  const dot = byId("loss-point");
+  dot.toggleAttribute("hidden", points.length !== 1);
+  const [x,y] = xy(latest);
+  dot.setAttribute("cx", x);
+  dot.setAttribute("cy", y);
+  set("loss-top", short.format(scale));
+  set("loss-middle", short.format(scale/2));
+  set("loss-value", `${short.format(latest.loss)} · ${duration(latest.seconds)}`);
+  byId("loss-svg").setAttribute("aria-label", `Ошибка обучения ${short.format(latest.loss)} за ${duration(latest.seconds)}`);
+}
+
+function paintProgress({matrix, model, search, exact, job, experiment}) {
+  const kind = job?.kind;
+  const phase = experiment?.phase;
+  const stage = (id, done, active) => {
+    const item = byId(id);
+    item.dataset.stage = active ? "active" : done ? "done" : "waiting";
+    if (active) item.setAttribute("aria-current", "step");
+    else item.removeAttribute("aria-current");
+  };
+  stage("stage-matrix", Boolean(matrix), kind === "generate" || kind === "exact");
+  stage("stage-train", Boolean(model), kind === "train");
+  stage("stage-search", Boolean(search?.total && search.completed === search.total), kind === "search");
+  const fallback = {generate:"Генерация матрицы", exact:"Точный эталон", train:"Обучение модели", search:"Поиск по свободным битам"};
+  const idle = phase === "stopped" ? "Эксперимент остановлен" : phase === "error" ? "Ошибка эксперимента" :
+    search ? "Поиск завершён" : model ? "Модель обучена" : exact ? "Точный эталон готов" : "Готово к запуску";
+  const percent = job ? Math.min(100, Math.max(0, Math.round((job.progress || 0)*100))) : phase === "done" ? 100 : 0;
+  set("status-label", job ? job.message || fallback[kind] || "Выполняется" : idle);
+  set("status-amount", kind === "search" && search ? `${search.completed} / ${search.total}` :
+    job ? `${percent}%` : duration(experiment?.seconds));
+  byId("status-track").setAttribute("aria-valuenow", percent);
+  byId("status-fill").style.width = percent + "%";
+}
+
+function histogram(values) {
+  const counts = new Map();
+  for (const value of values) {
+    if (integer(value)) counts.set(value, (counts.get(value) || 0) + 1);
+  }
+  return counts;
+}
+
+function chartWeights(exact, found) {
+  const present = [...new Set([...exact.keys(), ...found.keys()])].sort((a,b) => a-b);
+  if (!present.length) return [];
+  const min = Math.max(1, present[0]-1);
+  const max = present.at(-1)+1;
+  if (max - min > 20) return present;
+  return Array.from({length:max-min+1}, (_,i) => min+i);
+}
+
+function renderAxes(maxCount) {
+  const tickStep = Math.max(1, Math.ceil(maxCount/5));
+  const top = Math.max(4, Math.ceil(Math.max(maxCount+0.7,maxCount*1.08)/tickStep) * tickStep);
+  const key = `${top}/${tickStep}`;
+  if (axisKey !== key) {
+    axisKey = key;
+    const labels = document.createDocumentFragment(), lines = document.createDocumentFragment();
+    for (let count = 0; count <= top; count += tickStep) {
+      const position = (100*count/top)+"%";
+      const label = document.createElement("span");
+      label.className = "y-label";
+      label.style.bottom = position;
+      label.textContent = number.format(count);
+      labels.append(label);
+      const line = document.createElement("span");
+      line.className = "grid-line";
+      line.style.bottom = position;
+      lines.append(line);
+    }
+    byId("y-labels").replaceChildren(labels);
+    byId("grids").replaceChildren(lines);
+  }
+  return top;
+}
+
+function newBin(weight) {
+  const node = document.createElement("div");
+  node.className = "bin";
+  node.setAttribute("role", "img");
+  node.tabIndex = 0;
+  const bars = document.createElement("div");
+  bars.className = "bin-bars";
+  const makeBar = style => {
+    const bar = document.createElement("div");
+    bar.className = "bar " + style + " is-zero";
+    const label = document.createElement("span");
+    label.className = "bar-num";
+    bar.append(label);
+    bars.append(bar);
+    return {bar, label};
+  };
+  const exact = makeBar("exact"), found = makeBar("found");
+  const tick = document.createElement("span");
+  tick.className = "bin-tick";
+  tick.textContent = weight;
+  node.append(bars,tick);
+  return {node, exact, found};
+}
+
+function updateBar(item, count, top) {
+  item.bar.classList.toggle("is-zero", count === 0);
+  item.label.textContent = count || "";
+  item.bar.style.height = `${100*count/top}%`;
+}
+
+function renderChart(exactValues, results, foundLabel) {
+  const exact = histogram(exactValues);
+  const found = histogram(results.map(item => item.weight));
+  const weights = chartWeights(exact, found);
+  const top = renderAxes(Math.max(0, ...exact.values(), ...found.values()));
+  const plot = byId("bins");
+  plot.style.setProperty("--bins", Math.max(1,weights.length));
+  byId("chart").style.minWidth = `${Math.max(0, weights.length*28)}px`;
+  byId("empty").hidden = weights.length > 0;
+  for (const [weight, item] of chartBins) {
+    if (weights.includes(weight)) continue;
+    item.node.remove();
+    chartBins.delete(weight);
+  }
+  weights.forEach((weight, i) => {
+    const isNew = !chartBins.has(weight);
+    if (isNew) chartBins.set(weight, newBin(weight));
+    const item = chartBins.get(weight);
+    if (plot.children[i] !== item.node) plot.insertBefore(item.node,plot.children[i] || null);
+    if (isNew && !reduceMotion.matches) item.node.getBoundingClientRect();
+    const a = exact.get(weight) || 0, b = found.get(weight) || 0;
+    const label = `Вес ${weight}. Точный эталон ${a}. ${foundLabel} ${b}.`;
+    item.node.title = label;
+    item.node.setAttribute("aria-label", label);
+    updateBar(item.exact, a, top);
+    updateBar(item.found, b, top);
+  });
+}
+
+function renderResults(exact, results, rows, hybrid, syndrome) {
+  const exactWeights = exact?.weights || [];
+  const key = JSON.stringify([exactWeights, results, rows, hybrid, syndrome]);
+  if (key === renderedDetails) return;
+  renderedDetails = key;
+  const resultId = item => syndrome ? item.query : item.bit;
+  const byBit = new Map(results.map(item => [resultId(item), item]));
+  const bits = new Set(exactWeights.map((_, i) => (syndrome ? 0 : rows) + i + 1));
+  for (const item of results) bits.add(resultId(item));
+  byId("details").hidden = bits.size === 0;
+  byId("isd-weight-head").hidden = !hybrid;
+  byId("beam-weight-head").hidden = !hybrid;
+  set("search-time-head", hybrid ? "Время луча" : "Время");
+  set("query-head", syndrome ? "Запрос" : "Координата");
+  set("details-summary", syndrome ? "Результаты по запросам" : "Результаты по координатам");
+  if (bits.size === 0) return;
+  const body = document.createDocumentFragment();
+  for (const bit of [...bits].sort((a,b) => a-b)) {
+    const row = document.createElement("tr");
+    const reference = exactWeights[bit-(syndrome ? 0 : rows)-1];
+    const result = byBit.get(bit);
+    const beamComplete = result && Object.hasOwn(result, "beam_weight");
+    const cells = [bit, reference ?? "—"];
+    if (hybrid) cells.push(result?.isd_weight ?? "—", beamComplete ? result.beam_weight ?? "Не найдено" : "—");
+    cells.push(result ? result.weight ?? "Не найдено" : "—", hybrid && !beamComplete ? "—" : duration(result?.seconds));
+    for (const [i, value] of cells.entries()) {
+      const cell = document.createElement("td");
+      cell.textContent = value;
+      if (i === cells.length - 2 && integer(reference) && reference === result?.weight) cell.className = "good";
+      if (hybrid && i === 3 && result?.source === "beam") cell.className = "good";
+      if (i === cells.length - 1) cell.className = "last";
+      row.append(cell);
+    }
+    body.append(row);
+  }
+  byId("detail-rows").replaceChildren(body);
+}
+
+function paintSearch() {
+  const {matrix, exact, search} = state;
+  window.beamTraceView.update(matrix, search);
+  const exactWeights = exact?.weights || [];
+  const hybrid = search?.method === "resmlp_isd";
+  const syndrome = isSyndrome();
+  const foundLabel = hybrid ? "Лучший вес из двух методов" : "Найдено поиском";
+  let results = visibleSearchResults;
+  if (hybrid) {
+    const byBit = new Map((search.baseline || []).map(item => [item.bit, {...item, isd_weight: item.weight}]));
+    for (const item of visibleSearchResults) byBit.set(item.bit, item);
+    results = [...byBit.values()];
+  }
+  const returned = results.map(item => item.weight).filter(integer);
+  const known = exactWeights.filter(integer).length;
+  const total = matrix ? syndrome ? matrix.query_count : matrix.columns-matrix.rows : 0;
+  const referenceComparisons = results.filter(item => integer(exactWeights[resultIndex(item)]));
+  const hits = referenceComparisons.filter(item => item.weight === exactWeights[resultIndex(item)]).length;
+  set("chart-title", syndrome ? "Вес найденной поправки" : "Вес решения при фиксации координаты");
+  set("chart-note", syndrome ? "Один результат на каждый заданный синдром." : "Один результат на каждую свободную координату.");
+  set("count-axis-label", syndrome ? "Число запросов" : "Число координат");
+  set("exact-metric-label", syndrome ? "Доказанные минимумы" : integer(exact?.global_minimum) ? "Доказанный минимум" : "Нижняя граница");
+  set("found-metric-label", syndrome ? "Допустимые поправки" : "Лучший найденный");
+  set("exact-min", syndrome && matrix ? `${known} / ${total}` : integer(exact?.global_minimum) ? exact.global_minimum : integer(exact?.lower_bound) ? `≥ ${exact.lower_bound}` : "—");
+  set("exact-meta", exact ? `${known} из ${total} · ${duration(exact.seconds)}${exact.method === "bz" ? " · BZ" : ""}` : "Эталон ожидается");
+  set("found-min", syndrome && search ? `${returned.length} / ${total}` : returned.length ? Math.min(...returned) : "—");
+  const searchTime = hybrid ? `Базисы ${duration(search.isd_seconds)} · луч ${duration(search.beam_seconds)}` : duration(search?.seconds);
+  set("found-meta", search ? `${returned.length} из ${total} · ${searchTime}` : "Поиск ещё не запущен");
+  set("hits", search && known ? `${hits} / ${referenceComparisons.length}` : "—");
+  set("hit-meta", search && known ? "Среди запросов с доказанным минимумом" : "Среди проверенных запросов");
+  const note = hybrid
+    ? `Луч улучшил результат базисов на ${search.improved} из ${search.completed} обработанных координат.`
+    : "Гистограмма обновляется после каждого запроса.";
+  const unresolved = exact && total > known
+    ? syndrome ? `Для ${total-known} запросов минимум ещё не доказан.`
+      : `Для ${total-known} координат минимум ещё не доказан.` : "";
+  set("chart-footnote", hybrid ? [note, unresolved].filter(Boolean).join(" ") : unresolved || note);
+  set("found-legend", foundLabel);
+  renderChart(exactWeights, results, foundLabel);
+  renderResults(exact, results, matrix?.rows || 0, hybrid, syndrome);
+}
+
+function updateVisibleSearch(next, immediate = false) {
+  const incoming = next?.results || [];
+  const changed = !next || !previousSearch || previousSearch.method !== next.method ||
+    previousSearch.width !== next.width || previousSearch.depth !== next.depth ||
+    incoming.length < visibleSearchResults.length;
+  if (changed || immediate || reduceMotion.matches) {
+    clearTimeout(revealTimer);
+    revealTimer = null;
+    visibleSearchResults = incoming.slice();
+    paintSearch();
+  } else if (incoming.length > visibleSearchResults.length && !revealTimer) {
+    const reveal = () => {
+      revealTimer = null;
+      const data = state.search?.results || [];
+      if (visibleSearchResults.length < data.length) {
+        visibleSearchResults = data.slice(0,visibleSearchResults.length+1);
+        paintSearch();
+        if (visibleSearchResults.length < data.length) revealTimer = setTimeout(reveal,90);
+      }
+    };
+    revealTimer = setTimeout(reveal,20);
+    paintSearch();
+  } else {
+    paintSearch();
+  }
+  previousSearch = next;
+}
+
+function render(newState = state, immediate = false) {
+  state = newState;
+  const {matrix,model,search,job,error} = state;
+  syncMatrixFields(matrix);
+  const busy = Boolean(job || actionPending);
+  const needsModel = !model && usesModel(searchInputs.namedItem("method").value);
+  const taskChanged = matrix && selectedTask() !== (matrix.task || "distance");
+  byId("generate").disabled = busy || !connected;
+  byId("recheck").disabled = busy || !connected || !matrix;
+  byId("train").disabled = busy || !matrix || !connected || taskChanged;
+  byId("search").disabled = busy || !matrix || !connected || needsModel || taskChanged;
+  byId("run").disabled = busy || !connected;
+  byId("stop").disabled = !job || Boolean(job.stopping) || actionPending || !connected;
+  byId("downloads").hidden = !matrix;
+  byId("checkpoint-download").hidden = !model;
+
+  const status = byId("run-status");
+  status.dataset.mode = !connected || error || localError ? "error" : busy ? "busy" : "ready";
+  set("run-status", !connected ? "Ожидание связи" : busy ? "Выполняется" : "Локальный CPU");
+  const displayError = localError || error;
+  byId("error").hidden = !displayError;
+  if (displayError) set("error",displayError);
+
+  paintMatrix(matrix, state.H);
+  paintProgress(state);
+  paintLoss(state.training_loss);
+  const syndrome = isSyndrome();
+  const totalQueries = matrix ? syndrome ? matrix.query_count : matrix.columns-matrix.rows : 0;
+  set("problem-formula", syndrome ? "Dₕ(s) = min{wt(e) | He = s}" : "d(C) = min{wt(c) | Hc = 0, c ≠ 0}");
+  set("problem-note", syndrome ? "Синдром s → 0. Все n ходов разрешены." : "C = ker H. Поиск проходит по свободным координатам с условием cⱼ = 1.");
+  set("matrix-summary", matrix ? `${matrix.rows} × ${matrix.columns} · ${totalQueries} ${syndrome ? "запросов" : "координат"} · seed ${matrix.seed}${syndrome ? ` · seed запросов ${matrix.query_seed}` : ""}${integer(matrix.known_distance) ? ` · Плоткин, d = ${matrix.known_distance}` : ""}` : "Матрица ещё не загружена");
+  set("model-summary", model ? `${archLabel(model.architecture)} · метка «${trainingLabel(model)}» · ${number.format(model.parameters)} параметров · ${duration(model.seconds)}` : "Сохранённой модели пока нет");
+  if (search) {
+    const isdLabel = `${syndrome ? "Lee–Brickell" : "Случайные базисы"} · базисов ${number.format(search.trials)}`;
+    const beamLabel = `${search.method === "popcount" ? "Луч по весу синдрома" : `Луч по прогнозу ${archLabel(model?.architecture)}`} · W = ${number.format(search.width)}`;
+    const methodLabel = search.method === "evolution" ? `QDistEvol · ${number.format(search.trials)} приведений` : search.method === "isd" ? isdLabel : search.method === "resmlp_isd" ? `${isdLabel} + ${beamLabel}` : beamLabel;
+    set("search-summary", `${methodLabel} · ${search.completed} / ${search.total}`);
+  } else {
+    set("search-summary", !matrix ? "Сначала нужна матрица" : taskChanged ? "Сгенерируйте матрицу для выбранной задачи" : needsModel ? "Обучите сеть или выберите классический метод" : "Готово к запуску");
+  }
+  updateVisibleSearch(search,immediate);
+}
+
+let pollId = null;
+let fetchInFlight = false;
+async function refresh() {
+  if (fetchInFlight) return;
+  fetchInFlight = true;
+  try {
+    const response = await fetch("/api/state", {cache:"no-store"});
+    if (!response.ok) throw Error("Локальный сервер пока не отвечает.");
+    const next = await response.json();
+    const first = !connected;
+    connected = true;
+    render(next,first);
+  } catch {
+    connected = false;
+    render();
+  } finally {
+    fetchInFlight = false;
+  }
+}
+
+function schedulePoll() {
+  clearTimeout(pollId);
+  pollId = setTimeout(async () => {
+    await refresh();
+    schedulePoll();
+  }, state.job || actionPending ? 220 : 1000);
+}
+
+async function post(endpoint, payload) {
+  if (actionPending || (endpoint === "stop" ? !state.job : state.job)) return;
+  actionPending = true;
+  localError = null;
+  render();
+  try {
+    const response = await fetch("/api/" + endpoint,{
+      method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(payload)
+    });
+    const result = await response.json();
+    if (!response.ok || result.error) throw Error(result.error || "Команда не выполнена.");
+    if (endpoint === "generate" || endpoint === "run") {
+      matrixKey = null;
+      previousSearch = null;
+      visibleSearchResults = [];
+      clearTimeout(revealTimer);
+      revealTimer = null;
+    }
+    if (endpoint === "search") {
+      previousSearch = null;
+      visibleSearchResults = [];
+      clearTimeout(revealTimer);
+      revealTimer = null;
+    }
+  } catch (error) {
+    localError = error.message;
+  } finally {
+    actionPending = false;
+    await refresh();
+    schedulePoll();
+  }
+}
+
+matrixInputs.namedItem("rows").addEventListener("input",syncFormLimits);
+matrixInputs.namedItem("task").addEventListener("change",() => { syncFormLimits(); render(); });
+matrixInputs.namedItem("columns").addEventListener("input",syncFormLimits);
+matrixInputs.namedItem("generator").addEventListener("change",syncFormLimits);
+matrixInputs.namedItem("exact_method").addEventListener("change",syncFormLimits);
+trainInputs.namedItem("architecture").addEventListener("change",syncFormLimits);
+trainInputs.namedItem("target_policy").addEventListener("change",syncFormLimits);
+trainInputs.namedItem("sampling").addEventListener("change",() => {
+  if (trainInputs.namedItem("sampling").value === "uniform") {
+    if (formNumber(trainInputs,"teacher_trials") === 0) trainInputs.namedItem("teacher_trials").value = 2;
+    trainInputs.namedItem("teacher_order").value = 1;
+  }
+  syncFormLimits();
+});
+trainInputs.namedItem("teacher_trials").addEventListener("input",syncFormLimits);
+searchInputs.namedItem("method").addEventListener("change",() => {
+  if (searchInputs.namedItem("method").value === "evolution" && formNumber(searchInputs,"trials") < 200) searchInputs.namedItem("trials").value = 1000;
+  syncFormLimits();
+  render();
+});
+const exactSettings = () => ({exact_method:matrixInputs.namedItem("exact_method").value,
+  exact_budget:formNumber(matrixInputs,"exact_budget")});
+const matrixSettings = () => ({...Object.fromEntries(["rows","columns","seed"].map(name => [name,formNumber(matrixInputs,name)])),
+  task:selectedTask(), query_count:formNumber(matrixInputs,"query_count"), query_seed:formNumber(matrixInputs,"query_seed"),
+  generator:matrixInputs.namedItem("generator").value, ...exactSettings()});
+const trainSettings = () => ({architecture:trainInputs.namedItem("architecture").value,
+  hidden:formNumber(trainInputs,"hidden"), blocks:formNumber(trainInputs,"blocks"), seconds:formNumber(trainInputs,"seconds"),
+  train_seed:formNumber(trainInputs,"train_seed"), target_policy:selectedTask() === "syndrome" ? trainInputs.namedItem("target_policy").value : "walk",
+  sampling:selectedTask() === "syndrome" ? trainInputs.namedItem("sampling").value : "walks",
+  teacher_trials:formNumber(trainInputs,"teacher_trials"), teacher_order:formNumber(trainInputs,"teacher_order")});
+const searchSettings = () => ({method:searchInputs.namedItem("method").value,
+  width:formNumber(searchInputs,"width"), depth:formNumber(searchInputs,"depth"), trials:formNumber(searchInputs,"trials")});
+matrixForm.addEventListener("submit", event => {
+  event.preventDefault();
+  post("generate", matrixSettings());
+});
+byId("recheck").addEventListener("click", () => {
+  if (matrixInputs.namedItem("exact_budget").reportValidity()) post("exact", exactSettings());
+});
+trainForm.addEventListener("submit", event => {
+  event.preventDefault();
+  post("train", trainSettings());
+});
+searchForm.addEventListener("submit", event => {
+  event.preventDefault();
+  post("search", searchSettings());
+});
+byId("run").addEventListener("click", () => {
+  const search = searchSettings();
+  if (matrixForm.reportValidity() && searchForm.reportValidity() && (!usesModel(search.method) || trainForm.reportValidity())) {
+    post("run", {...matrixSettings(), ...trainSettings(), ...search});
+  }
+});
+byId("stop").addEventListener("click", () => post("stop", {}));
+syncFormLimits();
+render();
+refresh().then(schedulePoll);
+</script>
+</body>
+</html>

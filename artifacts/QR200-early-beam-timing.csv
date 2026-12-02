@@ -1,0 +1,15 @@
+series,method,n,hits_30us,median_us,prefix_first,suffix_first,continuations,on_time_cont,median_to_cont_us,hits_first_rep
+open,pairs,2048,2039,4.125,0,0,0,0,,2035
+open,probe_only,2048,2037,4.417,0,0,0,0,,2034
+open,always_extend,2048,2028,6.667,0,407,2048,2048,0.292,2022
+open,gate,2048,2036,4.667,0,20,116,116,0.334,2032
+open,random,2048,2037,4.625,0,20,116,116,0.292,2035
+open,original,2048,1438,16.375,0,0,0,0,,1389
+open,fixed,2048,2037,4.417,0,0,0,0,,2033
+triples,pairs,2048,2040,4.167,0,0,0,0,,2038
+triples,probe_only,2048,2033,6.167,84,0,0,0,,2032
+triples,always_extend,2048,2028,7.729,84,612,1964,1964,2.208,2023
+triples,gate,2048,2032,6.375,84,41,145,145,2.25,2029
+triples,random,2048,2032,6.333,84,40,145,145,2.208,2030
+triples,original,2048,1439,15.771,0,0,0,0,,1385
+triples,fixed,2048,2039,4.5,0,0,0,0,,2038

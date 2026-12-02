@@ -1,0 +1,12 @@
+code,n,k,published_minimum,pairs_hits_out_of_10,stern4_hits_out_of_10,beam_hits_out_of_10,neural_beam_hits_out_of_10,external_solver_weight,reference
+MacKay204,204,102,8,10,10,10,10,8,https://rptu.de/channel-codes/ml-simulation-results
+QR192,192,96,28,10,10,10,10,28,https://www.researchgate.net/publication/224398855_On_the_minimum_weights_of_binary_extended_quadratic_residue_codes
+QR194,194,97,28,10,10,10,10,28,https://www.researchgate.net/publication/224398855_On_the_minimum_weights_of_binary_extended_quadratic_residue_codes
+QR200,200,100,32,10,10,10,10,32,https://www.researchgate.net/publication/224398855_On_the_minimum_weights_of_binary_extended_quadratic_residue_codes
+mat014,150,50,28,10,10,8,8,28,https://arxiv.org/abs/1603.06757
+mat015,150,77,17,10,10,6,7,17,https://arxiv.org/abs/1603.06757
+mat016,130,67,15,10,10,10,10,15,https://arxiv.org/abs/1603.06757
+mat017,102,62,12,10,10,10,10,12,https://arxiv.org/abs/1603.06757
+mat025,115,63,11,10,10,10,10,11,https://arxiv.org/abs/1603.06757
+mat026,120,45,21,10,10,10,10,21,https://github.com/ACM-TOMS/CALGO/tree/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf
+mat027,150,50,34,10,10,10,10,34,https://github.com/ACM-TOMS/CALGO/tree/a42ddf1fc58b78db8359313900b7d6b052d0e219/0994/Original-Submission/Src/matrices/mat_perf

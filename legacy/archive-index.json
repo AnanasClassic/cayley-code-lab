@@ -1,0 +1,74 @@
+[
+  {
+    "name": "cayley-lab-early.zip",
+    "bytes": 2344516,
+    "sha256": "68eeda7f8ecc49b44cea78b6b90c57a31718d7547dac736ee6dc0eabefac4d9a",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/cayley-lab-early.zip"
+  },
+  {
+    "name": "exact_geodesic_20261113.zip",
+    "bytes": 32675196,
+    "sha256": "a3b045365e11c705fe3f16d4f5a2614c9c7c8873b793c9dab2000b21d0e080fb",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/exact_geodesic_20261113.zip"
+  },
+  {
+    "name": "fresh_diagnosis_20261119.zip",
+    "bytes": 17128,
+    "sha256": "25ab99dcf260b47edc7526efc1c71a660c2f401167c27dea128f78ea8e15ffe5",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/fresh_diagnosis_20261119.zip"
+  },
+  {
+    "name": "fresh_epoch_20261114.zip",
+    "bytes": 92891643,
+    "sha256": "9a30db3a941f53ead05c3a1b2213133f0acd2e7b090136919156099ff77c572a",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/fresh_epoch_20261114.zip"
+  },
+  {
+    "name": "label_ablation_48x96_20261112.zip",
+    "bytes": 12911161,
+    "sha256": "b06c75c7a1897d2e13012176c0c80f1a40e8bdfa83dccf2c16af497cedc8b37d",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/label_ablation_48x96_20261112.zip"
+  },
+  {
+    "name": "layer_mse_20261119.zip",
+    "bytes": 1083058,
+    "sha256": "4e06753b1df5001682dc03c603c695a5f21258f3c60bd05e632592e6f95cf704",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/layer_mse_20261119.zip"
+  },
+  {
+    "name": "layer_rank_20261119.zip",
+    "bytes": 5481487,
+    "sha256": "3793a3ae799e91accd378c1a7106d3fdb25d8f23e1f6fd18d687c617229c5e45",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/layer_rank_20261119.zip"
+  },
+  {
+    "name": "layer_wide_20261119.zip",
+    "bytes": 110975,
+    "sha256": "cfae70fd48cf1d9fb67e69447bd377c5f96f7325ca9d5635358b805a9fdf9570",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/layer_wide_20261119.zip"
+  },
+  {
+    "name": "learned_value_diagnosis_20261112.zip",
+    "bytes": 2593774,
+    "sha256": "34b4df69750bce375b41e18caeb5a77d562f3b9715b5e99f010c9e6c97121643",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/learned_value_diagnosis_20261112.zip"
+  },
+  {
+    "name": "overnight_syndrome_20261112.zip",
+    "bytes": 94069147,
+    "sha256": "8ac84c7f9d65c7353baebaefa859f0af4e802187a9b6eec956dab09e7550d2a7",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/overnight_syndrome_20261112.zip"
+  },
+  {
+    "name": "overnight_syndrome_baseline_20261112.zip",
+    "bytes": 213347,
+    "sha256": "8f14f31d2c09866f4475e427b882f4146abcd25dc9907a4d963da8bcd7eee120",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/overnight_syndrome_baseline_20261112.zip"
+  },
+  {
+    "name": "overnight_syndrome_recovery_20261112.zip",
+    "bytes": 22703748,
+    "sha256": "216cb0273dc1b9e0f581311160f058ddef39f91e1c91c36a8be684e9f3068933",
+    "url": "https://github.com/AnanasClassic/cayley-code-lab/releases/download/v1.0/overnight_syndrome_recovery_20261112.zip"
+  }
+]

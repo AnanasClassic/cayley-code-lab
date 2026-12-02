@@ -1,0 +1,7 @@
+method,mean_checks_after_pair_miss,count_states,count_continuations,after_miss_hits_30us,timed_starts,timed_continuations,whole_search_hits_30us,whole_search_starts,whole_search_continuations_per_rep
+pairs,8207.895,34322,0,1975,2048,0,2034,2048,0
+switch,10849.624,34322,0,1951,2048,0,,,
+continue,13845.203,34322,33036,1897,2048,1978,,,
+gate,10994.993,34322,1633,1950,2048,93,1968,2048,94
+random,11003.941,34322,1633,1946,2048,93,1972,2048,94
+oracle_counts,9239.94,34322,6749,,,,,,

@@ -1,0 +1,3 @@
+block,hard_blocks,selected_hits,random_hits,selected_only,random_only,oracle_hits,next_two_pair_hits,next_two_opportunities,delta_pp,lo_pp,hi_pp
+2,9429,7000,6961,823,784,8739,6428,9157,0.414,-0.427,1.242
+4,1393,1015,1031,199,215,1386,912,1318,-1.149,-4.11,1.792
