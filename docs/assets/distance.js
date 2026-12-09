@@ -11,11 +11,6 @@ let expanded = '';
 let sortKey = '';
 let direction = 1;
 
-for (const row of all('.summary tbody tr')) {
-  Array.from(row.cells).forEach((cell, i) => {
-    cell.dataset.label = $('.summary thead tr').cells[i].textContent;
-  });
-}
 for (const button of all('[data-form]')) {
   button.onclick = () => {
     const sparse = button.dataset.form === 'H_sparse';
@@ -28,19 +23,77 @@ for (const button of all('[data-form]')) {
   };
 }
 
-function prepare(r) {
-  const name = r.id.startsWith('BZ_') ? 'mat' + r.id.slice(3).padStart(3, '0') : r.id;
-  const status = r.reference == null ? 'unknown' : r.weight > r.reference ? 'miss' :
-    r.exact ? 'hit' : 'bound';
-  const label = r.reference == null ? '—' : (r.exact ? '' : '≤ ') + r.reference;
-  const aliases = name === 'PK_31' ? 'tanner таннер' : '';
-  return {...r, name, status, label, search:[name, r.id, aliases, r.n].join(' ').toLowerCase()};
+const notes={
+  m4riRW:'dist_m4ri 0.17.5, 10 000 испытаний',
+  QDistRndMW:'codeDistance, 10 000 испытаний',
+  QDistEvol:'codeDistance, 10 000 испытаний',
+  'BP-OSD':'codeDistance, 10 000 испытаний',
+  'BP-100':'Отдельная серия, 100 испытаний',
+  GEStim:'codeDistance, Stim',CCStim:'codeDistance, Stim',UEStim:'codeDistance, Stim',
+  Gurobi:'Та же модель MIP, лимит 5 с','MIP-SCIP':'SCIP, лимит 5 с',
+  CLISAT:'CASHWMaxSAT-CorePlus, лимит 5 с',m4riCC:'dist_m4ri, лимит 5 с',
+  Magma:'Только данные авторов',GUAVA:'GAP 4.16.1, GUAVA 3.23',
+  BZ5:'Algorithm 994, вариант 5, s = 3','BZ-vector':'SSE с исправлениями, Rosetta'
+};
+const extra={
+ 'BZ-vector':'В исходной SSE-сборке mat016 дал 1 вместо 15. Этот прогон исключён целиком. В повторе исправлены подсчёт веса и выбор ненулевого минимума. Патч fix_sse.py включён в архив.',
+ Gurobi:'Локальная реализация модели с лицензией Gurobi.',
+ CLISAT:'Сборка без SCIP и MaxPre.',
+ GUAVA:'Лимит 5 с, на CALGO 30 с, на mat014 до 600 с. У Hernando использована GUAVA 3.12.',
+ BZ5:'Скалярный код, один поток. Лимит указан по каждой матрице.',
+ 'BP-100':'В статье использован другой бюджет. Для сравнения откройте BP-OSD с 10 000 испытаний.',
+ 'BP-OSD':'Счётчик декодера учитывает вес кандидатов до отдельной проверки синдрома.'
+};
+const title=m=>({'BP-100':'BP-OSD · 100','BP-OSD':'BP-OSD · 10 000',BZ5:'BZ · скалярный','BZ-vector':'BZ · векторный'}[m]||m);
+const exact=m=>['Gurobi','MIP-SCIP','CLISAT','m4riCC','Magma','GUAVA','BZ5','BZ-vector'].includes(m);
+const fraction=(a,test)=>a.length?a.filter(test).length+' / '+a.length:'—';
+const cell=(tr,v)=>{const td=tr.insertCell();td.textContent=v;return td};
+function scores(group){
+ for(const b of all('[data-set]')) b.setAttribute('aria-pressed',String(group===b.dataset.set));
+ $('#subset').textContent={
+ CodeTables:'Для эвристик взят 121 код. Для точных методов взяты 93 кода длины до 100, как в таблице 4 Webster.',
+ LDPC:'У 9 кодов известен минимум. Для остальных 10 ориентиром служит опубликованная верхняя граница.',
+ Hernando:'У всех 10 кодов известен минимум. В статье сравнивалось время точного вычисления. Дополнительные запуски других методов доступны в каталоге.'
+ }[group];
+ const body=$('.scores tbody');body.replaceChildren();
+ for(const m of group==='Hernando'?['Magma','GUAVA','BZ5','BZ-vector']:Object.keys(notes).filter(m=>!['GUAVA','BZ5','BZ-vector'].includes(m))){
+  const a=rows.filter(r=>r.group===group && !(group==='CodeTables'&&exact(m)&&r.n>100));
+  const pub=a.filter(r=>r.paper[m]), local=a.filter(r=>r.local[m]);
+  const hit=key=>r=>r[key][m].weight!=null && r[key][m].weight<=r.reference;
+  const tr=body.insertRow(),b=document.createElement('button');
+  b.textContent=title(m);tr.insertCell().append(b);
+  b.onclick=()=>{$('#method').value=m;reset(group==='CodeTables'&&exact(m)?'short':group);$('#catalog').scrollIntoView();$('#method').focus({preventScroll:true})};
+  const paper=cell(tr,fraction(pub,hit('paper')));
+  const repeat=cell(tr,fraction(local,hit('local')));
+  const small=(td,t)=>{const el=document.createElement('small');el.textContent=t;td.append(el)};
+  if(local.length && local.length<a.length){
+   small(repeat,'Обработано '+local.length+' из '+a.length);
+   if(pub.length)small(paper,'На тех же кодах '+fraction(local.filter(r=>r.paper[m]),hit('paper')));
+  }
+  cell(tr,exact(m)?(pub.length?pub.filter(r=>r.paper[m].completed).length:'—')+' / '+(local.length?local.filter(r=>r.local[m].status==='completed').length:'—'):'—');
+  cell(tr,notes[m]);
+  Array.from(tr.cells).forEach((td,i)=>td.dataset.label=['','Статья','Повтор','Завершено точно (статья / повтор)','Условия'][i]);
+ }
 }
-
+function variants(){
+ const a=rows.find(r=>r.id==='BZ_14').local;
+ ['Базовый','Оптимизированный','Стек','Сохранение сумм','Развёртка цикла'].forEach((name,i)=>{
+  const x=a['Table1'+(i+1)],tr=$('#variants tbody').insertRow();
+  for(const v of [name,seconds([511.5,191,144.5,89.8,74][i]),seconds([273.1,105.3,84.6,44.7,44.6][i]),seconds(x?.seconds),x?.status==='completed'?'d = '+x.weight:x?'Лимит':'—'])cell(tr,v);
+ });
+}
+function prepare(r){
+ const m=$('#method').value,p=r.paper[m],x=r.local[m],weight=x?.weight;
+ const name=r.id.startsWith('BZ_')?'mat'+r.id.slice(3).padStart(3,'0'):r.id;
+ const status=!x?'absent':weight==null?'empty':r.reference==null?'unknown':weight>r.reference?'miss':r.exact?'hit':'bound';
+ return {...r,p,x,name,status,weight,published:p?.weight,seconds:x?.seconds,paperTime:p?.seconds,
+ label:r.reference==null?'—':(r.exact?'':'≤ ')+r.reference,
+ search:[name,r.id,r.n,name==='PK_31'?'tanner таннер':''].join(' ').toLowerCase()};
+}
 function matches(r) {
   const set = $('#set').value;
   const status = $('#status').value;
-  return (!set || (set === 'papers' ? r.group !== 'Legacy' : r.group === set))
+  return (!set || (set === 'short' ? r.group==='CodeTables' && r.n<=100 : set === 'papers' ? r.group !== 'Legacy' : r.group === set))
     && (!status || status === r.status)
     && r.search.includes($('#query').value.trim().toLowerCase());
 }
@@ -53,35 +106,28 @@ function compare(a,b) {
   return direction * (a[sortKey] - b[sortKey]);
 }
 
-function details(r) {
-  const tr = document.createElement('tr');
-  tr.className = 'detail';
-  const td = tr.insertCell();
-  td.colSpan = 7;
-  const group = r.group === 'Legacy' ? 'Дополнительная серия' : r.group;
-  const status = {hit:'Достигнут точный минимум',bound:'Достигнута опубликованная верхняя граница',
-    miss:'Превышение над минимумом на ' + (r.weight-r.reference),unknown:'Эталон отсутствует'};
-  const lines = [
-    group + ' · ' + status[r.status] + '.',
-    'Время запуска — ' + seconds(r.seconds) + ' с.' +
-      (r.paper_rw_weight == null ? '' : ' У Webster вес ' + r.paper_rw_weight + ', время ' + seconds(r.paper_rw_seconds) + ' с.'),
-    'Единицы стоят в позициях ' + r.support_1_based.join(', ') + '. Нумерация с 1.',
-    'Синдром равен нулю. Матрица в архиве — H/' + r.id + '.txt.'
-  ];
-  for (const line of lines) {
-    const p = document.createElement('p');
-    p.textContent = line;
-    td.append(p);
-  }
-  const link = document.createElement('a');
-  link.href = 'files/distance.zip';
-  link.textContent = 'Скачать матрицы и скрипт проверки';
-  td.append(link);
-  return tr;
+function details(r){
+ const tr=document.createElement('tr');tr.className='detail';
+ const td=tr.insertCell();td.colSpan=8;
+ const line=t=>{const p=document.createElement('p');p.textContent=t;td.append(p)};
+ line(r.group+' · ['+r.n+', '+r.k+'] · H/'+r.id+'.txt');
+ for(const [label,x] of [['Статья',r.p],['Повтор',r.x]]){
+  if(!x){line(label+' — нет данных.');continue}
+  const state={timeout:'истёк лимит',completed:'минимум вычислен',word:'найдено слово',no_word:'слово не найдено'}[x.status] ||
+   (x.completed===true?'минимум вычислен':x.completed===false?'без доказательства минимума':'');
+  line([label,x.weight?'вес '+x.weight:'без веса',state,seconds(x.seconds)+' с',x.limit?'лимит '+x.limit+' с':'',x.six_seconds?'на шести ядрах '+seconds(x.six_seconds)+' с':''].filter(Boolean).join(' · '));
+  if(x.trials)line('Число кандидатов возвращённого веса по счётчику метода — '+x.at_returned_weight+' из '+x.trials+'.');
+ }
+ if(r.x?.support)line('Синдром проверен и равен нулю. Позиции единиц с нумерацией от 1 — '+r.x.support.join(', ')+'.');
+ else if(r.x?.weight)line('Решатель вернул расстояние. Само слово не сохранено.');
+ const a=document.createElement('a');a.href='files/benchmarks.zip';a.textContent='Матрицы и проверка · ZIP';td.append(a);
+ return tr;
 }
-
 function render() {
-  const filtered = rows.filter(matches).sort(compare);
+  const m=$('#method').value;
+  $('#methodNote').textContent=notes[m]+'. '+(extra[m]||'');
+  $('#caption').textContent=title(m)+' · статья и повтор';
+  const filtered = rows.map(prepare).filter(matches).sort(compare);
   const pages = Math.ceil(filtered.length / pageSize);
   page = Math.max(0, Math.min(page, pages - 1));
   $('#count').textContent = 'Матриц в выборке — ' + filtered.length + ' из ' + rows.length;
@@ -101,7 +147,7 @@ function render() {
     toggle.textContent = r.name;
     toggle.setAttribute('aria-expanded', String(expanded === r.id));
     tr.insertCell().append(toggle);
-    for (const value of [r.n,r.k,r.label,r.weight,seconds(r.paper_rw_seconds),seconds(r.seconds)])
+    for (const value of [r.n,r.k,r.label,r.published ?? "—",r.weight ?? "—",seconds(r.paperTime),seconds(r.seconds)])
       tr.insertCell().textContent = value;
     if (expanded === r.id) body.append(details(r));
     tr.onclick = () => {
@@ -119,7 +165,7 @@ function reset(set='') {
   render();
 }
 function showException() {
-  reset('Hernando');
+  $('#method').value='m4riRW'; reset('Hernando');
   expanded = 'BZ_23';
   render();
   document.getElementById('mat023')?.scrollIntoView({block:'center'});
@@ -128,7 +174,7 @@ $('#exception').onclick = () => setTimeout(showException,0);
 window.addEventListener('hashchange', () => {
   if (location.hash === '#mat023') showException();
 });
-for (const link of all('[data-set]')) link.onclick = () => reset(link.dataset.set);
+$('#method').onchange=()=>{page=0;expanded='';render()};
 $('#reset').onclick = () => reset();
 for (const field of all('.filters input,.filters select'))
   field.oninput = () => { page=0; expanded=''; render(); };
@@ -148,14 +194,12 @@ for (const button of [$('#prev'),$('#next')]) {
     $('#runs').scrollIntoView({block:'start'});
   };
 }
-fetch('files/results.jsonl')
-  .then(response => {
-    if (!response.ok) throw Error(response.status);
-    return response.text();
-  })
-  .then(text => {
-    rows = text.trim().split(/\r?\n/).map(line => prepare(JSON.parse(line)));
-    render();
-    if (location.hash === '#mat023') showException();
-  })
-  .catch(() => { $('#count').textContent = 'Не удалось загрузить таблицу. Данные доступны в архиве.'; });
+fetch('files/benchmarks.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
+  rows=data;
+  for(const m of Object.keys(notes)) $('#method').add(new Option(title(m),m));
+  for(const b of all('[data-set]')) b.onclick=()=>scores(b.dataset.set);
+  scores('CodeTables');
+  variants();
+  render();
+  if(location.hash==='#mat023') showException();
+}).catch(e=>{console.error(e);$('#count').textContent='Ошибка загрузки. Данные доступны в архиве.'});

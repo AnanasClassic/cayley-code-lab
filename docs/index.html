@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Минимальное расстояние двоичных кодов · Cayley Lab</title>
-  <meta name="description" content="Сравнение m4riRW с результатами Webster и Hernando на 150 кодах. Матрицы, найденные слова и проверка результатов.">
+  <meta name="description" content="Повторные запуски алгоритмов из статей Webster и Hernando на двоичных линейных кодах. Матрицы, найденные слова и проверка результатов.">
   <script>
     function openPreprintSection() {
       if (/^#(results$|data$|cube-trace$|trace-)/.test(location.hash))
@@ -13,8 +13,8 @@
     openPreprintSection();
     window.addEventListener('hashchange', openPreprintSection);
   </script>
-  <link rel="stylesheet" href="assets/distance.css">
-  <script defer src="assets/distance.js"></script>
+  <link rel="stylesheet" href="assets/distance.css?v=4">
+  <script defer src="assets/distance.js?v=4"></script>
 </head>
 <body>
 <header><nav class="wrap" aria-label="Основная навигация">
@@ -28,8 +28,9 @@
     <div>
       <p class="meta">Теория кодирования · 9 декабря 2026</p>
       <h1>Минимальное расстояние двоичных кодов</h1>
-      <p class="lead">Для <strong>149 из 150</strong> кодов метод m4riRW нашёл слово того же веса, что и авторы статей. Исключением стал <a href="#mat023" id="exception">mat023</a>. На этом коде мы получили вес 63 при известном минимуме 61.</p>
-      <div class="links"><a class="primary" href="#catalog">Все результаты ↓</a><a href="files/distance.zip" download>Матрицы и проверка · ZIP</a></div>
+      <p class="lead">Мы повторяем эксперименты по поиску ненулевых кодовых слов малого веса. В таблицах «Вес при повторе» означает число единиц в слове, которое нашёл выбранный алгоритм. Чем меньше вес, тем лучше. Совпадение с результатом статьи означает, что мы его повторили.</p>
+      <p>В двух статьях собраны 150 кодов. Для 140 известен точный минимум. Для десяти длинных LDPC сравниваем лучшие найденные веса.</p>
+      <div class="links"><a class="primary" href="#summary">Сравнить методы ↓</a><a href="files/benchmarks.zip" download>Данные и код · ZIP</a></div>
     </div>
     <figure>
       <div class="matrix"><img src="assets/H_sparse.svg" width="155" height="93" alt="Ненулевые позиции проверочной матрицы кода Таннера. В разреженной форме видны пятнадцать циклических блоков."></div>
@@ -41,46 +42,53 @@
     </figure>
   </section>
   <section class="block" id="summary">
-    <h2>Сравнение с публикациями</h2>
-    <p class="copy">Для 140 кодов известен точный минимум. Поиск достиг его в 139 случаях. Для остальных десяти кодов LDPC ориентиром служит верхняя граница из статьи. Все десять значений удалось повторить.</p>
-    <div class="scroll"><table class="summary">
-      <thead><tr><th>Источник и набор</th><th>Длина <i>n</i></th><th>Ориентир</th><th>Совпадения</th><th>Время в статье, с</th><th>Наше время, с</th></tr></thead>
-      <tbody>
-        <tr><th><a href="#catalog" data-set="CodeTables">Webster · CodeTables</a></th><td>5–128</td><td>Точный</td><td>121 / 121</td><td>23,13</td><td>13,87</td></tr>
-        <tr><th><a href="#catalog" data-set="LDPC">Webster · LDPC</a></th><td>5–475</td><td>9 минимумов, 10 границ</td><td>19 / 19</td><td>31,27</td><td>14,64</td></tr>
-        <tr><th><a href="#catalog" data-set="Hernando">Hernando · CALGO</a></th><td>102–236</td><td>Точный</td><td>9 / 10</td><td>—</td><td>5,94</td></tr>
-      </tbody>
-    </table></div>
-    <p class="note">Время суммировано по матрицам. Webster и соавторы также получили 121/121 и 19/19 методом m4riRW. Машины и условия измерения различаются. Hernando и соавторы измеряли время точного алгоритма Брауэра — Циммермана.</p>
+    <h2>Результаты по методам</h2>
+    <p class="copy">Выберите набор. В столбцах «Статья» и «Повтор» показано, на скольких матрицах метод достиг ориентира. Знаменатель учитывает все запуски, включая остановленные по времени и завершившиеся без слова. Неполные серии отмечены числом обработанных матриц.</p>
+    <div class="switch suites" role="group" aria-label="Набор для сравнения">
+      <button data-set="CodeTables" aria-pressed="true">Webster · CodeTables (121)</button>
+      <button data-set="LDPC" aria-pressed="false">Webster · LDPC (19)</button>
+      <button data-set="Hernando" aria-pressed="false">Hernando · CALGO (10)</button>
+    </div>
+    <p id="subset" class="note"></p>
+    <div class="scroll"><table class="scores"><thead><tr><th>Алгоритм</th><th>Статья</th><th>Повтор</th><th>Завершено точно<br>статья / повтор</th><th>Условия повтора</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">Нажмите на метод, чтобы открыть результаты по кодам. Прочерк означает отсутствие данных или неприменимость показателя. Совпадение веса учитывается и при остановке до доказательства минимума. Для точных методов столбец завершений показывает число законченных расчётов в каждой серии.</p>
+    <p id="example">Например, m4riRW повторил все 140 опубликованных весов Webster. На десяти кодах Hernando этот же метод достиг девяти минимумов. Для <a href="#mat023" id="exception">mat023</a> он вернул 63 при минимуме 61. В статье Hernando эта матрица использовалась для сравнения точных методов.</p>
+    <details><summary>Пять вариантов Брауэра — Циммермана на mat014</summary>
+      <p>Hernando и соавторы, таблица 1. Код [150, 50, 28]. В статье приведено время на двух компьютерах. Повтор выполнен на одном ядре в скалярной сборке Algorithm 994. Для двух последних вариантов сохраняются суммы до порядка 5.</p>
+      <div class="scroll"><table id="variants"><thead><tr><th>Вариант</th><th>Cplex, с</th><th>Marbore, с</th><th>Повтор, с</th><th>Статус</th></tr></thead><tbody></tbody></table></div>
+    </details>
   </section>
   <section class="block" id="catalog">
     <h2>Результаты по матрицам</h2>
-    <p class="copy">К 150 кодам из статей добавлен 21 код из прежней серии Cayley Lab. Ещё десять кодов той серии уже учтены у Hernando. Откройте строку, чтобы увидеть позиции единиц в найденном слове и имя файла матрицы.</p>
+    <p class="copy">К 150 кодам из статей добавлен 21 код из прежней серии Cayley Lab. Ещё десять кодов той серии уже учтены у Hernando. Для каждого кода можно посмотреть, какой вес сообщил выбранный метод в статье и при повторном запуске.</p>
+    <label class="chosen">Алгоритм<select id="method"></select></label>
+    <p class="note" id="methodNote"></p>
     <div class="filters">
-      <label>Набор<select id="set"><option value="">Все наборы</option><option value="papers">Только статьи</option><option>CodeTables</option><option>LDPC</option><option>Hernando</option><option value="Legacy">Дополнительные</option></select></label>
-      <label>Результат<select id="status"><option value="">Все результаты</option><option value="hit">Достигнут минимум</option><option value="bound">Достигнута граница</option><option value="miss">Выше ориентира</option><option value="unknown">Без ориентира</option></select></label>
+      <label>Набор<select id="set"><option value="">Все наборы</option><option value="papers">Только статьи</option><option>CodeTables</option><option value="short">CodeTables · n ≤ 100</option><option>LDPC</option><option>Hernando</option><option value="Legacy">Дополнительные</option></select></label>
+      <label>Результат повтора<select id="status"><option value="">Все результаты</option><option value="hit">Достигнут минимум</option><option value="bound">Достигнута граница</option><option value="miss">Выше ориентира</option><option value="unknown">Без ориентира</option><option value="empty">Без ответа</option><option value="absent">Нет запуска в сводке</option></select></label>
       <label>Поиск по коду или длине<input id="query" type="search" placeholder="Например, mat023 или 155"></label>
       <button id="reset">Сбросить</button>
     </div>
-    <div class="counts"><span id="count" aria-live="polite">Загрузка данных…</span><a href="files/results.jsonl" download>Все строки · JSONL ↓</a></div>
-    <div class="scroll"><table id="runs"><thead><tr>
+    <div class="counts"><span id="count" aria-live="polite">Загрузка данных…</span><a href="files/benchmarks.json" download>Все методы · JSON ↓</a></div>
+    <div class="scroll"><table id="runs"><caption id="caption"></caption><thead><tr>
       <th><button data-sort="id">Код</button></th><th><button data-sort="n">n</button></th><th><button data-sort="k">k</button></th>
-      <th><button data-sort="reference">Ориентир</button></th><th><button data-sort="weight">Наш вес</button></th>
-      <th><button data-sort="paper_rw_seconds">Webster, с</button></th><th><button data-sort="seconds">У нас, с</button></th>
+      <th><button data-sort="reference">Ориентир</button></th><th><button data-sort="published">Вес в статье</button></th><th><button data-sort="weight">Вес при повторе</button></th>
+      <th><button data-sort="paperTime">Статья, с</button></th><th><button data-sort="seconds">Повтор, с</button></th>
     </tr></thead><tbody></tbody></table></div>
     <div class="pager"><button id="prev">← Назад</button><span id="page"></span><button id="next">Далее →</button></div>
-    <p class="note"><i>n</i> — длина, <i>k</i> — размерность. Знак ≤ обозначает верхнюю границу. Прочерк означает отсутствие данных. Время Webster взято из листов m4ri_RW.</p>
+    <p class="note"><i>n</i> — длина, <i>k</i> — размерность. Знак ≤ обозначает верхнюю границу. Прочерк означает отсутствие данных. Время относится к выбранному методу. В раскрытой строке указаны статус и доступные данные для проверки.</p>
   </section>
   <section class="block lower" id="protocol">
     <div><h2>Методика</h2>
       <p>Для двоичной проверочной матрицы H ищем ненулевое слово x наименьшего веса при Hxᵀ = 0. Вес равен числу единиц в x. Каждое найденное слово задаёт верхнюю границу расстояния.</p>
-      <p>На каждой матрице выполнен один запуск <a href="https://github.com/QEC-pages/dist-m4ri">dist_m4ri 0.17.5</a> на одном потоке CPU. Метод перебрал 10 000 случайных информационных множеств. Использованы seed 347, <code>pairs=0</code> и <code>rw_opt=0</code>. Эталонный вес был доступен только при оценке.</p>
-      <p>Доля совпадений показывает охват набора за один запуск на код. Для оценки вероятности успеха на конкретной матрице нужны независимые повторы. Локальное время включает запуск процесса и файловый ввод-вывод. На той же машине параллельно выполнялись другие расчёты.</p>
-      <h3>Проверка слов</h3><p>Распакуйте <a href="files/distance.zip">архив</a> и выполните <code>python3 verify.py</code>. Скрипт проверяет контрольные суммы матриц, вес и нулевой синдром каждого из 171 найденного слова. Достаточно стандартной библиотеки Python.</p>
+      <p>Каждая строка повтора относится к одному запуску данного метода на матрице. Эталон используется при оценке. Для m4riRW, QDistRndMW и QDistEvol задано 10 000 испытаний. У BP-OSD показаны две серии с разными бюджетами. Доля совпадений по матрицам зависит от размера бюджета и состава выборки.</p>
+      <p>Для эвристик проверяем вес и синдром сохранённого слова. BZ и GUAVA возвращают число. У точных методов сохраняем статус завершения и доступное промежуточное решение. В статье Webster лимит точных методов составлял 8 часов. Здесь для большинства таких запусков выделено 5 секунд. Время включает вызов библиотеки или запуск процесса. Несколько серий выполнялись параллельно на одном компьютере. Сравнение секунд между машинами носит справочный характер.</p>
+      <p>Для Magma доступны опубликованные числа. Локальной установки с лицензией нет. Векторную версию Hernando запускаем через Rosetta на ARM. По этому времени нельзя оценивать ускорение SSE. В таблицах Hernando ориентир взят из параметров кода, авторы измеряли время полного вычисления. Версии библиотек указаны в архиве.</p>
+      <h3>Данные и проверка</h3><p>Распакуйте <a href="files/benchmarks.zip">архив</a> и выполните <code>python3 verify.py</code>. Скрипт проверит хеши матриц и все доступные слова. В архив входят параметры запусков, исходные матрицы, скрипты и версии зависимостей.</p>
     </div>
     <aside><h2>Источники</h2>
       <p>Webster, Jacob, Higgott. <a href="https://arxiv.org/abs/2603.22532v2">Distance-Finding Algorithms for Quantum Codes and Circuits</a>. Таблицы 4–7, классические двоичные коды. <a href="https://github.com/m-webster/codeDistancePYPI/tree/a4afe9c09bbf5790da9ecc05b65c5b62343979ad/paper%20results">Данные авторов</a>.</p>
-      <p>Hernando, Igual, Quintana-Ortí. <a href="https://arxiv.org/abs/1603.06757v2">Fast Algorithms for the Computation of the Minimum Distance of a Random Linear Code</a>. Таблицы 2–3. <a href="https://calgo.acm.org/994.zip">ACM Algorithm 994</a>.</p>
+      <p>Hernando, Igual, Quintana-Ortí. <a href="https://arxiv.org/abs/1603.06757v2">Fast Algorithms for the Computation of the Minimum Distance of a Random Linear Code</a>. Таблицы 1–5. В каталоге указано время на одном ядре Cplex. <a href="https://calgo.acm.org/994.zip">ACM Algorithm 994</a>.</p>
       <p>Cayley Lab. <a href="https://github.com/AnanasClassic/cayley-code-lab/tree/3b4d962/experiments/common-benchmark">Предыдущая серия на 31 матрице</a>.</p>
     </aside>
   </section>
