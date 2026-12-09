@@ -32,22 +32,22 @@ const notes={
   GEStim:'codeDistance, Stim',CCStim:'codeDistance, Stim',UEStim:'codeDistance, Stim',
   Gurobi:'Та же модель MIP, лимит 5 с','MIP-SCIP':'SCIP, лимит 5 с',
   CLISAT:'CASHWMaxSAT-CorePlus, лимит 5 с',m4riCC:'dist_m4ri, лимит 5 с',
-  Magma:'Только данные авторов',GUAVA:'GAP 4.16.1, GUAVA 3.23', 'GUAVA-MW':'GUAVA 3.23, программа на C',
+  Magma:'Только данные авторов','GUAVA-paper':'Версия 3.12, команда не указана',GUAVA:'GAP 4.16.1, GUAVA 3.23', 'GUAVA-MW':'GUAVA 3.23, программа на C',
   BZ5:'Algorithm 994, вариант 5, s = 3','BZ-vector':'SSE с исправлениями, Rosetta'
 };
 const extra={
  m4riCC:'Для каждого завершённого расчёта при отдельной проверке совпали нижняя и верхняя границы. Они сохранены в cc_bounds.json.',
- 'BZ-vector':'В исходной SSE-сборке mat016 дал 1 вместо 15. Этот прогон исключён целиком. В повторе исправлены подсчёт веса, выбор ненулевого минимума и чтение следующих блоков SSE. Исправленная сборка совпала с полным перебором на 30 тестах. Патч fix_sse.py включён в архив.',
+ 'BZ-vector':'В исходной SSE-сборке mat016 дал 1 вместо 15. Этот прогон исключён целиком. В повторе исправлены подсчёт веса, выбор ненулевого минимума и чтение следующих блоков SSE. Исправленная сборка совпала с полным перебором на 30 тестах и вернула 15 на mat016. Патч fix_sse.py включён в архив.',
  Gurobi:'Локальная реализация модели с лицензией Gurobi.',
  CLISAT:'Сборка без SCIP и MaxPre.',
- 'GUAVA-MW':'Отдельный запуск программы minimum-weight из GUAVA. В статье указана версия пакета, поэтому опубликованное время приводим один раз в строке GUAVA · MinimumDistance.',
+ 'GUAVA-MW':'Отдельный запуск программы minimum-weight из GUAVA. В статье указана версия пакета, поэтому опубликованное время приводим один раз в строке GUAVA · статья.',
  GUAVA:'В статье указана версия пакета. Точка входа не установлена. Лимит 5 с, на CALGO 30 с, на mat014 до 600 с. У Hernando использована GUAVA 3.12.',
  BZ5:'Скалярный код, один поток. Лимит указан по каждой матрице.',
  'BP-100':'В статье использован другой бюджет. Для сравнения откройте BP-OSD с 10 000 испытаний.',
  'BP-OSD':'Счётчик декодера учитывает вес кандидатов до отдельной проверки синдрома.'
 };
-const title=m=>({GUAVA:'GUAVA · MinimumDistance','GUAVA-MW':'GUAVA · minimum-weight','BP-100':'BP-OSD · 100','BP-OSD':'BP-OSD · 10 000',BZ5:'BZ · скалярный','BZ-vector':'BZ · векторный'}[m]||m);
-const exact=m=>['Gurobi','MIP-SCIP','CLISAT','m4riCC','Magma','GUAVA','GUAVA-MW','BZ5','BZ-vector'].includes(m);
+const title=m=>({'GUAVA-paper':'GUAVA · статья',GUAVA:'GUAVA · MinimumDistance','GUAVA-MW':'GUAVA · minimum-weight','BP-100':'BP-OSD · 100','BP-OSD':'BP-OSD · 10 000',BZ5:'BZ · скалярный','BZ-vector':'BZ · векторный'}[m]||m);
+const exact=m=>['Gurobi','MIP-SCIP','CLISAT','m4riCC','Magma','GUAVA-paper','GUAVA','GUAVA-MW','BZ5','BZ-vector'].includes(m);
 const fraction=(a,test)=>a.length?a.filter(test).length+' / '+a.length:'—';
 const cell=(tr,v)=>{const td=tr.insertCell();td.textContent=v;return td};
 function scores(group){
@@ -65,7 +65,7 @@ function scores(group){
  };
  $('#frequency').textContent=pair.length?'Как часто встречался целевой вес за весь поиск? Число общих кодов — '+pair.length+'. Доля по счётчику QDistRndMW составила '+rate('paper','QDistRndMW')+' в статье и '+rate('local','QDistRndMW')+' при повторе. Для QDistEvol получилось '+rate('paper','QDistEvol')+' и '+rate('local','QDistEvol')+' соответственно. Это доли по всем итерациям. Итерации одного поиска могут зависеть друг от друга.':'';
  const body=$('.scores tbody');body.replaceChildren();
- for(const m of group==='Hernando'?['Magma','GUAVA','GUAVA-MW','BZ5','BZ-vector']:Object.keys(notes).filter(m=>!['GUAVA','GUAVA-MW','BZ5','BZ-vector'].includes(m))){
+ for(const m of group==='Hernando'?['Magma','GUAVA-paper','GUAVA','GUAVA-MW','BZ5','BZ-vector']:Object.keys(notes).filter(m=>!['GUAVA-paper','GUAVA','GUAVA-MW','BZ5','BZ-vector'].includes(m))){
   const a=rows.filter(r=>r.group===group && !(group==='CodeTables'&&exact(m)&&r.n>100));
   const pub=a.filter(r=>r.paper[m]), local=a.filter(r=>r.local[m]);
   const hit=key=>r=>r[key][m].weight!=null && r[key][m].weight<=r.reference;
@@ -79,9 +79,9 @@ function scores(group){
    small(repeat,'Обработано '+local.length+' из '+a.length);
    if(pub.length)small(paper,'На тех же кодах '+fraction(local.filter(r=>r.paper[m]),hit('paper')));
   }
-  cell(tr,exact(m)?(pub.length?pub.filter(r=>r.paper[m].completed).length:'—')+' / '+(local.length?local.filter(r=>r.local[m].status==='completed').length:'—'):'—');
+  cell(tr,exact(m)?(pub.length?pub.filter(r=>r.paper[m].completed).length:'—')+' → '+(local.length?local.filter(r=>r.local[m].status==='completed').length:'—'):'—');
   cell(tr,notes[m]);
-  Array.from(tr.cells).forEach((td,i)=>td.dataset.label=['','Статья','Повтор','Завершено точно (статья / повтор)','Условия'][i]);
+  Array.from(tr.cells).forEach((td,i)=>td.dataset.label=['','Статья','Повтор','Доказано (статья → повтор)','Условия'][i]);
  }
 }
 function variants(){
@@ -216,7 +216,7 @@ fetch('files/benchmarks.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
 
 function coverage(){
  const body=$('#coverage tbody');
- for(const m of Object.keys(notes)){
+ for(const m of Object.keys(notes).filter(m=>m!=='GUAVA-paper')){
   const a=rows.filter(r=>r.local[m]);
   const tr=body.insertRow(),b=document.createElement('button');
   b.textContent=title(m);
