@@ -1,38 +1,89 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Препринт, данные и воспроизводимые эксперименты по нейролучевому поиску в линейных кодах."><title>Cayley Lab · Нейролучевой поиск кодовых слов</title><link rel="stylesheet" href="assets/lab.css"><link rel="stylesheet" href="assets/publication.css?v=2"></head><body><main class="report-shell">
-<nav class="masthead" aria-label="Навигация"><b>CAYLEY LAB</b><div class="linkset"><a href="#results">Результаты</a><a href="lab.html">Лаборатория</a><a href="#cube-trace">Маршрут</a><a href="#data">Данные</a><a href="https://github.com/AnanasClassic/cayley-code-lab">GitHub ↗</a></div></nav>
-<header class="hero"><div class="byline">Исследовательский препринт · 2 декабря 2026</div><h1>Нейролучевой поиск кодовых слов малого веса</h1><p>Может ли сеть выбрать ход, который приблизит луч к слову минимального веса? Изучаем этот вопрос на графе синдромов и проверяем найденные слова по исходной матрице.</p><div class="linkset"><a class="button primary" href="files/preprint.pdf">Читать препринт</a><a class="button" href="files/weekly.pdf">Слайды встречи</a><a class="button" href="files/weekly.pptx">Скачать PPTX</a></div></header>
-<section class="report-section" id="results"><h2 class="section-title">Когда доступное слово сохраняется в луче</h2><p class="detail">На QR200 сравнили три порядка выбора ветвей. Каждый метод начинал с тех же 64 стартов и достраивал слово по одному правилу. Успехом считали возврат проверенного слова веса 32.</p><div class="results"><div class="panel result"><strong>58/64</strong><span>Обученный порядок</span></div><div class="panel result"><strong>58/64</strong><span>По весу синдрома</span></div><div class="panel result"><strong>59/64</strong><span>Случайный порядок</span></div></div><p class="detail">Без обязательного завершения та же сеть упустила все 58 доступных решений. Прямое достраивание сохранило их, но заняло медианно 17,1 мс. В отдельном сравнении за 30 мкс перебор пар дал 4056 попаданий из 4096.</p><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/QR200-CayleyPy-completion.md">Разбор по одинаковым стартам ↗</a></section>
-<section class="report-section"><h2 class="section-title">Как луч теряет короткую поправку</h2><p class="detail">Отдельный пример декодирования для матрицы 48 × 96. Зафиксированная траектория привела к поправке веса 14 при точном минимуме 12. Перемещайтесь по шагам и выбирайте вершины, чтобы проверить изменённые координаты.</p><section class="panel trace-panel" id="cube-trace" aria-labelledby="trace-title">
-        <div class="trace-head">
-          <div><h2 id="trace-title">Путь в булевом кубе</h2><p class="trace-note" id="trace-source"></p></div>
-          <div class="trace-controls"><label>Маршрут <select id="trace-case"></select></label></div>
-        </div>
-        <p class="trace-note" id="trace-description">Вершина задаёт поправку x. Один ход меняет одну её координату.</p>
-        <div class="trace-legend" aria-label="Обозначения графа">
-          <span><i class="route"></i>Пройденный путь</span><span><i class="sample"></i>Выборка текущего слоя</span><span><i></i>Соседство в кубе</span>
-        </div>
-        <div class="trace-main">
-          <div class="trace-graph"><svg id="trace-picture" class="trace-picture" role="img" aria-label="Вершины булева куба по весу Хэмминга"></svg></div>
-          <div class="trace-readout" aria-live="polite">
-            <strong id="trace-step"></strong><p id="trace-move"></p><p id="trace-residual" class="trace-equation"></p>
-            <p id="trace-counts"></p><p id="trace-outcome"></p>
-          </div>
-        </div>
-        <div class="trace-play">
-          <button type="button" class="button" id="trace-prev" aria-label="Предыдущий шаг">←</button>
-          <input type="range" id="trace-range" min="0" max="0" value="0" aria-label="Шаг маршрута">
-          <button type="button" class="button" id="trace-next" aria-label="Следующий шаг">→</button>
-        </div>
-        <div class="trace-inspector">
-          <label>Координаты вершины <select id="trace-inspect"></select></label>
-          <div class="trace-bits" id="trace-bits"></div>
-        </div>
-      </section></section>
-<section class="report-section" id="data"><h2 class="section-title">Матрицы и воспроизводимые сравнения</h2><div class="tablebox"><table class="report-table"><thead><tr><th>Набор</th><th>Что проверяли</th><th>Результаты</th></tr></thead><tbody>
-<tr><td>Две матрицы 48 × 96</td><td>Точная поправка для 200 заданных синдромов</td><td><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/beam-comparison.csv">Сравнение ширины луча</a></td></tr>
-<tr><td>Случайные 100 × 200</td><td>Границы расстояния для 24 матриц</td><td><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/best-100x200.csv">Найденные веса</a></td></tr>
-<tr><td>ACM CALGO, MacKay и расширенные QR</td><td>11 кодов с опубликованным эталоном</td><td><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/published-codes-summary.csv">Сводка по кодам</a></td></tr>
-<tr><td>CALGO mat014 и mat015</td><td>64 старта на матрицу, общие отсечки времени</td><td><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/mat014-mat015-equal-time.csv">Кривые успеха по времени</a></td></tr>
-<tr><td>QR200, 100 × 200</td><td>Специализированные методы за 30 мкс и штатный луч CayleyPy с закреплённой координатой</td><td><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/artifacts/QR200-classical-comparison.csv">Классика</a> · <a href="https://github.com/AnanasClassic/cayley-code-lab/tree/main/experiments/completion">CayleyPy</a></td></tr></tbody></table></div><div class="linkset"><a class="button" href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/LITERATURE.md">Статьи и заимствованные методы</a><a class="button" href="https://github.com/AnanasClassic/cayley-code-lab/tree/main/artifacts">Эксперименты и таблицы</a><a class="button" href="https://github.com/AnanasClassic/cayley-code-lab/releases/tag/v1.0">Архивы обучения</a></div></section>
-<section class="report-section"><h2 class="section-title">Что проверяем дальше</h2><p class="detail">Из 58 завершений 19 были доступны ещё до первого выбора сети, 38 появились на втором слое. Поэтому следующую модель стоит учить выбирать начальную ветвь, из которой за один шаг открывается достраивание до веса 32. Основная проверка — сколько дополнительных слов она найдёт на новых базисах при общей отсечке времени.</p><p class="detail"><a href="https://github.com/AnanasClassic/cayley-code-lab/tree/main/experiments/three-row-projections">Новый эксперимент: пересечения трёхстрочных проекций и выбор ветвей с подкреплением ↗</a></p></section>
-<footer class="foot"><span>Cayley Lab · декабрь 2026</span><a href="https://github.com/AnanasClassic/cayley-code-lab/blob/main/README.md">Воспроизвести результаты ↗</a></footer></main><script src="assets/beam_trace.js"></script><script>window.beamTraceView.update(null,null);</script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Минимальное расстояние двоичных кодов · Cayley Lab</title>
+  <meta name="description" content="Сравнение m4riRW с результатами Webster и Hernando на 150 кодах. Матрицы, найденные слова и проверка результатов.">
+  <script>
+    function openPreprintSection() {
+      if (/^#(results$|data$|cube-trace$|trace-)/.test(location.hash))
+        location.replace('preprint.html' + location.hash);
+    }
+    openPreprintSection();
+    window.addEventListener('hashchange', openPreprintSection);
+  </script>
+  <link rel="stylesheet" href="assets/distance.css">
+  <script defer src="assets/distance.js"></script>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Основная навигация">
+  <a class="brand" href="./">Cayley Lab</a>
+  <a href="#catalog">Матрицы</a><a href="#protocol">Методика</a>
+  <a href="preprint.html">Препринт</a><a href="lab.html">Лаборатория</a>
+  <a href="https://github.com/AnanasClassic/cayley-code-lab">GitHub ↗</a>
+</nav></header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <p class="meta">Теория кодирования · 9 декабря 2026</p>
+      <h1>Минимальное расстояние двоичных кодов</h1>
+      <p class="lead">Для <strong>149 из 150</strong> кодов метод m4riRW нашёл слово того же веса, что и авторы статей. Исключением стал <a href="#mat023" id="exception">mat023</a>. На этом коде мы получили вес 63 при известном минимуме 61.</p>
+      <div class="links"><a class="primary" href="#catalog">Все результаты ↓</a><a href="files/distance.zip" download>Матрицы и проверка · ZIP</a></div>
+    </div>
+    <figure>
+      <div class="matrix"><img src="assets/H_sparse.svg" width="155" height="93" alt="Ненулевые позиции проверочной матрицы кода Таннера. В разреженной форме видны пятнадцать циклических блоков."></div>
+      <figcaption><span>Код Таннера [155, 64, 20]</span><span id="shape">93 × 155</span></figcaption>
+      <div class="switch" aria-label="Представление проверочной матрицы" role="group">
+        <button aria-pressed="true" data-form="H_sparse">Разреженная H</button>
+        <button aria-pressed="false" data-form="H">H из эксперимента</button>
+      </div>
+    </figure>
+  </section>
+  <section class="block" id="summary">
+    <h2>Сравнение с публикациями</h2>
+    <p class="copy">Для 140 кодов известен точный минимум. Поиск достиг его в 139 случаях. Для остальных десяти кодов LDPC ориентиром служит верхняя граница из статьи. Все десять значений удалось повторить.</p>
+    <div class="scroll"><table class="summary">
+      <thead><tr><th>Источник и набор</th><th>Длина <i>n</i></th><th>Ориентир</th><th>Совпадения</th><th>Время в статье, с</th><th>Наше время, с</th></tr></thead>
+      <tbody>
+        <tr><th><a href="#catalog" data-set="CodeTables">Webster · CodeTables</a></th><td>5–128</td><td>Точный</td><td>121 / 121</td><td>23,13</td><td>13,87</td></tr>
+        <tr><th><a href="#catalog" data-set="LDPC">Webster · LDPC</a></th><td>5–475</td><td>9 минимумов, 10 границ</td><td>19 / 19</td><td>31,27</td><td>14,64</td></tr>
+        <tr><th><a href="#catalog" data-set="Hernando">Hernando · CALGO</a></th><td>102–236</td><td>Точный</td><td>9 / 10</td><td>—</td><td>5,94</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Время суммировано по матрицам. Webster и соавторы также получили 121/121 и 19/19 методом m4riRW. Машины и условия измерения различаются. Hernando и соавторы измеряли время точного алгоритма Брауэра — Циммермана.</p>
+  </section>
+  <section class="block" id="catalog">
+    <h2>Результаты по матрицам</h2>
+    <p class="copy">К 150 кодам из статей добавлен 21 код из прежней серии Cayley Lab. Ещё десять кодов той серии уже учтены у Hernando. Откройте строку, чтобы увидеть позиции единиц в найденном слове и имя файла матрицы.</p>
+    <div class="filters">
+      <label>Набор<select id="set"><option value="">Все наборы</option><option value="papers">Только статьи</option><option>CodeTables</option><option>LDPC</option><option>Hernando</option><option value="Legacy">Дополнительные</option></select></label>
+      <label>Результат<select id="status"><option value="">Все результаты</option><option value="hit">Достигнут минимум</option><option value="bound">Достигнута граница</option><option value="miss">Выше ориентира</option><option value="unknown">Без ориентира</option></select></label>
+      <label>Поиск по коду или длине<input id="query" type="search" placeholder="Например, mat023 или 155"></label>
+      <button id="reset">Сбросить</button>
+    </div>
+    <div class="counts"><span id="count" aria-live="polite">Загрузка данных…</span><a href="files/results.jsonl" download>Все строки · JSONL ↓</a></div>
+    <div class="scroll"><table id="runs"><thead><tr>
+      <th><button data-sort="id">Код</button></th><th><button data-sort="n">n</button></th><th><button data-sort="k">k</button></th>
+      <th><button data-sort="reference">Ориентир</button></th><th><button data-sort="weight">Наш вес</button></th>
+      <th><button data-sort="paper_rw_seconds">Webster, с</button></th><th><button data-sort="seconds">У нас, с</button></th>
+    </tr></thead><tbody></tbody></table></div>
+    <div class="pager"><button id="prev">← Назад</button><span id="page"></span><button id="next">Далее →</button></div>
+    <p class="note"><i>n</i> — длина, <i>k</i> — размерность. Знак ≤ обозначает верхнюю границу. Прочерк означает отсутствие данных. Время Webster взято из листов m4ri_RW.</p>
+  </section>
+  <section class="block lower" id="protocol">
+    <div><h2>Методика</h2>
+      <p>Для двоичной проверочной матрицы H ищем ненулевое слово x наименьшего веса при Hxᵀ = 0. Вес равен числу единиц в x. Каждое найденное слово задаёт верхнюю границу расстояния.</p>
+      <p>На каждой матрице выполнен один запуск <a href="https://github.com/QEC-pages/dist-m4ri">dist_m4ri 0.17.5</a> на одном потоке CPU. Метод перебрал 10 000 случайных информационных множеств. Использованы seed 347, <code>pairs=0</code> и <code>rw_opt=0</code>. Эталонный вес был доступен только при оценке.</p>
+      <p>Доля совпадений показывает охват набора за один запуск на код. Для оценки вероятности успеха на конкретной матрице нужны независимые повторы. Локальное время включает запуск процесса и файловый ввод-вывод. На той же машине параллельно выполнялись другие расчёты.</p>
+      <h3>Проверка слов</h3><p>Распакуйте <a href="files/distance.zip">архив</a> и выполните <code>python3 verify.py</code>. Скрипт проверяет контрольные суммы матриц, вес и нулевой синдром каждого из 171 найденного слова. Достаточно стандартной библиотеки Python.</p>
+    </div>
+    <aside><h2>Источники</h2>
+      <p>Webster, Jacob, Higgott. <a href="https://arxiv.org/abs/2603.22532v2">Distance-Finding Algorithms for Quantum Codes and Circuits</a>. Таблицы 4–7, классические двоичные коды. <a href="https://github.com/m-webster/codeDistancePYPI/tree/a4afe9c09bbf5790da9ecc05b65c5b62343979ad/paper%20results">Данные авторов</a>.</p>
+      <p>Hernando, Igual, Quintana-Ortí. <a href="https://arxiv.org/abs/1603.06757v2">Fast Algorithms for the Computation of the Minimum Distance of a Random Linear Code</a>. Таблицы 2–3. <a href="https://calgo.acm.org/994.zip">ACM Algorithm 994</a>.</p>
+      <p>Cayley Lab. <a href="https://github.com/AnanasClassic/cayley-code-lab/tree/3b4d962/experiments/common-benchmark">Предыдущая серия на 31 матрице</a>.</p>
+    </aside>
+  </section>
+</main>
+<footer class="wrap"><a href="./">Cayley Lab</a><a href="preprint.html#cube-trace">Разбор поиска на QR200</a><a href="files/preprint.pdf">Препринт · PDF</a></footer>
+</body></html>

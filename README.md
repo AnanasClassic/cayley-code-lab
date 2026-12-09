@@ -1,6 +1,6 @@
 # Cayley Lab · Нейролучевой поиск кодовых слов малого веса
 
-[Страница проекта и интерактивный поиск](https://ananasclassic.github.io/cayley-code-lab/) · [Препринт на русском](https://ananasclassic.github.io/cayley-code-lab/files/preprint.pdf) · [Слайды для встречи](https://ananasclassic.github.io/cayley-code-lab/files/weekly.pdf) · [Редактируемая презентация](https://ananasclassic.github.io/cayley-code-lab/files/weekly.pptx)
+[Минимальное расстояние · результаты на 171 коде](https://ananasclassic.github.io/cayley-code-lab/) · [Препринт и интерактивный поиск](https://ananasclassic.github.io/cayley-code-lab/preprint.html) · [Препринт на русском](https://ananasclassic.github.io/cayley-code-lab/files/preprint.pdf) · [Слайды для встречи](https://ananasclassic.github.io/cayley-code-lab/files/weekly.pdf) · [Редактируемая презентация](https://ananasclassic.github.io/cayley-code-lab/files/weekly.pptx)
 
 Исследуем, может ли обученный предиктор в лучевом поиске CayleyPy чаще находить ненулевые слова малого веса при заданном вычислительном бюджете. Основной экземпляр — расширенный квадратично-вычетный код QR200 с проверочной матрицей 100 × 200 и минимальным расстоянием 32.
 
