@@ -128,3 +128,12 @@ caption {text-align:left;padding:14px 0;font-weight:600}
  #runs th,#runs button {white-space:normal}
  #runs tbody button {overflow-wrap:anywhere}
 }
+#week p {max-width:83ch}
+#week table {font-size:15px}
+#week th,#week td {padding:9px 10px}
+#week th {white-space:normal;vertical-align:bottom}
+#week .scroll {margin:16px 0}
+#week tr:hover td {background:#f2f6f8}
+#week tr:hover td:first-child {background:#e8eff4}
+#week tr>:first-child {position:sticky;left:0;background:#f6f8fa;text-align:left;white-space:normal}
+@media(max-width:720px){#week table{font-size:14px}#week tr>:first-child{min-width:100px;max-width:118px}#week .scroll{border-right:1px solid var(--line)}}

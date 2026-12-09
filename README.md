@@ -1,4 +1,10 @@
-# Cayley Lab · Нейролучевой поиск кодовых слов малого веса
+# Cayley Lab · Минимальное расстояние двоичных кодов
+
+[Результаты недели, 7–10 декабря](experiments/distance-week/README.md) · [Сводка на GitHub Pages](https://ananasclassic.github.io/cayley-code-lab/#week) · [CSV](docs/files/runs.csv) · [Матрицы и воспроизведение](docs/files/benchmarks.zip)
+
+На 140 кодах Webster три метода достигли всех ориентиров. Различия виднее на трудных кодах. На шести матрицах, где исходный m4riRW пропустил минимум, включение поиска по парам увеличило число попаданий с 8 до 18 за 60 запусков с лимитом в одну секунду. Перенос этого результата на другие матрицы ещё предстоит проверить.
+
+## Предыдущая работа по QR200
 
 [Минимальное расстояние · результаты на 171 коде](https://ananasclassic.github.io/cayley-code-lab/) · [Препринт и интерактивный поиск](https://ananasclassic.github.io/cayley-code-lab/preprint.html) · [Препринт на русском](https://ananasclassic.github.io/cayley-code-lab/files/preprint.pdf) · [Слайды для встречи](https://ananasclassic.github.io/cayley-code-lab/files/weekly.pdf) · [Редактируемая презентация](https://ananasclassic.github.io/cayley-code-lab/files/weekly.pptx)
 
