@@ -32,20 +32,22 @@ const notes={
   GEStim:'codeDistance, Stim',CCStim:'codeDistance, Stim',UEStim:'codeDistance, Stim',
   Gurobi:'Та же модель MIP, лимит 5 с','MIP-SCIP':'SCIP, лимит 5 с',
   CLISAT:'CASHWMaxSAT-CorePlus, лимит 5 с',m4riCC:'dist_m4ri, лимит 5 с',
-  Magma:'Только данные авторов',GUAVA:'GAP 4.16.1, GUAVA 3.23',
+  Magma:'Только данные авторов',GUAVA:'GAP 4.16.1, GUAVA 3.23', 'GUAVA-MW':'GUAVA 3.23, программа на C',
   BZ5:'Algorithm 994, вариант 5, s = 3','BZ-vector':'SSE с исправлениями, Rosetta'
 };
 const extra={
+ m4riCC:'Для каждого завершённого расчёта при отдельной проверке совпали нижняя и верхняя границы. Они сохранены в cc_bounds.json.',
  'BZ-vector':'В исходной SSE-сборке mat016 дал 1 вместо 15. Этот прогон исключён целиком. В повторе исправлены подсчёт веса и выбор ненулевого минимума. Патч fix_sse.py включён в архив.',
  Gurobi:'Локальная реализация модели с лицензией Gurobi.',
  CLISAT:'Сборка без SCIP и MaxPre.',
- GUAVA:'Лимит 5 с, на CALGO 30 с, на mat014 до 600 с. У Hernando использована GUAVA 3.12.',
+ 'GUAVA-MW':'Отдельный запуск программы minimum-weight из GUAVA. В статье указана версия пакета, поэтому опубликованное время приводим один раз в строке GUAVA · MinimumDistance.',
+ GUAVA:'В статье указана версия пакета. Точка входа не установлена. Лимит 5 с, на CALGO 30 с, на mat014 до 600 с. У Hernando использована GUAVA 3.12.',
  BZ5:'Скалярный код, один поток. Лимит указан по каждой матрице.',
  'BP-100':'В статье использован другой бюджет. Для сравнения откройте BP-OSD с 10 000 испытаний.',
  'BP-OSD':'Счётчик декодера учитывает вес кандидатов до отдельной проверки синдрома.'
 };
-const title=m=>({'BP-100':'BP-OSD · 100','BP-OSD':'BP-OSD · 10 000',BZ5:'BZ · скалярный','BZ-vector':'BZ · векторный'}[m]||m);
-const exact=m=>['Gurobi','MIP-SCIP','CLISAT','m4riCC','Magma','GUAVA','BZ5','BZ-vector'].includes(m);
+const title=m=>({GUAVA:'GUAVA · MinimumDistance','GUAVA-MW':'GUAVA · minimum-weight','BP-100':'BP-OSD · 100','BP-OSD':'BP-OSD · 10 000',BZ5:'BZ · скалярный','BZ-vector':'BZ · векторный'}[m]||m);
+const exact=m=>['Gurobi','MIP-SCIP','CLISAT','m4riCC','Magma','GUAVA','GUAVA-MW','BZ5','BZ-vector'].includes(m);
 const fraction=(a,test)=>a.length?a.filter(test).length+' / '+a.length:'—';
 const cell=(tr,v)=>{const td=tr.insertCell();td.textContent=v;return td};
 function scores(group){
@@ -55,8 +57,15 @@ function scores(group){
  LDPC:'У 9 кодов известен минимум. Для остальных 10 ориентиром служит опубликованная верхняя граница.',
  Hernando:'У всех 10 кодов известен минимум. В статье сравнивалось время точного вычисления. Дополнительные запуски других методов доступны в каталоге.'
  }[group];
+ const pair=rows.filter(r=>r.group===group && ['QDistRndMW','QDistEvol'].every(m=>r.paper[m] && r.local[m]));
+ const rate=(key,m)=>{
+  const total=pair.reduce((n,r)=>n+r[key][m].trials,0);
+  const hits=pair.reduce((n,r)=>n+(r[key][m].weight===r.reference?r[key][m].at_returned_weight:0),0);
+  return (100*hits/total).toLocaleString('ru',{maximumFractionDigits:2})+' %';
+ };
+ $('#frequency').textContent=pair.length?'Как часто встречался целевой вес за весь поиск? Число общих кодов — '+pair.length+'. Доля по счётчику QDistRndMW составила '+rate('paper','QDistRndMW')+' в статье и '+rate('local','QDistRndMW')+' при повторе. Для QDistEvol получилось '+rate('paper','QDistEvol')+' и '+rate('local','QDistEvol')+' соответственно. Это доли по всем итерациям. Итерации одного поиска могут зависеть друг от друга.':'';
  const body=$('.scores tbody');body.replaceChildren();
- for(const m of group==='Hernando'?['Magma','GUAVA','BZ5','BZ-vector']:Object.keys(notes).filter(m=>!['GUAVA','BZ5','BZ-vector'].includes(m))){
+ for(const m of group==='Hernando'?['Magma','GUAVA','GUAVA-MW','BZ5','BZ-vector']:Object.keys(notes).filter(m=>!['GUAVA','GUAVA-MW','BZ5','BZ-vector'].includes(m))){
   const a=rows.filter(r=>r.group===group && !(group==='CodeTables'&&exact(m)&&r.n>100));
   const pub=a.filter(r=>r.paper[m]), local=a.filter(r=>r.local[m]);
   const hit=key=>r=>r[key][m].weight!=null && r[key][m].weight<=r.reference;
@@ -76,10 +85,10 @@ function scores(group){
  }
 }
 function variants(){
- const a=rows.find(r=>r.id==='BZ_14').local;
+ const a=rows.find(r=>r.id==='BZ_14');
  ['Базовый','Оптимизированный','Стек','Сохранение сумм','Развёртка цикла'].forEach((name,i)=>{
-  const x=a['Table1'+(i+1)],tr=$('#variants tbody').insertRow();
-  for(const v of [name,seconds([511.5,191,144.5,89.8,74][i]),seconds([273.1,105.3,84.6,44.7,44.6][i]),seconds(x?.seconds),x?.status==='completed'?'d = '+x.weight:x?'Лимит':'—'])cell(tr,v);
+  const x=a.local['Table1'+(i+1)],p=a.paper['Table1'+(i+1)],tr=$('#variants tbody').insertRow();
+  for(const v of [name,seconds(p.seconds),seconds(p.marbore_seconds),seconds(x?.seconds),x?.status==='completed'?'d = '+x.weight:x?'Лимит':'—'])cell(tr,v);
  });
 }
 function prepare(r){
@@ -116,7 +125,7 @@ function details(r){
   const state={timeout:'истёк лимит',completed:'минимум вычислен',word:'найдено слово',no_word:'слово не найдено'}[x.status] ||
    (x.completed===true?'минимум вычислен':x.completed===false?'без доказательства минимума':'');
   line([label,x.weight?'вес '+x.weight:'без веса',state,seconds(x.seconds)+' с',x.limit?'лимит '+x.limit+' с':'',x.six_seconds?'на шести ядрах '+seconds(x.six_seconds)+' с':''].filter(Boolean).join(' · '));
-  if(x.trials)line('Число кандидатов возвращённого веса по счётчику метода — '+x.at_returned_weight+' из '+x.trials+'.');
+  if(x.trials)line('Число кандидатов возвращённого веса по счётчику метода — '+x.at_returned_weight+' из '+x.trials+' ('+seconds(100*x.at_returned_weight/x.trials)+' %).');
  }
  if(r.x?.support)line('Синдром проверен и равен нулю. Позиции единиц с нумерацией от 1 — '+r.x.support.join(', ')+'.');
  else if(r.x?.weight)line('Решатель вернул расстояние. Само слово не сохранено.');
@@ -200,6 +209,22 @@ fetch('files/benchmarks.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   for(const b of all('[data-set]')) b.onclick=()=>scores(b.dataset.set);
   scores('CodeTables');
   variants();
+  coverage();
   render();
   if(location.hash==='#mat023') showException();
 }).catch(e=>{console.error(e);$('#count').textContent='Ошибка загрузки. Данные доступны в архиве.'});
+
+function coverage(){
+ const body=$('#coverage tbody');
+ for(const m of Object.keys(notes)){
+  const a=rows.filter(r=>r.local[m]);
+  const tr=body.insertRow(),b=document.createElement('button');
+  b.textContent=title(m);
+  b.onclick=()=>{$('#method').value=m;reset();$('#catalog').scrollIntoView();$('#method').focus({preventScroll:true})};
+  tr.insertCell().append(b);
+  for(const g of ['CodeTables','LDPC','Hernando','Legacy'])
+   cell(tr,a.filter(r=>r.group===g).length+' / '+rows.filter(r=>r.group===g).length);
+  cell(tr,a.length?a.filter(r=>r.local[m].weight!=null).length:'—');
+  cell(tr,a.length&&exact(m)?a.filter(r=>r.local[m].status==='timeout').length:'—');
+ }
+}
