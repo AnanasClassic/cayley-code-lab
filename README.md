@@ -1,5 +1,7 @@
 # Cayley Lab · Минимальное расстояние двоичных кодов
 
+[Отчёт для ментора · основной пример fresh00](docs/files/mentor.pdf) · [Матрицы, найденное слово и проверка](docs/files/mentor.zip)
+
 [Результаты по матрицам, графики и описание алгоритмов](https://ananasclassic.github.io/cayley-code-lab/results.html) · [Скачать срез](docs/files/results.zip)
 
 [Суммы из 2–6 столбцов, оценка расстояния и CayleyPy · код и протокол](experiments/projection-and-cayley/README.md)
