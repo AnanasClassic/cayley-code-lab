@@ -1,5 +1,7 @@
 # Cayley Lab · Минимальное расстояние двоичных кодов
 
+[Итоговый отчёт о проекциях и обучении Беллмана](https://ananasclassic.github.io/cayley-code-lab/study.html) · [PDF](docs/files/study.pdf) · [Данные и проверка](docs/files/study.zip)
+
 [Пересечение индексов и длительное обучение Беллмана · код и протокол](experiments/index-and-bellman/README.md)
 
 [Ночная серия и проверка на новых матрицах](https://ananasclassic.github.io/cayley-code-lab/overnight.html) · [Слова, матрицы и проверка](docs/files/night.zip)
