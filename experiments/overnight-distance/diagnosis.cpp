@@ -18,7 +18,7 @@ int main(int argc,char** argv){
      if(kind=="safe"&&q!=1)continue;
      B selected;
      if(kind=="vote"||kind=="random"){
-      auto v=rankCols(ids,Config(kind+":3:3:"+to_string(q)+":"+to_string(keep)));
+      auto candidates=ids;shuffle(candidates.begin(),candidates.end(),rng);auto v=rankCols(candidates,Config(kind+":3:3:"+to_string(q)+":"+to_string(keep)));
       for(int i:v)selected.set(i);
      }
      int kept=0,total=0,hits=0;

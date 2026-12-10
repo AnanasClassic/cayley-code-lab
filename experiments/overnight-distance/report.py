@@ -22,7 +22,7 @@ for p in plans:
   for sec in sorted(set([j['seconds']]+[s for s in [1,10,60,300] if s<j['seconds']])):
    w=weight(z,sec);hits=[e['t'] for e in z['events'] if ref and e['w']<=ref and e['t']<=sec]
    kind='exact' if exact else ('bound' if ref else 'unknown')
-   rec=dict(stage=p.stem,code=n,family=group,target_type=kind,reference=ref,method=m,seed=j['seed'],budget=sec,weight=w if w<999 else None,hit=int(bool(hits)) if ref else None,first_hit=min(hits,default=None),wall=z['wall'],updates=z['metrics'][-1][-2] if z['metrics'] else 0,trace=z['log'])
+   rec=dict(stage=p.stem,code=n,family=group,target_type=kind,reference=ref,method=m,seed=j['seed'],budget=sec,weight=w if w<999 else None,hit=int(bool(hits)) if ref else None,first_hit=min(hits,default=None),run_wall=z['wall'],last_observed_updates=max((v[-2] for v in z['metrics'] if v[0]<=sec),default=None),run_id=key(j))
    records.append(rec);groups[p.stem,group,kind,m,sec].append(rec)
    if p.stem in ('DEF','G','G300'):paired[p.stem,group,sec,n,j['seed']][m]=w
 def write(name,items):
@@ -55,11 +55,17 @@ write('syndrome',aux)
 print('Verified',len(records),'checkpoint rows, missing',len(missing),'reports in',dest)
 # Rankings compare configurations at common matrix/seed pairs only.
 orders={}
-for s in ('A','B','C1','C2','DEF','G','G300'):
+standings=[]
+for s in [p.stem for p in plans]:
  names=sorted({x['code'] for x in records if x['stage']==s})
  if not names:continue
  orders[s]={}
  for family in ['all']+sorted({META[n][0] for n in names}):
   panel=[n for n in names if family=='all' or META[n][0]==family]
-  orders[s][family]=rank([s],panel)
+  scores=scores_for([s],panel)
+  ordered=sorted(scores,key=lambda m:(scores[m],m))
+  orders[s][family]=ordered
+  for m in ordered:
+   standings.append(dict(stage=s,family=family,rank=1+sum(x<scores[m] for x in scores.values()),method=m,mean_relative_weight=scores[m]))
+write('standings',standings)
 put(dest/'ranking.json',orders)

@@ -1,5 +1,7 @@
 # Cayley Lab · Минимальное расстояние двоичных кодов
 
+[Ночная серия и проверка на новых матрицах](https://ananasclassic.github.io/cayley-code-lab/overnight.html) · [Слова, матрицы и проверка](docs/files/night.zip)
+
 [Результаты недели, 7–10 декабря](experiments/distance-week/README.md) · [Сводка на GitHub Pages](https://ananasclassic.github.io/cayley-code-lab/#week) · [CSV](docs/files/runs.csv) · [Матрицы и воспроизведение](docs/files/benchmarks.zip)
 
 На 140 кодах Webster три метода достигли всех ориентиров. Различия виднее на трудных кодах. На шести матрицах, где исходный m4riRW пропустил минимум, включение поиска по парам увеличило число попаданий с 8 до 18 за 60 запусков с лимитом в одну секунду. Перенос этого результата на другие матрицы ещё предстоит проверить.

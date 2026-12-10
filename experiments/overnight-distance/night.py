@@ -102,22 +102,26 @@ def rows(*stages):
   for p in sorted((OUT/s).glob('*.json')):yield get(p)
 def weight(z,t=None):
  return min((e['w'] for e in z['events'] if e['t']<=(t or z['job']['seconds'])),default=999)
-def rank(stages,names,methods=None,at=None):
+def scores_for(stages,names,methods=None,at=None):
  # Common starts only. Matrix-level gap from best mean, divided by length.
  data=defaultdict(dict)
  for z in rows(*stages):
   j=z['job'];m=j['method']
   if j['name'] in names and (methods is None or m in methods):data[m][j['name'],j['seed']]=weight(z,at)
- if not data:return []
+ if not data:return {}
  largest=max(map(len,data.values()))
  data={m:v for m,v in data.items() if len(v)>=.95*largest}
  common=set.intersection(*(set(v) for v in data.values()))
- if not common:return []
+ if not common:return {}
  scores={}
  for m,v in data.items():
   g=defaultdict(list)
   for n,s in sorted(common):g[n].append(v[n,s]/matrix(n)[0])
   scores[m]=st.mean(st.mean(x) for x in g.values())
+ return scores
+
+def rank(stages,names,methods=None,at=None):
+ scores=scores_for(stages,names,methods,at)
  return sorted(scores,key=lambda m:(scores[m],m))
 def chooseC():
  ranked=rank(['B'],DEV)
@@ -167,7 +171,8 @@ def main(s):
   batch('G',grid('G',hold,methods,3,10,6400,arms))
   long=rank(['DEF'],ns,at=300)
   put(OUT/'transfer.json',dict(short_order=ranked,long_order=long,methods=methods,holdout=hold))
-  if long and long[0] in ('td','greedy','joint','q'):
+  scores=scores_for(['DEF'],ns,at=300)
+  if long and list(scores.values()).count(scores[long[0]])==1 and long[0] in ('td','greedy','joint','q'):
    batch('G300',grid('G300',[n for n in hold if n.startswith('fresh')][:12],[long[0],fixed,'rw5'],3,300,7500,arms))
  if s=='smoke':
   batch(s,grid(s,['H-100','BZ_23'],BASE+RL+['inter:6:5:2','vote:3:3:4:25','union:3:3:4'],1,1,2026,DEFAULT))
