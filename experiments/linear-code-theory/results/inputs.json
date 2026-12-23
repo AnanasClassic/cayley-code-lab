@@ -1,0 +1,52 @@
+{
+  "allocation_example": {
+    "area_array_length": 1048576,
+    "area_extra_bytes_if_cell_16_int_4": 20971520,
+    "sum_array_length": 65536,
+    "sum_bytes_if_uint64_8_int_4": 786432
+  },
+  "archive_sha256": "a467fba7e7cdcfb1ebb091a31ca21d6a792412988c18c2d0d3617513f7f0e3ee",
+  "area_runs": 120,
+  "contents_verified": 12,
+  "examples_occupancy": [
+    {
+      "actual": 717600.0,
+      "bits": 9,
+      "model": 717600.0
+    },
+    {
+      "actual": 717600.0,
+      "bits": 10,
+      "model": 717599.9698566671
+    },
+    {
+      "actual": 709998.25,
+      "bits": 11,
+      "model": 709127.6976033356
+    },
+    {
+      "actual": 486209.5,
+      "bits": 12,
+      "model": 485745.4108134271
+    },
+    {
+      "actual": 245562.5625,
+      "bits": 13,
+      "model": 245543.38870557072
+    }
+  ],
+  "hit_fraction": 0.6583333333333333,
+  "matrices": 60,
+  "prediction": 0.6321205588285577,
+  "runs": 600,
+  "same_all_params": 114,
+  "same_size": 120,
+  "slots_ratio": {
+    "1": 89,
+    "1/16": 3,
+    "1/4": 28
+  },
+  "tex_sha256": "e92efd63951b5fece3d2e61cec9754f98eab3469323e58e55e1b8345faeb3734",
+  "under_one": 79,
+  "wall_ratio_median": 1.0843167006265806
+}

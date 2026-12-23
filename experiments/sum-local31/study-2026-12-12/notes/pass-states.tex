@@ -1,0 +1,186 @@
+\section{An exact dynamic program and its width}\label{sec:states}
+The next construction certifies statements about the original
+$H$, even when the groups are estimated incorrectly.
+
+\paragraph{Measurements.}
+Take any disjoint groups of nonzero generator columns.
+Choose a basis in each group and extend their joint span to
+the full rank $K$ by adding singleton groups from the remaining
+positions. Let $d_i$ be the individual group ranks. There are
+$u=\sum_i d_i-K$ independent relations between the readings
+on these bases. Write $M$ for the remaining columns, called the
+tail, and $l=\rk(M)$. A full set of independent readings
+determines all tail bits. The width is
+\begin{equation}\label{eq:width}
+                        w=u+l.
+\end{equation}
+
+\begin{proposition}[Exact verification]\label{prop:verify}
+A complete table with $w$ binary coordinates and a nonzero
+flag suffices to find a minimum word, using at most
+$2^w\sum_i 2^{d_i}$ transitions up to polynomial factors.
+All $2^w$ boundary values are attainable in the unpruned
+recurrence before the final consistency test.
+\end{proposition}
+\begin{proof}
+Separate $K$ independent readings from the $u$ remaining
+ones. Express the latter in terms of the former. A vector
+of group readings contributes a $u$-bit discrepancy in these
+equations and $l$ bits giving a basis of tail readings from
+the $K$ independent readings. Both are linear in the readings
+and add under bitwise exclusive-or. The first map is onto using
+just the $u$ dependent readings. The second map has rank $l$
+on the $K$ independent readings. Their joint rank is $w$.
+
+Tabulate, for each possible reading in each group, the weight
+it generates on that group's physical positions. Keep the
+minimum sum of processed weights at each boundary and flag,
+updating by each next group reading. Store a predecessor when
+needed. The flag records whether any reading is nonzero.
+Finally require discrepancy zero and flag one, add the weight
+of the reconstructed tail, and minimize. The consistency
+condition ensures that a nonzero reading represents a
+nonzero codeword. Conversely every nonzero codeword appears.
+\end{proof}
+
+\paragraph{Pruning used in tests.}
+Readings of one group with identical boundary and nonzero
+flag need only the least cost representative. A valid initial
+upper bound is the best row of the systematic generator.
+Check all compatible single active groups. Any remaining
+improvement requires the sum of at least two local nonzero
+costs. Therefore the minimum of the incumbent and the sum of
+the two smallest group minima is a lower bound. If groups
+are processed by increasing minimum cost, an undiscovered
+improvement at interruption must use a group at least as
+expensive as the current one and a second group at least as
+expensive as the cheapest one. This yields a valid interval
+at the transition limit. No partial cost reaching the incumbent
+can improve it.
+
+\subsection{The cost of missed single-parity-check groups}
+Under the SPC model, take all recovered groups. For the
+completion by singleton groups use an independent uniform
+permutation of the remaining positions. This rule is shared
+by all order policies. Suppose $m$ true groups were missed and
+let $h_0$ count the missed groups in which the completion
+selected at least one local pivot.
+
+\begin{lemma}[Finite width identity]\label{lem:width}
+If all retained circuits are true local circuits and
+$m<\Delta$, the resulting width is exactly
+\begin{equation}\label{eq:finite}
+                         w=s+L+h_0.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $q$ for the rank of the recovered groups and
+$b=K-q$ for the number of singleton pivots. Then
+$u=p(B-m)-q=s-pm+b$. The tail has $L+Nm-b$ columns.
+Their only dependencies are the complete local circuits in
+the $m-h_0$ untouched missed groups. Indeed any other
+dependency would give a nonzero combination of the global
+vectors supported on at most $m$ groups. Hence the tail rank
+is $L+Nm-b-(m-h_0)$. Substitution gives \eqref{eq:finite}.
+\end{proof}
+
+For a missed fraction $\gamma$ define
+\begin{equation}\label{eq:y}
+ y=0\quad\text{if }p\gamma\le\sigma,\qquad
+ \gamma D(y)=\sigma+\beta y\quad\text{otherwise},\qquad
+ f(\gamma)=\gamma\big[1-(1-y)^N\big].
+\end{equation}
+Use the unique interior root in the second case. The function
+$f$ is continuous, nondecreasing and strictly increasing where
+it is positive.
+
+\begin{theorem}[Table exponent]\label{th:exponent}
+For fixed preassigned orders with $m/B\to\gamma$ in
+probability, under \eqref{eq:union} the unpruned table uses
+\[
+             \frac{\lgm(\#\text{boundary values})}{n}
+       \ \longrightarrow\ \frac{\alpha+f(\gamma)}{N+\beta}
+             \qquad\text{in probability}.
+\]
+The optimum for $t$ fixed orders with $ta\le1$ is obtained
+at $\gamma_t$ in \eqref{eq:gamma}. Independent uniform orders
+give $\gamma=r^t$. The adaptive two passes give $\gamma=0$.
+With $\sigma=0$ every strictly positive missed fraction incurs
+a strict penalty. For $\sigma>0$ the penalty can vanish.
+\end{theorem}
+\begin{proof}
+The first pass alone misses a fraction tending to $r\le\alpha$.
+Thus $m<\Delta$ with probability tending to one.
+The actual missed set depends on the global columns, so we
+cannot treat their restriction to that set as independent.
+Instead sandwich the missed set between two sets $U_+\subseteq
+U_-$ obtained by applying the purely local miss test in all
+orders at the cutoffs $x_+$ and $x_-$ of
+Lemma~\ref{lem:clock}. These sets depend only on the label
+order and clocks. They differ by $o(B)$ groups with high
+probability, and each has size $\gamma B+o(B)$.
+
+Contract the recovered groups, which amounts in the ambient
+space to retaining only the summands in the missed set and
+then quotienting by the projection of $S$. Use fresh independent
+clocks to complete the basis. At a fixed completion time $z$,
+the remaining codimension after exposing the early local
+columns in either bounding set is $\gamma D(z)B+o(B)$
+with high probability. The number of constraint vectors plus
+early global columns is $(\sigma+\beta z)B+o(B)$.
+When the first quantity exceeds the second by a linear
+margin, these vectors are independent modulo the local prefix
+in $U_+$ with high probability. Independence persists on any
+larger set by projection to $U_+$. When the inequality is
+reversed with a linear margin, the vectors and the local
+prefix span the projection onto $U_-$, hence onto every
+smaller set. Both statements follow from the same binary
+rank bounds as in Lemma~\ref{lem:clock}.
+
+When $y>0$, apply the two statements at $y-\varepsilon$
+and $y+\varepsilon$. In the first range every first local
+position of a missed group enters the basis. After the second
+cutoff no pivot enters. Thus $h_0/B$ lies, up to $o(1)$,
+between $\gamma[1-(1-y+\varepsilon)^N]$ and
+$\gamma[1-(1-y-\varepsilon)^N]$. Let $\varepsilon$ decrease
+to zero. When $y=0$, only the upper bound at $\varepsilon$
+is needed, including at equality $p\gamma=\sigma$.
+The case $\gamma=0$ follows directly from $h_0\le m$.
+Apply Lemma~\ref{lem:width} and Proposition~\ref{prop:verify}.
+For the optimum over fixed plans, pass to a subsequence
+where the empirical law of the late membership vectors
+converges. Then $\gamma$ exists by the concentration argument
+in Theorem~\ref{th:overlap}, and $f$ is monotone. This also
+proves the bound for any sequence of preassigned plans.
+\end{proof}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$p$ & $\sigma$ & $\beta$ & $t_*$ & Adaptive & Reversed & Independent\\
+\midrule
+ 2 & 0 & .25 & 2 & .076923 & .076923 & .080589\\
+ 4 & 0 & .25 & 3 & .047619 & .049341 & .052702\\
+ 6 & 0 & .25 & 4 & .034483 & .037164 & .038939\\
+12 & 0 & .25 & 7 & .018868 & .021003 & .021494\\
+ 4 & .25 & 0 & 3 & .050000 & .050000 & .050000\\
+12 & .25 & 0 & 7 & .019231 & .021652 & .022214\\
+ 4 & .20 & .20 & 3 & .076923 & .076923 & .087375\\
+ 6 & .20 & .20 & 4 & .055556 & .061863 & .066241\\
+\bottomrule
+\end{tabular}
+\caption{Full-table exponents per physical bit after two sweeps.
+$t_*$ counts preassigned passes for full recovery.
+Rational bisection and outward rounding are provided in
+\texttt{passlaw.py}. The difference between the last two
+columns measures the effect of correlating the orders.}
+\end{table}
+
+\paragraph{Interpretation.}
+The table has a precise cost model. Excluding high-weight
+states, changing how the singleton pivots are chosen or
+using a different verification algorithm can change the
+conclusion. A full table already improves with recovery on
+some ensembles, but there is a stronger comparison using
+explicit lists.

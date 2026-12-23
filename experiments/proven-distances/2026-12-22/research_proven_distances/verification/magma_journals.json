@@ -1,0 +1,56 @@
+{
+  "CT": {
+    "completed": 121,
+    "ct_below": 49,
+    "eq_bounds": 118,
+    "final_int": 121,
+    "outside_band": 49,
+    "rows": 121,
+    "truncated_completed": [],
+    "version": {
+      "V2.28-26": 121
+    }
+  },
+  "CT_table4": {
+    "completed": 93,
+    "ct_below": 35,
+    "eq_bounds": 90,
+    "final_int": 93,
+    "outside_band": 35,
+    "rows": 93,
+    "truncated_completed": [],
+    "version": {
+      "V2.28-26": 93
+    }
+  },
+  "LP": {
+    "completed": 9,
+    "ct_below": 0,
+    "eq_bounds": 6,
+    "final_int": 7,
+    "outside_band": 0,
+    "rows": 19,
+    "truncated_completed": [
+      "xu_30",
+      "PK_31"
+    ],
+    "version": {
+      "V2.28-26": 19
+    }
+  },
+  "all": {
+    "completed": 130,
+    "ct_below": 49,
+    "eq_bounds": 124,
+    "final_int": 128,
+    "outside_band": 49,
+    "rows": 140,
+    "truncated_completed": [
+      "xu_30",
+      "PK_31"
+    ],
+    "version": {
+      "V2.28-26": 140
+    }
+  }
+}

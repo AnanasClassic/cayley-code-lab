@@ -1,0 +1,114 @@
+\section{How to complete a projection}
+\label{sec:enumeration}
+Let $G$ have $r$ rows forming a basis of $C$. A mask $T$ of
+size $m$ need not be an information set. Put
+$j=\rk(G_T)$, $h=r-j$ and $c=m-j$. Row reduction on $T$ gives
+a basis of $K=\{x\in C:x_T=0\}$ in the last $h$ rows, a
+systematic representation of $C_T$ in the first $j$ rows
+and a $c$-row parity-check matrix $P$ of $C_T$. Retain the full
+length-$n$ rows throughout elimination. A subset $S\subseteq T$
+is a consistent projection if and only if
+\[
+                        \bigoplus_{i\in S}P_i=0 .
+\]
+For a consistent $S$, the sum $f(S)$ of the full rows at its
+pivot positions is a lift, and all lifts are $f(S)+K$.
+We use the same linear expression for $f$ on inconsistent patterns,
+without claiming that it is then a lift. Every nonzero lifted word
+is weighed in the original coordinates.
+
+\paragraph{Exact list matching up to order four.}
+Order the $m$ positions. Check the empty pattern and singletons,
+then process right pairs $(i,j')$, $i<j'$. Just before advancing
+the first index to $i$, insert all singletons and pairs ending
+at $i-1$, keyed by the sum of their columns of $P$. A zero right
+key tests the pair itself. Equal left and right keys test a triple
+or a quadruple. The right pair contains the last two elements of
+the support, so each support has precisely one split. With the
+order reduced to two we use a dictionary of earlier singletons.
+No list is truncated on a completed round. When keys exceed the
+native word size, equality is checked on all bits. Neither a hash
+collision nor a rank deficiency is evidence of a valid word.
+
+Let $B$ be the union of supports of a basis of $K$. Every member
+of the fiber agrees outside $B$. If the weight there exceeds $D$,
+discard the fiber. Enumerate the remaining fibers by Gray order,
+changing one basis row per addition. Including elimination, the
+arithmetic work is polynomial in $n$ plus the cost of the list
+scans and lifts. In particular there are at most
+$\binom{m+1}{2}$ left records and $\binom m2$ right pairs in
+the order-four join, but the number of matching pairs of records
+can grow as $m^4$ and a fiber can contain $2^h$ words.
+
+\subsection{Skipping known subspaces}
+A short-word span often has large low-weight multiplicities.
+The entire point of measuring span is that many witnesses may
+carry no further information. Fix a subspace $W$ known at the
+start of an individual mask, and let $\rho:C\to C/W$ be the
+quotient map.
+
+\begin{proposition}[Exact quotient test]\label{prop:quotient}
+For any consistent pattern $S$, the full fiber belongs to $W$
+if and only if
+\[
+              K\subseteq W \quad\text{and}\quad \rho(f(S))=0 .
+\]
+When $K\subseteq W$, assign each partial record $A$ the linear
+label $\rho(f(A))$. If all left records with a queried key have
+one common label equal to the label of the right record, their
+whole list can be skipped for the final span problem.
+\end{proposition}
+\begin{proof}
+Differences of elements of one fiber fill $K$. Membership of
+a single representative together with $K\subseteq W$ is also
+sufficient. For matched records the representative is the sum
+of their two representatives, so equality of their labels tests
+membership in $W$. Every discarded word of weight at most $D$
+is already in the current span.
+\end{proof}
+
+Represent each label by the exact remainder after reduction against
+an echelon basis of $W$. Reduce the $r$ full basis rows once per
+mask. For each growing bucket store a reference to its first
+label and a bit marking whether all labels agree. The implementation
+can test homogeneity of an entire hash bucket even when its
+records have different exact keys. A heterogeneous bucket is
+examined by the ordinary matching routine. The quotient labels
+are frozen during the mask. Any new directions found in it are
+available at the next mask.
+
+These skips preserve the virtual span increase needed in
+Theorem~\ref{th:rank}. A skipped combination could be lighter
+than any previous generator of $W$. We disable both skips in the
+minimum-distance and simultaneous-profile modes. Projecting
+away pivot coordinates of $W$ would also require care. Subtracting
+a combination of known words to zero a set of positions can
+increase the weight on the others.
+
+\paragraph{Checks on the enumerators.}
+For all 3\,289 binary subspaces of lengths one through six we
+enumerated every coordinate subset and every order from zero
+through four, with variable global weight cutoffs. The original
+enumerator and an exhaustive reference agreed in 969\,960
+tests. Including 252 larger small-dimension examples through
+length 1\,024 gave 980\,040 tests and 5\,025\,542 returned words.
+A separate stable greedy computation checked 209\,613 profiles.
+The quotient version was compared with explicit removal of an
+independently enumerated known subspace in 2\,919\,330 scans.
+The skip condition held on 1\,523\,120 scans, including 886\,938
+with a proper known subspace. There were 5\,325 tests with more
+than 63 parity bits, and another 102 checks of large fibers.
+
+\paragraph{Checks on the rule.}
+There were 54\,070 finite one-step checks, including all pilot
+subspaces generated by words through the cutoff for lengths up to
+four, and empty pilots at length five. For each mask we also
+allowed the worse of aborting and returning all hits in the
+one-step bound. The profile test covered 20\,670 cases.
+The sharp family was checked on 627\,524 complete sequences.
+A further test enumerated 83\,783 nodes of 360 small adaptive
+decision trees. In an end-to-end replay, 792 runs traversed
+5\,751 masks including 690 unfinished masks. Exhaustive search
+checked every completed mask on these small instances.
+The bounds use integer counts for probabilities, with each
+multiplication of $B_t$ rounded upward to a multiple of $2^{-192}$.

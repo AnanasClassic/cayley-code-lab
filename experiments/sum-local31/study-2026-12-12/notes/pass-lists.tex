@@ -1,0 +1,184 @@
+\section{Sharp exponents for verification by two lists}\label{sec:vol}
+An alternative to tabulating boundary states is to cover all
+low-weight patterns obeying the identified local checks and
+test the remaining equations by matching. The following
+analysis also quantifies the advantage of identifying groups
+when the table penalty in \eqref{eq:y} vanishes.
+
+\paragraph{Model.}
+Each record is a full physical binary vector. A pair represents
+its sum over $\F$. We charge the total number of explicit
+records over all lists, allowing reuse and any number of
+pairings. To exclude weights up to $D_0$ by such a cover, the
+pairs must represent every nonzero vector of weight at most
+$D_0$ satisfying the recovered local checks. The remaining
+checks can be used in the matching step. No order, locality,
+or disjointness is imposed for the lower bound. Restricting the
+target universe to a smaller set using additional equations,
+or lifting a projected pattern with unspecified positions,
+changes the model. In particular these bounds do not apply
+to all distance algorithms.
+
+\paragraph{Entropy of the local constraints.}
+Let $\gamma$ be the limiting fraction of missed groups. A
+recovered group contributes an even-weight polynomial and
+a missed group contributes $N$ unconstrained bits. Define
+\begin{align}
+ E_N(z)&=\tfrac12\big[(1+z)^N+(1-z)^N\big],\nonumber\\
+ A_\gamma(z)&=(1-\gamma)\lgm E_N(z)
+                     +(\beta+N\gamma)\lgm(1+z),\nonumber\\
+ F_\gamma(q)&=\inf_{0<z\le1}\{A_\gamma(z)-q\lgm z\}.
+ \label{eq:mass}
+\end{align}
+For $0<q<(N+\beta)/2$, the minimizer is the unique $z$ for
+which the sum of the mean weights per original group is $q$,
+giving each local word probability proportional to
+$z^{\wt}$. Differentiation in $\log z$ gives the variance,
+which is strictly positive in this range. The count of
+admissible patterns up to weight $qB+o(B)$ is
+$2^{B F_\gamma(q)+o(B)}$. For the upper bound evaluate the
+generating polynomial at $z$. For the lower bound take the
+product of the type classes nearest to the minimizing
+distributions at a slightly smaller mean, apply Stirling's
+formula and let that mean increase to $q$. This argument also
+covers groups or bits of multiplicity $o(B)$ by setting them
+to zero in the lower bound. The function increases strictly
+from zero to $p+\beta+\gamma$ on this range with its endpoints
+included.
+
+\begin{lemma}[Typical distance]\label{lem:distance}
+Let $\delta$ be the unique solution of $F_0(\delta)=\alpha$
+on the increasing branch. The minimum weight $d$ satisfies
+$d/B\to\delta$ in probability.
+\end{lemma}
+\begin{proof}
+A vector of local even patterns corresponds to one input
+functional. Any nonzero input survives the $s$ independent
+random tests with probability $2^{-s}$. Its $L$ additional bits
+are independent fair bits. Thus the expected number of words
+up to a positive weight $qB$ below the mean is $2^{-c}$
+times the number of ambient patterns obeying the full local
+constraints with nonzero local part. Removing the patterns
+with zero local part does not change the exponent, since
+the type-class lower bound assigns a positive fraction to
+nonzero local patterns. For $q<\delta$ use the first moment.
+For $q>\delta$ the mean grows exponentially, and the survival
+and weight events for distinct nonzero input functionals are
+pairwise independent by linear independence over $\F$.
+Their sum has variance at most its mean. Chebyshev's inequality
+finishes the proof. No conditioning on successful group
+recognition is necessary.
+\end{proof}
+
+\begin{theorem}[Explicit two-list optimum]\label{th:volume}
+In the SPC ensemble, suppose the retained checks are true
+groups with probability tending to one and $m/B\to\gamma$
+in probability. The optimal exponent per physical bit of
+explicit two-list covers through weight $d-1$ is
+\begin{equation}\label{eq:volume}
+                      \frac{F_\gamma(\delta)}{2(N+\beta)}.
+\end{equation}
+This rate is achievable for exact minimum distance, with
+polynomial overhead and without knowing $d$ or the hidden
+groups. It increases strictly in $\gamma$. For the adaptive
+pair the rate is $\alpha/[2(N+\beta)]$. For the best two
+preassigned sweeps it is strictly higher when $p\ge3$ and
+$2a\le1$, with $\gamma=\gamma_2$ in \eqref{eq:gamma}.
+\end{theorem}
+\begin{proof}
+At most $V^2$ distinct sums can be represented by $V$ records.
+Apply \eqref{eq:mass} at $q=\delta$ and
+Lemma~\ref{lem:distance}. This gives a lower bound even for
+pairs with overlapping supports.
+
+For the upper bound regard each known even group and each
+remaining single bit as an item. Every item has a zero option
+and finitely many nonzero options of bounded integer weight.
+Order the items, and at threshold $D_0$ let $P_i(z)$ be their
+individual weight polynomials. For one option $v$ of item $i$
+define its information cost
+\[
+  b_i(v)=\lgm P_i(z)-\wt(v)\lgm z,\qquad
+  J=\sum_i\lgm P_i(z)-D_0\lgm z.
+\]
+Every target has total information cost at most $J$.
+Split at the longest initial segment of cost at most $J/2$.
+The remaining segment has cost at most $J/2+\max b_i(v)$,
+including the case of an empty segment. Generate the
+corresponding prefixes and reversed suffixes, padding
+unspecified positions by zero. Under the independent law
+assigning probability $2^{-b_i(v)}$ to each choice, a prefix
+of cost at most $C$ has probability at least $2^{-C}$.
+At any fixed length these probabilities sum to one.
+Thus there are at most a polynomial times $2^{J/2}$ records
+at the minimizing $z$ for $D_0/B$ near $\delta$. In fact the
+polynomial in the count can be replaced by a constant here.
+The costs are bounded above and bounded away from zero, so
+on one sample path each unit interval of accumulated cost
+contains only a bounded number of prefixes. Sum the expected
+counts in successive unit intervals, weighting by the maximum
+reciprocal probability in each.
+
+Use the actual item counts to set $z$. A polynomial grid
+$z\in\{j/B':1\le j\le B'\}$ with $B'=n^2$ suffices for
+exponents and exact integer comparisons by clearing denominators.
+Choose the grid point minimizing $2^J$. For early stages the
+optimum $J$ is no larger than at the last stage, and the
+overshoot is at most $O(\log n)$ for bounded item lengths.
+A depth-first traversal generates the lists with polynomial
+cost per record. Sort by $H$ times each record. Two distinct
+records with equal readings give a nonzero codeword if their
+sum has weight at most $D_0$. To ensure efficient reporting,
+bucket additionally by left and right weights adding to at
+most $D_0$. In a matching bucket any two distinct records
+suffice, since overlaps only reduce the sum's weight. Keeping
+two distinct representatives per bucket suffices. Repeat
+until the first successful threshold, which is exactly $d$.
+This also gives a correct generic method on any input using
+disjoint verified parity checks and bounding item sizes.
+
+Finally at the optimizer for the larger missed fraction,
+$\lgm[(1+z)^N/E_N(z)]>0$. Substituting it in the formula
+for the smaller missed fraction proves strict increase.
+For fixed $2a\le1$, $\gamma_2>0$ when $N\ge4$ by
+Theorem~\ref{th:overlap}. The optimum over plans follows
+as in Theorem~\ref{th:exponent}.
+\end{proof}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$p$ & $\sigma$ & $\beta$ & $d/n$ & Adaptive & Reversed & Independent\\
+\midrule
+ 4 & 0 & .25 & .008743 & .023810 & .024182 & .024613\\
+ 6 & 0 & .25 & .005790 & .017241 & .017614 & .017825\\
+ 4 & .25 & 0 & .009919 & .025000 & .025637 & .026317\\
+ 6 & .25 & 0 & .006308 & .017857 & .018394 & .018682\\
+ 4 & .20 & .20 & .015734 & .038462 & .039923 & .041188\\
+ 6 & .20 & .20 & .010195 & .027778 & .029063 & .029621\\
+ 4 & .60 & 0 & .028066 & .060000 & .065575 & .068642\\
+12 & .60 & 0 & .007676 & .023077 & .025134 & .025396\\
+\bottomrule
+\end{tabular}
+\caption{Optimal list exponents per physical bit for the three
+two-pass policies. Bisection and interval logarithms in
+\texttt{passvol.py} use integer arithmetic. For $p=4$ and
+$\sigma=.25,\beta=0$ the full table exponent is identical
+for all three policies, yet the list exponents differ.}
+\end{table}
+
+\paragraph{Simpler implementation.}
+A second construction uses complete lists of admissible
+patterns up to two radii $a_1\le a_2$ with $a_1+a_2=D_0$.
+Start at $a_1=\floor{D_0/2}$, decreasing by one when both
+radii would be odd. In an admissible support pair off the
+ones within each known group. The resulting weight-two units
+fit in these two capacities because
+$\floor{a_1/2}+\floor{a_2/2}=\floor{D_0/2}$. The remaining
+singletons fit in the unused space. Thus a collision between
+distinct patterns excludes or attains the requested layer
+according to absence or presence. This implementation costs
+$F_\gamma(\delta/2)/(N+\beta)$ in the exponent if it fully
+scans all preceding layers. It has a larger exponent by strict
+concavity. It is the small-instance reference used below.

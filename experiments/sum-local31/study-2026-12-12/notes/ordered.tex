@@ -1,0 +1,164 @@
+\section{An ordered split for every support}\label{sec:cut}
+Let $2\le t\le m$. We need every increasing $t$-tuple
+$1\le a_1<\cdots<a_t\le m$. A left library contains increasing tuples and a
+right library contains increasing tuples. We represent a support by the
+concatenation of a \emph{nonempty} left record and a \emph{nonempty} right
+record, with every coordinate of the former smaller than every coordinate
+of the latter. The split rank can depend on the support. We charge one
+unit for each distinct nonempty record in each library. A library pair
+is closed if the left library is closed under nonempty prefixes and the
+right library under nonempty suffixes. Discard records that cannot occur
+in any $t$-tuple.
+
+Write $M=m-t$ and $y_j=a_j-j$. The sequence
+$0\le y_1\le\cdots\le y_t\le M$ counts the unselected coordinates before
+each selected coordinate. Define
+\[
+ A_{j,y}=\binom{j+y-1}{j-1},\qquad
+ B_{j,y}=\binom{m-j-y}{t-j}.
+\]
+A prefix of length $j$ ending at $j+y$ has $A_{j,y}$ possibilities.
+A suffix starting at the same coordinate, \emph{including} it, has
+$B_{j,y}$ possibilities. We call $(j,y)$ a state.
+
+\begin{theorem}[Minimum closed library volume]\label{th:closed}
+The smallest total size of a closed pair representing all supports is
+\begin{equation}\label{eq:mass}
+ V(m,t)=\sum_{j=1}^t\sum_{y=0}^{M}\min\{A_{j,y},B_{j,y}\}.
+\end{equation}
+An attaining pair gives a unique representation to every support.
+For positive left and right record costs $\alpha,\beta$, use
+$\min\{\alpha A_{j,y},\beta B_{j,y}\}$ in the interior ranks and
+$\alpha A_{1,y},\beta B_{t,y}$ at the endpoints.
+\end{theorem}
+
+\begin{proof}
+Fix a state. Every prefix in its class pairs with every suffix in its
+class by identifying their shared coordinate. A split after at least $j$
+selected coordinates forces the prefix into the left library by closure.
+An earlier split forces the suffix into the right library. A missing
+prefix and a missing suffix at that state would therefore leave their
+union unrepresented. One of the two classes must be present in full.
+Classes at different states are disjoint within each library.
+The first rank requires all its prefixes and the last requires all its
+suffixes. Both are already smaller sides for unit costs. This gives
+the stated lower bound.
+
+Assign the first rank to the left, the last to the right, and an interior
+state to the left precisely if $\alpha A_{j,y}\le\beta B_{j,y}$.
+At fixed $y$, $A_{j,y}=\binom{j-1+y}{y}$ is nondecreasing in $j$, while
+$B_{j,y}=\binom{t-j+M-y}{M-y}$ is nonincreasing. They have the same
+respective monotonicities in $y$ at fixed $j$. Thus the left states
+form a down-set in the product order. Insert the complete class on the
+chosen side at each state. Every shorter prefix of a stored prefix is
+stored because both its rank and its gap are no larger. The suffix
+property follows by reversing the order. The states traversed by an
+increasing tuple form a chain, beginning on the left and ending on the
+right. Its unique transition is the desired split. A concatenation is
+possible only at a transition, which proves uniqueness.
+\end{proof}
+
+\paragraph{Enumeration.}
+Let $b_j$ be the number of left states in rank $j$. Then
+$M+1=b_1\ge\cdots\ge b_t=0$. For a split after rank $j$, enumerate the
+$j$-subsets of $[1,j+b_j-1]$ and the $(t-j)$-subsets of
+$[j+1+b_{j+1},m]$. Their sizes are
+\[
+ L_j=\binom{j+b_j-1}{j},\qquad
+ R_j=\binom{m-j-b_{j+1}}{t-j}.
+\]
+Filter by $\max(\mathrm{left})<\min(\mathrm{right})$. Summing $L_j+R_j$
+over $1\le j<t$ gives~\eqref{eq:mass} at unit costs. For a parity-check
+matrix of the projected code, label each record by the XOR of its
+columns. The two labels must coincide. In each label bucket, arrange
+left records by increasing maximum. A scan for a right record stops
+at the first invalid index. Reversal permits storing either side.
+With exact label buckets, the number of records read by the scans is
+at most the number of probes plus the number of feasible supports.
+Truncated buckets in the program compare all remaining label bits before
+acceptance, and can require additional reads.
+
+\begin{theorem}[Order of growth without closure]\label{th:lower}
+Fix $0<\epsilon<1/2$ and let $\epsilon\le t/m\le1-\epsilon$. Even if the
+libraries need not be closed, the minimum volume over ordered
+concatenations is
+\[
+ \Theta_\epsilon\!\left(\exp\{m h(t/m)/2\}\right),\qquad
+ h(x)=-x\log x-(1-x)\log(1-x).
+\]
+The rule of Theorem~\ref{th:closed} attains this order. A bound for any
+finite $m,t$ and any antichain $\mathcal A$ of states in the product
+order is
+\begin{equation}\label{eq:anti}
+ |\mathcal L|+|\mathcal R|
+ \ \ge\sum_{(j,y)\in\mathcal A}\min\{A_{j,y},B_{j,y}\}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Close an arbitrary pair under prefixes and suffixes. The state argument
+above still forces one complete class at each state into the closure.
+Each original record generates a chain of states in its closure, hence
+it contributes at most one record to the states of an antichain. This
+proves~\eqref{eq:anti}.
+
+For the estimates put $N=m-1$, $d=(t-1)/N$, $a=j-1$, $x=j+y-1$.
+Then $A=\binom{x}{a}$ and $B=\binom{N-x}{Nd-a}$.
+Use centered coordinates $u=a-Nd/2$ and $v=x-N/2$, and write
+\[
+ Z=u-dv,\qquad
+ D=h(d)v+h'(d)Z=\lambda v+h'(d)u,\qquad
+ \lambda=-\log(1-d).
+\]
+The linear change from $(u,v)$ to $(Z,D)$ has determinant $h(d)$,
+bounded away from zero for all sufficiently large $m$. Both it and
+its inverse have uniformly bounded norm on the indicated range.
+
+Since $h''(s)\le-4$, tangent bounds with a quadratic remainder give
+\[
+ \min\{\log A,\log B\}\le Nh(d)/2-|D|-2Z^2/N .
+\]
+Indeed $xh(a/x)\le Nh(d)/2+D-2Z^2/x$ and the analogous
+complementary bound has $-D$ and denominator $N-x$. Empty blocks
+are read by continuity. In a sufficiently small fixed neighborhood
+$|u|+|v|\le c_\epsilon N$ of the center, uniform Stirling bounds
+supply an additional factor $C_\epsilon/\sqrt{N}$ for both binomial
+coefficients. Outside that neighborhood, $|D|+Z^2/N=\Omega_\epsilon(N)$.
+Absorbing the square-root factor into half the exponential decay yields
+the global bound
+\[
+ \min(A,B)\le C_\epsilon N^{-1/2}
+ \exp\{Nh(d)/2-|D|/2-Z^2/N\}.
+\]
+Each unit square in the $(Z,D)$ plane contains at most a constant
+number of transformed lattice points. Summation of the geometric and
+Gaussian tails contributes $O_\epsilon(\sqrt{N})$. This proves the
+upper bound on $V(m,t)$.
+
+For the lower bound choose integer ranks with $|u|\le\sqrt N$ and
+choose $x$ so that $v$ is within $1/2$ of $-h'(d)u/\lambda$.
+These states are feasible for sufficiently large $N$. They have
+$|D|=O_\epsilon(1)$ and $|Z|=O_\epsilon(\sqrt N)$. Both binomial
+coefficients are bounded below by
+$c_\epsilon N^{-1/2}\exp\{Nh(d)/2\}$ by Stirling's formula and a
+Taylor expansion on a compact subinterval of $(0,1)$.
+Before rounding, $y=x-a$ decreases with slope
+$-1-h'(d)/\lambda=\log(d)/\lambda<0$ as $a$ increases.
+Taking ranks at a sufficiently large, fixed spacing makes the
+rounded gaps strictly decreasing. This is an antichain with
+$\Omega_\epsilon(\sqrt N)$ states. Apply~\eqref{eq:anti} and use
+$Nh(d)=m h(t/m)+O_\epsilon(1)$.
+\end{proof}
+
+\paragraph{Scope of the comparison.}
+For even $m,t$ in this regime, rotating a balanced bipartition over
+$m/2$ shifts and rebuilding both lists each time generates
+$m\binom{m/2}{t/2}=\Theta_\epsilon(\sqrt m\,\exp\{mh(t/m)/2\})$
+records with repetition. The saving in \emph{list volume} is therefore
+of order $\sqrt m$ for that particular scheme. This leaves the
+exponential rate unchanged. The result gives no unconditional time
+lower bound on minimum-distance computation and imposes no limitation
+on unordered, algebraic or randomized approaches. The finite
+implementation also restricts record size and memory. Whenever a cap
+changes the cut, the representation proof needs only the monotonicity
+of $b_j$, and the equality in~\eqref{eq:mass} need no longer hold.

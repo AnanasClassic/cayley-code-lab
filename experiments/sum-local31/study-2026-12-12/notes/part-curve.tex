@@ -1,0 +1,123 @@
+\section{Sharp whole-block trade-off}\label{sec:whole}
+For a law $R$ on $V$ put $P_R=(1-f)\delta_0+fR$. We may
+view $R$ as the type in the free blocks and $P_R$ as the
+resulting global type, disregarding a vanishing fraction of
+blocks. The two entropy constraints below have different
+origins. The first is a condition for a word to exist in the
+random subcode. The second counts how many opportunities a
+plan offers.
+
+\begin{theorem}\label{th:whole}
+For $2^{\tau B+o(B)}$ preselected whole plans, $\tau\ge0$, the
+best possible limiting weight per block is
+\begin{equation}\label{eq:curve}
+ D_{\W}(\tau)=\min_R\left\{ fD(R):
+       H(P_R)\ge t,\quad fH(R)\ge t-\tau\right\}.
+\end{equation}
+The value for unlimited whole plans, even chosen using the
+subcode, is
+\begin{equation}\label{eq:unlimited}
+ \DW=\min_P\{D(P):H(P)\ge t,\quad P(V\setminus\{0\})\le f\}.
+\end{equation}
+In both formulas exact whole information sets and single
+systematic rows suffice for attainment. The converse allows the
+rank repair and local changes in Section~\ref{sec:setup}.
+\end{theorem}
+\begin{proof}
+For each preselected plan the measured blocks have nonzero
+values on at most $o(B)$ positions at the block level. Combined
+with any free type $R$, the total number of possibilities is
+$2^{B[fH(R)+o(1)]}$. Use \eqref{eq:mass} and a union bound over
+plans and types. Together with the global type condition this
+proves the converse for \eqref{eq:curve} by compactness.
+For the unlimited case the support condition alone puts the
+limiting law in the form $P_R$. This argument covers even a
+choice made after seeing the entire code.
+
+For attainment when $\tau>0$, mix the desired $R$ slightly with
+the uniform law on $V$. Both entropy inequalities then hold
+strictly, since $H(\U)=p$ and $H(P_{\U})>fp=t$ by strict
+concavity. For the unlimited case impose only the first
+inequality. In either case we work with a full-support law, for
+which $0<q=P_R(V\setminus\{0\})<f$. At $\tau=0$ the value
+is $fN/2$. We treat exact bases for this endpoint below.
+
+Fix a local basis once and for all and a symbol $v\ne0$ whose
+readings in it form the first unit vector. Take one global type
+approaching $P_R$, with counts rounded by $O(1)$. Draw a uniform
+set of $fB$ free blocks and mark one of the measured blocks
+uniformly. Seek the systematic row with a single one at the first
+reading of the marked block. For a fixed word of this type, the
+probability of matching this description before testing rank is
+\begin{equation}\label{eq:prob}
+  2^{B[fH(R)-H(P_R)+o(1)]}.
+\end{equation}
+Indeed, for a fixed choice of free set and mark, the measured
+symbols must be $v$ at the mark and zero elsewhere. The remaining
+counts have type tending to $R$ in the free blocks. Divide
+the two multinomial counts and use symmetry.
+
+\paragraph{Conditional rank.}
+Fix a compatible word $x$ and condition on $x\in\C$. Sample
+the other $K-1$ generator rows independently before conditioning
+on their joint independence with $x$. This last conditioning
+costs a failure probability of $O(2^{-tB})$. For a matching plan,
+let $U$ be the $K$-dimensional span of the measurements and
+$T=U\cap x^\perp$. Its dimension is $a=K-1$. The restriction is
+invertible exactly when the random rows induce an isomorphism
+on $T$. This has probability $c_a=\prod_{j=1}^a(1-2^{-j})$.
+For two plans put $b=\dim(T\cap T')$. The joint probability is
+\[
+ c_a^2\bigg/\prod_{j=0}^{b-1}(1-2^{j-a}).
+\]
+The shared columns must first be independent. The two sets of
+additional columns then give independent completions.
+
+Two independent matching plans have at least $\gamma B$ different
+free positions with probability $1-2^{-\Omega(B)}$ for some
+$\gamma>0$. Indeed, given a mark, the free set must include the
+other nonzero blocks. It chooses $(f-q)B+O(1)$ of the
+$(1-q)B+O(1)$ zero blocks uniformly. The number of choices
+within $\gamma B$ positions of any fixed set is bounded by
+$\sum_{j\le\gamma B}\binom Bj$, exponentially smaller than the
+number of choices for sufficiently small $\gamma$. Consequently
+$b\le a-\Omega(B)$ except for exponentially few pairs. The
+variance of the fraction of invertible matching plans is
+$2^{-\Omega(B)}$. With high probability at least $c_\infty/2$
+of the matching plans for this $x$ are invertible, also after
+conditioning on full rank. The bound is uniform over this type.
+
+\paragraph{One code, many trials.}
+By the global type argument the number of such codewords is
+$2^{B[H(P_R)-t+o(1)]}$ with high probability. The expected
+fraction relative to the mean count lost to conditional rank
+failure tends to zero, so at least a constant fraction remain
+by Markov's inequality. For an invertible plan and a fixed mark
+the successful events for distinct words are disjoint. Summing
+\eqref{eq:prob} with the rank factor yields a per-trial
+probability at least $2^{B[fH(R)-t+o(1)]}$ on a typical code.
+Independent plans now suffice by strict feasibility. Let the
+mixture tend to zero. Since $fH(R)\ge0$, the unlimited value
+is attained in this limiting sense with $\tau=t$ at the latest.
+
+Finally at $\tau=0$ sample $B$ uniform plans. The same second
+moment calculation without a prescribed word uses $T=U$ and
+$a=K$. A positive fraction of plans are invertible with high
+probability, giving at least one such plan among the $B$ draws
+with high probability. Proposition~\ref{prop:split} applies.
+\end{proof}
+
+\paragraph{Quantifying a linear number of changes.}
+Write $h$ for binary entropy and $Z_+(z)=\sum_{u\ne0}z^{W(u)}$.
+For $0<z<1$ and $q\le Z_+(z)/(1+Z_+(z))$, all laws of
+entropy at least $t$ with nonzero mass at most $q$ satisfy
+\begin{equation}\label{eq:tilt}
+ D(P)\ \ge\ \frac{t-h(q)-q\lgm Z_+(z)}{\lgm(1/z)}.
+\end{equation}
+Condition on being nonzero and use nonnegativity of the relative
+entropy from the law proportional to $z^{W(u)}$ on nonzero
+symbols. The resulting upper bound on entropy is increasing in
+the allowed nonzero mass up to the stated threshold. A whole
+plan with up to $\alpha B$ exchanges and row additions in total
+has nonzero fraction at most $q=f+\alpha+o(1)$. Thus the bound
+also applies in the limit to that larger class.

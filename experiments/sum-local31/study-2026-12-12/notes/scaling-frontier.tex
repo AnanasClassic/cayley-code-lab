@@ -1,0 +1,158 @@
+\section{Best weight as a function of the budget}\label{sec:frontier}
+The fastest route to a given exact minimum can differ substantially
+from the best way to spend a modest budget on a much longer code.
+The difference can already be seen at the level of first-order
+asymptotics. Let $\tau\ge0$ and allow
+$T_B=2^{\tau B+o(B)}\ge1$ rounds. Set
+$\xi_i=1-1/q_i$, the nonzero probability of a uniform block.
+For variable outside fractions $b_i$ and nonzero fractions $v_i'$
+per total block count $B$, write
+\[
+ F(\mathbf v')=\sum_i\alpha_iH_i(v_i'/\alpha_i),
+ \qquad G(\bb,\mathbf v')=\sum_i b_iH_i(v_i'/b_i).
+\]
+The term for $b_i=v_i'=0$ is zero. In this section $\bb$ varies
+over all feasible allocations. The prime distinguishes a trial
+composition from the conditional densities in \eqref{eq:gibbs}.
+
+\begin{theorem}[Budget and quality]\label{th:frontier}
+In the measurement model of Theorem~\ref{th:bound} the optimal
+limiting physical weight per block is
+\begin{equation}\label{eq:frontier}
+\begin{aligned}
+ D(\tau)=\min_{\bb,\mathbf v'}\ &\sum_i w_i v_i'\\
+ \text{subject to}\quad
+ &0\le b_i\le\alpha_i,\qquad \sum_i p_i b_i=r,\qquad
+ 0\le v_i'\le b_i\xi_i,\\
+ & F(\mathbf v')\ge r,\qquad
+ G(\bb,\mathbf v')\ge r-\tau .
+\end{aligned}
+\end{equation}
+Specifically, no preplanned sequence returns a nonzero word below
+$B[D(\tau)-\epsilon]$ with probability bounded away from zero, for
+any fixed $\epsilon>0$. A single sequence of random whole-block
+guesses, independent of the budget, has best weight divided by $B$
+converging in probability to $D(\tau)$ at each such budget.
+The two endpoint regimes satisfy
+\begin{align}
+ D(0)&=\min_{\sum p_i b_i=r,\ 0\le b_i\le\alpha_i}
+                      \sum_i w_i b_i \xi_i,\label{eq:first}\\
+ D(\tau)&=\sum_i w_i u_i\quad\text{if and only if}\quad\tau\ge\eopt .
+ \label{eq:last}
+\end{align}
+The physical relative weight is $D(\tau)/\ell$.
+\end{theorem}
+
+\begin{proof}
+First, for every type with limiting composition $\mathbf v'$,
+the expected number of words has exponent $F(\mathbf v')-r$.
+Hence types with $F<r$ by a fixed margin are absent with high
+probability. Next consider one affine fiber. With the increments
+$t_j$ in Theorem~\ref{th:bound}, let $b_i$ be the sum of the
+increments on type $i$ divided by $p_i B$. These fractions satisfy
+the allocation constraints in the limit. The chord calculation
+with arbitrary $0<z_i\le1$ bounds the log count divided by $B$ of
+a type in the fiber by
+\[
+ \sum_i [ b_i\logtwo(1+(q_i-1)z_i)-v_i'\logtwo z_i ].
+\]
+Minimizing over the $z_i$ gives
+$\bar G=\sum_i b_i H_i(\min\{v_i'/b_i,\xi_i\})$, with zero term
+for $b_i=0$. This expression is continuous up to the boundary.
+Use a union bound over the $T_B$ rounds, their subexponential lists
+and polynomially many types. A necessary limiting condition is
+$\bar G\ge r-\tau$. Formally, if no allocation and type satisfy
+these two weak entropy inequalities below a given weight, compactness
+gives a uniform positive violation of at least one of them.
+
+We can impose the bounds $v_i'\le b_i\xi_i$ without increasing
+the weight. First reduce $v_i'$ to at most $\alpha_i\xi_i$.
+This can only increase $F$ and leaves $\bar G$ unchanged.
+Set $d_i=v_i'/\xi_i$. Transfer residual dimensions $p_i b_i$
+from types with $b_i>d_i$ to those with $b_i<d_i$ until either
+set is empty. The marginal gain of $\bar G$ per dimension below
+$d_i$ equals one. Above $d_i$ the marginal loss per dimension
+is at most one, by the derivative formula after
+Theorem~\ref{th:bound}. Hence these transfers preserve feasibility.
+If all $b_i\ge d_i$ we are done. Otherwise all $b_i\le d_i$,
+and we may reduce the composition to $v_i'=b_i\xi_i$.
+This gives $G=r$ and $F\ge r$ by concavity of $H_i$ between
+zero and $\xi_i$. This proves the converse.
+
+For achievability first suppose $\tau>0$. There is an interior
+comparison point with both strict entropy inequalities. Take
+$b_i=(1-R)\alpha_i$ and $v_i'=(1-\eta)b_i\xi_i$ for sufficiently
+small $\eta>0$. At $\eta=0$ we have $G=r$ and $F>r$ by strict
+concavity. Both entropy expressions are concave in the optimization
+variables, since $bH_i(v/b)$ is a perspective of a concave
+function. Mixing an arbitrarily small proportion of the comparison
+point into a minimizer yields strict slack at arbitrarily small
+excess cost.
+
+Choose an integral type tending to this interior composition.
+With high probability the code contains
+$2^{B(F-r)+o(B)}$ words of this type by the second moment calculation
+in Lemma~\ref{lem:typical}. For each particular such vector, the
+probability of exactly one selected information one, with full
+rank before repair, is at least $2^{-B(F-G)+o(B)}$ except for an
+exponentially small conditional fraction of codes, by the
+hypergeometric calculation and Lemma~\ref{lem:slice}. The expected
+number of exceptional words is exponentially small relative to
+the expected count of this type. Markov's inequality and count
+concentration imply that almost every one of these words qualifies
+on the same typical code.
+
+For a fixed round, full rank permits at most $K$ distinct words
+with singleton evaluations. Dividing the sum of their probabilities
+by $K$ gives a lower bound $2^{-B(r-G)+o(B)}$ on finding some word
+of the designated type in this round. The exponent is strictly below
+$\tau$. Uniformly mixing over all feasible integer counts incurs
+only a subexponential penalty. Thus independent rounds find at
+least one such word with probability tending to one.
+
+At $\tau=0$, $G\ge r$ forces $v_i'=b_i\xi_i$. This gives
+\eqref{eq:first}. Fill the residual dimensions in increasing order
+of $w_i\xi_i/p_i$ up to capacity. In one round using this allocation
+and greedy rank repair every returned singleton has weight
+$B[D(0)+o(1)]$ with high probability. Indeed consider all ambient
+vectors with at most $O(\sqrt B)$ nonzero initial measurement bits.
+There are $2^{rB+o(B)}$ such vectors. Conditional on the specified
+pattern, the remaining whole blocks are independent uniform states
+when counting these vectors. A linear deviation of their total
+weight has exponentially small relative frequency by concentration
+of bounded independent variables. Multiplication by the outer
+membership probability excludes any such nonzero codeword.
+Rank repair and a sweep supply at least one valid word.
+Start the universal sequence with this one round.
+
+Finally, $F\ge r$ implies the minimum possible weight
+$\sum_i w_i u_i$, with equality only at $\mathbf v'=\uu$ by
+strict concavity. The largest $G$ at $\uu$ is $r-\eopt$ by
+\eqref{eq:allocation}. This proves \eqref{eq:last}.
+\end{proof}
+
+\paragraph{When a simple ordering wins.}
+For repeated bits $w_i\xi_i/p_i=c_i/2$. The optimal subexponential
+rule therefore puts the most expensive bits into the information
+set first. With half the bits doubled and $R=1/2$, this leaves
+only unit-cost bits outside. The limiting best weight is $B/4$,
+or $1/6$ of the physical length. The exact-distance quota instead
+leaves about $0.39193B$ single and $0.10807B$ doubled bits outside.
+Its subexponential weight per block is about $0.30403$. Yet for
+this composition the exact-distance exponent is finite. Under
+strict ordering, any hit would need $o(B)$ active doubled bits
+even after rank repair, in conflict with Lemma~\ref{lem:typical}.
+A single full-support component in a mixture changes this conclusion.
+At $\tau=\eopt$, convergence of relative weight alone does not
+guarantee an exact hit.
+
+\paragraph{Unstructured codes.}
+With only single bits the curve reduces to
+$D(\tau)=(1-R)h^{-1}(1-\tau/(1-R))$ for
+$0\le \tau\le E_0$ and $D(\tau)=\delta$ afterwards.
+Every policy which stays within $o(n)$ changes of one initial
+information set and is limited to order $o(n)$ therefore has
+first-order relative weight $(1-R)/2$ on the subexponential
+scale if it always returns a valid word and its initial selection
+satisfies our independence assumption. Lower-order improvements
+can still matter greatly at accessible lengths.

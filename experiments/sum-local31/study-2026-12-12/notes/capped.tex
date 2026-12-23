@@ -1,0 +1,180 @@
+\section{How much capacity is lost}
+\label{sec:capacity}
+
+Let $\mathcal L$ be a list of $M$ distinct nonzero input vectors.
+Its address map is uniform binary linear with $h$ output bits.
+Write $B=2^h$, $\lambda=M/B$ and $D_z$ for the number of records
+assigned to address $z$. With $K\ge1$ slots at each address set
+\[
+             T=\sum_z\min(D_z,K),\qquad C=\min(M,BK).
+\]
+Here $T$ is a random variable. In comparisons below $P_\lambda$
+denotes a Poisson variable of mean $\lambda$.
+
+\begin{theorem}[Uniform estimate for a capped list]\label{th:capacity}
+Let $B\to\infty$ and suppose every vector in $\mathcal L$ has
+weight at most $d=o(\log B)$ in a common basis. Uniformly in the
+list, its length and the integer capacity $K$,
+\begin{equation}\label{eq:capped}
+       \left\|T-B\,\mathbb E\min(P_\lambda,K)\right\|_2
+                        =o(C/\sqrt K).
+\end{equation}
+The same assertion holds with a binomial variable with parameters
+$M,1/B$ in place of $P_\lambda$. At saturation $M=BK$, if $K$
+is fixed then $1-T/M$ converges in mean square to
+$e^{-K}K^K/K!$. If $K\to\infty$, then
+\[
+                   \sqrt K(1-T/M)\ \xrightarrow{L^2}\
+                                  1/\sqrt{2\pi}.
+\]
+\end{theorem}
+
+\begin{proof}
+First suppose $K$ is fixed. For $\lambda$ bounded away from
+zero and infinity take a subsequence on which $\lambda$ converges.
+Apply Theorem~\ref{th:rare} with $p_u=1/B$ to a single address
+and its marked version to two different addresses. Their capped
+loads converge to one and two independent capped Poisson variables,
+respectively. This convergence is uniform in the addresses by
+the same argument for any sequence of choices. The off-diagonal
+covariances tend uniformly to zero. The diagonal terms in the
+variance of the average contribute $O(K^2/B)$. This proves
+\eqref{eq:capped} in this case.
+For $\lambda\to0$, use $(D_z-K)_+\le D_z(D_z-1)/K$ and pairwise
+independence. Thus $\mathbb E(M-T)/M\le\lambda/K$. For
+$\lambda\to\infty$, Chebyshev gives
+$\Pr(D_z<K)\le\lambda/(\lambda-K)^2$ eventually. The corresponding
+loss fractions are bounded by one, so convergence in mean suffices.
+The Poisson bounds are identical.
+
+Now suppose $K\to\infty$. If $|\lambda-K|=O(\sqrt K)$, pass
+to a subsequence with $(\lambda-K)/\sqrt K\to t$. The marked
+normal limit in Theorem~\ref{th:rare} and convergence of fourth
+moments show that
+$(K-D_z)_+/\sqrt K$ converges in its first two moments to
+$(-t-G)_+$ for a standard normal $G$. For two different
+addresses the limiting variables are independent, with convergence
+of their product expectation. Averaging the variances and
+covariances as before yields the mean square claim. The Poisson
+variables have the same normal limit with bounded fourth standardized
+moments.
+
+It remains to consider $|\lambda-K|/\sqrt K\to\infty$. For
+$\lambda<K$ and $\lambda\ge K/2$ each squared excess
+$(D_z-K)_+^2/K$ tends to zero in mean by the bounded fourth
+moment of $(D_z-\lambda)/\sqrt\lambda$ and the growing standardized
+gap. For $\lambda>K$ with $\lambda\le2K$ apply the same argument
+to the vacancy. Averaging cannot increase the mean square.
+For $\lambda>2K$, use that
+\[
+       \mathbb E (K-D_z)_+^2/K
+           \le K\,\Pr(D_z<K)=O(K/\lambda^2)=o(1)
+\]
+by the fourth moment. If $\lambda<K/2$, the mean-square scale
+is instead $\lambda^2/K$. Use the centered fourth moment to get
+\[
+       \mathbb E(D_z-K)_+^2
+             \le\frac{\mathbb E(D_z-\lambda)^4}{(K-\lambda)^2}
+             =O(\lambda^2/K^2)
+\]
+when $\lambda$ stays bounded below. For $\lambda\to0$ and $K\ge4$, use instead the
+fourth factorial moment, with $(x)_4=x(x-1)(x-2)(x-3)$.
+Four distinct nonzero vectors have binary rank at least three.
+In rank three, choose three of the entries as a basis and the
+last from their span. Thus
+\[
+  \mathbb E(D_z)_4\le M^4/B^4+32 M^3/B^3
+        =O(\lambda^3).
+\]
+Since $(x-K)_+^2\le 4(x)_4/K^2$ for nonnegative integers $x$,
+the required mean square bound follows. All estimates also hold for
+independently sampled addresses or Poisson loads. Alternatively
+the binomial conclusion follows by taking distinct unit vectors
+as the library, for which the addresses are independent.
+
+At $\lambda=K$, direct summation gives
+$\mathbb E(K-P_K)_+=K\Pr(P_K=K)$. Apply Stirling's formula
+when $K\to\infty$.
+\end{proof}
+
+\subsection{How far can other sets of records improve the loss?}
+
+There is a different scale if the sparsity assumption is dropped.
+For a set $\mathcal L$ define its normalized additive energy
+\[
+  \eta=\frac{|\{(u,v,w,x)\in\mathcal L^4:u+v+w+x=0\}|}{M^3}.
+\]
+It is at most one since any three vectors determine the fourth.
+Write $p=1/B$, and let $\Delta=1-\mathbb E T/M$ at saturation.
+
+\begin{theorem}[Saturation and additive energy]\label{th:energy}
+For arbitrary distinct records with $M=BK$ and $B\ge2$,
+\begin{equation}\label{eq:energy}
+ \Delta \ \ge\
+ \frac{1-p}{2\sqrt{\eta K^2+3K(1-2p)+(1-2p)(1-4p)}} .
+\end{equation}
+If $M$ is a power of two, an affine subspace with $M$ points has
+\[
+                        \Delta\le\frac{1-p}{2K}.
+\]
+One can use a coset avoiding zero by allowing one extra input
+dimension. Thus at such sizes the optimal loss over all libraries
+is $(1+O(1/K))(1-p)/(2K)$, uniformly in $B$. Every sequence
+attaining this leading term as $K\to\infty$ has $\eta\to1$.
+\end{theorem}
+\begin{proof}
+Draw an independent uniform address $Z$ as well as the linear map.
+For $D=D_Z$, membership of $u$ in the bucket is the zero test for
+the augmented vector $(1,u)$ under a uniform linear map. Any three
+different augmented vectors are independent. Of the ordered quadruples
+with zero sum, $3M^2-2M$ consist of repeated pairs. All others
+contain four distinct entries of augmented rank three. Consequently,
+with $Y=D-K$,
+\begin{align*}
+ \mathbb EY^2&=K(1-p),\\
+ \mathbb EY^4&=3K^2(1-p)^2+K(1-p)(1-6p(1-p))\\
+    &\hspace{9mm}+(\eta M^3-3M^2+2M)p^3(1-p).
+\end{align*}
+Indeed the first two terms are the fourth centered moment for
+independent Bernoulli trials. Each dependent quadruple of distinct
+entries changes its contribution by $p^3-p^4$. Since
+$\Delta=\mathbb E|Y|/(2K)$, interpolation
+$(\mathbb E Y^2)^3\le(\mathbb E|Y|)^2\mathbb E Y^4$
+gives~\eqref{eq:energy}.
+
+For an affine subspace the restriction of the map to its direction
+space is a random $h$ by $\log_2 M$ binary matrix. Write $j$ for
+its row rank deficiency. Exactly $B/2^j$ addresses are occupied,
+each with load $2^j K$. The loss fraction is
+$1-2^{-j}\le(2^j-1)/2$ for every integer $j\ge0$. There are
+$2^j-1$ nonzero linear relations between rows and each possible
+relation holds with probability $1/M$. The upper bound follows
+by expectation. For the final statements use $\eta\le1$ in
+\eqref{eq:energy}, and then apply it to any nearly attaining
+sequence.
+\end{proof}
+
+For $B=2$ the two bounds coincide at $\eta=1$. Equality forces
+closure under triple sums, hence an affine subspace by translation.
+By contrast, if $B,K\to\infty$ and all records have weight
+$o(\log B)$ in a common basis, Theorem~\ref{th:capacity} gives
+loss of order $1/\sqrt K$. This applies to every subset of
+singletons and pairs. An affine space of size $M$ projects onto
+all patterns on some $\log_2 M$ information coordinates. Its
+mean weight is at least $(\log_2 M)/2$, and its maximum is at
+least $\log_2 M$. A denser library may therefore lose far more on
+the target weight test than it gains in occupied slots.
+
+\input{affine-rank}
+
+\paragraph{Finite checks.}
+The script \texttt{recordlaw.py} enumerates all nonempty subsets
+of the nonzero binary vectors in dimensions two through four at
+the address sizes listed in its log. It checks the entire load
+distribution using binomial moments and the affine rank formula,
+the fourth moment by direct energy counts, and all capacities up to
+the list size. The graph rank criterion is checked on all 33\,866
+simple graphs on two through six labeled vertices. It also checks
+4\,632 separate expected counts indexed by record pair and total
+weight. These are finite checks of the identities used in the proofs.
+

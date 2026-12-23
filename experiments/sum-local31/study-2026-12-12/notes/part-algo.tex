@@ -1,0 +1,166 @@
+\section{A local certificate from the checks}\label{sec:exact}
+This section uses a different asymptotic regime. First consider
+any binary code given by its parity checks. Compute generator
+columns in $\F^K$. Choose disjoint physical groups of columns,
+with no assumption of independence between groups. In each
+group $i$ select a local column basis, compute the local weight
+for every reading of this basis, and let $a_i$ be the minimum
+for a nonzero reading. Discard zero columns. The ranks in the
+following argument are ranks on the given binary code.
+
+\begin{lemma}[Enumeration certificate]\label{lem:local}
+Let $r$ be the joint rank of the local bases. For every joint
+reading, consistency can be tested by linear equations. A
+consistent reading has $2^{K-r}$ lifts. Suppose all nonzero
+words with at most $\ell$ nonzero local readings have been
+checked or excluded by a valid bound. If the incumbent has
+weight $w$, a lower bound is
+\begin{equation}\label{eq:local}
+ \min\{w,\ a_{(1)}+\cdots+a_{(\ell+1)}\},
+\end{equation}
+where the $a_i$ are in increasing order and a sum requiring
+more groups than available is infinite.
+\end{lemma}
+\begin{proof}
+Complete a basis of the joint span to $K$ information
+positions. The readings on dependent local columns are
+determined by the chosen readings in that span. All remaining
+bits of the information set are free. Every word outside the
+completed layers has at least $\ell+1$ nonzero groups, whose
+weights add because their physical positions are disjoint.
+\end{proof}
+
+\paragraph{Recovering dense local subspaces.}
+Let $A$ be the set of distinct nonzero generator columns, stored
+with multiplicities for the weights. For an anchor $a\in A$ form
+\[
+ S(a)=\{a\}\cup\{v\in A:a+v\in A\}.
+\]
+A candidate group consists of all columns in the span of $S(a)$.
+A complete binary subspace of rank $j$ has $2^j-1$ nonzero
+vectors. The implementation uses a density threshold of $80\%$
+and looks for small ranks. It verifies weights by the Walsh
+transform of the column counts in each chosen group. An
+unfortunate choice of groups can weaken \eqref{eq:local} but
+cannot invalidate it. If too much rank remains uncovered, one
+may add singleton groups.
+
+\subsection{Polynomial exact search with growing inner dimension}
+Take the construction of Section~\ref{sec:simplex} with
+$p=p(B)$, $m=2^{p-2}$ and
+\begin{equation}\label{eq:regime}
+ 4B\le m\le C B
+\end{equation}
+for a fixed constant $C$. We may take $p\mid B$ along a
+subsequence, for instance $B=p\lfloor 2^{p-2}/(4p)\rfloor$
+for large $p$ and $C>4$. In each simplex part allow deletion
+of at most $\lfloor m/4\rfloor$ forms, retaining the first unit
+$y_1$. Keep both additional positions. Deletions are fixed
+before the random outer subspace is drawn. Then
+$K=(p-1)B=\Theta(B\log B)$ and $n=\Theta(B^2)$.
+
+\begin{theorem}\label{th:grow}
+With high probability, the true minimum is $\Theta(B)$ and
+can be found and certified in polynomial time from $H$. For
+any fixed $\alpha<1/2$, every candidate obtained from an
+initial whole plan by at most $\alpha B$ exchanges and row
+additions in total, apart from $o(B)$ rank repair, has weight
+$\Omega_\alpha(B^2/\log B)$ with high probability. The latter
+statement holds simultaneously for all whole plans.
+\end{theorem}
+\begin{proof}
+No extra dependency of size at most three is introduced, with
+probability at least $1-O(n^3 2^{-K})$. For an ordinary retained
+simplex column $a$ other than the first unit, the star $S(a)$
+has size at least $2m-1-2\lfloor m/4\rfloor>m$ and is contained
+in its own simplex part. It spans that entire part. The first
+unit also sees the additional pair and its star has rank $p$,
+and each of the additional positions sees just a triangle.
+Thus the spans of stars of rank $p-1$ and size above $m$
+recover all groups. This identification can also be performed
+by trying the possible ranks and verifying the certificate.
+
+The joint measurement rank on the recovered groups loses
+$s=O(\sqrt{\log B})$ at most with high probability, by the
+square matrix calculation in Section~\ref{sec:setup} for the
+single prescribed set of simplex bases. Enumerate the zero
+reading and the $B(2m-1)$ single-group readings, taking all
+consistent lifts. If $s>0$ the zero reading already gives a
+nonzero word of weight at most $2B$. If $s=0$, a single group
+gives weight at most $m+2B$. Any word with two or more active
+simplex groups weighs at least
+$2(m-\lfloor m/4\rfloor)\ge m+2B$ by \eqref{eq:regime}.
+Lemma~\ref{lem:local} certifies the optimum. The number of lifts
+tested is at most $(1+B(2m-1))2^s=n^{1+o(1)}$. Preprocessing
+and bit operations are additional polynomial costs.
+
+A nonzero word with an active simplex group already costs
+$\Omega(B)$. There are at most $2^{Bh(1/4)}$ inputs with all
+$y=0$ and at most $B/4$ ones in $b$. By \eqref{eq:mass} none
+of the nonzero ones belongs to the code with high probability.
+This proves the distance estimate.
+
+For rank repair we only need the $2^B$ possible whole
+measurement spans, so $O(\sqrt B)$ lost dimensions suffice
+uniformly. Each admissible word has at most
+$(\alpha+1/p+o(1))B$ nonzero blocks. Choose a constant
+$q\in(\alpha,1/2)$ and $0<\eta<1-h(q)$. The number of ambient
+inputs with at most $qB$ ones in $b$ and at most $\eta B/p$
+active $y$-blocks is bounded by
+\[
+  2^{Bh(q)}\,2^{Bh(\eta/p)}\,2^{(p-1)\eta B/p}
+        \le 2^{B[h(q)+\eta+o(1)]}.
+\]
+Equation~\eqref{eq:mass} excludes all such nonzero words.
+Each remaining admissible word costs at least
+$(m-\lfloor m/4\rfloor)\eta B/p$.
+\end{proof}
+
+\section{Comparison with explicit information-set certificates}\label{sec:cover}
+To separate the cost of certifying a minimum from merely
+finding one, specify the comparison class. On a set $T_i$ of
+$r_i$ independent columns an exhaustive check lists every
+nonzero codeword whose restriction has weight at most $j_i$.
+An unlisted word then has weight at least $j_i+1$ there.
+The certificate uses nonnegative real weights $\lambda_i$
+with $\sum_{i:a\in T_i}\lambda_i\le1$ at every position $a$.
+It infers the integer lower bound
+$\lceil\sum_i\lambda_i(j_i+1)\rceil$ for unlisted words.
+This covers disjoint sets and the equal-multiplicity argument of
+Lišonek and Trummer \cite[Prop.~5 and Table~2]{lt}. Rank-deficient
+portions of systematic information sets can be used by listing
+their lifts. We assume $1\le r_i\le K$ and $0\le j_i\le r_i$.
+
+\begin{proposition}\label{prop:count}
+If the above certificate proves a distance of at least $d>1$,
+it explicitly lists at least
+\begin{equation}\label{eq:cover}
+ V(n,K,d)=\min_{1\le r\le K}
+ \left[2^{K-r}\sum_{a=0}^{\lfloor(d-1)r/n\rfloor}\binom ra-1\right]
+\end{equation}
+distinct nonzero words. On the family of
+Theorem~\ref{th:grow} this is $2^{\Omega((\log n)^2)}$
+with high probability for the true $d$.
+\end{proposition}
+\begin{proof}
+If all words have been listed the conclusion holds directly.
+Otherwise $\sum_i\lambda_i r_i\le n$ and
+$\sum_i\lambda_i(j_i+1)>d-1$. Some $i$ must have
+$j_i+1>(d-1)r_i/n$, whence $j_i\ge\lfloor(d-1)r_i/n\rfloor$.
+Each reading has $2^{K-r_i}$ lifts and only one lift of one
+reading is zero. This single set proves \eqref{eq:cover} even
+if all duplicates between lists are removed. In the growing
+family, for $r<K/2$ the factor $2^{K-r}$ suffices. For
+$r\ge K/2$ the sum includes the term at
+$\lfloor(d-1)K/(2n)\rfloor=\Theta(\log B)$, which has size
+$2^{\Omega((\log B)^2)}$.
+\end{proof}
+
+\paragraph{What is counted.}
+This bound concerns explicit listing to justify the specified
+projection inequalities. Extra algebraic or combinatorial
+inferences, implicit counting and other certificate systems
+are outside its scope. It gives no lower bound for finding a
+word of the same weight without proving optimality. Bounds
+on the number of listed words do not translate directly into
+time ratios between programs.

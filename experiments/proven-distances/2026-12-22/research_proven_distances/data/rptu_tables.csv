@@ -1,0 +1,219 @@
+﻿block,index_in_block,name,N,K,units,column,value,link,target_pair,decisive_pair
+5G_NR,1,LDPC BG1,48,44,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N48_K44_H.alist,0,0
+5G_NR,2,LDPC BG1,64,48,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N64_K48_H.alist,0,0
+5G_NR,3,LDPC BG1,64,51,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N64_K51_H.alist,0,0
+5G_NR,4,LDPC BG1,64,56,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N64_K56_H.alist,0,0
+5G_NR,5,LDPC BG1,64,59,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N64_K59_H.alist,0,0
+5G_NR,6,LDPC BG1,96,64,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N96_K64_H.alist,0,0
+5G_NR,7,LDPC BG1,96,72,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N96_K72_H.alist,0,0
+5G_NR,8,LDPC BG1,96,76,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N96_K76_H.alist,0,0
+5G_NR,9,LDPC BG1,96,84,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N96_K84_H.alist,0,0
+5G_NR,10,LDPC BG1,96,88,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N96_K88_H.alist,0,0
+5G_NR,11,LDPC BG1,128,64,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N128_K64_H.alist,0,0
+5G_NR,12,LDPC BG1,128,85,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N128_K85_H.alist,0,0
+5G_NR,13,LDPC BG1,128,96,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N128_K96_H.alist,0,0
+5G_NR,14,LDPC BG1,128,102,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N128_K102_H.alist,0,0
+5G_NR,15,LDPC BG1,128,112,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N128_K112_H.alist,0,0
+5G_NR,16,LDPC BG1,128,118,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N128_K118_H.alist,0,0
+5G_NR,17,LDPC BG1,144,64,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N144_K64_H.alist,0,0
+5G_NR,18,LDPC BG1,144,96,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N144_K96_H.alist,0,0
+5G_NR,19,LDPC BG1,160,96,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N160_K96_H.alist,0,0
+5G_NR,20,LDPC BG1,160,106,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N160_K106_H.alist,0,0
+5G_NR,21,LDPC BG1,160,120,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N160_K120_H.alist,0,0
+5G_NR,22,LDPC BG1,160,128,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N160_K128_H.alist,0,0
+5G_NR,23,LDPC BG1,160,140,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N160_K140_H.alist,0,0
+5G_NR,24,LDPC BG1,160,148,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N160_K148_H.alist,0,0
+5G_NR,25,LDPC BG1,176,96,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N176_K96_H.alist,0,0
+5G_NR,26,LDPC BG1,192,128,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N192_K128_H.alist,0,0
+5G_NR,27,LDPC BG1,192,144,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N192_K144_H.alist,0,0
+5G_NR,28,LDPC BG1,192,153,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N192_K153_H.alist,0,0
+5G_NR,29,LDPC BG1,192,168,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N192_K168_H.alist,0,0
+5G_NR,30,LDPC BG1,192,177,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N192_K177_H.alist,0,0
+5G_NR,31,LDPC BG1,220,150,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N220_K150_H.alist,0,0
+5G_NR,32,LDPC BG1,224,149,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N224_K149_H.alist,0,0
+5G_NR,33,LDPC BG1,224,168,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N224_K168_H.alist,0,0
+5G_NR,34,LDPC BG1,224,179,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N224_K179_H.alist,0,0
+5G_NR,35,LDPC BG1,224,196,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N224_K196_H.alist,0,0
+5G_NR,36,LDPC BG1,224,207,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N224_K207_H.alist,0,0
+5G_NR,37,LDPC BG1,256,192,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N256_K192_H.alist,0,0
+5G_NR,38,LDPC BG1,256,204,binary,,,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N120_K60_H24_P6_v1.txt,0,0
+5G_NR,39,LDPC BG1,256,224,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N256_K224_H.alist,0,0
+5G_NR,40,LDPC BG1,256,237,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N256_K237_H.alist,0,0
+5G_NR,41,LDPC BG1,320,256,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N320_K256_H.alist,0,0
+5G_NR,42,LDPC BG1,320,280,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N320_K280_H.alist,0,0
+5G_NR,43,LDPC BG1,320,296,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N320_K296_H.alist,0,0
+5G_NR,44,LDPC BG1,384,307,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N384_K307_H.alist,0,0
+5G_NR,45,LDPC BG1,384,336,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N384_K336_H.alist,0,0
+5G_NR,46,LDPC BG1,384,355,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N384_K355_H.alist,0,0
+5G_NR,47,LDPC BG1,448,358,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N448_K358_H.alist,0,0
+5G_NR,48,LDPC BG1,448,392,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N448_K392_H.alist,0,0
+5G_NR,49,LDPC BG1,448,414,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N448_K414_H.alist,0,0
+5G_NR,50,LDPC BG1,512,448,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N512_K448_H.alist,0,0
+5G_NR,51,LDPC BG1,512,474,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N512_K474_H.alist,0,0
+5G_NR,52,LDPC BG1,640,560,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N640_K560_H.alist,0,0
+5G_NR,53,LDPC BG1,640,592,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N640_K592_H.alist,0,0
+5G_NR,54,LDPC BG1,768,672,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N768_K672_H.alist,0,0
+5G_NR,55,LDPC BG1,768,711,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N768_K711_H.alist,0,0
+5G_NR,56,LDPC BG2,32,24,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N32_K24_H.alist,0,0
+5G_NR,57,LDPC BG2,32,29,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N32_K29_H.alist,0,0
+5G_NR,58,LDPC BG2,64,22,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N64_K22_H.alist,0,0
+5G_NR,59,LDPC BG2,64,48,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N64_K48_H.alist,0,0
+5G_NR,60,LDPC BG2,64,59,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N64_K59_H.alist,0,0
+5G_NR,61,LDPC BG2,96,72,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N96_K72_H.alist,0,0
+5G_NR,62,LDPC BG2,96,88,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N96_K88_H.alist,0,0
+5G_NR,63,LDPC BG2,128,64,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N128_K64_H.alist,0,0
+5G_NR,64,LDPC BG2,128,96,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N128_K96_H.alist,0,0
+5G_NR,65,LDPC BG2,128,118,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N128_K118_H.alist,0,0
+5G_NR,66,LDPC BG2,160,120,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N160_K120_H.alist,0,0
+5G_NR,67,LDPC BG2,160,148,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N160_K148_H.alist,0,0
+5G_NR,68,LDPC BG2,192,144,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N192_K144_H.alist,0,0
+5G_NR,69,LDPC BG2,192,177,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N192_K177_H.alist,0,0
+5G_NR,70,LDPC BG2,224,168,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N224_K168_H.alist,0,0
+5G_NR,71,LDPC BG2,224,207,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N224_K207_H.alist,0,0
+5G_NR,72,LDPC BG2,256,192,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N256_K192_H.alist,0,0
+5G_NR,73,LDPC BG2,256,237,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N256_K237_H.alist,0,0
+5G_NR,74,LDPC BG2,320,240,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG1_N320_K256_H.alist,0,0
+5G_NR,75,LDPC BG2,320,296,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N320_K296_H.alist,0,0
+5G_NR,76,LDPC BG2,384,288,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N384_K288_H.alist,0,0
+5G_NR,77,LDPC BG2,384,355,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N384_K355_H.alist,0,0
+5G_NR,78,LDPC BG2,448,336,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N448_K336_H.alist,0,0
+5G_NR,79,LDPC BG2,448,414,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N448_K414_H.alist,0,0
+5G_NR,80,LDPC BG2,512,384,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N512_K384_H.alist,0,0
+5G_NR,81,LDPC BG2,512,474,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N512_K474_H.alist,0,0
+5G_NR,82,LDPC BG2,640,480,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N640_K480_H.alist,0,0
+5G_NR,83,LDPC BG2,640,592,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N640_K592_H.alist,0,0
+5G_NR,84,LDPC BG2,768,711,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N768_K711_H.alist,0,0
+5G_NR,85,LDPC BG2,896,829,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N896_K829_H.alist,0,0
+5G_NR,86,LDPC BG2,1024,948,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/LDPC_5G_BG2_N1024_K948_H.alist,0,0
+5G_NR,87,Polar,32,16,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N32_K16_H.alist,0,0
+5G_NR,88,Polar,32,24,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N32_K24_H.alist,0,0
+5G_NR,89,Polar,64,32,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N64_K32_H.alist,0,0
+5G_NR,90,Polar,64,48,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N64_K48_H.alist,0,0
+5G_NR,91,Polar,128,64,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N128_K64_H.alist,0,0
+5G_NR,92,Polar,128,96,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N128_K96_H.alist,0,0
+5G_NR,93,Polar,256,192,binary,,,https://rptu.de/fileadmin/chaco/public/alist_5g/POLAR_5G_N256_K192_H.alist,0,0
+LDPC,1,WiMAX (802.16),576,480,binary,dmin,5,https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_576_0.83.alist,0,0
+LDPC,2,WiMAX (802.16),672,560,binary,dmin,7,https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_672_0.83.alist,0,0
+LDPC,3,WiMAX (802.16),768,640,binary,dmin,7,https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_768_0.83.alist,0,0
+LDPC,4,WiMAX (802.16),864,720,binary,dmin,7,https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_864_0.83.alist,0,0
+LDPC,5,WiMAX (802.16),960,800,binary,dmin,7,https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_960_0.83.alist,0,0
+LDPC,6,WiMAX (802.16),1056,880,binary,dmin,7,https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_1056_0.83.alist,0,0
+LDPC,7,LDPC (TU KL),96,48,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N96_K48_P8_set0_dmin10.txt,0,0
+LDPC,8,Wimax-like,192,92,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_wimaxlike/wimaxlike_N192_K96_P8_set0.txt,0,0
+LDPC,9,Wimax-like,240,120,binary,dmin,11,https://rptu.de/fileadmin/chaco/public/alists_wimaxlike/wimaxlike_N240_K120_P10_set0.txt,0,0
+LDPC,10,Wimax-like,336,168,binary,dmin,15,https://rptu.de/fileadmin/chaco/public/alists_wimaxlike/wimaxlike_N336_K168_P14_set0.txt,0,0
+LDPC,11,Wimax-like,384,192,binary,dmin,15,https://rptu.de/fileadmin/chaco/public/alists_wimaxlike/wimaxlike_N384_K192_P16_set0.txt,0,0
+LDPC,12,WRAN (802.22),384,192,binary,dmin,15,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K192_P16_R05.txt,0,0
+LDPC,13,WRAN (802.22),384,256,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K256_P16_R066.txt,0,0
+LDPC,14,WRAN (802.22),384,288,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K288_P16_R075.txt,0,0
+LDPC,15,WRAN (802.22),384,320,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K320_P16_R083.txt,0,0
+LDPC,16,WRAN (802.22),480,240,binary,dmin,16,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K240_P20_R05.txt,0,0
+LDPC,17,WRAN (802.22),480,320,binary,dmin,12,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K320_P20_R066.txt,0,0
+LDPC,18,WRAN (802.22),480,360,binary,dmin,7,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K360_P20_R075.txt,0,0
+LDPC,19,WRAN (802.22),480,400,binary,dmin,6,https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K400_P20_R083.txt,0,0
+LDPC,20,WiFi (802.11),648,540,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_wifi/wifi_648_r083.alist,0,0
+LDPC,21,ITU G.h,336,196,binary,dmin,13,https://rptu.de/fileadmin/chaco/public/alists_g.h/LDPC_N336_K196_ITU_G.h.alist,0,0
+LDPC,22,CCSDS,32,16,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_ccsds/CCSDS_ldpc_n32_k16.alist,0,0
+LDPC,23,CCSDS,128,64,binary,dmin,14,https://rptu.de/fileadmin/chaco/public/alists_ccsds/CCSDS_ldpc_n128_k64.alist,0,0
+LDPC,24,"Tanner (3,5)",155,64,binary,dmin,20,https://rptu.de/fileadmin/chaco/public/alists_misc/Tanner_155_64.alist,0,0
+LDPC,25,MacKay 96.33.964,96,48,binary,dmin,6,https://rptu.de/fileadmin/chaco/public/alists_misc/MacKay_96.33.964.alist,0,0
+LDPC,26,MacKay 204.33.484,204,102,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_misc/MacKay_204.33.484.alist,0,0
+LDPC,27,MacKay 408.33.844,408,204,binary,dmin,14,https://rptu.de/fileadmin/chaco/public/alists_misc/MacKay_408.33.844.alist,0,0
+LDPC,28,Multi-Edge Type,100,50,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N100_K50_H20_P5_dmin10.txt,0,0
+LDPC,29,Multi-Edge Type v0,120,60,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N120_K60_H24_P6_v0.txt,0,0
+LDPC,30,Multi-Edge Type v1,120,60,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N120_K60_H24_P6_v1.txt,0,0
+LDPC,31,Multi-Edge Type,128,64,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_MET_N128_K64_H32_P8_s3.txt,0,0
+LDPC,32,Multi-Edge Type,200,100,binary,dmin,12,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N200_K100_H40_P10_v0_dmin12.txt,0,0
+LDPC,33,Multi-Edge Type,840,420,binary,dmin,18,https://rptu.de/fileadmin/chaco/public/alists_misc/LDPC_N840_K420_H168_P42_v0.txt,0,0
+NB_LDPC,1,TU KL Code,96,48,nonbinary_with_bit_counts,dmin,11,https://rptu.de/channel-codes/channel-codes-database/non-binary-ldpc,,
+NB_LDPC,2,TU KL Code,128,64,nonbinary_with_bit_counts,dmin,13,https://rptu.de/channel-codes/channel-codes-database/non-binary-ldpc,,
+NB_LDPC,3,TU KL Code,128,64,nonbinary_with_bit_counts,dmin,9,https://rptu.de/channel-codes/channel-codes-database/non-binary-ldpc,,
+NB_LDPC,4,U-NBPB (CCSDS),128,64,nonbinary_with_bit_counts,dmin,14,https://rptu.de/channel-codes/channel-codes-database/non-binary-ldpc,,
+NB_LDPC,5,TU KL Code,576,480,nonbinary_with_bit_counts,dmin,6,https://rptu.de/channel-codes/channel-codes-database/non-binary-ldpc,,
+NB_LDPC,6,TU KL Code,576,480,nonbinary_with_bit_counts,dmin,7,https://rptu.de/channel-codes/channel-codes-database/non-binary-ldpc,,
+Array,1,Array,49,24,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N49_K24_r0.49.alist,0,0
+Array,2,Array,49,30,binary,dmin,6,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N49_K30_r0.61.alist,0,0
+Array,3,Array,49,36,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N49_K36_r0.73.alist,0,0
+Array,4,Array,49,42,binary,dmin,2,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N49_K42_r0.86.alist,0,0
+Array,5,Array,121,60,binary,dmin,16,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N121_K60_r0.50.alist,0,0
+Array,6,Array,121,70,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N121_K70_r0.58.alist,0,0
+Array,7,Array,121,80,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N121_K80_r0.66.alist,0,0
+Array,8,Array,121,90,binary,dmin,6,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N121_K90_r0.74.alist,0,0
+Array,9,Array,121,100,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N121_K100_r0.83.alist,0,0
+Array,10,Array,121,110,binary,dmin,2,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N121_K110_r0.91.alist,0,0
+Array,11,Array,169,96,binary,dmin,14,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N169_K96_r0.57.alist,0,0
+Array,12,Array,169,108,binary,dmin,12,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N169_K108_r0.64.alist,0,0
+Array,13,Array,169,120,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N169_K120_r0.71.alist,0,0
+Array,14,Array,169,132,binary,dmin,6,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N169_K132_r0.78.alist,0,0
+Array,15,Array,169,144,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N169_K144_r0.85.alist,0,0
+Array,16,Array,169,156,binary,dmin,2,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N169_K156_r0.92.alist,0,0
+Array,17,Array,361,288,binary,dmin,16,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N361_K288_r0.80.alist,0,0
+Array,18,Array,361,324,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N361_K324_r0.90.alist,0,0
+Array,19,Array,529,440,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N529_K440_r0.83.alist,0,0
+Array,20,Array,1369,1224,binary,dmin,10,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N1369_K1224_r0.89.alist,0,0
+Array,21,Array,1369,1296,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N1369_K1296_r0.95.alist,0,0
+Array,22,Array,1369,1332,binary,dmin,2,https://rptu.de/fileadmin/chaco/public/alists_array/ArrayCode_N1369_K1332_r0.97.alist,0,0
+Turbo,1,LTE,132,40,binary,dmin,11,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_40_.alist.xz,0,0
+Turbo,2,LTE,156,48,binary,dmin,13,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_48_.alist.xz,0,0
+Turbo,3,LTE,180,56,binary,dmin,13,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_56_.alist.xz,0,0
+Turbo,4,LTE,204,64,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_64_.alist.xz,0,0
+Turbo,5,LTE,228,72,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_72_.alist.xz,0,0
+Turbo,6,LTE,252,80,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_80_.alist.xz,0,0
+Turbo,7,LTE,276,88,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_88_.alist.xz,0,0
+Turbo,8,LTE,300,96,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_96_.alist.xz,0,0
+Turbo,9,LTE,324,104,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_104_.alist.xz,0,0
+Turbo,10,LTE,348,112,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_112_.alist.xz,0,0
+Turbo,11,LTE,372,120,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_120_.alist.xz,0,0
+Turbo,12,LTE,396,128,binary,dmin,,https://rptu.de/fileadmin/chaco/public/alists_turbo/LTE_Turbo_Code_k_128_.alist.xz,0,0
+BCH,1,BCH,7,4,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_7_4_1_strip.alist,0,0
+BCH,2,BCH,15,7,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_15_7_2_strip.alist,0,0
+BCH,3,BCH,15,11,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_15_11_1_strip.alist,0,0
+BCH,4,BCH,31,11,binary,t,5,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_31_11_5_strip.alist,0,0
+BCH,5,BCH,31,16,binary,t,3,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_31_16_3_strip.alist,0,0
+BCH,6,BCH,31,21,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_31_21_2_strip.alist,0,0
+BCH,7,BCH,31,26,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_31_26_1_strip.alist,0,0
+BCH,8,BCH,63,30,binary,t,6,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_63_30_6_strip.alist,0,0
+BCH,9,BCH,63,36,binary,t,5,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_63_36_5_strip.alist,0,0
+BCH,10,BCH,63,39,binary,t,4,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_63_39_4_strip.alist,0,0
+BCH,11,BCH,63,45,binary,t,3,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_63_45_3_strip.alist,0,0
+BCH,12,BCH,63,51,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_63_51_2_strip.alist,0,0
+BCH,13,BCH,63,57,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_63_57_1_strip.alist,0,0
+BCH,14,BCH,127,85,binary,t,6,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_127_85_6_strip.alist,0,0
+BCH,15,BCH,127,92,binary,t,5,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_127_92_5_strip.alist,0,0
+BCH,16,BCH,127,99,binary,t,4,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_127_99_4_strip.alist,0,0
+BCH,17,BCH,127,106,binary,t,3,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_127_106_3_strip.alist,0,0
+BCH,18,BCH,127,113,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_127_113_2_strip.alist,0,0
+BCH,19,BCH,127,120,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_127_120_1_strip.alist,0,0
+BCH,20,BCH,255,223,binary,t,4,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_255_223_strip.alist,0,0
+BCH,21,BCH,255,231,binary,t,3,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_255_231_3_strip.alist,0,0
+BCH,22,BCH,255,239,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_255_239_strip.alist,0,0
+BCH,23,BCH,255,247,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_255_247_1_strip.alist,0,0
+BCH,24,BCH,511,484,binary,t,3,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_511_484_3_strip.alist,0,0
+BCH,25,BCH,511,493,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_511_493_2_strip.alist,0,0
+BCH,26,BCH,511,502,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_511_502_1_strip.alist,0,0
+BCH,27,BCH,1023,993,binary,t,3,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_1023_993_3_strip.alist,0,0
+BCH,28,BCH,1023,1003,binary,t,2,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_1023_1003_strip.alist,0,0
+BCH,29,BCH,1023,1013,binary,t,1,https://rptu.de/fileadmin/chaco/public/alists_bch/BCH_1023_1013_1_strip.alist,0,0
+RS,1,RS,7,3,symbols,t,2,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_7_3_2_strip_bi.txt,,
+RS,2,RS,7,5,symbols,t,1,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_7_5_1_strip_bi.txt,,
+RS,3,RS,15,3,symbols,t,6,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_15_3_6_strip_bi.txt,,
+RS,4,RS,15,5,symbols,t,5,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_15_5_5_strip_bi.txt,,
+RS,5,RS,15,7,symbols,t,4,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_15_7_4_strip_bi.txt,,
+RS,6,RS,15,9,symbols,t,3,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_15_9_3_strip_bi.txt,,
+RS,7,RS,15,11,symbols,t,2,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_15_11_2_strip_bi.txt,,
+RS,8,RS,15,13,symbols,t,1,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_15_13_1_strip_bi.txt,,
+RS,9,RS,31,23,symbols,t,4,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_31_23_4_strip_bi.txt,,
+RS,10,RS,31,25,symbols,t,3,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_31_25_3_strip_bi.txt,,
+RS,11,RS,31,27,symbols,t,2,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_31_27_2_strip_bi.txt,,
+RS,12,RS,31,29,symbols,t,1,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_31_29_1_strip_bi.txt,,
+RS,13,RS,63,55,symbols,t,4,https://rptu.de/fileadmin/chaco/public/alists_rs/RS_63_55_4_strip_bi.txt,,
+Polar,1,Polar,128,64,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_polar/Polar_7_.5_.txt,0,0
+Polar,2,Polar,256,163,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_polar/Polar_8_.63671875_.txt,0,0
+Polar,3,Polar,256,219,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_polar/Polar_8_.85546875_.txt,0,0
+Polar,4,Polar,512,466,binary,dmin,4,https://rptu.de/fileadmin/chaco/public/alists_polar/Polar_9_.91015625_.txt,0,0
+Reed_Muller,1,"RM(3,7)",128,64,binary,dmin,16,https://rptu.de/fileadmin/chaco/public/alists_rm/RM_3_7_.txt,0,0
+Reed_Muller,2,"RM(4,8)",256,163,binary,dmin,16,https://rptu.de/fileadmin/chaco/public/alists_rm/RM_4_8_.txt,0,0
+Reed_Muller,3,"RM(5,8)",256,219,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_rm/RM_5_8_.txt,0,0
+Reed_Muller,4,"RM(6,9)",512,466,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_rm/RM_6_9_.txt,0,0
+Other,1,ex. Golay,24,12,binary,dmin,8,https://rptu.de/fileadmin/chaco/public/alists_others/N24_K12_golay.alist,0,0
+Other,2,cyclic code,48,24,binary,dmin,12,https://rptu.de/fileadmin/chaco/public/alists_others/N48_K24_cyclic.alist,0,0

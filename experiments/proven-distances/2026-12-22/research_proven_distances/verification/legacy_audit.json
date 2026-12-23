@@ -1,0 +1,26 @@
+{
+  "equal": 140,
+  "events": 3420,
+  "manifest": 819,
+  "method_runs": {
+    "QDistEvol": 420,
+    "QDistRndMW": 420,
+    "local": 420
+  },
+  "pilot_runs": 1260,
+  "raw_overlap": {
+    "COMMON48": 192
+  },
+  "smaller_than_ref": [],
+  "space_overlap": {
+    "COMMON48": 192
+  },
+  "tanner_hits": 9,
+  "verified_catalog": 150,
+  "verified_open": {
+    "COMMON48": 192,
+    "EXTRA31": 31,
+    "PAPER140": 140,
+    "SCALE360": 360
+  }
+}

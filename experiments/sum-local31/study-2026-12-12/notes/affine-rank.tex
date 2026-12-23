@@ -1,0 +1,45 @@
+\subsection{An exact load identity for a fixed library}
+
+The occupancy calculation need not assume a complete graph of pair
+sums. Let $u_1,\ldots,u_i$ be a fixed prefix of records. For a
+subset $S$ of the prefix let $\rho(S)$ be the binary rank of
+the columns $(1,u_j)$, $j\in S$, with $\rho(\varnothing)=0$.
+Let $D_z$ be the number of records assigned to address $z$.
+\begin{proposition}[Affine rank and bucket loads]\label{prop:affrank}
+The pooled load polynomial is
+\begin{equation}\label{eq:pooled}
+     \sum_{z\in\FF_2^h}\mathbb E\,v^{D_z}
+        =B\sum_{S\subseteq[i]} (v-1)^{|S|} B^{-\rho(S)} .
+\end{equation}
+In particular the expected occupied slot count for the prefix is the sum of the coefficients at
+$v^j$ weighted by $\min(j,K)$. Prefix ranks therefore determine the
+expected value of a specified cost-priority list exactly.
+\end{proposition}
+\begin{proof}
+Pick an auxiliary address $Z$ uniformly and independently. The
+event that every record from $S$ maps to $Z$ imposes $\rho(S)$
+independent binary constraints on the augmented random map in
+each of the $h$ address bits, hence has probability $B^{-\rho(S)}$.
+Expand $v^{D_Z}$ as the product, over the records, of one plus
+$v-1$ times the indicator of this event for that record. Take
+expectations and multiply by $B$.
+\end{proof}
+
+This is $B$ times the normalized multivariate Tutte polynomial
+of the augmented column matroid with all edge variables set
+to $v-1$ and parameter $B$ in the convention of
+Sokal~\cite{sokal}. It gives a finite
+identity even when computing all of the ranks is too costly for
+large tables. For a set of pair sums of independent unit labels,
+regard each pair as an edge, using a dummy vertex for the zero
+label. The rank of the unaugmented incidence columns on $S$ is
+the vertex count minus the number of connected components, including
+isolated vertices. A spanning forest proves this by leaf deletion,
+and every other edge is a sum along the unique forest path.
+Deleting the dummy row does not change rank because the rows sum
+to zero. Appending a row of ones increases the rank by one precisely
+when this subgraph contains an odd cycle. Indeed the appended row
+belongs to the row span exactly when the vertices can be labeled
+by bits with opposite labels across each edge. This gives another
+way to compute \eqref{eq:pooled} for small pair libraries.
+

@@ -1,0 +1,11 @@
+{
+  "assignments": 65536,
+  "buffer_limit": 2,
+  "errors": 0,
+  "group_pairs": 131072,
+  "largest_left_group": 4,
+  "left_chunks": 147456,
+  "mean_matches": "4",
+  "mean_prefix": "8",
+  "variance_matches": "3"
+}

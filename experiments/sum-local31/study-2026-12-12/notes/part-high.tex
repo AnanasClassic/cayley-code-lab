@@ -1,0 +1,119 @@
+\section{Sharp loss at prescribed rates}\label{sec:high}
+In this section the ratio compares the best of \emph{all}
+whole-block sweeps with the best subexponential split strategy.
+It can be below one. Since $d_j\ge j$ and one whole sweep is
+always available, we have
+\begin{equation}\label{eq:ratio}
+  \frac{\DW}{\DS}\ \le\ \frac{fN/2}{t/2}=\frac Np.
+\end{equation}
+
+\begin{theorem}\label{th:sharp}
+For every real $\rho>1$ there is a sequence of connected inner
+encoders with distinct nonzero columns and $N/p\to\rho$ for
+which $\DW/\DS\to\rho$. The physical rate tends to $1/\rho$.
+The limits are taken first in $B$ and then along the sequence
+of inner encoders.
+\end{theorem}
+\begin{proof}
+Let $t=\lceil\sqrt p\rceil$, $d=p-t$, and $N=\lceil\rho p\rceil$.
+Start with $p$ unit forms. Split the first $d$ into
+$g=\lceil d/t\rceil$ groups of sizes differing by at most one,
+the largest first. The last group consists of the remaining
+$t$ units. Append a parity of the first group. For every other
+group append its parity plus the first unit of the first group.
+Each check and the units defining it form a circuit. The first
+unit belongs to each such circuit, giving connectivity. All
+columns are distinct for sufficiently large $p$.
+
+Fill the remaining positions with distinct forms on the first
+$d$ bits, chosen in independent batches of at most $d$. This is
+possible greedily since a proper span omits at least $2^{d-1}$
+forms and we use $O(p)$ of them. There are $b=O_\rho(1)$
+independent classes in the complete construction, counting the
+units and the appended group parities as separate classes.
+
+For any $j$-dimensional input subspace let $A$ be the set of
+unit positions used, and $a$ the number of groups it touches.
+The $a$ corresponding additional parities restricted to $A$
+are independent. Each has a position in its own group and can
+involve earlier groups only through the first unit. If $s$ of
+these parities vanish on the subspace then $j\le |A|-s$.
+The output support has size at least
+\[
+ |A|+a-s\ge j+a\ge j(1+1/t).
+\]
+Leaving the final $t$ units free has support exactly $t+1$.
+Hence $\DS=(t+1)/2$ by Proposition~\ref{prop:split}.
+
+For any feasible $P_R$ in \eqref{eq:unlimited},
+$t\le H(P_R)\le h(f)+fH(R)$, giving
+$p-H(R)\le h(f)/f$. Within an independent class the sum of
+the entropy deficits of the individual binary readings under
+$R$ is at most $p-H(R)$, by extending to a basis and using
+subadditivity. If their marginal probabilities of one are $a_i$,
+then $1-h(a_i)\ge 2(a_i-1/2)^2/\ln 2$ by the second derivative
+of $h$. Cauchy--Schwarz over the $N$ readings now gives
+\begin{equation}\label{eq:classes}
+ \DW\ \ge\ f\left(\frac N2-
+       \sqrt{\frac{bN\ln 2}{2}\frac{h(f)}f}\right).
+\end{equation}
+Since $h(f)/f=O(\log p)$, the right side is $(1-o(1))fN/2$.
+Together with \eqref{eq:ratio} this proves the claim.
+\end{proof}
+
+\subsection{Finite inner dimensions}
+A direct weight enumerator gives better numerical bounds than
+\eqref{eq:classes}. Choose any $g$ with $1\le g<p-t\le gt$,
+$t\ge2$ and take $N=p+g+1$, so there are no extra batches.
+Write $m_1,\ldots,m_g$ for the balanced group sizes, largest
+first, and $m_{g+1}=t$. The first unit is the common position
+of the defining circuits. Conditional on it taking value $v$,
+a group of $a$ other units contributes a polynomial
+\[
+ A_a^v(z)=\sum_{j=0}^a\binom aj z^{j+((j+v)\bmod 2)}
+         =\frac{(1+z)^{a+1}+(-1)^v(1-z)^{a+1}}{2}.
+\]
+Thus
+\begin{equation}\label{eq:hub}
+ 1+Z_+(z)=\sum_{v=0}^1 z^v A_{m_1-1}^v(z)
+                  \prod_{i=2}^{g+1} A_{m_i}^v(z).
+\end{equation}
+Substitution of $q=f$ into \eqref{eq:tilt} yields the following
+strict comparisons. The right side in the lower-bound column
+has been rounded down. The local construction and the values
+of $z$ suffice to check every entry.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$p$ & $t$ & $g$ & Rate & $z$ & $\DS$ & Lower bound on $\DW$\\
+\midrule
+32&7&24& $25/57$& .656 & 4 & 4.030527\\
+48&8&31& $1/2$& .669 & 4.5 & 4.660770\\
+64&10&43& $1/2$& .708 & 5.5 & 6.206853\\
+128&13&62& $115/191$ & .715 & 7 & 7.850233\\
+256&19&81& $237/338$ & .748& 10 & 10.722711\\
+640&28&124& $4/5$ & .812 & 14.5 & 15.001877\\
+1024&38&135& $17/20$ & .842 & 19.5 & 19.676706\\
+2048&53&231& $7/8$ & .880 & 27 & 27.620169\\
+3200&68&279& $9/10$ & .900 & 34.5 & 35.025211\\
+\bottomrule
+\end{tabular}
+\caption{A single split sweep has strictly smaller limiting
+weight than unrestricted whole-block search. The values in
+the last column are lower bounds, with no optimality claim for
+the displayed $z$. The exact optimum has formula~\eqref{eq:unlimited}.}
+\end{table}
+
+\paragraph{Interpretation.}
+For each row, $p$ is fixed while $B$ grows. The law of large
+numbers for types can require very large $B$ when $p$ is large.
+The table gives asymptotic statements and supplies no threshold
+for a finite sample. The comparison is independent of
+elimination speed and of how efficiently the whole plans are
+enumerated. The mechanism is the cost of leaving a dimension
+free. The final group of units offers $t$ dimensions at cost
+$t+1$ positions. Leaving degrees of freedom in complete groups
+of $p$ can impose far larger support even with many chances to
+choose the groups.

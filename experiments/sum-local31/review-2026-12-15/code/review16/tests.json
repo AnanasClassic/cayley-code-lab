@@ -1,0 +1,197 @@
+{
+  "greedy": {
+    "n": 8,
+    "r": 4,
+    "orders": 40320,
+    "bases": 48,
+    "min_relative_to_uniform": 0.8142857142857143,
+    "max_relative_to_uniform": 1.1857142857142857,
+    "balance": [
+      1,
+      32
+    ]
+  },
+  "occupancy": {
+    "labelings": 256,
+    "mean": "3/2",
+    "variance": "9/8",
+    "first_fifo_g1": "3/16",
+    "last_fifo_g1": "1",
+    "mean_retention": {
+      "1": "205/384",
+      "2": "169/192",
+      "3": "31/32",
+      "6": "1"
+    }
+  },
+  "constants": {
+    "delta": 0.11002786443835955,
+    "min_g1": {
+      "q": 0.2200557288767191,
+      "theta": 0.3585570512283562,
+      "E0": 0.11986537540105002,
+      "doubling": 1.5598885422465618,
+      "g": 1,
+      "stationary_z_constant_cost": 0.8308688521198613,
+      "slots_per_L": 1.2035593793757235
+    },
+    "threshold_225_g16": {
+      "q": 0.375,
+      "theta": 0.6780719051126377,
+      "E0": 0.022782998537517474,
+      "doubling": 1.25,
+      "g": 16,
+      "stationary_z_constant_cost": 18.231617763391682,
+      "slots_per_L": 0.877596283974718
+    },
+    "background48": 0.006641640781122504
+  },
+  "hypothetical": {
+    "p": "0.000009",
+    "base": "0.119865375401049988166948442399184269684553558420",
+    "candidate": "0.119863959051072193537338792623062952710219907446",
+    "tentative_difference": "0.000001416349977794629609649776121316974333650974",
+    "pn4096": "0.036864"
+  },
+  "toy_windows": {
+    "population": 14,
+    "ones": 5,
+    "key": 2,
+    "filter_length": 5,
+    "tau": 1,
+    "offsets": 7,
+    "support_patterns_exhausted": 2002,
+    "pass_key": 0.3956043956043956,
+    "pass_filter_given_key": 0.2474747474747475,
+    "pass_both": 0.0979020979020979,
+    "adjacent_both": 0.02047952047952048,
+    "no_usable_key": 0.024975024975024976,
+    "no_usable_key_and_filter_lower": 0.43756243756243757,
+    "any_offset_upper": 0.5624375624375625,
+    "exact_if_exhausted": 0.50999000999001,
+    "at_least_one_with_fresh_subsets": 0.5138439330829596
+  },
+  "actual_windows": {
+    "population": 600,
+    "ones": 221,
+    "key": 11,
+    "filter_length": 48,
+    "tau": 15,
+    "offsets": 537,
+    "support_patterns_exhausted": 0,
+    "pass_key": 0.006050589584476161,
+    "pass_filter_given_key": 0.21887484048025485,
+    "pass_both": 0.0013243218301137113,
+    "adjacent_both": 0.0007362715483151541,
+    "no_usable_key": 0.26460326285249686,
+    "no_usable_key_and_filter_lower": 0.6834807271258596,
+    "any_offset_upper": 0.31651927287414044,
+    "exact_if_exhausted": null,
+    "at_least_one_with_fresh_subsets": 0.5091575811164138
+  },
+  "toy_tables": {
+    "labelings": 4096,
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "comparisons_of_passes": 12288
+  },
+  "archived_case": {
+    "id": "area26-1200-600-00",
+    "matrix_sha256": "05de082a57a84cd23aa060ee2b03e2988825571babb285fb8eac3aca7fee851d",
+    "windows": 16,
+    "pairs_per_half": 44850,
+    "g": 16,
+    "P": 512,
+    "b": 11,
+    "direct_slots": 32768,
+    "suffix_slots": 64,
+    "total_matched_ids": 11359972,
+    "mean": 709998.25,
+    "passed": 75705,
+    "offset_M_F": [
+      [
+        0,
+        709598,
+        4667
+      ],
+      [
+        35,
+        709221,
+        4858
+      ],
+      [
+        71,
+        711010,
+        4693
+      ],
+      [
+        107,
+        710858,
+        4760
+      ],
+      [
+        142,
+        712518,
+        4755
+      ],
+      [
+        178,
+        710548,
+        4796
+      ],
+      [
+        214,
+        708626,
+        4701
+      ],
+      [
+        250,
+        710338,
+        4810
+      ],
+      [
+        285,
+        709849,
+        4646
+      ],
+      [
+        321,
+        710270,
+        4720
+      ],
+      [
+        357,
+        708165,
+        4700
+      ],
+      [
+        393,
+        710603,
+        4723
+      ],
+      [
+        428,
+        707596,
+        4736
+      ],
+      [
+        464,
+        709366,
+        4696
+      ],
+      [
+        500,
+        710071,
+        4716
+      ],
+      [
+        536,
+        711335,
+        4728
+      ]
+    ]
+  }
+}

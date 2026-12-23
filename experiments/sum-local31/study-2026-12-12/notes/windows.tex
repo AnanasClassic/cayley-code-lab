@@ -1,0 +1,85 @@
+\input{style}
+\renewcommand{\docname}{The price of sliding windows}
+\renewcommand{\docsection}{Binary support covers and minimum distance}
+\hypersetup{pdftitle={The price of sliding windows for binary support covers}}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace COMBINATORICS AND CODING}
+{The price of sliding windows\\for binary support covers}
+{Exact prices, a normal form and the cost of certifying minimum distance}
+
+\noindent\textbf{Abstract.}
+A local query specifies a start on a circle and a binary pattern on
+$m$ consecutive positions. It hits every word agreeing there. We seek
+to hit all words of weight at most $W$ on $n$ positions. At each
+start, the queried patterns form a lower ideal for the order given by
+all prefix counts. We show that any such cover can be reduced to
+one described by a single reference word and a priority order.
+For $m\mid n$ the cheapest disjoint schedule is optimal even
+among overlapping windows with arbitrary inclusion ideals. For
+all $m\le n$ we give the optimal order of the price at densities
+bounded away from zero and one half. A separate construction
+concentrates undecided cases on cycles with prescribed local weights.
+In exact distance experiments on 320 binary codes, two local
+restrictions together cut the mean capped time from 520 to 387 ms.
+A more flexible solver averaged 151 ms on the same inputs.
+
+\paragraph{Motivation.}
+For a full-row-rank generator $G$ of $\ker H$, a local pattern $y$
+on $U$ asks for all messages $u$ with $uG_U=y$. A consistent query
+has $2^{k-\operatorname{rank}G_U}$ answers, where $k$ is the row
+count of $G$. A covering schedule allows us to check a proposed
+minimum distance by considering only these answers, removing the
+zero word and recomputing the full weights. This interpretation
+requires no symmetry of the code. A projection query has a natural
+combinatorial price of one, including an inconsistent query.
+For a random uniform $k$-subspace, a fixed pattern of length $m$
+has expected nonzero answer count
+\[
+  \frac{2^k-1}{2^n-1}\left(2^{n-m}-\mathbf 1_{\{y=0\}}\right).
+\]
+Each fixed nonzero word belongs to the subspace with the indicated
+probability by symmetry. Actual algorithms can filter patterns
+in batches, exploit rank and choose the windows from $H$ itself.
+We measure their times separately.
+
+\paragraph{Context.}
+The sliding-window method goes back to Evseev and is reviewed
+in~\cite[Sec.~III.A]{dumer}. Prefix restrictions exploiting cyclic
+code symmetry appear in recent work of Duplichan~\cite{dup}.
+Other exact methods choose several information sets or partial
+information sets~\cite{bb,her}. We ask how far one can reduce the
+\emph{sum of local pattern counts} with a common coordinate order.
+The lower bounds concern code-independent covers. Timing comparisons
+are between specific implementations and include competing
+code-dependent approaches.
+
+\input{windows-normal}
+\input{windows-price}
+\input{windows-upper}
+\input{windows-quota}
+\input{windows-experiments}
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{dumer} I. Dumer, A. A. Kovalev and L. P. Pryadko.
+Distance verification for classical and quantum LDPC codes.
+\arx{1611.07164}. See also their reference 37, G. S. Evseev,
+\emph{Probl. Peredachi Informacii} 19 (1983), no. 1, 3--8.
+\bibitem{dup} S. Duplichan.
+A database of binary cyclic codes for constructions, and 666 improved binary linear codes.
+\arx{2612.07889}, Theorem 1.
+\bibitem{bb} S. Bouyuklieva and I. Bouyukliev.
+An extension of the Brouwer--Zimmermann algorithm for calculating the
+minimum weight of a linear code. \emph{Mathematics} 9 (2021), 2354.
+\dlink{10.3390/math9192354}.
+\bibitem{her} F. Hernando, F. D. Igual and G. Quintana-Ortí.
+Fast algorithms for the computation of the minimum distance of a random
+linear code. \arx{1603.06757}.
+\bibitem{akian} M. Akian, S. Gaubert and A. Guterman.
+Tropical polyhedra are equivalent to mean payoff games. \arx{0912.2462}.
+\bibitem{sparre} E. Sparre Andersen. On the fluctuations of sums of
+random variables. \emph{Math. Scand.} 1 (1953), 263--285.
+\dlink{10.7146/math.scand.a-10385}.
+\end{thebibliography}
+\endgroup
+\end{document}

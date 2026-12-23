@@ -1,0 +1,127 @@
+\section{Model and two kinds of order}\label{sec:setup}
+All logarithms used for entropy have base two. A fixed injective
+binary encoder has input $u\in V=\F^p$ and $N$ nonzero linear
+forms as output coordinates. Write $W(u)$ for its binary weight.
+Use $B$ copies of this encoder on a uniform $K$-dimensional
+binary subspace $\C\subset V^B$, where
+\[
+  1\le t<p,\qquad K=(p-t)B,\qquad f=t/p,\qquad n=NB .
+\]
+Take $fB$ integral. The final code has length $n$ and rate
+$(p-t)/N$. In Sections~\ref{sec:setup}--\ref{sec:simplex},
+$p,N,t$ are fixed and $B\to\infty$. All limits for random
+codes are in probability. We normalize weights by $B$. To get
+relative Hamming weights divide by $N$ once more.
+
+A plan is a physical set of $K$ independent linear measurements
+on $V^B$. On $\C$ it can lose rank. Keep a maximal independent
+subset and extend it greedily to a basis of the restricted
+columns. An information set is this final basis of physical
+positions. Reading a single one on it and zeros elsewhere gives
+a systematic row. A \emph{sweep} tests all $K$ such rows.
+Reading at most $a$ ones tests sums of at most $a$ rows.
+
+\begin{itemize}
+\item A \emph{whole plan} takes a basis of all $p$ degrees of
+freedom in $(1-f)B$ blocks, leaving $fB$ blocks free.
+\item A \emph{split plan} may use any number of independent
+physical readings in each block. Whole plans are included.
+\end{itemize}
+
+For a list of plans chosen independently of $\C$, the number of
+plans is the budget. The list may use the inner structure. Each
+plan permits $o(B)$ further exchanges of physical positions and
+sums of $o(B)$ rows, with these local decisions allowed to use
+the entire code. Unless otherwise specified the upper bounds
+on performance cover all these options and the constructions for
+attainment use only single rows. With unlimited whole plans we
+allow arbitrary dependence on $\C$ even in the initial choice.
+
+\paragraph{Identifying the blocks.}
+For an inner encoder whose column matroid is connected, any two
+positions are joined by a chain of minimal dependencies, called
+circuits. Each circuit has size at most $p+1$. A nonzero
+ambient form vanishes on $\C$ with probability at most $2^{-K}$.
+A union bound over $O(n^{p+1})$ subsets shows that with high
+probability every dependence of size at most $p+1$ after
+restriction was already present before it. Hence a generator
+computed from the parity checks allows recovery of the blocks
+and their local linear relations in polynomial time for fixed $p$.
+This argument gives poor constants. Section~\ref{sec:exact} uses
+only relations of size three for a specific family.
+
+\paragraph{Rank repair.}
+We can sample $\C$ by taking $K$ independent uniform random
+vectors in $V^B$ and conditioning on their linear independence.
+Failure has probability at most $2^{-tB}$. On a prescribed plan
+the unconditioned restriction is a fair square matrix. Its
+nullity is at least $s$ with probability at most
+$c_\infty^{-1}2^{-s^2}$, where
+$c_\infty=\prod_{j\ge1}(1-2^{-j})>0$.
+Indeed there are at most $c_\infty^{-1}2^{s(K-s)}$
+possible $s$-dimensional kernels of this kind, each annihilated
+with probability $2^{-Ks}$. Taking $s=\lceil\sqrt{2n}\rceil$
+works simultaneously for all at most $2^n$ physical plans.
+Consequently every allowed candidate has $o(B)$ ones on the
+original measurements. For whole plans it is nonzero on at
+most $fB+o(B)$ blocks.
+
+\subsection{Single-sweep values}
+Let $d_j$ be the least support size of a $j$-dimensional subspace
+of the inner code, with $d_0=0$ \cite{wei}. Put
+\[
+ \DS=\frac12\min\left\{\sum_{j=0}^p z_jd_j:
+     z_j\ge0,\ \sum_j z_j=1,\ \sum_j jz_j=t\right\}.
+\]
+\begin{proposition}\label{prop:split}
+For $2^{o(B)}$ preselected plans the optimal limiting weight is
+$\DS$ in the split class and $fN/2$ in the whole class.
+One suitably chosen sweep attains each value.
+\end{proposition}
+\begin{proof}
+A subspace attaining $d_j$ is the kernel of $p-j$ independent
+physical readings. Indeed, annihilating the positions outside
+the support leaves a space containing it. If the dimension were
+larger, imposing one more nonconstant position would still
+leave at least $j$ dimensions and strictly reduce the support.
+A rational optimal mixture can be rounded, using $O(1)$ blocks
+to make the total dimension exactly $tB$.
+
+For a prescribed pattern of measured bits the input fiber is a
+product of affine spaces of total dimension $tB$. Under its
+uniform law the mean local weight for a zero reading is half
+the support of the residual space. Any other reading only
+changes constant positions and can increase that mean.
+With $o(B)$ nonzero readings the change is $o(B)$.
+Bounded independent block weights differ from their joint mean
+by more than $\epsilon B$ on a fraction $2^{-\Omega_\epsilon(B)}$
+of this fiber. Each fixed nonzero word belongs to $\C$ with
+probability
+\begin{equation}\label{eq:mass}
+ \pi_B=\frac{2^K-1}{2^{pB}-1}=(1+o(1))2^{-tB}.
+\end{equation}
+Multiplying by the fiber size $2^{tB}$ and summing over the
+subexponential number of patterns and plans proves concentration
+for all their nonzero candidate words. Rank repair ensures that a
+sweep supplies such words. For a whole plan $d_p=N$.
+\end{proof}
+
+\subsection{Types of words on the sampled code}
+Write $P$ for a probability law on $V$, $H(P)$ for its entropy
+and $D(P)=\sum_u P(u)W(u)$. A type close to $P$ has
+$2^{B[H(P)+o(1)]}$ words in the ambient space, with polynomial
+factors for fixed $p$. There are polynomially many types.
+Equation~\eqref{eq:mass} excludes all nonzero words of entropy
+below $t-\epsilon$ with high probability. For types converging
+to a law of entropy above $t$, the count of words in $\C$
+concentrates at its mean. For two distinct nonzero input words
+the probability that both belong is
+$\pi_B(2^K-2)/(2^{pB}-2)\le\pi_B^2$.
+Thus the variance is at most the mean. Approximating boundary
+laws by a mixture with the uniform law gives the distance limit
+\begin{equation}\label{eq:true}
+  D_*=\min_{H(P)\ge t}D(P).
+\end{equation}
+These are standard type and random linear code arguments
+\cite{types,barg}. We will also need a rank statement conditional
+on a particular word belonging to the subcode.

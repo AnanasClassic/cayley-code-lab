@@ -1,0 +1,138 @@
+\section{Computational checks}
+\paragraph{Finite covers.}
+We enumerated the normal form by subset dynamic programming for
+all $1\le m\le n\le8$, $0\le W\le n$. For $n\le6$ we independently
+branched on an unhit word, adding the principal ideal of its
+restriction at each possible origin in turn. At $n=7,8$ we solved
+a binary program in the original pattern variables, with a coverage
+inequality per word, closure under deletions and moving a one
+one step to the right, and relative gap set to zero.
+All 240 prices agreed. For the 123 divisible triples we also
+removed the moves to the right from the independent check.
+All prices then agreed with Theorem~\ref{win:trans}.
+
+\begin{center}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$ & $m$ & $W$ & Hinge bound & Optimum & \eqref{win:arc} & Total only\\\midrule
+7 & 4 & 2 & $15/4$ & 7 & 14 & 35\\
+8 & 4 & 3 & 10 & 10 & 24 & 40\\
+8 & 5 & 3 & $48/5$ & 20 & 32 & 48\\
+8 & 6 & 3 & $56/3$ & 37 & 64 & 176\\
+12 & 6 & 4 & 28 & 29 & 66 & 264\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last row uses the transversal formula directly. The last two
+columns use all $n$ origins, with $h=1$. At $(8,6,3)$ one optimal
+schedule starts at 1, 3 and 7. The respective caps are
+$(0,0,1,2,2,2)$, $(1,2,2,2,2,2)$ and $(0,0,0,0,1,2)$.
+Their costs are 11, 22 and 4.
+
+The finite descent procedure also agreed with word enumeration on
+5,200 random schedules, including 734 noncovers. We independently
+counted~\eqref{win:arc} by prefix dynamic programming for 8,639
+chunk profiles through length 24. Formula~\eqref{win:tie} and the
+2,773 applicable top-layer identities all held. An additional
+check of Theorem~\ref{win:cycles} inspected 1,452,678 supports on
+1,250 random designs through length 13, including 324 designs with
+multiple cycles. Of the inspected supports, 13,257 survived the
+first phase. All met the residual conditions. These checks serve
+to detect mistakes in the formulas and implementations.
+
+\subsection{End-to-end proof time}
+A C++17 program takes $H$ and a seed. It first obtains a word by
+systematic basis exchanges and low-order sums, then selects the
+thresholds for one or more certification stages. Within a projection
+it groups patterns by weight. Each layer is represented by two
+ordered lists. Upper and lower prefix bounds become intervals for
+the positions of the successive ones. Equal binary tags enforce
+the linear consistency equations. Any unobserved kernel of the
+projection is enumerated when lifting a matching pair. The program
+checks each improving word on the original $H$. A completed run
+requires a nonzero word and a matching lower bound.
+
+\paragraph{Methods.}
+$A$ uses~\eqref{win:arc} with chunks ending at $\lfloor jn/a\rfloor$,
+$a\le15$ and the endpoint in chunks chosen separately at each start.
+The same discrepancy in \emph{chunk count} proves coverage for unequal
+chunk lengths. Truncating a final chunk only relaxes the last weight
+test. $I$ uses~\eqref{win:quota}--\eqref{win:strict} and
+\eqref{win:product} with $a\le16$, $\gcd(a,b)=1$ and cumulative
+quotas $\lfloor jW/a\rfloor$. The planner varies chunk lengths,
+window widths and ordering. The controls $I_p$ and $A_p$ remove
+the proper prefix constraints in the first phase. $I_e$ discards
+the internal restrictions on the residual layer. $I_{pe}$ drops both.
+These controls use the same pricing logic as the restricted arm.
+If the relaxed table would exceed capacity, the implementation
+falls back to the restricted table. There were 13, 19, 27 and 95
+such layer substitutions in $I_p,I_e,I_{pe}$ and $A_p$ respectively.
+
+Our earlier solver $F$ can optimize over other overlapping
+projections with bounded coordinate loads, search for parity-check
+supports and use verified shifts, intersection bounds and affine
+conditions near the final weight. $M$ adds $I$ to this solver when
+a time estimate favours it. All variants share the direct enumeration
+fallback for small problems and for unsupported plans. The special
+window rule was actually used on 694 of 960 trajectories for each
+forced variant and on 13 for $M$. The cost estimator never decides
+the validity of a certificate.
+
+\paragraph{Design.}
+The held-out panel used 320 matrices, with lengths 85--160 and
+dimensions 29--96. There were twenty in each of sixteen families:
+dense, biased Bernoulli, planted, even, self-dual, double circulant,
+dense and sparse quasi-cyclic, layered permutation, random edge
+swaps, mixed check rows, irregular sparse, shortened BCH, punctured
+Reed--Muller, direct sum and repeated coordinates. We checked for
+duplicate reduced row spaces in fixed coordinates. This does not
+exclude permutation-equivalent codes. The method order was randomized
+within each matrix and seed. Eleven variants, including two extra
+diagnostics, and three seeds gave 10,560 runs. Each run used one
+pinned CPU thread on an AMD EPYC 9554, GCC 11.5.0 with
+\texttt{-O3 -march=native}. The five-second clock included start-up,
+input, initial search and planning. Any incomplete proof incurred
+the cap. At least one run certified the distance on every matrix.
+
+\begin{table}[H]
+\centering\small
+\caption{Seven comparisons fixed before the run. Times are capped
+means in milliseconds. Negative differences favour the first arm.
+Wins, ties and losses are based on the means of three starts per matrix.}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Pair & First & Control & Difference & 95\% interval & W / T / L & Adjusted $p$\\
+\midrule
+$I-I_p$    &387&479&$-92$&$[-119,-67]$&249 / 5 / 66&$<0.001$\\
+$I-I_e$    &387&452&$-65$&$[-87,-45]$&253 / 5 / 62&$<0.001$\\
+$I-I_{pe}$ &387&520&$-133$&$[-169,-99]$&266 / 5 / 49&$<0.001$\\
+$A-A_p$    &394&589&$-195$&$[-247,-147]$&241 / 5 / 74&$<0.001$\\
+$I-A$      &387&394&$-7$&$[-43,27]$&150 / 5 / 165&0.711\\
+$I-F$      &387&151&$+236$&$[172,304]$&49 / 0 / 271&$<0.001$\\
+$M-F$      &153&151&$+2$&$[-0.5,4.1]$&85 / 1 / 234&0.341\\
+\bottomrule
+\end{tabular}
+\end{table}
+The paired percentile intervals use 20,000 bootstrap samples,
+resampling matrices within families. The two-sided sign-flip
+comparisons use 200,000 draws on matrix differences and a Holm
+adjustment over the seven comparisons. Intervals are marginal.
+Randomization results require sign symmetry under the corresponding
+null. All runs used the same target distribution. Conclusions
+depend on the family weights and on the cap. The design and
+checksums were saved locally, without an external registration.
+
+\paragraph{Attribution.}
+$I$ completed 932 proofs, $I_{pe}$ 907, $A$ 935 and $F$ 957 of 960.
+On the 639 completed matched $I,I_{pe}$ trajectories with identical
+windows and layer order where the new method was used, full checks
+fell from 11.57 to 5.27 billion. In the 619 corresponding $A,A_p$
+pairs they fell from 14.14 to 5.72 billion. These selected subsets
+diagnose the mechanism. Timing estimates use all matrices. We
+replayed the certificates, checking the ranks, bounds, cap logic
+and returned words. Dual weight enumerators gave 52,372 exact
+counts and 258,329 upper bounds for restricted layers.
+The reductions explain a gain within each family of schedules.
+The flexible solver remains faster overall, particularly on codes
+where its shift test succeeds. We found no evidence that adding
+$I$ to its menu improves the overall capped time.

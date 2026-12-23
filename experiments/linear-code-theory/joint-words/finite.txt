@@ -1,0 +1,16 @@
+generator: all 256 matrices 2x4, 3840 candidate probabilities, joint rank OK
+quadruples: matrices conditional on Hx=0 = 16384 tuples = 96
+intersection, shared slots: [((0, 0), 1152), ((1, 0), 2304), ((2, 0), 2592), ((2, 1), 864), ((3, 0), 864), ((3, 1), 768), ((3, 2), 576), ((3, 4), 96)]
+E[Z] = 3/32 E[Z^2] = 3741/8192 both counts agree
+n=24 k=12 trials=64 seed=170012 weight=5 empty=0
+ m=8  rank_sum=363  full=0  contains_min=19
+ m=12  rank_sum=447  full=0  contains_min=30
+ m=16  rank_sum=502  full=1  contains_min=38
+n=24 k=12 trials=64 seed=170012 weight=6 empty=0
+ m=8  rank_sum=448  full=0  contains_min=11
+ m=12  rank_sum=586  full=0  contains_min=28
+ m=16  rank_sum=657  full=0  contains_min=36
+n=24 k=12 trials=64 seed=170012 weight=7 empty=0
+ m=8  rank_sum=480  full=0  contains_min=14
+ m=12  rank_sum=673  full=9  contains_min=48
+ m=16  rank_sum=753  full=52  contains_min=59

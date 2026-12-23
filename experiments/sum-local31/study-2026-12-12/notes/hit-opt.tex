@@ -1,0 +1,167 @@
+\section{When the expected count predicts a first hit}
+\label{sec:hit-opt}
+
+Consider two disjoint pools of nonzero information vectors with
+prescribed additive costs. For $u$ on the left and $v$ on the right
+the known cost of $u+v$ is $a(u)+b(v)$. The random coordinates
+are still the product of this message by a uniform matrix.
+Split them into an address of $h$ bits and an independent remainder,
+with $B=2^h$. For address difference $z$ and cost $c$, a prescribed
+subset $E_{z,c}$ of possible remainders constitutes a hit.
+Write $q_{z,c}$ for its uniform probability. This allows a signature
+filter as part of the remainder test. In the case
+of a signature cap $\tau$, signature length $p$ and a total weight
+bound $w$ with $r$ random positions, the probability is
+\[
+ q_{z,c}=2^{-(r-h)}\sum_{s=0}^{\tau}\binom ps
+                         \sum_{j=0}^{w-c-\wt(z)-s}\binom{r-h-p}j .
+\]
+An empty sum is zero. Assume that $q_{z,c}$ is nonincreasing in
+$c$ and that one set of $P$ offsets $Z_\star$ maximizes
+$\sum_{z\in Z}q_{z,c}$ at every $c$. These conditions hold for
+the displayed formula by taking the smallest address weights.
+Put $g_c=B^{-1}\sum_{z\in Z_\star}q_{z,c}$.
+
+\paragraph{Class of policies.}
+Before sampling the matrix, choose up to $M$ left and $J$ right
+records, and a fixed set of $P$ distinct address offsets for
+each right record. Assume the pools have at least the indicated
+sizes. Each address retains up to $K$ left records, chosen by a
+rule using the left addresses and known costs. A right query checks
+the records retained at its address plus each of its offsets.
+All selected records and address choices are independent of
+the remaining columns of the matrix. Let $X$ count distinct hits.
+Disjoint information positions make each ordered pair a distinct
+nonzero message.
+
+Order the pools by cost as $(a_i)$ and $(b_j)$. The priority policy
+chooses the cheapest $M$ and $J$, retains the cheapest $K$ left
+records per address and uses $Z_\star$. Ties are settled by fixed
+orders. Put
+\[
+   s_i=\sum_{j=1}^J g_{a_i+b_j},\qquad s_{M+1}=0,\qquad
+   U=\sum_{i=1}^{\min(M,BK)}s_i .
+\]
+Write $T_i$ for the total occupied slots after inserting the first
+$i$ left records in priority order. The mean hit count under this
+policy is
+\begin{equation}\label{eq:mu-priority}
+                  \mu=\sum_{i=1}^M(s_i-s_{i+1})\mathbb E T_i .
+\end{equation}
+Indeed, given the left addresses each right address is uniform.
+A retained left record of rank $i$ has expected contribution $s_i$.
+The conditional mean follows by summation by parts.
+
+\begin{theorem}[Uniform comparison to other fixed lists]\label{th:fixedlists}
+Suppose $B\to\infty$ and all left records have weight
+$d=o(\log B)$ or less in a common basis. Let $\mu^{\rm opt}$ be the
+supremum of the mean hit count over the class above. Then
+\[
+       0\le \mu^{\rm opt}-\mu=o(U/\sqrt K),
+            \qquad U/2\le\mu\le U .
+\]
+For $U=0$ all policies have zero mean. In particular the gap
+is smaller than the leading capacity loss at saturation for
+large $K$.
+\end{theorem}
+\begin{proof}
+For a fixed selection, using the best offsets and retaining the
+cheapest records can only increase the conditional mean. Fill
+unused selection budgets, which cannot reduce that mean.
+Apply~\eqref{eq:mu-priority} to the resulting ordered lists.
+Their $i$th left and $j$th right costs are at least $a_i,b_j$.
+Replacing the conditional values of retained records by $s_i$
+therefore bounds the mean above. The only possible advantage is
+in the occupancies of the prefixes. By Theorem~\ref{th:capacity}
+the difference between the two expected occupancies of any prefix
+is $o(\min(i,BK)/\sqrt K)$ uniformly. Summation gives the first
+claim because all $s_i-s_{i+1}$ are nonnegative.
+
+For a finite lower bound put $x=i/B$. The load $D$ of a fixed
+address in the prefix has mean $x$ and variance $x(1-1/B)$ by
+pairwise independence. It follows that
+\[
+ \mathbb ET_i\ge\frac B2
+           \big(x+K-\sqrt{(x-K)^2+x(1-1/B)}\big)
+           \ge\frac12\min(i,BK).
+\]
+The first inequality uses $2\min(D,K)=D+K-|D-K|$.
+For the second, the square root is at most $\max(x,K)$ since
+$K\ge1$. The upper bound follows from $T_i\le\min(i,BK)$.
+\end{proof}
+
+Define $q_\star$ to be the maximum $q_{z,c}$ over possible pairs
+and offsets. Let $\pi^{\rm opt}$ be the supremum of the probabilities
+of at least one hit over the same class. An extra sparsity condition
+on the \emph{whole} messages will be needed. One can use the sum
+of the two order bounds when each side has its own basis.
+
+\begin{theorem}[A first hit in a capped table]\label{th:first}
+Under the assumptions of Theorem~\ref{th:fixedlists}, suppose also
+that $KPq_\star\to0$, and all candidate messages have weight at
+most $d'=o(\log(1/q_\star))$ in one common basis.
+For $\mu>0$, the priority policy satisfies
+\[
+       \Pr(X>0)=(1+o(1))(1-e^{-\mu})=(1+o(1))\pi^{\rm opt}.
+\]
+For bounded $\mu$ the hit count is within $o(1)$ in total variation
+of a Poisson variable of mean $\mu$.
+\end{theorem}
+\begin{proof}
+Reveal all addresses. The remaining matrix is still independent
+and uniform. The distinct messages in the retained pairs now have
+individual acceptance sets. Denote the conditional mean of $X$ by
+$\Lambda$ and its conditional mean given the left addresses alone
+by $L$. For the priority policy, \eqref{eq:mu-priority} before
+expectation and Theorem~\ref{th:capacity} imply
+\[
+      \|L-\mu\|_2\le
+        \sum_{i=1}^M(s_i-s_{i+1})\|T_i-\mathbb E T_i\|_2
+            =o(U/\sqrt K).
+\]
+Given the left addresses, the contributions to $\Lambda$ from
+different right records are pairwise independent because their
+addresses are. Each contribution lies in $[0,KPq_\star]$.
+Consequently
+\begin{equation}\label{eq:lambda-var}
+     \operatorname{Var}\Lambda
+           \le KP q_\star\mu + o(\mu^2/K).
+\end{equation}
+For bounded $\mu$, this gives $\mathbb E|\Lambda-\mu|\to0$.
+On bounded ranges of $\Lambda$, Theorem~\ref{th:rare} applied
+conditionally gives a uniform Poisson approximation. The probability
+of the omitted range tends to zero by choosing a fixed upper bound
+strictly above $\sup\mu$. The distance between two Poisson laws
+is at most the absolute difference of their means by a coupling
+using an independent increment. This proves the total variation
+claim.
+
+For $\mu\to0$, conditional pairwise independence gives the sharper
+bound $\Pr(X>0)\ge\mu-\mathbb E\Lambda^2/2=(1-o(1))\mu$
+by~\eqref{eq:lambda-var}. For $\mu\to\infty$, the same variance
+bound yields $\Lambda/\mu\to1$ in probability. The conditional
+probability of zero is at most $1/\Lambda$ when $\Lambda>0$.
+This proves the claimed probability for the priority policy.
+
+For any other admissible policy denote the corresponding conditional
+mean by $\Lambda'$. The last part of Theorem~\ref{th:rare} applies
+uniformly to every set of candidate pairs revealed by the addresses,
+including arbitrary sizes of $\Lambda'$. By concavity,
+\[
+   \Pr(X'>0)\le(1+o(1))\,\mathbb E(1-e^{-\Lambda'})
+       \le(1+o(1))(1-e^{-\mu^{\rm opt}}).
+\]
+Theorem~\ref{th:fixedlists} gives $\mu^{\rm opt}/\mu\to1$.
+This is sufficient also when the probability tends to zero.
+\end{proof}
+
+\paragraph{Scope.}
+The table can be constructed for a prescribed code, but the
+probability calculation samples the matrix once for that table.
+It does not describe repeated pivot exchanges on that same
+matrix. Loading records left over from earlier tables or using
+the remaining random coordinates to choose the lists would break
+the conditioning argument. The comparison fixes list lengths,
+capacity and query count, and makes no assertion about processor
+time.
+

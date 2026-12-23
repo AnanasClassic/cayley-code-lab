@@ -1,0 +1,4238 @@
+[
+  {
+    "id": "matdev00000",
+    "stage": "matdev",
+    "family": "parity4",
+    "seed": 995823117,
+    "n": 352,
+    "k": 98,
+    "r": 254,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "87f04a68098b636b3ed8ae82aae5d04e63efa00c08f7f5b5cc1160605430f811",
+    "rref_sha256": "fd5f1cd076acdc98d71041cbb61e92c170ed99340587120e8ffd06d5e0312d2c",
+    "rref": "fd5f1cd076acdc98d71041cbb61e92c170ed99340587120e8ffd06d5e0312d2c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev00001",
+    "stage": "matdev",
+    "family": "parity4",
+    "seed": 995823118,
+    "n": 352,
+    "k": 137,
+    "r": 215,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "72bcb0c0cf61978ad97bb2f13f6cb3e1fa25cb24f65ec4a41305f3c54f14ac27",
+    "rref_sha256": "26c34cfc7049e18a4c79ac5a3f6c982fd1b05ad4a702ed8ad58f4a6087391910",
+    "rref": "26c34cfc7049e18a4c79ac5a3f6c982fd1b05ad4a702ed8ad58f4a6087391910",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev00002",
+    "stage": "matdev",
+    "family": "parity4",
+    "seed": 995823119,
+    "n": 352,
+    "k": 180,
+    "r": 172,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "42f3098f3523768c9b4af7377b03685bbad4ae0961fa2b6ec6cb36ee1fd4cc14",
+    "rref_sha256": "903002bc589d4dbaebfce44a8a7ae151522873f7ceb583a41621bc4932b20fc1",
+    "rref": "903002bc589d4dbaebfce44a8a7ae151522873f7ceb583a41621bc4932b20fc1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev00003",
+    "stage": "matdev",
+    "family": "parity4",
+    "seed": 995823120,
+    "n": 524,
+    "k": 145,
+    "r": 379,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "b0e88e0b28bdbd1c06cbe8c314994d2f2c07d4d8d465c22eadbfc65239099964",
+    "rref_sha256": "f3b7d85201381ef03546e76443d6f2ba5a0458f1377b5b733b99627f400c910a",
+    "rref": "f3b7d85201381ef03546e76443d6f2ba5a0458f1377b5b733b99627f400c910a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev00004",
+    "stage": "matdev",
+    "family": "parity4",
+    "seed": 995823121,
+    "n": 524,
+    "k": 204,
+    "r": 320,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "ec2a0ff8eb56e9a00c2f6409f1722e9f3b5870f924e4df76975c24f3e51523cd",
+    "rref_sha256": "e08feafcf653b3c7f24cf6ba130956e7e7e1ac129a8ccb0f4fb8de2d8951999e",
+    "rref": "e08feafcf653b3c7f24cf6ba130956e7e7e1ac129a8ccb0f4fb8de2d8951999e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev00005",
+    "stage": "matdev",
+    "family": "parity4",
+    "seed": 995823122,
+    "n": 524,
+    "k": 267,
+    "r": 257,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "be8adbf5516e0f1b19a7846db195ea2b0518ef2762282684d60063e27fa9b60c",
+    "rref_sha256": "fa15d41134e8174489c45e15c0b1f6a132c2e8bce1ede7aa3d75de56a1b80f79",
+    "rref": "fa15d41134e8174489c45e15c0b1f6a132c2e8bce1ede7aa3d75de56a1b80f79",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev01000",
+    "stage": "matdev",
+    "family": "parity5",
+    "seed": 995824117,
+    "n": 330,
+    "k": 98,
+    "r": 232,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "b4aa4c60afe6a23e2c0e13d68fdf4579c88451334d97376cc82507beb5f24fdb",
+    "rref_sha256": "5390658790b4143931e5734d48acd2ff4adc305ab5cefc67d94de3411e25130e",
+    "rref": "5390658790b4143931e5734d48acd2ff4adc305ab5cefc67d94de3411e25130e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev01001",
+    "stage": "matdev",
+    "family": "parity5",
+    "seed": 995824118,
+    "n": 330,
+    "k": 137,
+    "r": 193,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "71e09d5ed640be6246ca3604c96762746ab946d78ad9c5cf3fd6da7a46ee0df9",
+    "rref_sha256": "4b52c9c78f4a30eae6ecbda26e3191d9bcf75c215b2cd2c360a3403cf3d3b222",
+    "rref": "4b52c9c78f4a30eae6ecbda26e3191d9bcf75c215b2cd2c360a3403cf3d3b222",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev01002",
+    "stage": "matdev",
+    "family": "parity5",
+    "seed": 995824119,
+    "n": 330,
+    "k": 180,
+    "r": 150,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "f42638e02782dd8f39a1f0aa569a852e8fb7d2d4ce9f0bb6c6d2ec61b93a6155",
+    "rref_sha256": "a2d6b46eb4fbc7b6f9e37a71c3f985178b4241e49c579ca12bd60c678684290b",
+    "rref": "a2d6b46eb4fbc7b6f9e37a71c3f985178b4241e49c579ca12bd60c678684290b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev01003",
+    "stage": "matdev",
+    "family": "parity5",
+    "seed": 995824120,
+    "n": 490,
+    "k": 145,
+    "r": 345,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "f8f33ace89dbfe5d9247d5719cf6c9085064f82931636798bceca3003cd78aff",
+    "rref_sha256": "fb202f1f3454963603ddf448a50e0f5ef4d2dc35796d69f49c206988c6ec9ece",
+    "rref": "fb202f1f3454963603ddf448a50e0f5ef4d2dc35796d69f49c206988c6ec9ece",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev01004",
+    "stage": "matdev",
+    "family": "parity5",
+    "seed": 995824121,
+    "n": 490,
+    "k": 204,
+    "r": 286,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "8449795892b282616cc04114b2e70cd4d0265393ab8babc2fc5ca357332bf3a3",
+    "rref_sha256": "0c7c6a484cbda736191d79a1b5fcb783900f948b5246eba34a19a27f2f8cc716",
+    "rref": "0c7c6a484cbda736191d79a1b5fcb783900f948b5246eba34a19a27f2f8cc716",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev01005",
+    "stage": "matdev",
+    "family": "parity5",
+    "seed": 995824122,
+    "n": 490,
+    "k": 267,
+    "r": 223,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "46864bbf8e7ebe73968cca90476f30d5bb2ded51f9f8e8173fa86b40f66db365",
+    "rref_sha256": "d18c04f960c52fa648ae6488be48812a4da7aa43561d7483be9c34031cc59095",
+    "rref": "d18c04f960c52fa648ae6488be48812a4da7aa43561d7483be9c34031cc59095",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev02000",
+    "stage": "matdev",
+    "family": "parity6",
+    "seed": 995825117,
+    "n": 318,
+    "k": 98,
+    "r": 220,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "d8a418649caf46797c5a38b28672031c33c7f464eabc3a8fcb6cc2668ed49152",
+    "rref_sha256": "0e7f6f1215f461d1e8140f7b203fa8dada6ecbc2390e3533fa685a137ef96c18",
+    "rref": "0e7f6f1215f461d1e8140f7b203fa8dada6ecbc2390e3533fa685a137ef96c18",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev02001",
+    "stage": "matdev",
+    "family": "parity6",
+    "seed": 995825118,
+    "n": 318,
+    "k": 138,
+    "r": 180,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "83241f45cc0dd79237afe023bbf9f0335bff688b624c0aa6b61f3df35052e580",
+    "rref_sha256": "3865354afb6080bd8d044819c89b78485b06da304edf445a9eabfe76633f864d",
+    "rref": "3865354afb6080bd8d044819c89b78485b06da304edf445a9eabfe76633f864d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev02002",
+    "stage": "matdev",
+    "family": "parity6",
+    "seed": 995825119,
+    "n": 318,
+    "k": 180,
+    "r": 138,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "14910f5ed8947755a2ca980ef9f4a13695d1bd7d97868f9675ec10934a23541d",
+    "rref_sha256": "a53a6a935c21d141a3379ab7bb6372c8355584242406970363598ac703bae4bb",
+    "rref": "a53a6a935c21d141a3379ab7bb6372c8355584242406970363598ac703bae4bb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev02003",
+    "stage": "matdev",
+    "family": "parity6",
+    "seed": 995825120,
+    "n": 468,
+    "k": 144,
+    "r": 324,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "6c0baa1dbf05fee0b75c61b692bd6c813f1ebef96cf8e7194caf4035e1926704",
+    "rref_sha256": "1fd6a3eaeaab1c1e4b0a842dcec8aedbc1b85509cf4c3a20982c7db87540f276",
+    "rref": "1fd6a3eaeaab1c1e4b0a842dcec8aedbc1b85509cf4c3a20982c7db87540f276",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev02004",
+    "stage": "matdev",
+    "family": "parity6",
+    "seed": 995825121,
+    "n": 468,
+    "k": 203,
+    "r": 265,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "5e02178f7e393204931c718893d9ded7fe44d6b247ed25f8e9f1e7fb765ee970",
+    "rref_sha256": "ed61fc022500ed23d2c1f4cbb36487713a8fe11de1f56d08036bf18b84d8d188",
+    "rref": "ed61fc022500ed23d2c1f4cbb36487713a8fe11de1f56d08036bf18b84d8d188",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev02005",
+    "stage": "matdev",
+    "family": "parity6",
+    "seed": 995825122,
+    "n": 468,
+    "k": 265,
+    "r": 203,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "7dcae2d1a611f695c7aaa5cb8d2697cd90c8f655b11d7c0823f4742d816e64e0",
+    "rref_sha256": "86e30503f81a13ac4ea73c57630150edafd9aa3d85418beee2dca381ef6e6159",
+    "rref": "86e30503f81a13ac4ea73c57630150edafd9aa3d85418beee2dca381ef6e6159",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev03000",
+    "stage": "matdev",
+    "family": "H7",
+    "seed": 995826117,
+    "n": 462,
+    "k": 98,
+    "r": 364,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "6cf669ee53afdc1aca6276e896a282093121df359177efdc3ece7d8328ac351e",
+    "rref_sha256": "0bdd78fe8ebfcd0d161a2a5bf1a9228eefab352ce563020a36d3a4a78144f22e",
+    "rref": "0bdd78fe8ebfcd0d161a2a5bf1a9228eefab352ce563020a36d3a4a78144f22e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev03001",
+    "stage": "matdev",
+    "family": "H7",
+    "seed": 995826118,
+    "n": 462,
+    "k": 137,
+    "r": 325,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "3ab5123738c3468b54e01378497e427b8104906baace628f647f227622530b47",
+    "rref_sha256": "484a534b99d30472ee023a22a1ad0ce589d4764fc1a6997cdf90a17b9524f574",
+    "rref": "484a534b99d30472ee023a22a1ad0ce589d4764fc1a6997cdf90a17b9524f574",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev03002",
+    "stage": "matdev",
+    "family": "H7",
+    "seed": 995826119,
+    "n": 462,
+    "k": 180,
+    "r": 282,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "1b0403424ed57139d143f3b9d6036e4398842bafcc421c4812ce5e5a1f4a31a0",
+    "rref_sha256": "2d02ad609842fd960bfe6b981dfa1e105a974e52cc7b02b09992e5bc6891d308",
+    "rref": "2d02ad609842fd960bfe6b981dfa1e105a974e52cc7b02b09992e5bc6891d308",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev03003",
+    "stage": "matdev",
+    "family": "H7",
+    "seed": 995826120,
+    "n": 686,
+    "k": 145,
+    "r": 541,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "7b56957ab90bd12d431fa6ad1631f9e71f672bbd5e5312aabd27fd333b82e0b5",
+    "rref_sha256": "29da466ce126bef59ed32fbfded55f1634ad79ece059a9b15228898fb9c31566",
+    "rref": "29da466ce126bef59ed32fbfded55f1634ad79ece059a9b15228898fb9c31566",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev03004",
+    "stage": "matdev",
+    "family": "H7",
+    "seed": 995826121,
+    "n": 686,
+    "k": 204,
+    "r": 482,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "1d6715ec2dd2b738935bad6b68e44d69fd67e19c2ad7a2f63b28470ac8f25c30",
+    "rref_sha256": "b2615faa2d858225d0c2e0fca61275f149a13168152f400a483446d406674f67",
+    "rref": "b2615faa2d858225d0c2e0fca61275f149a13168152f400a483446d406674f67",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev03005",
+    "stage": "matdev",
+    "family": "H7",
+    "seed": 995826122,
+    "n": 686,
+    "k": 267,
+    "r": 419,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "fc29df26f2669af43414e224129c93e2feca007b69a75fc3056806cb319bc0e3",
+    "rref_sha256": "d9cb272bd2fb14977cf7f6d95f9c49fccffab30770861c2d9c43bf217348f3f9",
+    "rref": "d9cb272bd2fb14977cf7f6d95f9c49fccffab30770861c2d9c43bf217348f3f9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev04000",
+    "stage": "matdev",
+    "family": "H8",
+    "seed": 995827117,
+    "n": 528,
+    "k": 98,
+    "r": 430,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "3650d0abdd402490a4af2af9ba239d91245d01d0f73db2da432f255c93da6ab0",
+    "rref_sha256": "4a3acfacd8eab5eb8020fa12b5e8f5442c33cd463f1f61ebf536910738bb0d88",
+    "rref": "4a3acfacd8eab5eb8020fa12b5e8f5442c33cd463f1f61ebf536910738bb0d88",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev04001",
+    "stage": "matdev",
+    "family": "H8",
+    "seed": 995827118,
+    "n": 528,
+    "k": 137,
+    "r": 391,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "731a274b4f36416b61cdb31b94648b28e4256e6cf4841b724f1a5751578ab855",
+    "rref_sha256": "366c6e51d4816f774fc1f070112e40bb10e488ee1f98766ad602cba81ae82532",
+    "rref": "366c6e51d4816f774fc1f070112e40bb10e488ee1f98766ad602cba81ae82532",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev04002",
+    "stage": "matdev",
+    "family": "H8",
+    "seed": 995827119,
+    "n": 528,
+    "k": 180,
+    "r": 348,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "8f0a39387fe9a8461c39754214652c1a5e893ad5b72c5a31ce92b70bfbdfd6b0",
+    "rref_sha256": "f5795f03af7b29fa78f41159ffcca134b6460ef3fd78f49c0f49aa5c564ac713",
+    "rref": "f5795f03af7b29fa78f41159ffcca134b6460ef3fd78f49c0f49aa5c564ac713",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev04003",
+    "stage": "matdev",
+    "family": "H8",
+    "seed": 995827120,
+    "n": 784,
+    "k": 145,
+    "r": 639,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "df009c3c8a5103d378e9809c365948b7b2bdad2ca5c1c605bd288c32d41deda9",
+    "rref_sha256": "b800d2d4fcf8070324bc7feeca6572210794562cb95cfff8075ac12b903ee7ac",
+    "rref": "b800d2d4fcf8070324bc7feeca6572210794562cb95cfff8075ac12b903ee7ac",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev04004",
+    "stage": "matdev",
+    "family": "H8",
+    "seed": 995827121,
+    "n": 784,
+    "k": 204,
+    "r": 580,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "2a2521da46bd6288279296ac79ca3448e807d750fbb10d52732938040d04cc0e",
+    "rref_sha256": "4ce2ec01ed17f194dc90c2b4bacffc78c26550484ad2194943df97d5dda432c8",
+    "rref": "4ce2ec01ed17f194dc90c2b4bacffc78c26550484ad2194943df97d5dda432c8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev04005",
+    "stage": "matdev",
+    "family": "H8",
+    "seed": 995827122,
+    "n": 784,
+    "k": 267,
+    "r": 517,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          98
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "6d10e8a591e0a914fb5b185ebf6fc64756236618844132a1faf5f0bed38f3348",
+    "rref_sha256": "2e6b04d3c5647e82fbabc3ec886300c19711ee62f81c8848db2252b0d16e19fe",
+    "rref": "2e6b04d3c5647e82fbabc3ec886300c19711ee62f81c8848db2252b0d16e19fe",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev05000",
+    "stage": "matdev",
+    "family": "short6",
+    "seed": 995828117,
+    "n": 528,
+    "k": 98,
+    "r": 430,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "a443880d7413c7826b532999cb10cee26e8ca1f0038f842f2b0220cd2615e2be",
+    "rref_sha256": "50e80bd0627d5b075bc56c00846d5b068f4a353917a0a062a0b692fd52b9ca9e",
+    "rref": "50e80bd0627d5b075bc56c00846d5b068f4a353917a0a062a0b692fd52b9ca9e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev05001",
+    "stage": "matdev",
+    "family": "short6",
+    "seed": 995828118,
+    "n": 528,
+    "k": 137,
+    "r": 391,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "1397e3564bbe3976565191ce099c7d27e352509a7395ffdf2d60a6bc5f8b5c35",
+    "rref_sha256": "c6414c02a289595e6d2a46f69675acc51efbcd6ad13e7779ede6907c27439fc6",
+    "rref": "c6414c02a289595e6d2a46f69675acc51efbcd6ad13e7779ede6907c27439fc6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev05002",
+    "stage": "matdev",
+    "family": "short6",
+    "seed": 995828119,
+    "n": 528,
+    "k": 180,
+    "r": 348,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "5875479ce76dcf7dc53b170efa816773cfbd6506e866b4a8c5079bb72f7db466",
+    "rref_sha256": "1f9ed4f90a632919957c80bedec0e6db0d6d6473a6d312b7c584f4221b6d3e40",
+    "rref": "1f9ed4f90a632919957c80bedec0e6db0d6d6473a6d312b7c584f4221b6d3e40",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev05003",
+    "stage": "matdev",
+    "family": "short6",
+    "seed": 995828120,
+    "n": 786,
+    "k": 145,
+    "r": 641,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "61766bd3c2aff1c16c230aea0846c47d4d808828f354176f34fd9e49ae31f58c",
+    "rref_sha256": "7ef78d0a7235470e25ffec16bb7af55da8b897db4b6804963749c4a1a84edad7",
+    "rref": "7ef78d0a7235470e25ffec16bb7af55da8b897db4b6804963749c4a1a84edad7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev05004",
+    "stage": "matdev",
+    "family": "short6",
+    "seed": 995828121,
+    "n": 786,
+    "k": 204,
+    "r": 582,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "ef5389e0ee7581666f9a9b630eb292c607ad985f8a05005e7cf635a12c0c7d80",
+    "rref_sha256": "fa43da1b400cd6eededb1e85c9359364895c49c053a236056f74fd196b0403e6",
+    "rref": "fa43da1b400cd6eededb1e85c9359364895c49c053a236056f74fd196b0403e6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev05005",
+    "stage": "matdev",
+    "family": "short6",
+    "seed": 995828122,
+    "n": 786,
+    "k": 267,
+    "r": 519,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "e19b3bbaf35e1f9dcbeefe355e7835b813432b9611556f6264b432f72230ed1b",
+    "rref_sha256": "51163cb681dfe637a2341ccf6c979453b5fc84c449d7705f09998397c6ad19d3",
+    "rref": "51163cb681dfe637a2341ccf6c979453b5fc84c449d7705f09998397c6ad19d3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev06000",
+    "stage": "matdev",
+    "family": "two-triangles",
+    "seed": 995829117,
+    "n": 440,
+    "k": 98,
+    "r": 342,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "8376eb190821e918e24d5d8d3c583fc9e6be9ca9ad233253037dc00290222bf7",
+    "rref_sha256": "95a2a2775c3e42e469307d65e439fd36e00a49f2fcbd40863e7fba85abe6d92b",
+    "rref": "95a2a2775c3e42e469307d65e439fd36e00a49f2fcbd40863e7fba85abe6d92b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev06001",
+    "stage": "matdev",
+    "family": "two-triangles",
+    "seed": 995829118,
+    "n": 440,
+    "k": 137,
+    "r": 303,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "0d8724654a7c004e99884c9270ad6e0ef50d7fcfd7406e8680edd315fd266b6a",
+    "rref_sha256": "a3a9cb70c1e7bc2ca4ca52116ea0b0095fcf7d4053229f6ed007d601acf5f101",
+    "rref": "a3a9cb70c1e7bc2ca4ca52116ea0b0095fcf7d4053229f6ed007d601acf5f101",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev06002",
+    "stage": "matdev",
+    "family": "two-triangles",
+    "seed": 995829119,
+    "n": 440,
+    "k": 180,
+    "r": 260,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          88
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "065807abbffef052fba8f180b3dd896f0cf3a74d52e04037ec687228c8a6fdc7",
+    "rref_sha256": "e83904f0853a439040739ec565ff6614b9947b956af1f0f4cc699dc96b308634",
+    "rref": "e83904f0853a439040739ec565ff6614b9947b956af1f0f4cc699dc96b308634",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev06003",
+    "stage": "matdev",
+    "family": "two-triangles",
+    "seed": 995829120,
+    "n": 655,
+    "k": 145,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "dbd2a12efa5ea25fa0f072e55b1955f96fa09ec0c851fd35344400b69ea41c95",
+    "rref_sha256": "57d32ae294786914eeb5584ad625bd1551935ed1cf9d080e4a1460e18d0c326d",
+    "rref": "57d32ae294786914eeb5584ad625bd1551935ed1cf9d080e4a1460e18d0c326d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev06004",
+    "stage": "matdev",
+    "family": "two-triangles",
+    "seed": 995829121,
+    "n": 655,
+    "k": 204,
+    "r": 451,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "35af66a3d71e92ee87851a53aad2977be8d7ed51bf33d43f57aa27a9e03e1ffe",
+    "rref_sha256": "0910a38be87d74ba30df3873a7cffb05a34b2a389a8888ca84e22c764192cc53",
+    "rref": "0910a38be87d74ba30df3873a7cffb05a34b2a389a8888ca84e22c764192cc53",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev06005",
+    "stage": "matdev",
+    "family": "two-triangles",
+    "seed": 995829122,
+    "n": 655,
+    "k": 267,
+    "r": 388,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          131
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "4becdeadcd0454b7d98c8e9fa7bb25e8f6e75cef7d027b1fff087318542f3031",
+    "rref_sha256": "070d3e50aa9ec57c44b0fc44b52f9332c400dd8d127de8e94c6480b89bc7fdf2",
+    "rref": "070d3e50aa9ec57c44b0fc44b52f9332c400dd8d127de8e94c6480b89bc7fdf2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev07000",
+    "stage": "matdev",
+    "family": "ring5",
+    "seed": 995830117,
+    "n": 530,
+    "k": 98,
+    "r": 432,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "f50dea327cd4558222cc500517f9a6b2d258b58209601957bab6537cdab67819",
+    "rref_sha256": "91b517587612fb22299c6cdc3438e16b3be99a25758902e9a4f0fa07309eb8f3",
+    "rref": "91b517587612fb22299c6cdc3438e16b3be99a25758902e9a4f0fa07309eb8f3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev07001",
+    "stage": "matdev",
+    "family": "ring5",
+    "seed": 995830118,
+    "n": 530,
+    "k": 138,
+    "r": 392,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "a6425097bcc15e8593a59659e7e5ae126000fe3533ceb1faf6b2bf2debcf24c8",
+    "rref_sha256": "4fcb8de241e322d9ad3da899c4c3eecc931c90a6b3c1f88a61c5be59ecc97985",
+    "rref": "4fcb8de241e322d9ad3da899c4c3eecc931c90a6b3c1f88a61c5be59ecc97985",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev07002",
+    "stage": "matdev",
+    "family": "ring5",
+    "seed": 995830119,
+    "n": 530,
+    "k": 180,
+    "r": 350,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "e22ee2d9ad8dd33917618787ab78742562167ae2bcb7204ad20416fdd9747a25",
+    "rref_sha256": "2a1d0e74eadacb3fc58622f8dbf6b4ef7f14049b00804506c9a0e61a125dd2d9",
+    "rref": "2a1d0e74eadacb3fc58622f8dbf6b4ef7f14049b00804506c9a0e61a125dd2d9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev07003",
+    "stage": "matdev",
+    "family": "ring5",
+    "seed": 995830120,
+    "n": 780,
+    "k": 144,
+    "r": 636,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "f0232dc637c68ff7faf9944110dcddf0fa1bc07428ce00cf5b34ee54fa1984b2",
+    "rref_sha256": "400dc9d9ce8cb6d2c7e603593eba0a7c67276b9324a92d5b53453654c8da8fa6",
+    "rref": "400dc9d9ce8cb6d2c7e603593eba0a7c67276b9324a92d5b53453654c8da8fa6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev07004",
+    "stage": "matdev",
+    "family": "ring5",
+    "seed": 995830121,
+    "n": 780,
+    "k": 203,
+    "r": 577,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "810807fdb5757689d8728b910912ffee4e3e5edf729f6be98a40ed55e08710f9",
+    "rref_sha256": "454bfd69f54dce7780162d7d4047cd34c0d9b4731fdc44bc329c8c8664c91309",
+    "rref": "454bfd69f54dce7780162d7d4047cd34c0d9b4731fdc44bc329c8c8664c91309",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev07005",
+    "stage": "matdev",
+    "family": "ring5",
+    "seed": 995830122,
+    "n": 780,
+    "k": 265,
+    "r": 515,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "78126e33a00814d957ebbf2e2387f0f8852f363dd2447a40b93a31a1f71745c8",
+    "rref_sha256": "9a8e20786d9260656d875b82d633b58a9997c9b6576c5bb7ec6dac60536c53c1",
+    "rref": "9a8e20786d9260656d875b82d633b58a9997c9b6576c5bb7ec6dac60536c53c1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev08000",
+    "stage": "matdev",
+    "family": "center5",
+    "seed": 995831117,
+    "n": 477,
+    "k": 98,
+    "r": 379,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "ee9cbac8c101649a966d43a29d4af8f59e78726e29769434aba7638d6bf7f23e",
+    "rref_sha256": "998ab72992ef29406ff6efcc3451af5c82c75fa74dd53905e824bf63dcb3acec",
+    "rref": "998ab72992ef29406ff6efcc3451af5c82c75fa74dd53905e824bf63dcb3acec",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev08001",
+    "stage": "matdev",
+    "family": "center5",
+    "seed": 995831118,
+    "n": 477,
+    "k": 138,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "005d154a00c2638d502ee6627b39a65095c309965167e98e157ba774284cb9e6",
+    "rref_sha256": "5dcd622f3fb665f839871e841bbfc51b8dadf67abf8e1800de3f391ecc2aa236",
+    "rref": "5dcd622f3fb665f839871e841bbfc51b8dadf67abf8e1800de3f391ecc2aa236",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev08002",
+    "stage": "matdev",
+    "family": "center5",
+    "seed": 995831119,
+    "n": 477,
+    "k": 180,
+    "r": 297,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          53
+        ]
+      ],
+      "M": 265,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "58fbd4760ef0915f13a8a5b59ac92e47917b7415f582ebd5601a49a3f5cbb6d6",
+    "rref_sha256": "5032d71d73ac48fb60ee65cadc7f7d4d1d488a1d72e7abb1794924f99a47ed7b",
+    "rref": "5032d71d73ac48fb60ee65cadc7f7d4d1d488a1d72e7abb1794924f99a47ed7b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev08003",
+    "stage": "matdev",
+    "family": "center5",
+    "seed": 995831120,
+    "n": 702,
+    "k": 144,
+    "r": 558,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "740ce38b31b231d5fae181edebebed82df448abfdd6ff74fa3a9b5d3606b995c",
+    "rref_sha256": "4a8f5a87c6e4b331cc541aaca96de597866d96feaa0b5c2c493211eee2c5e864",
+    "rref": "4a8f5a87c6e4b331cc541aaca96de597866d96feaa0b5c2c493211eee2c5e864",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev08004",
+    "stage": "matdev",
+    "family": "center5",
+    "seed": 995831121,
+    "n": 702,
+    "k": 203,
+    "r": 499,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "e3075caa1dc4223643fbe59dc09316e6a59de0c858089d3fb1385a504666b7fd",
+    "rref_sha256": "dce23ca2c2487539580129d3e39d5257948cf923c518231930c44e6b7bff2160",
+    "rref": "dce23ca2c2487539580129d3e39d5257948cf923c518231930c44e6b7bff2160",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev08005",
+    "stage": "matdev",
+    "family": "center5",
+    "seed": 995831122,
+    "n": 702,
+    "k": 265,
+    "r": 437,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          78
+        ]
+      ],
+      "M": 390,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "4b72982fa1846bd64c0836f9d4333f5f795aa911574c0a7db797b895eaa1b366",
+    "rref_sha256": "39fa6a91cb80a1d2dd102aed5f2b520caab8b504514324f94efbeb8a3146fd98",
+    "rref": "39fa6a91cb80a1d2dd102aed5f2b520caab8b504514324f94efbeb8a3146fd98",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev09000",
+    "stage": "matdev",
+    "family": "punctured4",
+    "seed": 995832117,
+    "n": 812,
+    "k": 86,
+    "r": 726,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          58
+        ]
+      ],
+      "M": 232,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "60d258f6e346d31f336f342954b94e4ecfe31434adab3f858029cdcd6deb2dfe",
+    "rref_sha256": "4ff89571df360149103dfb5bc21774f8a0ba1bd327305cd33ede1f6538c48e00",
+    "rref": "4ff89571df360149103dfb5bc21774f8a0ba1bd327305cd33ede1f6538c48e00",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev09001",
+    "stage": "matdev",
+    "family": "punctured4",
+    "seed": 995832118,
+    "n": 812,
+    "k": 121,
+    "r": 691,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          58
+        ]
+      ],
+      "M": 232,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "e425169ab21da898922a2e96622f7797df614817e49021d970724cb948aa76a0",
+    "rref_sha256": "9e709a50722e598efeb71c46471db6e114baf8968e30bd6bd4ce3dd1979b5a6a",
+    "rref": "9e709a50722e598efeb71c46471db6e114baf8968e30bd6bd4ce3dd1979b5a6a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev09002",
+    "stage": "matdev",
+    "family": "punctured4",
+    "seed": 995832119,
+    "n": 812,
+    "k": 158,
+    "r": 654,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          58
+        ]
+      ],
+      "M": 232,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "4023eb86f8ed7c5d41de77b7b62b6605c87f34b708233db55185ba558d351a52",
+    "rref_sha256": "aac5447fba12bf67abdda842bbc411106fb8c75ea6ae0c62627942e665f7358b",
+    "rref": "aac5447fba12bf67abdda842bbc411106fb8c75ea6ae0c62627942e665f7358b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev09003",
+    "stage": "matdev",
+    "family": "punctured4",
+    "seed": 995832120,
+    "n": 924,
+    "k": 98,
+    "r": 826,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "b2ed399bc42f24baea5df381bc065d07e3f45c0fa5ec3c54b610f5eb5aea5b90",
+    "rref_sha256": "47784029204ca82b8ff9e24101988b2d75d382419543922b3d9b69806ea07463",
+    "rref": "47784029204ca82b8ff9e24101988b2d75d382419543922b3d9b69806ea07463",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev09004",
+    "stage": "matdev",
+    "family": "punctured4",
+    "seed": 995832121,
+    "n": 924,
+    "k": 137,
+    "r": 787,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "3700edbb9582c7c0e0de3732c69c7be68b993f0ee58a387ef1ea92a1dbc6a10f",
+    "rref_sha256": "6a771adfb33491fce1051dfb6f094620177381e60ebb7cd066de82431f799df7",
+    "rref": "6a771adfb33491fce1051dfb6f094620177381e60ebb7cd066de82431f799df7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev09005",
+    "stage": "matdev",
+    "family": "punctured4",
+    "seed": 995832122,
+    "n": 924,
+    "k": 180,
+    "r": 744,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          66
+        ]
+      ],
+      "M": 264,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "c77dbd483100a1438c9f5fde95f193621f8ea4de2576e251458caa8c839a16c7",
+    "rref_sha256": "aaa1151da0cabc5317feb1d2a801042c6a088603dd481bdcf9a22f49656c2242",
+    "rref": "aaa1151da0cabc5317feb1d2a801042c6a088603dd481bdcf9a22f49656c2242",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev10000",
+    "stage": "matdev",
+    "family": "bits-H7",
+    "seed": 995833117,
+    "n": 363,
+    "k": 98,
+    "r": 265,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          132
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          33
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "aa52860390fbab655e90a7bfb7134d334daa0f2d938400486e350e94143c3831",
+    "rref_sha256": "7c8dd1bd7741af953ecfcdf1984ba1c7076d0a78f5b7915d26a6524116abbf94",
+    "rref": "7c8dd1bd7741af953ecfcdf1984ba1c7076d0a78f5b7915d26a6524116abbf94",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev10001",
+    "stage": "matdev",
+    "family": "bits-H7",
+    "seed": 995833118,
+    "n": 363,
+    "k": 137,
+    "r": 226,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          132
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          33
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "d04f06e12431cb13c2789a127664e83c7dfdd8c2090a6abb04e94317f3302301",
+    "rref_sha256": "ac0ecea3b8af148508f3e7070bff62c33309a7bc42286030e6807d2153dd914e",
+    "rref": "ac0ecea3b8af148508f3e7070bff62c33309a7bc42286030e6807d2153dd914e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev10002",
+    "stage": "matdev",
+    "family": "bits-H7",
+    "seed": 995833119,
+    "n": 363,
+    "k": 180,
+    "r": 183,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          132
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          33
+        ]
+      ],
+      "M": 264,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "ffccbe993c4e2f3525bb09b4f38f443f4e0078bc4e92a64a748fe3b111477fcf",
+    "rref_sha256": "ac1743463bd15e99d7868e92e90c3ce0ed948d51c9d3375dd1e7e189ddf86fbc",
+    "rref": "ac1743463bd15e99d7868e92e90c3ce0ed948d51c9d3375dd1e7e189ddf86fbc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev10003",
+    "stage": "matdev",
+    "family": "bits-H7",
+    "seed": 995833120,
+    "n": 539,
+    "k": 145,
+    "r": 394,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          196
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          49
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "b0473cf0baece76932f23321318a40b36ec7f322c89dd675d3e6f41ea1d70a9f",
+    "rref_sha256": "cbb4be8759ce4eb95c6125d7ba2781fe89bc78a3f22b110d30a72e7598dfcdb0",
+    "rref": "cbb4be8759ce4eb95c6125d7ba2781fe89bc78a3f22b110d30a72e7598dfcdb0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev10004",
+    "stage": "matdev",
+    "family": "bits-H7",
+    "seed": 995833121,
+    "n": 539,
+    "k": 204,
+    "r": 335,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          196
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          49
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "c513709df60488b52474b51b861af2b374b4cbab4157466f717b26d3755cdb39",
+    "rref_sha256": "ca342c2eb09a8b14d97cd0a0e732b14edb48bca13105d552bef07bb947be700a",
+    "rref": "ca342c2eb09a8b14d97cd0a0e732b14edb48bca13105d552bef07bb947be700a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev10005",
+    "stage": "matdev",
+    "family": "bits-H7",
+    "seed": 995833122,
+    "n": 539,
+    "k": 267,
+    "r": 272,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          196
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          49
+        ]
+      ],
+      "M": 392,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "a34e2b384716d5b0b3c6c416124facb1a95f8c9b04793187c3fd38eab99ea7fe",
+    "rref_sha256": "558e97c40d474478f2ea9eb264e4ebf6aca5a46667f7da8dfb4d61634ea355b8",
+    "rref": "558e97c40d474478f2ea9eb264e4ebf6aca5a46667f7da8dfb4d61634ea355b8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev11000",
+    "stage": "matdev",
+    "family": "parity4-H8",
+    "seed": 995834117,
+    "n": 460,
+    "k": 97,
+    "r": 363,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          41
+        ]
+      ],
+      "M": 263,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "c8da754fd0e11c55b5e0d81cd939d810b6742dca3547d011d7def15bec807220",
+    "rref_sha256": "f6ddbc554bc3614b87ba0fa5e550ad8dec343b41b7780e3b0bb2a8b63a09a35a",
+    "rref": "f6ddbc554bc3614b87ba0fa5e550ad8dec343b41b7780e3b0bb2a8b63a09a35a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev11001",
+    "stage": "matdev",
+    "family": "parity4-H8",
+    "seed": 995834118,
+    "n": 460,
+    "k": 137,
+    "r": 323,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          41
+        ]
+      ],
+      "M": 263,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "a6385881e448210a6792a28a6a08edac9fd4d1c4fa97a182cd09d0c6cb24e58e",
+    "rref_sha256": "107f5b29acf3655b8adf4278a95b39e24ff883aa8577b9d8862b88286d4ff7a3",
+    "rref": "107f5b29acf3655b8adf4278a95b39e24ff883aa8577b9d8862b88286d4ff7a3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev11002",
+    "stage": "matdev",
+    "family": "parity4-H8",
+    "seed": 995834119,
+    "n": 460,
+    "k": 179,
+    "r": 281,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          41
+        ]
+      ],
+      "M": 263,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "e9afbc3236bbe0b710c4561c8e3d7a3ced98e1ee27cdf5c093307311afa7584a",
+    "rref_sha256": "215603b7ba6a3d860c70d9743baa08837a94b0aee5915779875e74ffecbb88a3",
+    "rref": "215603b7ba6a3d860c70d9743baa08837a94b0aee5915779875e74ffecbb88a3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev11003",
+    "stage": "matdev",
+    "family": "parity4-H8",
+    "seed": 995834120,
+    "n": 688,
+    "k": 146,
+    "r": 542,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          50
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          61
+        ]
+      ],
+      "M": 394,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "6504a594fe38a6a9031a285e9c42ce4d58f4ba9d225e9f033385ee192e9aeb3b",
+    "rref_sha256": "5a68e866c8a9b2ce6dccf2d915de571785a8ce69092d9cd0eee9296ac1f3ccb6",
+    "rref": "5a68e866c8a9b2ce6dccf2d915de571785a8ce69092d9cd0eee9296ac1f3ccb6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev11004",
+    "stage": "matdev",
+    "family": "parity4-H8",
+    "seed": 995834121,
+    "n": 688,
+    "k": 205,
+    "r": 483,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          50
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          61
+        ]
+      ],
+      "M": 394,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "538e19d31fefef5ea93526581b362733e0f3249ec908465326bcaddd793b2396",
+    "rref_sha256": "4c1705b248c81c8ddf6251a7bea4232fb2fc4c5b1aa77cf2fe37a9147daa57e4",
+    "rref": "4c1705b248c81c8ddf6251a7bea4232fb2fc4c5b1aa77cf2fe37a9147daa57e4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev11005",
+    "stage": "matdev",
+    "family": "parity4-H8",
+    "seed": 995834122,
+    "n": 688,
+    "k": 268,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          50
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          61
+        ]
+      ],
+      "M": 394,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "297a606f671b9e4366a073cb17da6a082ddaf4c011139b0e37d6d33b0286cf69",
+    "rref_sha256": "435bd66f887dd1a9bba96b9a7710e70bd119a62716e9fa95ec3613f3a5161089",
+    "rref": "435bd66f887dd1a9bba96b9a7710e70bd119a62716e9fa95ec3613f3a5161089",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev12000",
+    "stage": "matdev",
+    "family": "mixed-ranks",
+    "seed": 995835117,
+    "n": 392,
+    "k": 97,
+    "r": 295,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          79
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          13
+        ]
+      ],
+      "M": 263,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "f55d701f770ecbe334b1ac7d29588ed37221e367bce7c15eb0dd50f3792ac494",
+    "rref_sha256": "9aea16a82066128847de52be45e11e7f7fdd7a0bd41845d6a8be798803cfa47e",
+    "rref": "9aea16a82066128847de52be45e11e7f7fdd7a0bd41845d6a8be798803cfa47e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev12001",
+    "stage": "matdev",
+    "family": "mixed-ranks",
+    "seed": 995835118,
+    "n": 392,
+    "k": 137,
+    "r": 255,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          79
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          13
+        ]
+      ],
+      "M": 263,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "297051d9e1267038c3cdad93fa165a441cd43cb5764685f3c2c207462ae72a7d",
+    "rref_sha256": "6dbabc109da1ece4f58a5f7ce2decf3299c41ce6320f18bbed552748894d27ee",
+    "rref": "6dbabc109da1ece4f58a5f7ce2decf3299c41ce6320f18bbed552748894d27ee",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev12002",
+    "stage": "matdev",
+    "family": "mixed-ranks",
+    "seed": 995835119,
+    "n": 392,
+    "k": 179,
+    "r": 213,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          79
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          13
+        ]
+      ],
+      "M": 263,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "1a10df268e033d3e3cda25ed4bf78e166fcd698f5619f6da328787204cb86f81",
+    "rref_sha256": "4e2c901a7340bd1eda052944e48d547db2f7affff2acde047fe5abc29759d269",
+    "rref": "4e2c901a7340bd1eda052944e48d547db2f7affff2acde047fe5abc29759d269",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev12003",
+    "stage": "matdev",
+    "family": "mixed-ranks",
+    "seed": 995835120,
+    "n": 590,
+    "k": 146,
+    "r": 444,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          118
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          49
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          20
+        ]
+      ],
+      "M": 395,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "08422be2a1f0b5db0455668d52939b19e3db3044827292a5a58a3e7fe2bdd300",
+    "rref_sha256": "2df0fc821c948c567029244d763a1e58ce265c0faca3cd35459f0263a0b272c3",
+    "rref": "2df0fc821c948c567029244d763a1e58ce265c0faca3cd35459f0263a0b272c3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev12004",
+    "stage": "matdev",
+    "family": "mixed-ranks",
+    "seed": 995835121,
+    "n": 590,
+    "k": 205,
+    "r": 385,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          118
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          49
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          20
+        ]
+      ],
+      "M": 395,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "394ee02ac9d9c3ec968ea7870c31e70f38312ae22e995b3f5f2f386741a79730",
+    "rref_sha256": "e9efb22b49d66f40ce6786098e51497e060c34b583609add92c79fd5c80bdcc0",
+    "rref": "e9efb22b49d66f40ce6786098e51497e060c34b583609add92c79fd5c80bdcc0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev12005",
+    "stage": "matdev",
+    "family": "mixed-ranks",
+    "seed": 995835122,
+    "n": 590,
+    "k": 269,
+    "r": 321,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          118
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          49
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          20
+        ]
+      ],
+      "M": 395,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "ca0f193dadb8fb0866ec62102e2e68c96366fc03421aab33363658bae5c0bb5b",
+    "rref_sha256": "0a3855601dd7a9630eef3f9cf18a80f146d334d7e8c4a04ddac9d6ab7739b9fa",
+    "rref": "0a3855601dd7a9630eef3f9cf18a80f146d334d7e8c4a04ddac9d6ab7739b9fa",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev13000",
+    "stage": "matdev",
+    "family": "mixed-shapes",
+    "seed": 995836117,
+    "n": 475,
+    "k": 99,
+    "r": 376,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          18
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          23
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          11
+        ]
+      ],
+      "M": 267,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "d8f3b82d284b5bdb69451176ee365d4cd91b749e5ed4dade63084ab758b6b7e2",
+    "rref_sha256": "c5afbf66c14ee0b1b79ffea23a3fd9b58c589c62e7b2ffa18f5a9e2ebf71fb31",
+    "rref": "c5afbf66c14ee0b1b79ffea23a3fd9b58c589c62e7b2ffa18f5a9e2ebf71fb31",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev13001",
+    "stage": "matdev",
+    "family": "mixed-shapes",
+    "seed": 995836118,
+    "n": 475,
+    "k": 139,
+    "r": 336,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          18
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          23
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          11
+        ]
+      ],
+      "M": 267,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "4fa0a498572b8847745c7b561147b2cfe42dcebe6fa9c84c4ed702ca3d2de0a7",
+    "rref_sha256": "dfb74cc5648c70ef17c80d33d3fec3a9940eda82baa830682190bf0f0392c26e",
+    "rref": "dfb74cc5648c70ef17c80d33d3fec3a9940eda82baa830682190bf0f0392c26e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev13002",
+    "stage": "matdev",
+    "family": "mixed-shapes",
+    "seed": 995836119,
+    "n": 475,
+    "k": 182,
+    "r": 293,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          18
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          23
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          11
+        ]
+      ],
+      "M": 267,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "db451f79d57f48a0e1cef6f18b860d3077517edc9b69b697d1f83c5cc5d9cbf4",
+    "rref_sha256": "c0d5b49348818a18694b37b905b8f3035100bd3b7c99e9af04890d010978680d",
+    "rref": "c0d5b49348818a18694b37b905b8f3035100bd3b7c99e9af04890d010978680d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev13003",
+    "stage": "matdev",
+    "family": "mixed-shapes",
+    "seed": 995836120,
+    "n": 700,
+    "k": 145,
+    "r": 555,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          26
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          16
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "878c3b11cbe2cbb7d46284a1733feb378f30aa78db1ff108fc972accd975bbfb",
+    "rref_sha256": "9f1194c427a156faa4de8e0947d65a1765b94b81f272433c6933d565d88407d6",
+    "rref": "9f1194c427a156faa4de8e0947d65a1765b94b81f272433c6933d565d88407d6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev13004",
+    "stage": "matdev",
+    "family": "mixed-shapes",
+    "seed": 995836121,
+    "n": 700,
+    "k": 204,
+    "r": 496,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          26
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          16
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "fcce4a0a6ad3c5a35c692ec123bf60c7bd9a80e4bdce8f1aabc592a231c81420",
+    "rref_sha256": "af23f62c090689777e93908be7a74add8c035119cb1659abad4f4a59e56744dd",
+    "rref": "af23f62c090689777e93908be7a74add8c035119cb1659abad4f4a59e56744dd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev13005",
+    "stage": "matdev",
+    "family": "mixed-shapes",
+    "seed": 995836122,
+    "n": 700,
+    "k": 267,
+    "r": 433,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          26
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          33
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          16
+        ]
+      ],
+      "M": 393,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "a8099652cd96057ba020c49bef1333e5e7a77826c68f18d44806adf1d1a0f495",
+    "rref_sha256": "99e20ae755b43141c32ad040586db367fa030aa10ddb609e142368b8cd46deeb",
+    "rref": "99e20ae755b43141c32ad040586db367fa030aa10ddb609e142368b8cd46deeb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev14000",
+    "stage": "matdev",
+    "family": "unequal-H7",
+    "seed": 995837117,
+    "n": 611,
+    "k": 96,
+    "r": 515,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          39
+        ],
+        [
+          [
+            1
+          ],
+          104
+        ]
+      ],
+      "M": 260,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "cd0740f94079ab9420e7d907febd0d539172cbd388667cf23522a380beb46472",
+    "rref_sha256": "05c23a6efe8183a930d54790c15de40c08cb5f8ff3daf78cf0344a22a2b95e42",
+    "rref": "05c23a6efe8183a930d54790c15de40c08cb5f8ff3daf78cf0344a22a2b95e42",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev14001",
+    "stage": "matdev",
+    "family": "unequal-H7",
+    "seed": 995837118,
+    "n": 611,
+    "k": 135,
+    "r": 476,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          39
+        ],
+        [
+          [
+            1
+          ],
+          104
+        ]
+      ],
+      "M": 260,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "9bb48f11a7be0c87c2fe8e43d84ef7386ee9bc5bd2226bef2c93c93cc4169376",
+    "rref_sha256": "1e5d73de22effbe465770b9db93cc8a42515385ed111a48cb2b591818a90af0b",
+    "rref": "1e5d73de22effbe465770b9db93cc8a42515385ed111a48cb2b591818a90af0b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev14002",
+    "stage": "matdev",
+    "family": "unequal-H7",
+    "seed": 995837119,
+    "n": 611,
+    "k": 177,
+    "r": 434,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          39
+        ],
+        [
+          [
+            1
+          ],
+          104
+        ]
+      ],
+      "M": 260,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "91515904c3af8f7bdafe48035ef8458eaee324235a6c6058890702b4717034c6",
+    "rref_sha256": "3d1d2e10ce676bc1a2aa17cc62395c4c15054c35bb362cbf833c1e6d15ae8644",
+    "rref": "3d1d2e10ce676bc1a2aa17cc62395c4c15054c35bb362cbf833c1e6d15ae8644",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev14003",
+    "stage": "matdev",
+    "family": "unequal-H7",
+    "seed": 995837120,
+    "n": 877,
+    "k": 138,
+    "r": 739,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          56
+        ],
+        [
+          [
+            1
+          ],
+          149
+        ]
+      ],
+      "M": 373,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "daf32211f2607d079442d6d67e40590182cf7a16ffedace128335ec675a4c894",
+    "rref_sha256": "7d97f82a1bba70cc7451a54b3e9ecd27d1e5256ce22b80b98bd167adf135004a",
+    "rref": "7d97f82a1bba70cc7451a54b3e9ecd27d1e5256ce22b80b98bd167adf135004a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev14004",
+    "stage": "matdev",
+    "family": "unequal-H7",
+    "seed": 995837121,
+    "n": 877,
+    "k": 194,
+    "r": 683,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          56
+        ],
+        [
+          [
+            1
+          ],
+          149
+        ]
+      ],
+      "M": 373,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "6147386e9dc89bfb1272c9caf8043ed1e1072dd4fbbb1af56ec16ef2c2acc58c",
+    "rref_sha256": "fd9fe9318fab8d2ed8d1e983b23734aff28b6eeacd4448322477209ea2563d80",
+    "rref": "fd9fe9318fab8d2ed8d1e983b23734aff28b6eeacd4448322477209ea2563d80",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev14005",
+    "stage": "matdev",
+    "family": "unequal-H7",
+    "seed": 995837122,
+    "n": 877,
+    "k": 254,
+    "r": 623,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          56
+        ],
+        [
+          [
+            1
+          ],
+          149
+        ]
+      ],
+      "M": 373,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "1b7a8d1ff07c443099a37917ce0f9f6a17b3dc8b929004049a6a0534d20ecdac",
+    "rref_sha256": "ecb1fea20a89270c054dcf1a88cedafa78e7c101bd8cce214c42c1ad47784ca3",
+    "rref": "ecb1fea20a89270c054dcf1a88cedafa78e7c101bd8cce214c42c1ad47784ca3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev15000",
+    "stage": "matdev",
+    "family": "unequal-forms",
+    "seed": 995838117,
+    "n": 630,
+    "k": 94,
+    "r": 536,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          25
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          38
+        ],
+        [
+          [
+            1
+          ],
+          102
+        ]
+      ],
+      "M": 253,
+      "bound": 264,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "7820e0d52a0235e892ef9caf1c5c0f6989cba2cfd6a5e7bc0545a63c62db7e59",
+    "rref_sha256": "31129e56adf7f62eb9a60302b67e81e6188d64e45bacfc42b4c58f6de8b87810",
+    "rref": "31129e56adf7f62eb9a60302b67e81e6188d64e45bacfc42b4c58f6de8b87810",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev15001",
+    "stage": "matdev",
+    "family": "unequal-forms",
+    "seed": 995838118,
+    "n": 630,
+    "k": 132,
+    "r": 498,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          25
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          38
+        ],
+        [
+          [
+            1
+          ],
+          102
+        ]
+      ],
+      "M": 253,
+      "bound": 264,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "5c71e047e1fcc2dd8b35e9ee0f428f4f87bd52c4f85e0552ae9cae64808a6fd3",
+    "rref_sha256": "c19a6e21bc324fa8096e3cfd98c4550ed42418464c8d9623f6688f11bf2fc124",
+    "rref": "c19a6e21bc324fa8096e3cfd98c4550ed42418464c8d9623f6688f11bf2fc124",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev15002",
+    "stage": "matdev",
+    "family": "unequal-forms",
+    "seed": 995838119,
+    "n": 630,
+    "k": 172,
+    "r": 458,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          25
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          38
+        ],
+        [
+          [
+            1
+          ],
+          102
+        ]
+      ],
+      "M": 253,
+      "bound": 264,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "cd628adc71a99c99f5ba3a1323a8b5f34b2006d9899d84e4cb8059ddb9528b12",
+    "rref_sha256": "151282c135e5bcf1064602d2a8f904aeabb831a6ab60c6409b1586fd01bcdd0d",
+    "rref": "151282c135e5bcf1064602d2a8f904aeabb831a6ab60c6409b1586fd01bcdd0d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev15003",
+    "stage": "matdev",
+    "family": "unequal-forms",
+    "seed": 995838120,
+    "n": 879,
+    "k": 130,
+    "r": 749,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          53
+        ],
+        [
+          [
+            1
+          ],
+          141
+        ]
+      ],
+      "M": 352,
+      "bound": 392,
+      "rate": 37,
+      "repeat": 0
+    },
+    "sha256": "7a71be2b73a9d316c4f2a8427fd287c858cfad39f20cbb7edbba687f34c5872d",
+    "rref_sha256": "4aaf3b35b2e90cb51df01c20b0e4604f273ee6b6a1b3a033c89cbfd32583ff92",
+    "rref": "4aaf3b35b2e90cb51df01c20b0e4604f273ee6b6a1b3a033c89cbfd32583ff92",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev15004",
+    "stage": "matdev",
+    "family": "unequal-forms",
+    "seed": 995838121,
+    "n": 879,
+    "k": 183,
+    "r": 696,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          53
+        ],
+        [
+          [
+            1
+          ],
+          141
+        ]
+      ],
+      "M": 352,
+      "bound": 392,
+      "rate": 52,
+      "repeat": 0
+    },
+    "sha256": "0005cfeca5dcc6e2d09189d479e464e993fbb1fcb5b31d6f2aea5ebd7bde84c6",
+    "rref_sha256": "ae42d0504c17ece45c68c379192d30db8cabc413a100f4df1a38a6e35d6367e9",
+    "rref": "ae42d0504c17ece45c68c379192d30db8cabc413a100f4df1a38a6e35d6367e9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matdev15005",
+    "stage": "matdev",
+    "family": "unequal-forms",
+    "seed": 995838122,
+    "n": 879,
+    "k": 239,
+    "r": 640,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          53
+        ],
+        [
+          [
+            1
+          ],
+          141
+        ]
+      ],
+      "M": 352,
+      "bound": 392,
+      "rate": 68,
+      "repeat": 0
+    },
+    "sha256": "8fd9b13cbfc8957a3c680cd79098464bcb853fba445fa9400ccf3ee51ae1da8f",
+    "rref_sha256": "493876e3d9a58436c582312f10ca0dcf0b22fe37a6df3c4a299351c0c909d59e",
+    "rref": "493876e3d9a58436c582312f10ca0dcf0b22fe37a6df3c4a299351c0c909d59e",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

@@ -1,0 +1,251 @@
+\section{Experiments on repeated coordinates}
+\label{sec:repeatdata}
+
+\paragraph{Calibration of the profile.}
+Consider $N=360$ positions, $k=180$, with 72 positions of cost
+two and 288 of cost one. Use $L=R=90$, signature length 64 and
+the lightest offsets. The following ratios use the model of
+Proposition~\ref{prop:weighted-table}. The greedy set contains
+all 72 heavy positions. The random comparison averages over all
+$k$-sets using the hypergeometric distribution, drawing the
+residual matrix as specified by the model. The two right columns
+are lower bounds, rounded down, on the fractions of the best expected count
+and the best probability of at least one hit, respectively.
+The latter uses \eqref{eq:weighted-prob}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+$w$ & $h$ & $K$ & $P$ & $\tau$ & Greedy mean & Random mean & Count & Hit\\
+\midrule
+48 &9&8&8&18& $1.960\cdot10^{-6}$ &$7.870\cdot10^{-9}$& .99574& .99574\\
+48 &7&32&1&19&$1.215\cdot10^{-6}$ &$4.804\cdot10^{-9}$& .99567& .99567\\
+40 &9&8&8&18& $1.250\cdot10^{-10}$ &$8.221\cdot10^{-13}$& .99286& .99286\\
+40 &7&32&1&19&$7.627\cdot10^{-11}$ &$5.092\cdot10^{-13}$& .99262& .99262\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The gain in the first row is a factor of about 249 in expected
+hits in a fresh table. It cannot be used as a speed ratio in
+a walk on a fixed code. In these examples we can enumerate the
+possible compositions of $F$ directly. They give a maximum at
+the greedy composition. The accompanying exact rational checks
+also enumerate 353\,792 small combinations of systematic residual
+matrices and permutations and test the exchange bound on small
+weighted instances, including a nonuniform column matroid.
+
+\subsection{Measurement protocol}
+
+We use synthetic parity-check matrices, shuffling coordinates
+and changing the row presentation. The programs receive the
+matrix, a start seed, the method parameters and a time limit.
+They receive no class labels or target weights. We exclude repeats
+of an earlier reduced row echelon form in the given coordinate
+order. Different matrices may still be equivalent under permutation.
+The family weights below describe our test design, without an
+assumption that this design represents a population of all codes.
+
+Each method runs in its own process on one pinned hardware thread.
+The independent-deletion panel in Section~\ref{sec:protect}
+uses an AMD EPYC 7V12. The other panels use an AMD EPYC 9554.
+Builds use GCC 11.5 with
+\texttt{-O3 -march=native}. The scalar control disables vectorization
+and the AVX2 and AVX-512 paths, retaining scalar population count.
+All methods of a matrix--seed block run on the same thread in
+random order. The clock starts before spawning the solver and
+includes reading the file, elimination, structural detection,
+list construction and word validation. External auditing and
+generation of inputs are outside this time. A run may continue to
+reach a work quota. For elapsed-time comparisons we discard any
+improvement beyond the time limit. A fast comparison means
+one slot tested against a query, including empty slots. At a work
+cutoff all slots of the query producing an improvement are charged.
+A full check evaluates the entire candidate weight.
+All methods start with the same initial basis for the same seed
+and an examination of its single rows and pairs, except where
+an explicitly described preliminary stage precedes that examination.
+
+For each matrix compute the mean final weight across three starts.
+The primary score is that weight times $100/n$, so a difference is
+in percentage points of relative weight. Lower is better. We
+average the paired differences across matrices. Intervals are
+individual 95\% percentile intervals from 20\,000 paired bootstrap
+resamples of matrices within families. For the planned contrasts
+we also report two-sided sign-randomization tests of the average
+difference, exact up to 19 nonzero differences and otherwise with
+200\,000 draws and an added observation in both numerator and
+denominator. They test sign symmetry under the null. We adjust by
+Holm within each panel. The files include locally frozen protocols
+and hashes, without external registration. The sequence of panels
+is exploratory. No correction across every investigation in this
+project is implied.
+
+\subsection{Holding heavy coordinates fixed}
+
+The first panel contains 192 matrices with $300\le n\le487$ and
+$108\le k\le256$, 16 in each of 12 families. The parents include
+uniform dense, even, self-dual, shortened BCH and quasi-cyclic codes.
+The additions include sparse repetitions, pairs, triples, longer
+classes, samples with replacement, and combinations of repeated
+and zero columns. One family has no designed repetitions. One
+adverse family inserts a light word in the parent and duplicates
+all positions on its support. When a word is inserted we enforce
+the parity equations on it during input generation. There is no
+claim that this certifies a minimum.
+
+During setup we identify equal columns of a generator. We keep
+one active representative per nonzero class. The basis always has
+$k$ distinct classes. The \emph{mobile} method can exchange all
+information positions. The \emph{fixed} method scans repeated
+classes by decreasing multiplicity, retains independent extensions
+and freezes their representatives in the basis, leaving at least
+12 positions free. Every other pivot exchanges a mobile position
+with a residual representative where its row has a one. We use
+four exchanges per step and restart every 2\,048 steps in these
+two arms. Sampling the filters uses the distinct residual positions,
+while scoring always uses the entire original word. The
+\emph{mixed} control uses the same fixed positions but samples
+all residual coordinates including copies. The \emph{random}
+control freezes arbitrary information positions. Its number of
+frozen positions agrees with the fixed arm in all 576 blocks.
+
+The four candidate table configurations are common to each
+tuning class. They use 16 or 32 entries at one address, or eight
+at each of four or eight nearby addresses. The initial selection
+used 65 earlier matrices at two starts per setting, 0.65 seconds
+each. The chosen mobile and fixed variants both use eight addresses
+of eight entries, an even split and threshold 18 on 64 signature
+bits. They use a zero label on each side and a circular replacement
+order with singletons inserted last. Old entries left in an
+unfilled bucket can trigger an additional full check on the current
+basis. Only fully reconstructed words are accepted. This reuse
+excludes interpreting the implementation as a sequence of draws
+from the fresh-table model.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+Budget & Fixed versus & Fixed & Other & Difference & 95\% interval\\
+\midrule
+$10^8$ slots & Mobile & 53.649 & 57.927 & $-1.020$ & $[-1.126,-.914]$\\
+$10^8$ slots & Random & 53.649 & 58.035 & $-1.055$ & $[-1.126,-.985]$\\
+$10^8$ slots & Mixed  & 53.649 & 53.722 & $-.020$ & $[-.059,.020]$\\
+3 seconds & Unmodified & 48.042 & 51.403 & $-.801$ & $[-.883,-.719]$\\
+3 seconds & Mobile & 48.042 & 50.608 & $-.614$ & $[-.672,-.556]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Weights in the middle are raw means. Differences and intervals
+are in percentage points. For five of the six planned comparisons
+the adjusted $p$ was at most $0.00003$. The exception was fixed
+versus mixed at equal slot count ($p=.339$). The sixth contrast
+compared a walk with probabilistic preference for keeping heavy
+positions against the same proposals with no preference. Its
+difference at $10^8$ slots was $-.927$ points, interval
+$[-1.024,-.827]$. The unmodified arm chose its own best table.
+
+\paragraph{Separating search from execution.}
+The geometric ratio of slot throughput, fixed over mobile, was
+$0.9973$ with interval $[0.9945,1.0001]$. At equal slot count
+the fixed arm won, tied and lost on 163, 16 and 13 matrices.
+At 25\,000 full checks beyond initialization the raw mean weights
+were 53.86 against 58.31. With matched numbers of bases they were
+52.01 against 55.58. At three seconds with scalar builds they
+were 49.20 against 51.95. All 2\,880 scalar and native pairs
+agreed on their improvement histories over common completed bases.
+Taken together these comparisons identify an effect of the choice
+of positions. The comparison to mixed tells a different story.
+There the throughput ratio was $5.03$, interval $[4.83,5.24]$,
+and the time advantage cannot be assigned to better selection at
+equal slot count.
+
+\paragraph{A complete reversal.}
+On the 16 inputs with the planted word entirely inside repeated
+classes, the fixed method lost to mobile on every matrix, with
+mean weights 49.19 against 39.50 at three seconds. Inspecting the
+kernel restricted to the repeated positions subsequently recovered
+all 16 planted words. That observation motivated the next test.
+
+\subsection{An independent test near the failure case}
+
+A second panel consists of 270 new matrices with $405\le n\le507$
+and $122\le k\le250$. We duplicate one fifth of the parent
+coordinates, rounded down, and vary the weight of an inserted
+word outside the repeated positions. Groups of size 18 cover
+projected weights $0,1,2,3,4,5,6,8,10,12,16,20$, approximately
+64\% of the total weight, and the total weight. A final group
+has no inserted word. An insertion gives an attainable target
+weight. Any validated word at or below that weight counts as
+a success. We do not assume optimality or require the same support.
+
+The \emph{projection} method starts with the exact layers of
+Proposition~\ref{prop:guard} and a walk on the projected code
+for 2\,048 bases. The fixed method then uses the rest of the
+1.5 second budget. Exact layer counts and minima were checked
+independently in Python on all 270 matrices. All runs completed
+that step. There were 18 one-dimensional kernels on the repeated
+coordinates and 252 zero-dimensional ones.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Outside weight & Matrices & Fixed & Mobile & Projection & Longer & No lock\\
+\midrule
+0 to 4   &90 &56.01&41.49&41.00&41.00&41.00\\
+5 to 20  &126&55.95&49.33&45.02&44.42&45.12\\
+Remaining&54 &54.07&62.32&54.16&54.40&62.36\\
+\midrule
+All      &270&55.60&49.31&45.51&45.28&47.19\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Entries are raw mean weights. Longer uses 8\,192 projected bases
+before locking. No lock uses the same preliminary stage as projection
+but finishes with mobile. In the first group the exact step alone
+achieved the target on all 270 starts. For outside weight 5 to 20
+the five columns achieved it on 1, 237, 270, 287 and 299 of 378
+starts. No lock has the highest target count in this group but
+a slightly higher mean weight than projection. The choice of
+objective matters.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Sample & Projection versus & Difference & 95\% interval & Win/tie/loss\\
+\midrule
+All & Fixed & $-2.203$ & $[-2.302,-2.106]$ & $187/73/10$\\
+5 to 20 & Fixed & $-2.389$ & $[-2.583,-2.197]$ & $97/25/4$\\
+5 to 20 & Mobile & $-.882$ & $[-1.181,-.597]$ & $51/57/18$\\
+5 to 20 & Mobile first 50 ms & $-2.111$ & $[-2.322,-1.901]$ & $96/29/1$\\
+5 to 20 & Mobile first 200 ms & $-1.462$ & $[-1.690,-1.237]$ & $86/37/3$\\
+5 to 20 & Random projection$^{*}$ & $-3.887$ & $[-4.389,-3.396]$ & $94/0/32$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The differences are in percentage points. All six adjusted
+$p$ values were below .000031. The two timed controls start
+without locks and then switch to fixed. The starred comparison
+ends immediately after the preliminary stage, allowing the same
+fallback from the initial single rows and pairs. The random arm
+projects away a random set of the same size. In all 378 blocks
+the two arms have equal projected ranks, 2\,048 bases each and
+identical numbers of inner row and pair tests, averaging
+37.41 million. They differ in full lifts, averaging about 314
+versus 2.03 million. Their preliminary phases, including setup,
+averaged 63.7 and 102.1 ms. The raw mean weights after the stage
+were 51.07 and 68.84. Here the projection changes both the
+outcome at fixed inner work and the cost per search.
+
+The aggregate is deliberately tilted toward the adverse cases.
+On the remaining 54 matrices the projection stage slightly
+increased the mean weight. Its benefit depends on how often
+a good word has very small projected support.
+

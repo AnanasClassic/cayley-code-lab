@@ -1,0 +1,68 @@
+\section{Finite calibration of the first-hit probability}
+
+We sampled 200\,000 independent systematic generators per row
+of the table below. Each side uses $L-1$ information coordinates
+and has all $\binom L2$ singleton and pair records. The remaining
+64 coordinates are independent fair bits in each generator row.
+There are $B=2^h$ addresses and $K=8$ slots per address.
+Singletons have priority, with ties in lexicographic order of
+the generating pair, using label zero first. Each query tries offsets
+zero and one. Of the 64 residual bits, the first $h$ give the address.
+At most six ones are allowed on the next 16 bits, and the total
+codeword weight must be at most $w$. The thresholds were selected
+using the expected count to keep the target probability away
+from zero and one.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$L$ & $h$ & $w$ & $\mu$ & $1-e^{-\mu}$ & Observed & Wilson interval\\
+\midrule
+6   & 1  & 24 & .62085 & .46252 & .46258 & $[.45957,.46559]$\\
+12  & 3  & 22 & .83700 & .56699 & .56620 & $[.56321,.56919]$\\
+23  & 5  & 20 & .84986 & .57253 & .57214 & $[.56915,.57512]$\\
+46  & 7  & 18 & .83339 & .56543 & .56528 & $[.56228,.56827]$\\
+65  & 8  & 17 & .76699 & .53559 & .53425 & $[.53123,.53726]$\\
+92  & 9  & 16 & .67213 & .48938 & .48907 & $[.48605,.49208]$\\
+129 & 10 & 15 & .53940 & .41690 & .41766 & $[.41469,.42064]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The score intervals use $z=2.70$, a rounded Bonferroni normal
+critical value for seven two-sided intervals and a nominal joint
+level of 95\%. Each empirical proportion differs from its prediction
+by at most 0.00135. The displayed intervals concern simulation
+error. The asymptotic statements give no bound of 0.00135 for
+another choice of parameters.
+
+\paragraph{Exact calculation of the mean.}
+Let $N=\binom L2$, $V=L-1$, $T$ now denote the \emph{mean}
+occupied slots and $U_1=B\mathbb E\min(\operatorname{Bin}(V,1/B),K)$.
+The expected numbers of retained left singletons and pairs are
+$U_1$ and $T-U_1$ respectively. Hence
+\[
+ \mu = U_1 V g_2+\big(U_1(N-V)+(T-U_1)V\big)g_3
+                           +(T-U_1)(N-V)g_4.
+\]
+To compute $T$, the pair addresses have the law of the pairwise
+differences of $L$ independent uniform addresses. Subtract the
+first address from all of them to obtain the independent singleton
+addresses. For bucket zero, equal addresses with multiplicities
+$i$ contribute $\binom i2$ pairs. For a fixed nonzero bucket,
+translation by that bucket splits the alphabet into $B/2$ pairs,
+each contributing $ij$ for class sizes $i,j$. Thus the probability
+generating functions for the two loads are respectively
+\[
+ \frac{L!}{B^L}[x^L]\left(\sum_{i\ge0}\frac{x^i v^{\binom i2}}{i!}
+ \right)^B,\qquad
+ \frac{L!}{B^L}[x^L]\left(\sum_{i,j\ge0}\frac{x^{i+j} v^{ij}}{i!j!}
+ \right)^{B/2}.
+\]
+Only coefficients below $v^K$ are needed to compute mean vacancies.
+The accompanying code evaluates these coefficients exactly with
+integers, independently of the simulation. The C++ program uses
+one fixed seed per setting. The initial runs of 20\,000 samples
+are prefixes of the reported runs.
+

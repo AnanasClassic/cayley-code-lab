@@ -1,0 +1,9 @@
+{
+  "certified": 1743274,
+  "independent_histogram_nkd": 21697,
+  "input_rows": 15019032,
+  "mask_sha256": "71577c1c534a4cb3fded2779f6814def4f6a7fbf9f3fa13ed47c088d22f75024",
+  "nkd_checked": 57451,
+  "odd_orbits_used": 17166,
+  "other": 13275758
+}

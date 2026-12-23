@@ -1,0 +1,116 @@
+Результат проверки после извлечения внешнего ZIP в отдельный каталог. 22.12.2026 UTC.
+SHA-256: 480ec01b3ce6b84b5a83cd09c8c872a545025c5c4a01cd95e8d37624773b0413
+check, quick: isolated CPython, then tables, pdf, check: CPython with requirements.
+PDF preflight (stdout below) matched verification/print_check.json.
+
+0 distributions
+Python 3.12.12
+Frame: 671 rows; 285 panel-pairs; 275 pairs; A2/B1/C1=56/168/447. 56 matched certificates.
+Duplichan: 39,010 and 15,019,032. Layer S: 1,743,274. delta<0.1 gap >= 13.129507 pp (unrounded bound; display truncated).
+Parameter matches: 1/4/22/55 -> 149. S direct/tensor/sum/Plotkin/union=0/98/150/45/205.
+all_cutoffs: 671 rows; 2241 per method; Linear-SUM true hits in [-13,5], 18 groups; parent mean +0.152052888 bits.
+longest: 611 rows; 2121 per method; Linear-SUM true hits in [-13,2], 15 groups; parent mean +0.147355602 bits.
+PDF checksums and all archived comparison hashes OK.
+Package manifest: 262 files OK.
+Local Markdown paths: 424 OK. See verification/reproducibility.md for stronger checks.
+SHAD_671: 671 matched; last 611; 56 exact. Each row, method, seed and outcome checked.
+15 matrices; 135 witnesses; 0 raw checks (table-only mode)
+{'unit': 'cutoff', 'n': 2121, 'low_exact': '-13/2121', 'high_exact': '2/2121', 'smallest_sufficient_count': 3, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'row', 'n': 611, 'low_exact': '-31/3666', 'high_exact': '2/1833', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'id', 'n': 611, 'low_exact': '-31/3666', 'high_exact': '2/1833', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'parent', 'n': 479, 'low_exact': '-31/2874', 'high_exact': '2/1437', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'space', 'n': 541, 'low_exact': '-31/3246', 'high_exact': '2/1623', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'nk', 'n': 275, 'low_exact': '-117/11000', 'high_exact': '1/4125', 'smallest_sufficient_count': 1, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'family', 'n': 52, 'low_exact': '-251/18720', 'high_exact': '1/6240', 'smallest_sufficient_count': 1, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'panel', 'n': 7, 'low_exact': '-331/40320', 'high_exact': '1/840', 'smallest_sufficient_count': 2, 'any_sufficient_count': 4, 'sufficient_triples': 276, 'all_triples': 286}
+triples sufficient at once: 276 of 286
+Python 3.12.12
+START verify_originals
+OK verify_originals 0.5
+START verify_controls
+OK verify_controls 29.9
+START examples_math
+OK examples_math 0.0
+START negative_tests
+OK negative_tests 2.4
+outputs 8 non-identical 0
+[]
+Python 3.12.12
+START coverage
+OK coverage 1.8
+START coverage_checks
+OK coverage_checks 1.7
+START metrics
+OK metrics 0.9
+START sensitivity
+OK sensitivity 0.1
+START finite_limits
+OK finite_limits 0.1
+START impact
+OK impact 0.3
+START estimands
+OK estimands 1.3
+START examples_math
+OK examples_math 0.0
+START figures
+OK figures 10.7
+outputs 82 non-identical 0
+[]
+Python 3.12.12
+Frame: 671 rows; 285 panel-pairs; 275 pairs; A2/B1/C1=56/168/447. 56 matched certificates.
+Duplichan: 39,010 and 15,019,032. Layer S: 1,743,274. delta<0.1 gap >= 13.129507 pp (unrounded bound; display truncated).
+Parameter matches: 1/4/22/55 -> 149. S direct/tensor/sum/Plotkin/union=0/98/150/45/205.
+all_cutoffs: 671 rows; 2241 per method; Linear-SUM true hits in [-13,5], 18 groups; parent mean +0.152052888 bits.
+longest: 611 rows; 2121 per method; Linear-SUM true hits in [-13,2], 15 groups; parent mean +0.147355602 bits.
+PDF checksums and all archived comparison hashes OK.
+Package manifest: 262 files OK.
+Local Markdown paths: 424 OK. See verification/reproducibility.md for stronger checks.
+SHAD_671: 671 matched; last 611; 56 exact. Each row, method, seed and outcome checked.
+15 matrices; 135 witnesses; 0 raw checks (table-only mode)
+{'unit': 'cutoff', 'n': 2121, 'low_exact': '-13/2121', 'high_exact': '2/2121', 'smallest_sufficient_count': 3, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'row', 'n': 611, 'low_exact': '-31/3666', 'high_exact': '2/1833', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'id', 'n': 611, 'low_exact': '-31/3666', 'high_exact': '2/1833', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'parent', 'n': 479, 'low_exact': '-31/2874', 'high_exact': '2/1437', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'space', 'n': 541, 'low_exact': '-31/3246', 'high_exact': '2/1623', 'smallest_sufficient_count': 2, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'nk', 'n': 275, 'low_exact': '-117/11000', 'high_exact': '1/4125', 'smallest_sufficient_count': 1, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'family', 'n': 52, 'low_exact': '-251/18720', 'high_exact': '1/6240', 'smallest_sufficient_count': 1, 'any_sufficient_count': 3, 'sufficient_triples': 286, 'all_triples': 286}
+{'unit': 'panel', 'n': 7, 'low_exact': '-331/40320', 'high_exact': '1/840', 'smallest_sufficient_count': 2, 'any_sufficient_count': 4, 'sufficient_triples': 276, 'all_triples': 286}
+triples sufficient at once: 276 of 286
+SHAD_proven_distances_20261222.zip: OK
+PASS: unpacked check, quick, tables, pdf, hashes
+
+Python 3.12.12
+[
+  {
+    "file": "RESEARCH_REPORT.pdf",
+    "pages": 26,
+    "sha256": "d482666f9845043e76f5de415be9f1ff6346c37d9cbb11917eebedcb27ceb9f4",
+    "toc": 26,
+    "words_or_math_chars": 54909,
+    "font_programs": 63,
+    "embedded": true,
+    "links_external": 18,
+    "links_internal": 13,
+    "vector_streams_identical": 13,
+    "min_black_edge_pt": 31.0,
+    "max_body_pt": 781.84,
+    "chart_min_text_inset_pt": 7.4,
+    "minimum_including_subscripts_pt": 5.03
+  },
+  {
+    "file": "MENTOR_BRIEF.pdf",
+    "pages": 2,
+    "sha256": "d3b96a2de40509a86101965e346905b36a3e2d063e9127e25173b33b5693ed56",
+    "toc": 2,
+    "words_or_math_chars": 4303,
+    "font_programs": 8,
+    "embedded": true,
+    "links_external": 0,
+    "links_internal": 0,
+    "vector_streams_identical": 0,
+    "min_black_edge_pt": 31.5,
+    "max_body_pt": 707.22,
+    "chart_min_text_inset_pt": "n/a",
+    "minimum_including_subscripts_pt": 8.34
+  }
+]

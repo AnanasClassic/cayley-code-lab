@@ -1,0 +1,118 @@
+\section{Linear representation and two sweeps}
+Given a binary parity-check matrix $H$, let $G$ have rows a
+basis of $\ker H$. A physical position corresponds to a column
+of $G$. A \emph{circuit} is a minimally dependent set of
+positions. Zero columns of $G$ can be discarded. A greedy
+basis scans an order of the columns, accepting each independent
+column. Each rejected column and its unique expansion in the
+chosen basis form a fundamental circuit. This construction is
+invariant under a change of row basis of $G$.
+
+\paragraph{One sweep.}
+For a threshold $P$, join all positions of every fundamental
+circuit of size at most $P+1$. The partition consists of the
+connected components, including singleton positions. When
+combining sweeps we use the connected components of the union
+of the retained circuits. For a represented matroid, taking all
+fundamental circuits gives its connected components. Indeed,
+each column in one component has an expansion supported only
+on the basis positions there. The spans of different components
+therefore form a direct sum, and every circuit lies in one
+component. Connectivity is understood in this linear sense.
+
+\subsection{A model with global constraints and global positions}
+Let $\V=V_1\oplus\cdots\oplus V_B$, where $V_i$ has dimension
+$p_i$ over $\F$. Inside each $V_i$ take a connected spanning
+list of nonzero local columns, with at least two positions.
+Select $s$ independent global equations on the input degrees
+of freedom. Their coefficient vectors span a subspace $S$
+of $\V$. Add $L$ global positions with coefficient vectors
+$t_1,\ldots,t_L$, spanning $T$. Initially assume the $s+L$
+vectors are independent. Up to change of basis and permutation,
+the physical columns of $G$ are the images of all the local and
+global columns in $\V/S$. Equivalently a message is a linear
+functional on $\V$ annihilating $S$. The dimension of the code
+is $K=\sum_i p_i-s$.
+
+For $w\in\V$, let $\|w\|_{\rm bl}$ count its nonzero summands
+in the fixed direct sum, and define
+\[
+ c=s+L,\qquad
+ \Delta=\min_{0\ne w\in S+T}\|w\|_{\rm bl}.
+\]
+Take $\Delta=B+1$ when $c=0$. The groups, their ranks and the
+global positions are concealed. The promised condition is
+\begin{equation}\label{eq:spread}
+  P\ge p=\max_i p_i,\qquad \Delta>\max(P+\mathbf1_{\{s>0\}},c).
+\end{equation}
+For $c=0$ only the rank cutoff is needed. Under the promise
+no circuit of size at most $P+1$ can mix local groups or use
+a global column. Otherwise summing its local terms gives a
+vector in $S+T$ supported on at most $P+1$ blocks. When
+$s=0$, a mixed circuit needs at least one global column, so
+at most $P$ local blocks can occur. A zero sum
+of those local terms could give a mixed circuit only if the
+global vectors were dependent modulo $S$, or if minimality failed.
+In particular, each individual local span survives the quotient.
+
+\begin{theorem}[Two deterministic bases]\label{th:two}
+If $p_i=p$ for all $i$ and \eqref{eq:spread} holds, the
+following algorithm recovers all local groups and the global
+positions.
+\begin{enumerate}
+\item Take one sweep in any order. Give singleton positions
+priority zero. Give every other position the rank of its
+component from this sweep.
+\item Sweep again in increasing order of priority, breaking ties
+arbitrarily. Take the union of the retained circuits from both
+sweeps. Its nonsingleton components are the local groups.
+\end{enumerate}
+For unequal ranks it suffices that at least $B-\Delta+c+1$
+groups have the largest rank $p$.
+\end{theorem}
+\begin{proof}
+Suppose the first basis includes $a$ global positions. Write
+$r_i$ for the number of selected local columns in group $i$.
+The sum of local deficits is
+$\sum_i(p_i-r_i)=s+a\le c$. Thus at most $c$ groups are
+deficient. In any full group all other positions are
+represented by its own basis columns. The fundamental circuits
+have size at most $p_i+1$ and connect that entire group.
+
+In a deficient group all retained circuits use only its local
+basis columns and the rejected columns they span. Thus each
+component there has rank strictly less than $p$. All positions
+outside full groups of rank $p$ precede those groups in the
+second order. Under the stated multiplicity condition at least
+$B-\Delta+1$ full groups of rank $p$ exist. In the equal-rank
+case the count is at least $B-c>B-\Delta$. The remaining
+groups have joint support on fewer than $\Delta$ blocks.
+Their direct sum injects into $\V/(S+T)$. Consequently, even
+with global columns interspersed, the second greedy basis
+takes a full basis in every one of these remaining groups.
+All within-group connections have now appeared. No incorrect
+connections are possible by \eqref{eq:spread}.
+\end{proof}
+
+\paragraph{Details.}
+The first-pass rank of a component can be computed by counting
+its accepted columns. Ties in the second order can be resolved
+by the original order. Two eliminations with column coordinate
+tracking and elementary union operations suffice. The promise
+is used for the proof, with no need to test $\Delta$ at run time.
+
+If the global positions are dependent but their span has
+dimension $l<p$, with $S\cap T=0$, the same argument works
+in the equal-rank case using $c=s+l$. Purely global circuits
+have rank below $p$. Keep only rank-$p$ components in the
+final union, with other positions assigned to the global part.
+This variant also covers repeated global columns.
+
+\paragraph{Boundary example.}
+Take local groups of rank $p=P$ containing a unit basis and
+its sum. Add one global column equal to a sum of first units
+in $p$ groups. With all local units first the fundamental
+circuit of that column has size $p+1$. It merges these groups
+permanently. This illustrates why recovery cannot be assumed
+from an arbitrary short-circuit graph. The exact certificates
+in Section~\ref{sec:states} remain valid with other groupings.

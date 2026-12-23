@@ -1,0 +1,169 @@
+\section{Five explicit codes}
+The inputs are the numerical generators in Kumar's November 2026
+report~\cite{kum}. All five distances were reported there, as were
+the minimum multiplicities for $n=111,152,172$. The other two entries
+in its $A_d$ column are marked as uncomputed. We used the data files
+only. Table~\ref{tab:generators} specifies the inputs in full.
+Bit $i$ is the coefficient of $X^i$, with bit zero least significant.
+All blocks are units, and each is fixed by $X\mapsto X^u$.
+The $m$ generator rows are the simultaneous shifts of the first row.
+
+\begin{table}[H]\centering\small
+\caption{First generator row in hexadecimal. The leading block is 1.}
+\label{tab:generators}
+\begin{tabular}{rrrlll}
+\toprule
+$n$&$m$&$u$&Block 1&Block 2&Block 3\\\midrule
+111&37&10&\texttt{852e20159}&\texttt{19ff6e6c3b}&\\
+152&38& 7&\texttt{1d03c75fa6}&\texttt{2798684cde}&\texttt{28eed6fba7}\\
+159&53&10&\texttt{2d4101101a402}&\texttt{ff69fddfdf52e}&\\
+172&43& 6&\texttt{47821c7bedf}&\texttt{5f873abbff7}&\texttt{7b0f26c51ef}\\
+174&58& 7&\texttt{32f7d4f96ee7fff}&\texttt{3aab6ee1ec4b7f2}&\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{First enumeration.}
+From a check matrix the program extracts generator columns by binary
+elimination. It checks every information block for invertibility and
+the transition maps for the simultaneous shift. For each block and
+weight satisfying~\eqref{eq:rule} it scans the positions
+$0\le i_1<\cdots<i_t<m$ obeying $i_j\ge\lceil jm/t\rceil-1$.
+These are exactly the prefixes counted by $D$. Up to three smallest
+positions are tabulated in increasing order of their largest position.
+The rest are chosen recursively from largest to smallest. Every
+admissible support has one unique split. The lookup is a contiguous
+initial segment ending before the least recursive position. When
+seeking only $d$, the target is one below the incumbent. When also
+counting minimum words the target includes the incumbent. The code
+starts with incumbent $n+1$ and clears the orbit set at each improvement.
+Only the first lightest block is used to record a hit.
+
+\paragraph{Second enumeration.}
+An independent program reads the first generator row and an inclusive
+target, builds all shifts, and performs Gauss--Jordan elimination on
+rows for each block. It visits all $\ell$ blocks through local weight
+$\lfloor W/\ell\rfloor$. Positions start at zero with a one immediately
+after a longest gap of zeros. Every necklace has such a root. For $t>1$
+the number of rooted patterns is
+\[
+  \sum_{g=0}^{m-t} [z^{m-t-g}](1+z+\cdots+z^g)^{t-1},
+\]
+since the remaining $t-1$ gaps are ordered and bounded by $g$.
+For $t=1$ the count is one. Ties are allowed in both enumerations.
+In each case store the least integer rotation of block zero. A block
+determines a word uniquely, so these keys identify simultaneous
+rotation classes. Add the true periods of the distinct keys to obtain
+the multiplicity. Dividing a raw hit count by $m$ would be unsafe.
+
+\begin{table}[H]\centering
+\caption{The first two nonzero weights and multiplicities. The last two
+columns count orbits at $d$ under shifts and under shifts with the
+multiplier. Both programs return identical sets of shift representatives.}
+\label{tab:two}
+\begin{tabular}{rrrrrrrr}
+\toprule
+$n$&$m$&$d$&$A_d$&$d_2$&$A_{d_2}$&Shift&Affine\\\midrule
+111&37&27&4\,292&28&17\,612&116&40\\
+152&38&42&6\,460&44&39\,387&170&60\\
+159&53&35&\textbf{1\,378}&36&6\,890&26&2\\
+172&43&46&6\,536&48&34\,572&152&54\\
+174&58&37&\textbf{1\,218}&38&3\,248&21&3\\
+\bottomrule
+\end{tabular}
+\end{table}
+We repeated the two searches with targets $d_2$ and kept every
+positive weight up to each target. For $\ell=4$ all weights are even.
+For $n=159$ at $W=35$, the prefix and gap searches test respectively
+$4\,291\,310\,897$ and $6\,351\,370\,674$ patterns. At $n=174$ and $W=37$
+these numbers are $30\,680\,089\,011$ and $67\,981\,840\,272$.
+The separate verifier checks the visited layer counts by the formulas
+and a dynamic program for constrained prefixes. It generates and
+checks the distinct words from orbit representatives, including
+the multiplicity of accepted roots in both algorithms.
+
+\paragraph{Small orbit certificates.}
+Table~\ref{tab:reps} gives one message per full orbit for the two
+longer computations. The multiplier acts on the exponents in all
+blocks. Each listed orbit has the indicated size. Thus the table
+alone certifies lower bounds on the multiplicities by explicit
+words. Completeness and minimum distance use the enumerations.
+\begin{table}[H]\centering\small
+\caption{Minimum-word representatives. Multiply the first generator
+row by the message modulo $X^m+1$ in every block.}
+\label{tab:reps}
+\begin{tabular}{rlcr}
+\toprule
+$n$&Message in hex&Block weights&Orbit size\\\midrule
+159&\texttt{1041528431}&$(11, 11, 13)$&689\\
+159&\texttt{20a6ab0649}&$(15, 7, 13)$&689\\
+174&\texttt{11842a321}&$(11, 11, 15)$&406\\
+174&\texttt{1f34002119}&$(13, 11, 13)$&406\\
+174&\texttt{22885c449b81}&$(17, 9, 11)$&406\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Automorphisms from the minimum supports}
+Let $X$ contain the minimum words as rows. Every coordinate
+permutation preserving the code preserves the integral matrix
+$T=X^\top X$ of degrees and pair counts. This uses the general
+principle of restricting a code automorphism calculation to invariant
+word sets~\cite{leon}. For fixed points $S$, begin with the color
+\[
+             \big(T_{ii},(T_{ij})_{j\in S}\big)
+                 \quad\text{at position }i.
+\]
+Repeatedly append the multiset of pairs $(\text{color}(j),T_{ij})$
+over all positions $j$, compressing equal colors, until stable.
+By induction a permutation fixing $S$ pointwise can only permute
+vertices within their final colors.
+
+Set $b_0$ to the size of the color of position 0 when $S$ is empty
+and $b_1$ to the size of the color of position 1 when $S=\{0\}$.
+In every case $S=\{0,1\}$ gives all singleton colors. Thus the
+two-point stabilizer is trivial. Orbit--stabilizer bounds the group
+order by $b_0b_1$. The shifts and the multiplier form a subgroup of
+order $m\,{\rm ord}_m(u)$, and equality holds in every row of
+Table~\ref{tab:groups}. Hence the full group is exactly that subgroup.
+For instance at length 159 the block degrees are $338,234,338$.
+Refinement with no fixed point separates the first and third blocks
+although their degrees coincide.
+
+\begin{table}[H]\centering\small
+\caption{Certificate sizes and ranks. The three color columns list
+the number of colors after initialization and each strict refinement.
+Ranks are binary. The augmented rank appends a column of ones to $X$.}
+\label{tab:groups}
+\begin{tabular}{rccc rrr rr}
+\toprule
+$n$&$\varnothing$&$\{0\}$&$\{0,1\}$&$b_0$&$b_1$&Order&Rank&Aug.\\\midrule
+111&3&30,39&97,111&37&3&111&37&37\\
+152&4&45,56&119,152&38&3&114&38&39\\
+159&2,3&11,15&38,159&53&13&689&53&53\\
+172&4&49,60&155,172&43&3&129&43&44\\
+174&3&25,30&73,174&58&7&406&58&58\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Extensions and subcodes.}
+The minimum words span each code. To increase distance by adjoining
+one linear coordinate, its functional must be 1 on every minimum
+word. To increase distance by passage to a hyperplane the defining
+functional must satisfy exactly the same condition. Full rank implies
+uniqueness on $C$ when such a functional exists. At lengths 152 and
+172 the augmented rank is larger, so the system is inconsistent.
+At lengths 111, 159 and 174 parity is the unique solution. The next
+weight is $d+1$ and is even, so both resulting codes have distance
+$d+1$. An extension by two linear coordinates cannot increase
+distance by two, since both coordinates would have to be parity
+and all words of weight $d+1$ would remain unchanged.
+
+For each of those three odd distances, the extended minimum words
+come from both weight layers and the even subcode uses just the
+second. The same color test yields the original values of $b_0,b_1$
+and singleton colors after fixing 0 and 1 for all six derived codes.
+The original permutations also act faithfully on these codes, fixing
+the extra position when present. This determines all six additional
+coordinate group orders.

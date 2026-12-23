@@ -1,0 +1,15 @@
+{
+  "all_and_longest_estimands": "all three method pairs; intervals and macro limits verified by enumeration of admissible d",
+  "exact": 56,
+  "improved_lower": 15,
+  "improved_lower_parents": 9,
+  "max_for_delta_lt_01": 575,
+  "min_for_delta_lt_01": 101,
+  "outcomes_rechecked": {
+    "no": 3199,
+    "unknown": 3072,
+    "yes": 452
+  },
+  "rows": 671,
+  "unchanged_control_exclusions": 195
+}

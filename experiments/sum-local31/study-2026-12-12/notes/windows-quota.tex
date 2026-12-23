@@ -1,0 +1,76 @@
+\section{Reducing the last layer to prescribed chunk weights}
+A second construction uses a different terminal condition, which
+need not define a prefix ideal. We describe it separately so the
+scope of the price bounds is clear. Cut an arbitrary coordinate
+order into $a$ nonempty chunks $C_0,\ldots,C_{a-1}$ of possibly
+unequal lengths. Give them positive integer quotas $q_i$ summing to
+$W$. Write
+\[
+ V(i,h)=\bigcup_{j=0}^{h-1} C_{i+j},
+ \qquad Q(i,h)=\sum_{j=0}^{h-1}q_{i+j},
+\]
+with indices taken modulo $a$. Choose $1\le b_i\le a$ and let
+$U_i$ be $V(i,b_i)$ with a suffix of its final chunk deleted.
+The suffix can be empty. Query on $U_i$ the patterns satisfying
+\begin{align}
+  \wt(x|_{V(i,h)})&\le Q(i,h) &&(1\le h<b_i),\label{win:quota}\\
+  \wt(x|_{U_i})&< Q(i,b_i).\label{win:strict}
+\end{align}
+
+\begin{theorem}[Residual cycles]\label{win:cycles}
+If a word of weight $w\le W$ remains unhit, then $w=W$.
+In the directed graph $i\mapsto i+b_i\bmod a$ there is a cycle
+of origins with the following properties. Every interval from
+one of its origins to the next in \emph{circular coordinate order}
+has weight equal to its quota sum. Every suffix deleted at a
+cycle origin contains only zeros.
+\end{theorem}
+\begin{proof}
+On the integers write $D_{i+1}-D_i=\wt(x|_{C_i})-q_i$ and $D_0=0$.
+Then $D_{i+a}=D_i+w-W$. Start at a maximizer of $D_i$ on
+$0\le i<a$. All its forward differences up to $a$ are nonpositive.
+Thus all proper prefixes pass and the weight on $U_i$ is at
+most $Q(i,b_i)$. Failure of~\eqref{win:strict} forces equality,
+a zero deleted suffix and $D_{i+b_i}=D_i$. Hence the next residue
+is again a maximizer. A strict drop at a wrap would be impossible.
+Iteration must wrap and revisit a residue, so $w=W$. Differences
+between any two cycle origins now vanish, including across the
+wrap. This proves the interval claim.
+\end{proof}
+
+In particular let $b_i=b<a$ with $\gcd(a,b)=1$. All origins lie
+on one cycle. If $s_i$ positions were deleted from the end of
+$C_i$ in the unique window ending there, the residual candidates
+have exactly $q_i$ ones among its first $|C_i|-s_i$ coordinates.
+A single additional projection suffices. For example, on $U_j$
+it needs exactly
+\begin{equation}\label{win:product}
+           \prod_{h=0}^{b-1}\binom{|C_{j+h}|-s_{j+h}}{q_{j+h}}
+\end{equation}
+local patterns, with the convention that a binomial coefficient
+is zero when the quota cannot fit. This is a covering count.
+A code can have far fewer feasible projections. With several cycles
+one may take one such final test per cycle, using its intervals.
+
+\paragraph{Early stopping.}
+Suppose weights strictly below $L_i$ have been exhausted under
+\eqref{win:quota}--\eqref{win:strict}, omitting fully completed
+origins. For $w<W$ take a maximum using quotas $w q_i/W$.
+Every corresponding local weight is at most $wQ(i,b_i)/W$,
+strictly below $Q(i,b_i)$, and all the original proper prefixes
+pass. If a candidate remains, this origin is unfinished and
+$w\ge\lceil W L_i/Q(i,b_i)\rceil$. Until the final test is finished
+one must allow $w=W$. Once all tests including the residual have
+finished, the stage certifies the absence of an unexamined word up
+to $W$. This argument assumes positive quotas. The cases $W=0$
+and a zero-dimensional code are trivial.
+
+\paragraph{A worked example.}
+Take five chunks of length 10 with $q_i=2$, $b=3$ and no deleted
+positions. The first phase checks local weights below six, with
+at most two ones in the first chunk and four in the first two.
+Any missed word of weight at most ten must have two in each chunk.
+The final layer on one three-chunk window costs
+$\binom{10}2^3=91\,125$ patterns, compared with
+$\binom{30}6=593\,775$ if its internal distribution is ignored.
+No automorphism was assumed.

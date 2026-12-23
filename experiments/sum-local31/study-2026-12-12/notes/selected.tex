@@ -1,0 +1,153 @@
+\section{A budget on the number of split ranks}\label{sec:selected}
+The number of list records and the number of merges are different
+resources. A natural restriction permits only ranks from a prescribed
+nonempty set $J\subseteq\{1,\ldots,t-1\}$. In this section we determine
+the minimum number of records under that restriction. Adjacent ranks
+need not be optimal even when only two merges are allowed.
+
+Adjoin $0$ and $t$ to $J$. Each consecutive pair $a<b$ in this enlarged
+set specifies a block of ranks $(a,b]$. A block string is the sequence
+of gaps
+\[
+  \gamma=(y_{a+1},\ldots,y_b),\qquad 0\le y_{a+1}\le\cdots\le y_b\le M.
+\]
+It fixes the actual selected coordinates at those ranks. It has
+\[
+ A(\gamma)=\binom{a+y_{a+1}}{a},\qquad
+ B(\gamma)=\binom{t-b+M-y_b}{t-b}
+\]
+possible extensions on its left and right, respectively. These count
+the choices of the preceding $a$ and following $t-b$ selected
+coordinates.
+
+\begin{theorem}[Prescribed ranks]\label{th:checkpoints}
+Suppose $m\ge 2t$. The minimum total record count of a pair of
+ordered libraries using only splits in $J$ is
+\begin{equation}\label{eq:blocks}
+   V_J(m,t)=\sum_{(a,b]}\ F(a,b),\qquad
+   F(a,b)=\sum_{\gamma\text{ on }(a,b]}
+             \min\{A(\gamma),B(\gamma)\}.
+\end{equation}
+This holds without any closure requirement. The construction assigns
+one split to each support. Formula~\eqref{eq:mass} is recovered by
+taking every split rank.
+\end{theorem}
+
+\begin{proof}
+Assign a block string to the left when $A\le B$ and to the right
+otherwise. Force the first block to the left and the last to the
+right. This always charges a smaller side. Insert all prefixes of
+length $b$ through a left block, and all suffixes starting at rank
+$a+1$ through a right block. Along a support, $A$ is nondecreasing
+and $B$ nonincreasing from block to block, by their binomial formulas.
+There is exactly one transition, and a join can occur only there.
+This proves the upper bound.
+
+For the converse use~\eqref{eq:mark}, now imposing its inequalities
+only for prefix lengths $j\in J$ and suffix lengths $t-j$ with
+$j\in J$. Consider a transition at $j$, with neighboring blocks
+$(a,j]$ and $(j,b]$. Denote their strings by $\alpha,\beta$.
+Using the notation of Lemma~\ref{lem:allocate}, put
+$i=y_j$, $w=M-y_{j+1}$, $A=A(\alpha)$ and $B=B(\beta)$.
+The tests for the two blocks give
+\[
+ A\le Q_{M-i},\quad B\le P_{M-w},\qquad A\le L_i,\quad B\le R_w.
+\]
+For the last two inequalities, a specified block fixes more of a
+prefix or suffix than its endpoint alone does. They also show that
+every row and column active under the original one-rank tests retains
+\emph{all} its strings on the same side of this transition.
+
+If both $i$ and $w$ were active in Lemma~\ref{lem:allocate}, keep
+exactly its two masses per support at marks $j$ and $j+1$.
+If row $i$ was inactive, then $L_i>Q_{M-i}$. Every compatible
+column was active, since
+\[
+ P_{M-w}\ge P_i\ge L_i>Q_{M-i}\ge R_w .
+\]
+For each new left prefix through this row, put unit mass at mark $j$,
+spread uniformly over its $Q_{M-i}$ continuations. All of these
+continuations transition at $j$. If column $w$ was inactive, then
+$R_w\ge P_{M-w}$, and every compatible row was active because
+$Q_{M-i}\ge Q_w\ge R_w\ge P_{M-w}\ge L_i$. Put unit mass at mark
+$j+1$ for each new right suffix, uniformly over its $P_{M-w}$
+continuations. The two additions have disjoint domains, and neither
+changes the mass of the opposite mark. Thus each left record used
+at the transition has row mass one and each right record has column
+mass one. The total is~\eqref{eq:blocks}.
+
+For each fixed pair of neighboring strings, the sum of the two masses
+on any one support is at most $1/\max(A,B)$. On old cells this
+follows from Lemma~\ref{lem:allocate}. For a newly admitted row,
+$Q_{M-i}\ge A$ by the block test and $Q_{M-i}\ge R_w\ge B$ by
+compatibility. The case of a newly admitted column is symmetric.
+A prefix ending at an allowed rank on the left sees only its own row
+mark, as in Theorem~\ref{th:sharp}. A prefix ending on the right fixes
+the transition and both entire neighboring strings, since its length
+is an allowed rank. It has at most $B$ continuations. Hence its load
+is at most one. A suffix starting on the right sees only its own
+column mark. A suffix starting on the left fixes both strings and has
+at most $A$ continuations, again with load at most one. This proves
+all required inequalities.
+\end{proof}
+
+\paragraph{Linear cost per edge.}
+Let $k=b-a$, $A(y)=\binom{a+y}a$ and $B(z)=\binom{t-b+M-z}{t-b}$.
+For each fixed first gap $y$ put
+$u(y)=\max\{z\in[0,M]:A(y)\le B(z)\}$.
+For each fixed last gap $z$ put
+$v(z)=\min\{y\in[0,M]:A(y)>B(z)\}$.
+Use $-1$ and $M+1$, respectively, for the empty cases. Then
+\[
+ F(a,b)=
+ \sum_{y\le u(y)} A(y)\binom{u(y)-y+k-1}{k-1}+
+ \sum_{z\ge v(z)} B(z)\binom{z-v(z)+k-1}{k-1}.
+\]
+Indeed a left-assigned string beginning with $y$ has $k-1$ further
+gaps in $[y,u(y)]$, with repetitions allowed and order prescribed.
+The right-assigned strings are counted from their last gap in the
+same way. This count also works for $k=1$ and for ties at the two
+outer blocks. Both thresholds are nonincreasing functions of their
+argument, so a moving pointer computes each sum in $O(M+1)$ time
+with binomial coefficients tabulated. All edge costs except the
+forbidden edge $(0,t)$ take $O(t^2(M+1))$ arithmetic operations.
+
+\paragraph{Choice of the ranks.}
+The minimum over $|J|=p$ is the minimum cost of a path
+from $0$ to $t$ with $p+1$ edges in this acyclic graph. The usual
+recursion $D_r(b)=\min_{a<b}(D_{r-1}(a)+F(a,b))$ begins with
+$D_0(0)=0$ and the remaining entries infinite. The minimum for
+\emph{at most} $p$ ranks is the same, since an extra allowed rank
+cannot increase the optimum.
+Computing the optima for all $p$ takes $O(t^3)$ further operations.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$m$ & $t$ & $p$ & Optimal $J$ & $V_J$ & Best adjacent & All ranks\\
+\midrule
+18&9&3&$2,4,6$&$1\,171$&$1\,397$&$1\,022$\\
+90&8&3&$3,4,5$&$1\,447\,614$&$1\,447\,614$&$1\,401\,852$\\
+100&12&2&$5,7$&$519\,370\,866$&$933\,641\,736$&$172\,817\,112$\\
+100&12&3&$5,6,7$&$238\,849\,938$&$238\,849\,938$&$172\,817\,112$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Direct verification.}
+We separately materialized all marked supports for every nonempty
+choice of $J$ and every $2\le t\le m/2$ through $m=15$. The $438$
+cases contained $1\,104\,834$ support instances and $807\,830$
+positive loads on records. Exact rational arithmetic gave the claimed
+mass in every case. Each individual load was at most one. The
+shortest-path values also agreed with exhaustive choice of $J$.
+We checked the two moving sums against explicit summation over
+endpoint gaps for $20\,150$ blocks through $m=25$.
+
+For consecutive ranks $J=[\ell,r]$ the optimal construction simply
+forces the first $\ell$ ranks to the left and the last $t-r$ ranks to
+the right. Interior thresholds are unchanged. In particular with
+three consecutive ranks the two interior thresholds can be far
+apart. The middle merge in this construction is generally different
+from the rectangular middle merge of the empirical control in
+Section~\ref{sec:study}.

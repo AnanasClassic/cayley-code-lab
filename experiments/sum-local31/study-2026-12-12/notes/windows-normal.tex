@@ -1,0 +1,139 @@
+\section{A normal form for interval queries}\label{sec:normal}
+Fix an order around the circle. An origin is the gap just before
+a coordinate, indexed from 0. We allow a different width $m_i\le n$
+at each origin. A local pattern $y$ passes a test $e$ at $i$ if
+\begin{equation}\label{win:test}
+ Y_j=\sum_{v=0}^{j-1}y_v\le b_{e,j}\qquad(1\le j\le m_i).
+\end{equation}
+All limits are integers. An unrestricted prefix has limit $j$.
+A family $A_i$ is the union of any number of such tests, possibly
+zero. Equivalently, $A_i$ is a lower ideal for the order given by
+all prefix counts. Indeed each of its members supplies a test
+using its own prefix counts. A word on the circle is hit if it
+passes some test at some origin. Coverage of the words of weight
+$W$ implies coverage of every lighter word, since adding ones
+can only increase prefix counts.
+
+Choose a reference word $r$ of weight $W$ and a strict priority order
+of the origins. Denote by $R$ any cumulative sum of $r$, extended
+to integer indices by $R_{i+n}=R_i+W$. Write $j\succ i$ if the
+residue of $j$ has higher priority than that of $i$. Define the caps
+\begin{equation}\label{win:normal}
+ c_{i,h}=R_{i+h}-R_i-\mathbf 1_{\{i+h\succ i\}}
+                  \qquad(1\le h\le n).
+\end{equation}
+Call $i$ active if $c_{i,h}\ge\max(0,W-n+h)$ for all $1\le h\le n$.
+The associated schedule uses \emph{one} test at each active origin,
+with limits $c_{i,h}$ for $1\le h\le m_i$. It uses no test elsewhere.
+
+\begin{theorem}[Normal form]\label{win:normal-form}
+Every associated schedule covers. Conversely, from any covering
+system one can obtain an associated schedule by deleting tests and
+tightening retained limits. In particular at most one test per
+origin is needed. A finite algorithm either performs this reduction
+or returns a word of weight $W$ which the original schedule misses.
+It needs at most $2n^2+n$ passes through the tests.
+\end{theorem}
+
+\begin{proof}
+For a word with cumulative sum $S$ and weight $W$, maximize
+$S_i-R_i$ over origins, resolving ties by the priority order. At
+the chosen origin all $n$ bounds in~\eqref{win:normal} hold. Conversely
+these bounds characterize when the origin is chosen. The smallest
+possible simultaneous prefix profile from a given origin places all
+$W$ ones last. This proves precisely the stated activity condition
+and the forward assertion.
+
+For the converse, work with integer vectors $s$ on the $n$ origins
+and the convention $s_{i+n}=s_i+W$. The following system describes
+a missed word exactly:
+\begin{align}
+ s_i &\le s_{i+1},\qquad s_i\le s_{i-1}+1,
+                                               &&(0\le i<n),\label{win:legal}\\
+ s_i &\le \max_{1\le h\le m_i}
+        (s_{i+h}-b_{e,h}-1),                 &&(e\text{ at }i).\label{win:fail}
+\end{align}
+Indeed the first two inequalities force binary increments. The
+last inequality says at least one of the tested prefixes exceeds its
+limit. Call the minimum of all right sides at $i$ the map $T_i(s)$.
+Every right side is monotone and commutes with addition of constants.
+
+\paragraph{Finite descent.}
+Start at $s_i^0=\lfloor iW/n\rfloor$. In each pass subtract one
+simultaneously from precisely those $s_i$ for which $s_i>T_i(s)$.
+If a pass makes no change, the increments form the required missed
+word. Otherwise stop as soon as every coordinate has been lowered
+at least once. To bound the duration, put $d_i=s_i^0-s_i$.
+A mandatory inequality from~\eqref{win:legal} with right side
+$s_j+D_{ij}$, including the wrap adjustment, has initial slack
+$u_{ij}\in\{0,1\}$. Throughout the descent
+$d_j-d_i\le u_{ij}+1$. At equality the inequality is violated,
+so $d_i$ increases on the next pass and the difference cannot grow.
+Thus if any $d_i$ is still zero, every $d_j$ is at most $2(n-1)$.
+A nonstationary pass increases $\sum_i d_i$ by at least one. This
+proves the asserted bound.
+
+\paragraph{Strict inequalities.}
+If every origin has moved, let $\tau_i$ be the pass of its last
+decrease. Choose $0<\epsilon_i<1$ all distinct and increasing in
+$\tau_i$, resolving simultaneous moves arbitrarily. For the final
+vector put $H_i=s_i+\epsilon_i$, with the same extension convention.
+We claim that $T_i(H)<H_i$ at every origin. Immediately before its
+last move, $s_i$ was one larger than its final value. A violated
+right side then had all its constituent terms at most the final
+$s_i$. These terms can only decrease. Any constituent attaining
+equality at the end uses an index whose last move was strictly
+earlier, so its perturbation is smaller than $\epsilon_i$. This
+proves the claim, also for a single mandatory term.
+
+\paragraph{Enforcing binary increments.}
+Let $D(i,j)$ be shortest path distance from $i$ to $j$ using
+the mandatory inequalities as arcs, with their constants as costs.
+The empty path costs zero. There is no negative cycle because $s^0$
+satisfies these inequalities. Define
+\[
+             L_i=\min_j\{H_j+D(i,j)\}.
+\]
+Then $L\le H$ and $L$ satisfies~\eqref{win:legal}. Every minimizer
+$j$ in this display satisfies $L_j=H_j$ by the triangle inequality.
+Call such equality indices tight. At a tight $i$ every mandatory
+right side evaluated at $H$ is at least $H_i$. Hence one original
+test $e$ at $i$ satisfies
+\[
+ L_{i+h}-L_i\le H_{i+h}-H_i < b_{e,h}+1
+                                  \quad(1\le h\le m_i).
+\]
+Set $R_i=\lfloor L_i\rfloor$. Its increments are binary and total
+$W$. Give higher priority to smaller fractional parts of $L_i$, then
+to tight indices, and resolve any remaining ties arbitrarily.
+The caps in~\eqref{win:normal} are at most
+$\lfloor L_{i+h}-L_i\rfloor$, so they tighten the selected test
+at each tight origin.
+
+Finally, maximizing $S_i-R_i$ with this tie rule first maximizes
+$S_i-L_i$. For a nontight maximizer $i$, take a tight $j$ with
+$L_i=L_j+D(i,j)$. Since $S_i\le S_j+D(i,j)$, the latter index also
+maximizes $S_j-L_j$, with identical fractional part of $L$.
+Its priority is higher. Thus only tight origins can be active and
+the reduction is complete.
+\end{proof}
+
+\paragraph{Optimization.}
+For a fixed reference the local cost at $i$ depends only on the set
+$B$ of origins preceding $i$ in the priority order. Write this cost
+as $f_i(B)$, zero for an inactive origin. Starting with $D(\varnothing)=0$,
+update
+\[
+ D(B\cup\{i\})\ \gets\
+      \min\{D(B\cup\{i\}),D(B)+f_i(B)\},\qquad i\notin B,
+\]
+in order of increasing cardinality. A prefix count dynamic program
+computes $f_i(B)$ by appending either bit and deleting states above
+the next limit. Minimizing over the $\binom nW$ references gives
+an exact, exponential algorithm for arbitrary nonnegative additive
+local prices. The verification and reduction for a \emph{given}
+schedule are polynomial in its explicit test description.
+The construction is a special case of the kind of finite systems
+of min--max inequalities studied in the theory of mean payoff
+games~\cite{akian}. The mandatory arcs give the short descent proof
+here.

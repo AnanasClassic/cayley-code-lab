@@ -1,0 +1,83 @@
+\section{A strict separation for unequal repetition lengths}\label{sec:gap}
+Assume $G_i=\F$, $w_i(1)=c_i>0$ and $w_i(0)=0$ for every kind, so $m=1$. The physical realization repeats bit $i$ with the specified multiplicity. The Gibbs probabilities and entropy equation are
+\[
+  p_i=\nu_i(1)=\frac{1}{1+2^{\lambda c_i}},\qquad
+  \sum_i\alpha_i h_2(p_i)=1-k,
+\]
+where $h_2$ is the binary entropy. The only possible local maps have rank zero or one.
+
+\begin{lemma}[Binary formula]\label{lem:binary}
+Fix $(s,t)\in\mathcal S$ with $0<s<1$, and let $q,\kappa$ be as in Section 5.
+For $q<\infty$ define $u\in(0,1/2)$ and $v_0$ by
+\[
+   \big((1-u)^q+u^q\big)^{1/q}=2^{-s},\qquad
+   v_0=\frac{u^q}{u^q+(1-u)^q}.
+\]
+For $q=\infty$ put $u=1-2^{-s}$ and $v_0=0$.
+Then for $0\le p\le1/2$,
+\begin{equation}\label{eq:binary}
+ g_{\kappa,s}(p)=
+ \begin{cases}
+    \kappa h_2(p)-s, & p\le v_0,\\
+    -\KL(\operatorname{Bern}(p)\Vert\operatorname{Bern}(u)),&
+             v_0\le p\le u,\\
+    0,& p\ge u.
+ \end{cases}
+\end{equation}
+For $p>1/2$ use reflection. At $s=0$ the function is zero. At $s=1$ it equals $h_2(p)-1$.
+\end{lemma}
+\begin{proof}
+The dual feasible set is
+$z_0+z_1\le1$, $\|(z_0,z_1)\|_q\le2^{-s}$ and $z_j\ge0$.
+Since $\kappa>s$, the norm of $(1/2,1/2)$ is strictly below $2^{-s}$, so the root is unique on the indicated half interval. For $p\le1/2$ take $z_0\ge z_1$ by symmetry. The maximizer under the first inequality alone is $(1-p,p)$, feasible for $p\ge u$. Under the norm bound alone it is $2^{-s}((1-p)^{1/q},p^{1/q})$ for finite $q$, feasible under the first inequality for $p\le v_0$. This follows by maximizing the log objective over the $q$th powers subject to their sum. In between, both constraints must be tight since neither separate optimum is feasible. The vector is then $(1-u,u)$. The sup norm case follows directly from a coordinate cap, or by continuity. Substitution proves the formula.
+\end{proof}
+
+\paragraph{Derivatives.}
+The pieces agree in first derivative in $p$ at each interior junction. With $a=\lgm((1-u)/u)>0$ we have
+\begin{equation}
+ g'_{\kappa,s}(p)=
+   \min\left\{\kappa\lgm\frac{1-p}{p},\
+          \max\left(0,\lgm\frac{1-p}{p}-a\right)\right\}
+    \quad(0<p<1/2).
+ \label{eq:slope}
+\end{equation}
+They also agree in derivatives with respect to the dual parameters at finite $q$ and interior junctions. Indeed the junction location is differentiable and differentiation of the common value cancels the equal derivatives in $p$. At $q=\infty$ along the edge $s+t=1$ only the upper junction is interior and the same argument applies.
+
+\begin{proof}[Proof of the separation in Theorem~\ref{th:exact}]
+For one common $c$, the optimum of the cost-constrained maximum at every $(s,t)$ is attained by the common Gibbs probability. This follows by concavity, reflection symmetry, monotonicity on $[0,1/2]$ and the mean constraint. Hence $\pint_\mu=\hint_\mu$.
+
+Now assume there are at least two different lengths. Choose a maximizing dual pair for the hit exponent at the Gibbs laws. At $s=0$ the objective is $-t\mu\le0$. At $s=1$ it is $k+r-1=0$. At sufficiently small positive $s$ and $t=0$ all $p_i$ are above $u$ so the objective is $s k>0$. Thus $0<s<1$.
+
+It is impossible that $p_i\le v_0$ for every $i$. At $q=\infty$ we have $v_0=0$. Otherwise the derivative with respect to $s$ at fixed $t$ in the putative region is
+$k-1+\sum_i\alpha_i h_2(p_i)/2=-r/2<0$,
+including the junctions. Decreasing $s$ improves the objective. It is also impossible that all $p_i\ge u$. Increasing $s$ at fixed $t$ improves the value with derivative $k$ when $q$ is finite, or along $s+t=1$ with derivative $k+\mu$ on that edge.
+
+At the chosen pair, the derivative per unit cost at the Gibbs law from \eqref{eq:slope} is
+\begin{equation}
+   \frac{g'_{\kappa,s}(p_i)}{c_i}
+       =\min\{\kappa\lambda,\ \max(0,\lambda-a/c_i)\}.
+ \label{eq:normslope}
+\end{equation}
+This is strictly increasing in $c_i$ between its two plateaus. The two excluded cases are exactly the cases in which all lengths fall on the same plateau. With distinct lengths the displayed ratios cannot all be equal. Transfer a small amount of the total mean cost from a smaller ratio to a larger one, changing the two probabilities by opposite amounts scaled by $(\alpha_i c_i)^{-1}$. These probabilities are interior. The resulting law has the same cost $\delta$ and strictly improves the dual value at this fixed pair. It is a legal type law for universal coverage. This gives
+$\pint_\mu>\hint_\mu$.
+\end{proof}
+
+The perturbed law may have entropy below $r$. Its ambient type can be exponentially unlikely to contain even one word of the random subcode. Yet it lies in the ball the certification scheme must cover, up to an arbitrarily small inward perturbation. This is the source of the gap.
+
+\begin{corollary}[Value of exponential storage]\label{cor:storage}
+For the binary site model, $\hint_\mu<\hint_0$ and $\pint_\mu<\pint_0$ for every $\mu>0$, allowing equal as well as different lengths.
+\end{corollary}
+\begin{proof}
+At $\mu=0$ take $t=1-s$ since the local minimum is nondecreasing in $\kappa$. For fixed $s$ the largest feasible body then has the simple bound $\max z_j\le 2^{-s}$ in addition to the sum constraint. If equality with the zero-budget optimum were attained for $\mu>0$, the attaining pair would also maximize at zero budget and must have $t=0$, since otherwise the penalty $t\mu$ is strictly positive. Its $s$ is interior. For coverage this follows as in the hit proof since \eqref{eq:gibbs} gives $F(P)\le r$ on the entire feasible region.
+
+At a zero-budget maximizer with $s$ interior at least one $p_i$ is strictly below $u_\infty=1-2^{-s}$ after reflecting probabilities into $[0,1/2]$. Otherwise increasing $s$ along the edge strictly improves the value. For the hit all $p_i$ are positive. For coverage one can also require the maximizing probabilities to be positive, and in fact none can be zero. At zero the right derivative in \eqref{eq:binary} is infinite. Increase a zero probability a little, if necessary reducing a positive one at finite marginal cost to preserve feasibility. If all were zero there would be slack.
+
+For such an active positive $p_i$, the unique maximizing vector under the sup norm has $z_0=2^{-s}$ and $z_1=1-2^{-s}>0$. It is infeasible at $t=0$ with finite $q$. The local maximum strictly decreases, while all other local maxima can only decrease. This contradicts the required equality.
+\end{proof}
+
+\paragraph{The plain binary endpoint.}
+With one length of one, $h_2(\delta)=r$ and the zero-memory-exponent optimum has $u=\delta/r$ at $\kappa=1$. Indeed the derivative of $sk-\KL(\operatorname{Bern}(\delta)\Vert\operatorname{Bern}(u))$ along $u=1-2^{-s}$ is $k-1+\delta/u$ in the active range. This gives the familiar covering-set expression
+\[
+       \hint_0=\pint_0=h_2(\delta)-r h_2(\delta/r).
+\]
+Here $\delta/r<1/2$ by strict concavity of binary entropy on $[0,1/2]$.

@@ -1,0 +1,4 @@
+n matrices d_mean actions_mean oracle_hits same_count_random_hits
+16 32 2.625 16 24 32
+24 32 3.46875 23.96875 29 31
+30 32 4.34375 29.65625 29 31

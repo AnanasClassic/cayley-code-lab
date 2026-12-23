@@ -1,0 +1,20 @@
+страница обзора	место и смысл	URL
+1	Думер, Ковалёв, Прядко. Формула (8) и строка сразу за ней для классического кода	https://arxiv.org/pdf/1611.07164#page=4
+2	Те же авторы. Рис. 2, подпись (3,16) в группе SW or MB	https://arxiv.org/pdf/1611.07164#page=11
+2	Следствие 2 и (28). Показатель ветви MB для LDPC	https://arxiv.org/pdf/1611.07164#page=9
+2	Уравнения (17)–(18) для среднего спектра	https://arxiv.org/pdf/1611.07164#page=7
+2	Уравнения (24)–(25). Определение порога	https://arxiv.org/pdf/1611.07164#page=8
+2	Rathi. Второй момент весового спектра регулярных LDPC	https://arxiv.org/pdf/cs/0512066#page=1
+3	И. И. Думер. С. 28, утверждение 1, следствие и оценка памяти	https://www.mathnet.ru/eng/ppi635
+4	Думер, Ковалёв, Прядко. Формулы (14)–(16) для метода покрытия	https://arxiv.org/pdf/1611.07164#page=6
+5	Becker et al. Табл. 1, половинное и полное декодирование	https://eprint.iacr.org/2012/026.pdf#page=16
+5	Esser. Пересмотр показателя Both–May	https://eprint.iacr.org/2022/1328.pdf#page=16
+5	Ducas et al. Табл. 1, показатели времени и памяти при максимизации по скорости	https://ir.cwi.nl/pub/34170/34170.pdf#page=27
+5	Kirshanova. Табл. 1, квантовая память и время	https://arxiv.org/pdf/1808.00714#page=2
+5	Kachigar, Tillich. Квантовое декодирование классического кода	https://arxiv.org/pdf/1703.00263#page=2
+6	Kashyap. Формулы (1)–(2) для числа состояний решётки	https://ece.iisc.ac.in/~nkashyap/Papers/trellis_np_hard.pdf#page=3
+6	Lafourcade, Vardy. Библиографическая запись об ограничении на ширину решётки, доказательство в обзоре	https://dblp.org/rec/journals/tit/LafourcadeV95.html
+7	Carrier et al. Рис. 4.2, ось скорости. Оговорка к формуле (4.2) на предыдущей странице	https://arxiv.org/pdf/2208.02201#page=19
+7	Expand-Accumulate Codes. 0,005N означает порог расстояния	https://ir.cwi.nl/pub/32492/32492.pdf#page=23
+7	Schneider, Nachmani. Табл. 1, время BB-Net на один код в секундах	https://arxiv.org/pdf/2610.18130#page=8
+7	Думер, Ковалёв, Прядко. Сравнение показателей 0,1208 и 0,1163	https://arxiv.org/pdf/1605.02410#page=5

@@ -1,0 +1,88 @@
+\input{style}
+\renewcommand{\docname}{Greedy prefixes of a random permutation}
+\renewcommand{\docsection}{Matroids and minimum-weight search}
+\hypersetup{pdftitle={Greedy prefixes of a random permutation. Exact laws and extremal paths}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\Hyp}{\operatorname{Hyp}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\1}{\mathbf 1}
+\begin{document}
+\color{ink}
+\paperhead{WORKING PAPER \enspace / \enspace PROBABILISTIC COMBINATORICS}
+{Greedy prefixes of\\a random permutation}
+{Exact laws and extremal paths for marked elements of a matroid}
+
+\noindent\textbf{Abstract.}
+Expose a uniform permutation of a finite matroid and keep each element
+that increases rank. We give a dual-flat formula for the multivariate law
+of the complement of the first $t$ kept elements. For a binary matrix,
+a histogram with a fixed cutoff can be calculated using a number of
+arithmetic operations controlled by its nullity after column counts have
+been formed. A product rule handles direct sums with large total nullity.
+We also give a sharp stochastic lower envelope for the entire path
+of marked counts, retaining the unmarked restriction, the rank
+and the number of loops in the contraction. Its marked component
+consists of parallel copies of one point, independent singletons and loops.
+An upper envelope follows by symmetry. These results quantify which words
+a choice of fixed coordinates or a projection can put beyond the reach of
+a bounded search. All prefix polynomials agree with direct enumeration
+for the 3,290 labelled binary relation spaces of lengths zero to six.
+
+\section{Two choices of coordinates}
+Let $H$ be a binary parity-check matrix and let the rows of $G$ span
+$\ker H$. Given a set $T$ of coordinates, consider the two procedures below.
+\begin{enumerate}
+\item Choose independent columns of $G_T$ to keep in an information
+set during a sequence of basis changes. The value of a codeword at
+each of these positions is a coefficient of a specified systematic
+generator. If the word already has more than $a$ ones on these positions,
+no sum of at most $a$ distinct systematic rows with this information
+set can give the word.
+\item Erase independent columns of $H_T$ and look for a light projection
+on the remaining coordinates. Every projected word in the image of
+the code has a unique lift, since the erased coordinates support no
+nonzero kernel vector. A cap on projected weight rules out any word whose
+remaining support is too large.
+\end{enumerate}
+For a specified word let $X$ be its support inside $T$, and $Y=T\setminus X$.
+With a uniform permutation and greedy selection of $t$ independent
+columns write $F_t$ for the chosen set, $Z_t=|F_t\cap X|$ and $v=|X|$.
+The first obstruction concerns $Z_t$, the second concerns $v-Z_t$ plus
+the known weight outside $T$. A count below the cap is a necessary
+condition in these two searches. Other filters, further choices of
+basis and time limits matter as well.
+
+\paragraph{Related work.}
+Random greedy bases can have quite different probabilities.
+Mayhew~\cite{mayhew} studies uniformity, and Babson et al.~\cite{babson}
+study several distributions for spanning trees, including random greedy
+selection. Schubr~\cite{schubr} discusses bounds on joint inclusion in
+a full basis. Permutation rank sequences and flags of flats are central
+to the $\mathcal G$-invariant and catenary data~\cite{bonin}. Here the
+identities of the selected elements matter, even for an incomplete
+basis. Our extremal argument uses a standard colouring by a flag of
+flats~\cite{colour}. The support constraints in Section~\ref{sec:slack}
+are related to the subspaces used in relative generalized Hamming
+weights~\cite{geil}. We make no claim of historical priority.
+
+\input{prefix-formula}
+\input{prefix-path}
+\input{prefix-examples}
+\begin{thebibliography}{7}
+\small
+\bibitem{babson} E. Babson, M. Duchin, A. Iseli, P. Poggi-Corradini,
+D. Thurston and J. Tucker-Foltz. Models of random spanning trees. \arx{2407.20226}.
+\bibitem{colour} K. Bérczi and T. Schwarcz. Rainbow and monochromatic
+circuits and cuts in binary matroids. \arx{2012.05037}.
+\bibitem{bonin} J. E. Bonin and J. P. S. Kung.
+The $\mathcal G$-invariant and catenary data of a matroid. \arx{1510.00682}.
+\bibitem{geil} O. Geil and S. Martin. Relative generalized Hamming
+weights of $q$-ary Reed-Muller codes. \arx{1407.6185}.
+\bibitem{mayhew} D. Mayhew. Equitable matroids.
+\emph{Electron. J. Combin.} 13 (2006), R41. \dlink{10.37236/1067}.
+\bibitem{schubr} S. Schubr. Joint inclusion bounds for random greedy
+matroid bases. \href{https://synapsesocial.com/papers/6b0286190a793357994dcff3}{Preprint abstract}, November 2026.
+\end{thebibliography}
+\end{document}

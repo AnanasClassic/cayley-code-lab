@@ -1,0 +1,8 @@
+﻿source,row,id,a,u,x,b,v,y
+D20_cells,18,dup23068-perm,3,2,2,85,28,12
+D20_cells,89,dup23068-mix,3,2,2,85,28,12
+D20_cells,105,dup23068-base,3,2,2,85,28,12
+all_cyclic,18,dup23068-perm,3,2,2,85,28,12
+all_cyclic,89,dup23068-mix,3,2,2,85,28,12
+all_cyclic,105,dup23068-base,3,2,2,85,28,12
+all_cyclic,501,common483601,3,2,2,264,111,0

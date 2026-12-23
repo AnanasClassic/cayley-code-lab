@@ -1,0 +1,190 @@
+\section{The cost of a random column order}
+For an ordinary greedy information set, shuffle all physical
+coordinates, retaining a coordinate whenever its generator column
+is independent of the retained columns. Scanning columns of $H$
+to obtain a basis of checks and taking the complement gives the
+same rule on a generator when the order is reversed. Indeed,
+the bases are complementary and both greedy choices optimize the
+same sum of distinct priority weights with opposite signs.
+Random reversal preserves the uniform law.
+
+Assign independent exponential clocks to physical points. Among
+$c_i$ copies, the first clock has rate $c_i$. Copies arriving later
+are dependent. Allow more generally a fixed positive rate $a_i$
+per distinct form, with $a_i=1$ for a shuffle after compression.
+First select the first $K$ locally independent points using the
+space $V$, without imposing the outer code. The projected greedy
+algorithm keeps a subset of those points up to that stopping time.
+Any locally skipped point remains spanned by earlier points after
+projection. The simultaneous rank bound in Theorem~\ref{th:attain}
+shows that at most $O(\sqrt B)$ further points are needed with high
+probability.
+
+\begin{proposition}[Strict cost of shuffling]\label{prop:strict}
+If any $p_i\ge2$, a positive gap above $\eopt$ holds in the search
+exponent for every fixed choice of positive rates $a_i$. If all
+$p_i=1$ and there are at least two multiplicities, the gap is
+strict both for $a_i=c_i$ and for $a_i=1$.
+\end{proposition}
+\begin{proof}
+At any fixed time the local ranks in different blocks are independent
+bounded variables. Their expected sum divided by $B$ tends to a
+continuous strictly increasing function of time from zero to $m$.
+The time at which the rank first reaches $K$ therefore lies in a
+fixed sufficiently small interval about a positive finite limit
+with exponentially high probability, by Hoeffding's inequality.
+If $p_i\ge2$, a positive fraction of the blocks of this type have
+exactly one arrival by the left endpoint and no further arrivals
+up to the right endpoint, except with exponentially small probability.
+Thus a linear number have partial rank. For the fibers defined by
+these local forms, the dimension increments in
+Theorem~\ref{th:bound} are the local residual dimensions. Strict
+convexity improves the exponent uniformly on this event.
+On its complement the original bound still holds and the event
+itself is exponentially rare. Both bounds are on expected counts
+before transferring to the typical outer code.
+
+For bits the typical fractions left outside the initial set are
+$b'_i=\alpha_i e^{-a_i t_0}$, where $\sum_i b'_i=r$.
+The same concentration argument places the counts within any fixed
+tolerance with exponentially high probability. A pattern with
+$o(B)$ ones permits at most
+$2^{B\sum_i b'_i h(u_i/b'_i)+o(B)}$ typical completions as the
+tolerance tends to zero, by direct binomial counting. If
+$b'_i<u_i$ the pattern is impossible. By strict concavity it
+suffices to show $\bb'\ne\bb$.
+
+For $p_i=1$ all $i$, \eqref{eq:allocation} is
+$b_i=\min\{\alpha_i,z u_i\}$ with $z=1/(1-2^{-\mu})>2$.
+All the $b'_i$ are strictly below capacity. Equal clock rates
+cannot give equality because $v_i$ varies with $c_i$. For
+$a_i=c_i$, write $y=e^{-t_0}$ and $t=2^{-\lambda}\in(0,1)$.
+Equality for two multiplicities $a<b$ would require
+$y^j=z\, t^j/(1+t^j)$ for $j=a,b$. Taking ratios gives
+\[
+ z=\left(\frac{(1+t^a)^b}{(1+t^b)^a}\right)^{1/(b-a)}<2 .
+\]
+The strict inequality is the power-mean inequality for the two
+numbers $1,t$. This contradicts $z>2$.
+\end{proof}
+
+\paragraph{A stronger control for bit multiplicities.}
+The strict gap is specific to the indicated rates. For $p_i=1$,
+rates $a_i=-\ln(b_i/\alpha_i)$ give the desired limiting counts
+at time one. Zero rates, when present, are placed last with ties
+shuffled. To see attainment, prescribe the desired rounded counts
+among arrivals at time one, adjusting $O(1)$ positions as needed.
+This event has probability $2^{-o(B)}$ by binomial type counting
+and has a uniform choice within each type. Apply
+Theorem~\ref{th:attain}. If the finite proportions drift from their
+limits, rates can be computed from the finite parameters. This
+control and the uniform mixture show why an advantage over two
+natural shuffles is insufficient to imply a unique optimal algorithm.
+
+\subsection{An exact rate for the permutation rule}
+Let $Y_d(t)$ be the dimension spanned after time $t$ by the nonzero
+points of $\FF_2^d$ with independent unit-rate clocks. Set
+$Y_0(t)=0$ and $M_d(s,t)=\Exp\exp(sY_d(t))$. Define
+\begin{align*}
+ \Delta&=\sum_i a_i u_i\,2^{p_i-1},\\
+ G(s,t)&=\sum_i\big[(\alpha_i-u_i)\ln M_{p_i}(s,a_it)
+                   +u_i\ln M_{p_i-1}(s,a_it)\big].
+\end{align*}
+The dimension drops by one in the second term because the linear
+forms vanishing on a nonzero state constitute a hyperplane.
+
+\begin{theorem}[Permutation exponent]\label{th:order}
+For the stated greedy order and mandatory singleton sweep, allowing
+$o(B)$ additional exchanges and searches of order $o(B)$ per round,
+the success probability on a typical code is
+$2^{-B(\egreedy+o(1))}$, where
+\begin{equation}\label{eq:race}
+ \egreedy=\frac{1}{\ln 2}
+  \inf_{t>0}\left\{\Delta t+\sup_{s\ge0}\left[\kappa s-G(s,t)\right]\right\}.
+\end{equation}
+The infimum is attained with finite positive $t,s$.
+\end{theorem}
+\begin{proof}
+Fix a typical $x$. Call a form safe if it vanishes on $x$.
+If none of the unsafe forms has arrived by time $t$, an event
+of probability $\exp(-B\Delta t+o(B))$, the available rank is
+the sum of independent safe ranks with log moment generating
+function $BG(s,t)+o(B)$. Equivalently, one can integrate the
+probability of having safe rank at least $K$ against the density
+of the first unsafe arrival. Exact zero overlap is impossible
+for a valid information set when $x\in\Cc$. The following
+sandwich handles this point.
+
+For the upper bound, a hit requires $o(B)$ ones among the first
+$K$ locally independent points. The first unsafe arrival in each
+block must be locally independent of all its earlier safe forms.
+Discard all blocks with an unsafe arrival up to the stopping
+time and also the block of the last selected point. There are
+$2^{o(B)}$ choices of the discarded blocks. The remaining blocks
+must have no unsafe arrivals and supply rank at least $K-o(B)$
+at the time of this last point. For each choice of that point
+integrate over its arrival time, independently of the remaining
+blocks. The Chernoff bound gives the exponent on the right of
+\eqref{eq:race}. More explicitly, on compact subintervals of
+$(0,\infty)$ the finite-type sums converge uniformly for bounded
+$s$. The maximizing $s$ is bounded there because the maximum
+safe rank density $m-\sum_i u_i$ exceeds $\kappa$.
+Indeed $r=\sum_i p_i b_i>\sum_i u_i$. For the tail $t\to\infty$,
+the cost of no unsafe arrival grows at least linearly. For
+$t\downarrow0$, a positive fraction of the $O(B)$ clocks must
+ring, giving an arbitrarily large exponential cost by a union
+bound. These estimates also handle all the sublinear deletions.
+
+The objective in braces tends to infinity at both ends. At a fixed
+$t$, the inner maximizer is zero if the mean available rank reaches
+$\kappa$, and otherwise is the unique positive solution of
+$G_s(s,t)=\kappa$ by strict convexity in $s$. At $s=0$ the derivative
+of the optimized outer function is $\Delta>0$, including at the
+transition by continuity. Hence the minimizing pair has $s,t>0$.
+
+For the lower bound take the minimizing time and require exactly
+one designated unsafe point to have arrived, with no other unsafe
+arrival. This costs $\exp(-B\Delta t+o(B))$ and the point increases
+rank by one. Require the total safe rank to be exactly $K-1$.
+Within each type and zero or nonzero status, prescribe frequencies
+of ranks $j$ proportional to
+$\Prob(Y_d(a_i t)=j)e^{sj}$. Each rank $0,\ldots,d$ has positive
+probability. The tilt equation gives the limiting sum $\kappa$.
+Integer counts can therefore be obtained with $o(B)$ changes,
+using two adjacent ranks in a positive-size class. Multinomial
+counting gives cost $\exp(-B[\kappa s-G(s,t)]+o(B))$.
+The first $K$ locally independent points now have exactly one
+nonzero evaluation. Conditional on the counts, a positive-size
+class of zero blocks has a uniform arrangement of ranks with at
+least two different ranks each occurring linearly often. Two
+independent arrangements differ at linearly many locations except
+with exponentially small probability, by the same subset bound
+used in Theorem~\ref{th:attain}. Their direct-sum spans then
+satisfy Lemma~\ref{lem:slice}. Thus a constant fraction are
+already full rank, on a typical fixed code. Transfer to every
+minimum word as before. For the opposite bound sum over the
+subexponential number of minimum words.
+\end{proof}
+
+\paragraph{Computing the infimum.}
+In state $j$ the unit-clock process jumps to $j+1$ at rate
+$2^d-2^j$. Its rank probabilities $P_j(t)$ satisfy a monotone
+likelihood ratio in $t$. To see this, write $b_j=2^d-2^j$.
+The function $P_0$ is log concave. If $P_{j-1}$ is log concave,
+\[
+ \frac{P_j(t)}{P_{j-1}(t)}
+ =b_{j-1}\int_0^t\frac{P_{j-1}(t-v)}{P_{j-1}(t)}e^{-b_jv}\,dv
+\]
+is increasing, by concavity of the log. Then
+$(\ln P_j)'=b_{j-1}P_{j-1}/P_j-b_j$ decreases, closing the
+induction. Exponential tilting by $e^{sj}$ preserves this ordering.
+Thus
+\[
+ \partial_t\ln M_d(s,t)
+ =(e^s-1)\Exp_{s,t}[2^d-2^{Y_d(t)}]
+\]
+is decreasing in $t$ for $s>0$. The outer function in
+\eqref{eq:race} is convex, as a supremum of convex functions.
+The supplied program solves the two scalar derivative equations
+by bisection. The integer recurrence for rank distributions and
+an independent finite calculation are described below.

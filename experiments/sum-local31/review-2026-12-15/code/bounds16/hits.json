@@ -1,0 +1,300 @@
+{
+  "all": {
+    "N": 120,
+    "by_exposure": {
+      "0.1": {
+        "hits": 15,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 49,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 79,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 105,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 115,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 120,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 78,
+    "total_hits": 120,
+    "max_increment": 0.004721994902998326,
+    "median_cost_ratio": 1.0843167006265806,
+    "max_cost_ratio": 1.3435575164827704,
+    "min_cost_ratio": 0.6213025133445177,
+    "median_passes": 113076.0,
+    "interval_counts_at_one": [
+      72,
+      86
+    ]
+  },
+  "600": {
+    "N": 30,
+    "by_exposure": {
+      "0.1": {
+        "hits": 4,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 11,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 20,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 28,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 30,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 30,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 19,
+    "total_hits": 30,
+    "max_increment": 9.767170075462327e-05,
+    "median_cost_ratio": 1.0467769374772398,
+    "max_cost_ratio": 1.3435575164827704,
+    "min_cost_ratio": 0.6213025133445177,
+    "median_passes": 1136778.0
+  },
+  "1200": {
+    "N": 30,
+    "by_exposure": {
+      "0.1": {
+        "hits": 3,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 10,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 22,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 28,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 29,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 30,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 23,
+    "total_hits": 30,
+    "max_increment": 0.0004942485541989957,
+    "median_cost_ratio": 1.0583785640642982,
+    "max_cost_ratio": 1.3112869525971658,
+    "min_cost_ratio": 0.6663133012611155,
+    "median_passes": 189518.0
+  },
+  "2400": {
+    "N": 30,
+    "by_exposure": {
+      "0.1": {
+        "hits": 6,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 18,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 21,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 25,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 28,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 30,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 21,
+    "total_hits": 30,
+    "max_increment": 0.002085487229666457,
+    "median_cost_ratio": 1.1153302311690232,
+    "max_cost_ratio": 1.3101748940662201,
+    "min_cost_ratio": 0.6767765380612297,
+    "median_passes": 38236.0
+  },
+  "4080": {
+    "N": 30,
+    "by_exposure": {
+      "0.1": {
+        "hits": 2,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 10,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 16,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 24,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 28,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 30,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 15,
+    "total_hits": 30,
+    "max_increment": 0.004721994902998326,
+    "median_cost_ratio": 1.1161559646899517,
+    "max_cost_ratio": 1.265865946543574,
+    "min_cost_ratio": 0.71484745467564,
+    "median_passes": 12256.0
+  },
+  "151226091": {
+    "N": 60,
+    "by_exposure": {
+      "0.1": {
+        "hits": 9,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 23,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 35,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 51,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 57,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 60,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 36,
+    "total_hits": 60,
+    "max_increment": 0.004721994902998326,
+    "median_cost_ratio": 1.1109958790432861,
+    "max_cost_ratio": 1.3435575164827704,
+    "min_cost_ratio": 0.6213025133445177,
+    "median_passes": 111639.5
+  },
+  "151226127": {
+    "N": 60,
+    "by_exposure": {
+      "0.1": {
+        "hits": 6,
+        "censored": 0,
+        "forecast": 0.09516258196404048
+      },
+      "0.5": {
+        "hits": 26,
+        "censored": 0,
+        "forecast": 0.3934693402873666
+      },
+      "1.0": {
+        "hits": 44,
+        "censored": 0,
+        "forecast": 0.6321205588285577
+      },
+      "2.0": {
+        "hits": 54,
+        "censored": 0,
+        "forecast": 0.8646647167633873
+      },
+      "3.0": {
+        "hits": 58,
+        "censored": 0,
+        "forecast": 0.950212931632136
+      },
+      "5.0": {
+        "hits": 60,
+        "censored": 0,
+        "forecast": 0.9932620530009145
+      }
+    },
+    "at_midpoint": 42,
+    "total_hits": 60,
+    "max_increment": 0.0027931102825418798,
+    "median_cost_ratio": 1.0780987765602599,
+    "max_cost_ratio": 1.3112869525971658,
+    "min_cost_ratio": 0.6382384427548098,
+    "median_passes": 114753.5
+  }
+}

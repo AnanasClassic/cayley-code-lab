@@ -1,0 +1,20 @@
+k=2: all 16 matrices, real full rank=6, exact recovery=6
+k=3: all 512 matrices, real full rank=174, exact recovery=174
+A first row 0110110 d 3 wt(123) 3 spectrum [(3, 1), (4, 10), (5, 13), (6, 21), (7, 35), (8, 22), (9, 15), (10, 7), (12, 3)]
+A first row 1001110 d 4 wt(123) 7 spectrum [(4, 11), (5, 13), (6, 25), (7, 29), (8, 24), (9, 15), (10, 3), (11, 7)]
+differences among triples: [7]
+delta=0.110027864438 E0=0.119865375401 R=0.228446696836
+p=8/n residual gain<=0.114466699
+p=16/n residual gain<=0.021023101
+p=24/n residual gain<=0.003659206
+p=32/n residual gain<=0.000630590
+critical c at gain 0.001 29.90346047947829
+p 0 exact conditional expectation 6/7
+p 1/8 exact conditional expectation 16473/28672
+p 1/2 exact conditional expectation 3/7
+all pair rank checks {'shared': 168, 'impossible': 1368, 'independent': 768}
+3 adaptive messages, all 256 matrices: TV(H,messages) = 1386109/4194304
+row reconstruction via rank bits 1152
+punctured laws 32 each covers 64/64 remaining matrices; ranking checks 6144
+affine advice seeds=64, all six cell pairs independent
+ReLU parity identity k=1..20 checked

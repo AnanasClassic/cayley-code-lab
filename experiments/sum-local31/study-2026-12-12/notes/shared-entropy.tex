@@ -1,0 +1,53 @@
+\section{The exact exponent at a fixed number of colors}
+A reason to use total costs as statistics is that the size of each class has a uniform entropy estimate even for alphabets with gaps in their set of costs. This uniformity also matters when the number of colors grows.
+
+\begin{lemma}[Exact integer costs]\label{lem:round}
+If $k$ is realizable on $n\ge1$ sites, then
+\[
+  n f(k/n)-C\log(n+1)
+  \ \le\ \lgm [t^k]Z(t)^n\ \le\ n f(k/n).
+\]
+\end{lemma}
+\begin{proof}
+The upper bound follows from the mean-$k/n$ product law, including its endpoint cases. For the lower bound write $T$ for the matrix with columns $(1,w(a))^\top$, let $p=nP_{k/n}$, and choose a feasible nonnegative integer count vector $a$ nearest to $p$ in $\ell_1$. We show $\|a-p\|_1=O(1)$.
+
+For any nonzero vector $v$ in $\ker T$, choose a nonzero vector in the same kernel of minimal support among those supported on the support of $v$ and conforming to its signs. The kernel restricted to that minimal support has dimension one. Otherwise, perturb along an independent direction until a coordinate vanishes while keeping all signs, a contradiction. Since $T$ is integral, scale the vector to a primitive integral vector $c$. The possible $c$ form a finite set. Subtract the largest multiple of $c$ from $v$ that retains the signs on the remaining support. This eliminates at least one coordinate. Iteration expresses $a-p$ as a sum of at most $|G|$ nonnegative multiples of bounded integral vectors, all conforming to $a-p$. If some multiplier were at least one, subtracting its vector from $a$ would move every coordinate toward $p$ without crossing it. This preserves nonnegativity, the two equations and integrality, contradicting minimality. The bound follows. The multinomial count for $a$ is at least $2^{n\HH(a/n)}/(n+1)^{|G|}$, and changing boundedly many counts costs $O(\log(n+1))$ in $n$ times the entropy, also at the boundary.
+\end{proof}
+
+Let $\beta_i$ be limiting color proportions, possibly zero. For each color take a law of $(X_i,Y_i,Z_i)$ supported on allowed triples. Here $Z_i$ denotes a random symbol and $Z(t)$ denotes the polynomial in \eqref{eq:entropy}. For fixed laws of the $X_i$ write
+\[
+ J_\beta(X)=
+ \min_{(Y_i,Z_i)\mid X_i}
+ \max\left\{\sum_i\beta_i f(\E w(Y_i)),\
+             \sum_i\beta_i f(\E w(Z_i))\right\}.
+\]
+Conditionals describe proportions of local splits of each symbol. They can differ across colors.
+
+\begin{theorem}[Fixed partition rate]\label{th:fixed}
+If $m$ is fixed, $B\to\infty$ and $n_i/B\to\beta_i$, then
+\begin{equation}
+ \lim_{B\to\infty} B^{-1}\lgm V(\mathbf n)
+ =\max_{\sum_i\beta_i\E w(X_i)\le d} J_\beta(X).
+ \label{eq:variational}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The space of conditional splits is a fixed compact product of simplexes, including choices at zero-probability symbols. Uniform continuity implies continuity of its minimized objective in the input laws and proportions. Every feasible vector of target laws can be approximated by feasible empirical laws on colors with positive limiting proportions. First mix in a small amount of the zero law if the constraint is tight. Then round and put zero on negligible colors. Finally let the mixing fraction go to zero.
+
+For a fixed target, each actual representation gives empirical joint laws on the colors. Both summand classes must be present in full. Lemma~\ref{lem:round} lower bounds the larger class by $2^{B J_{\mathbf n/B}(X)-O(m\log(B+1))}$ for the empirical input laws. Approximation yields the lower bound.
+
+For the converse, process each vector of empirical target laws once. Choose minimizing conditional splits and round their counts within each symbol in each color, distributing remainders among allowed choices. This changes every joint count by a bounded amount. The two resulting complete classes cover every target of these empirical laws since one can apply the chosen splits to the actual occurrences of each symbol. The entropy cost of rounding is $O(m\log(B+1))$. There are at most $(B+1)^{m|G|}$ empirical inputs. For the largest contribution take a converging subsequence of their laws. Its limit is feasible. This proves the matching upper bound.
+\end{proof}
+
+\paragraph{Splittable costs.}
+Suppose every symbol of cost $r$ can be split disjointly into costs $s,r-s$ for all integers $0\le s\le r$, and costs add in all allowed splits. Bits and even groups in pair units satisfy this hypothesis. The right side of \eqref{eq:variational} becomes
+\begin{equation}
+ \max_{\substack{0\le x_i\le M\\\sum\beta_i x_i\le d}}
+ \min_{0\le u_i\le x_i}
+ \max\left\{\sum_i\beta_i f(u_i),\sum_i\beta_i f(x_i-u_i)\right\}.
+ \label{eq:box}
+\end{equation}
+Indeed whole-symbol choices alone attain every pair of mean costs of this form by randomization. In the inner minimum at most one coordinate needs to be strictly between its endpoints. Drop zero-proportion coordinates. With two interior coordinates, move them in a nonzero direction perpendicular to the gradient of the first sum and choose its sign to make the derivative of the second nonpositive. Both sums are concave along the segment, so neither increases until a boundary is reached. Iterate.
+
+\paragraph{One color.}
+For bits and one color the rate is $h_2(d/2)$ even if arbitrary overlaps are allowed, where $h_2$ denotes binary entropy. The ball of radius $\ceil{dB/2}$ suffices. For a target at relative weight approaching $d$, two summands of rates strictly smaller would each have relative weight below $d/2$ or above $1-d/2$, with a uniform positive margin. If both lie at the same end, their difference has weight too small. If they lie at opposite ends, its relative weight exceeds $1-d>d$. At $d=0.1$ the rate is about $0.2864$ compared with the counting rate $0.2345$. This example distinguishes a radius restriction from an arbitrary two-sum cover.

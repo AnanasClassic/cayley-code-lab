@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "orbitrep00000",
+    "n": 110,
+    "k": 55,
+    "r": 55,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803285,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 55
+    },
+    "sha": "c4602046ce7c16cbb7dfe622b18cd296ac5c521075112b96a20df6b58b4cb52f",
+    "rref": "9239b29e58a10623d42ca9927b53ebef40bc0450b17d7641cfd66e5578301575"
+  },
+  {
+    "id": "orbitrep00001",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803286,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 60
+    },
+    "sha": "b927936f9b05cd7837afeb874a5c211dc52e440c7ceec89c2cee7e471612a741",
+    "rref": "e7923ab86b5474c7ab5bac6c459af9e1c7ae0509443358ebf172eb632499d384"
+  },
+  {
+    "id": "orbitrep00002",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803287,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 63
+    },
+    "sha": "1fd55b0798a43e8da74f6a87b71d3ae889afe47d90668220989d1bcd147633d3",
+    "rref": "032fa92021475f5ab860f8c3b7c327bc21e293a02d3924d8c83bdd6f0d8a07c9"
+  },
+  {
+    "id": "orbitrep00003",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803288,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 66
+    },
+    "sha": "cbccebf07b7f4b05288ec8bb2da081407e53839349e7694dcf80e67b73a28cf4",
+    "rref": "60d765d8c98c4b6578b91bddfef42d8d046789f590720c51951920f5e6cc5860"
+  },
+  {
+    "id": "orbitrep00004",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803289,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 68
+    },
+    "sha": "3540791545ab73a84e6cd86120a55c55f9e124db06ef1572f72784f385b75e62",
+    "rref": "6257fcfba0e82a29a50477d7c89551b5b0bb7907c2b7b6482d5a6fc796707844"
+  },
+  {
+    "id": "orbitrep00005",
+    "n": 142,
+    "k": 71,
+    "r": 71,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803290,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 71
+    },
+    "sha": "bcbdd4f1228e961a85b05653dc0ae7d6228b0f77cece47aa5bb5111b8bee2b8e",
+    "rref": "df239bf59f15f29f7ee6b0c6125fb56d7a74a0431a70c0ac24e372590f33767e"
+  },
+  {
+    "id": "orbitrep00006",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803291,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 73
+    },
+    "sha": "f29c171fe0b79650a4608f9dc1afcef8eb2c284b680eb09db0433ff5a82af7b7",
+    "rref": "f5a96293a2d571175e24515ee8966b7fe883617186f8a1184b4c7bcd44275d05"
+  },
+  {
+    "id": "orbitrep00007",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803292,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 74
+    },
+    "sha": "abd0ded59bf9e819b2efad4c35fc28bcc0b24360f6759bf13348592d51924076",
+    "rref": "a1ca5f62c4db2cd3134345677bdcb0d4a284b0809b68f3d42f4bbb31592057b6"
+  },
+  {
+    "id": "orbitrep00008",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803293,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 76
+    },
+    "sha": "9d0db1480639b9e861e1ae54f0e3a5b2625719d64deb7f626b7492b138ce8f3d",
+    "rref": "698ed9822adf0d4ee15325390a4e4b5c0ac0eb7d2b0d04f3749f65cb57543ef3"
+  },
+  {
+    "id": "orbitrep00009",
+    "n": 156,
+    "k": 78,
+    "r": 78,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803294,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 78
+    },
+    "sha": "94e2863b0b905dd219d3d545653ef9fa92019e391c6e1e6789b042b101750c34",
+    "rref": "ec835bdefab85f6581f1f53e087ae8d154e80cf87c448c6a79dd8663aba5e5f1"
+  },
+  {
+    "id": "orbitrep00010",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803295,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 56
+    },
+    "sha": "7d04d2e9cf85d9566e4349d479be466ff85d33d224ece918e0be5c846f2a4da2",
+    "rref": "6d52e6c06fa4b08061a87bae2d3ed23a9ca8e8751acd39161f15198f6f3eae92"
+  },
+  {
+    "id": "orbitrep00011",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803296,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 60
+    },
+    "sha": "8229be1e6b95730e89c376319a89b07d7b667bc44acc97546c77700759bf5d1a",
+    "rref": "f66c2652788f5bdff75257fb03c38f8e1a84d11b1399f053251c8e54df122b05"
+  },
+  {
+    "id": "orbitrep00012",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803297,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 64
+    },
+    "sha": "e7b4a12e0803238586d0f9596ae18f92c1a7a8e7544069ee15a71b6889030243",
+    "rref": "733b58e59aed92fdfd93155ba28c3a3424a20b32e747907be79a835312965e47"
+  },
+  {
+    "id": "orbitrep00013",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803298,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 66
+    },
+    "sha": "f2704c12aea67331b897bb3c4372cef10fb730bd71ea3123676a2d9d96a6dda4",
+    "rref": "6564f5f73fb3995491ddf21203f3379573699054ce653e26e04fa32189608e81"
+  },
+  {
+    "id": "orbitrep00014",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803299,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 69
+    },
+    "sha": "879221b4755c2b3c7d5293c27b51bce5eed541f2d5a06b0f6793efcd474da3fa",
+    "rref": "c81f5ed1bed07f279ebdd573e2aebf9c05ba7212ebdd82a42287d5295fc7353d"
+  },
+  {
+    "id": "orbitrep00015",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803300,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 72
+    },
+    "sha": "095e00f25f7688798c66a593c9a7df3c5b6c3b222be6cd674d71b8e4437682b6",
+    "rref": "957fb4b8ec801f26e75893366c515a8ea7b845e26d4b16908cfc10024d315688"
+  },
+  {
+    "id": "orbitrep00016",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803301,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 74
+    },
+    "sha": "89a7c2461d30b9818b50d45d988367b2cce1e703c4011c680d79d4e6b91d6a82",
+    "rref": "c0a1a6015b573829e4f21c622def13fe5ec442ab985d1a1ba8fa84981ea6d4d3"
+  },
+  {
+    "id": "orbitrep00017",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803302,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 75
+    },
+    "sha": "714ffd346e84f249ee6cc0231c94827f56830253a6e05f39e8128bda78ac28f2",
+    "rref": "863ef7215e88ce60d39c5df134d1cb26c7a87f83e3cb1700b403b82a2d46ab90"
+  },
+  {
+    "id": "orbitrep00018",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803303,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 76
+    },
+    "sha": "649b3d421368d539f3720f18c07d2fe970d576ed2b19feb859e98d1cee3250f8",
+    "rref": "2d26e65759e9f91fe1e13bae66854701363782da47c656e6c2930b8a3ec428e6"
+  },
+  {
+    "id": "orbitrep00019",
+    "n": 156,
+    "k": 78,
+    "r": 78,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803304,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 78
+    },
+    "sha": "11b979b91c15c5c9ad5ee7fab165898b672492e7055d859667fde70989915030",
+    "rref": "4f5e15a525d27176f57592c18821df3b154e9b06607e6c1c58fad6e2e0fbf876"
+  },
+  {
+    "id": "orbitrep00020",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803305,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 56
+    },
+    "sha": "b8bf14fc04e1cdae57bd7a52a706a8095e9c48348fcb0f716910cf862bc1242e",
+    "rref": "f2117cc9efce0fbde80b9f185dafce9f4dbeb2258f2e8c3ef9125be614920f22"
+  },
+  {
+    "id": "orbitrep00021",
+    "n": 122,
+    "k": 61,
+    "r": 61,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803306,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 61
+    },
+    "sha": "3a93ad7e8226bb02de3b3a9746bb1991a33d16330fcebd9aa7ebd48ab4c09264",
+    "rref": "abac829d9792301f2be22b2497a8b0522756c65ae4a1db387c1740e8198a4ba0"
+  },
+  {
+    "id": "orbitrep00022",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803307,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 64
+    },
+    "sha": "6ef5e343b4c5392077c736dbb02ca4050aa481b2d98a6dba78c12ce81be7d839",
+    "rref": "fae95baf9d06f62e6996b23f57037baf96a593d6040261c0a8c03e4cf5f99f38"
+  },
+  {
+    "id": "orbitrep00023",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803308,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 67
+    },
+    "sha": "6da891986b30db13b743009ca1c5af40d74e76b18391982829f69bf358a79bce",
+    "rref": "e46d95a0e51ad6c63fde1616aab70a4e50bd66ecce2eb1cb61ec34c4a73ead88"
+  },
+  {
+    "id": "orbitrep00024",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803309,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 70
+    },
+    "sha": "14bd603ffcea6c41369120cd0e1e1a566f5cab3762e371930f1330e47ab687de",
+    "rref": "da93fab59106c1140b6f2686aac4fcc16c2865778e1ce7155f37f667a5c7a1c0"
+  },
+  {
+    "id": "orbitrep00025",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803310,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 72
+    },
+    "sha": "b3f9a3270ae4c6f366b79f85d4464477b390a737b4b85894962acfd368d42333",
+    "rref": "984b388a0e6498cdea405b12677582ba66ac0526ae90ae7328385ffaccd794d6"
+  },
+  {
+    "id": "orbitrep00026",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803311,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 74
+    },
+    "sha": "c6ef35903d0398b140fe88adfd8ea3e0032dada002405d697a138bfb8d8fffc9",
+    "rref": "ff5fd5c48d80b068064db07c817b6b4536926140f4673276d2283c410b5e0b90"
+  },
+  {
+    "id": "orbitrep00027",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803312,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 76
+    },
+    "sha": "1e3a6c97b91e4a1c85c78ae3488487c222f1a50fd734b2920f346ce451d9ddf7",
+    "rref": "133ebc7d9b11bcec80d806b0153d4e2c5b4d2a5fe4146acfdcd59df5dee9d157"
+  },
+  {
+    "id": "orbitrep00028",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803313,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 76
+    },
+    "sha": "0ffb52110219d209fe4d04d05203fb9cfb84cfeed127e0a2a74be74557bb0627",
+    "rref": "a743cdde81f73f769514348937986728e0a1b641b2a8fcc19f404a2716aaa91d"
+  },
+  {
+    "id": "orbitrep00029",
+    "n": 156,
+    "k": 78,
+    "r": 78,
+    "w": -1,
+    "family": "circ-two",
+    "seed": 572803314,
+    "params": {
+      "j": 1,
+      "l": 2,
+      "z": 78
+    },
+    "sha": "5dc36d6abe58c3c50b6903d958ac10581bdd210833cb041d4df6ca09f401f7a2",
+    "rref": "66911680feb784a89ce16837057752bf9a1c2de665d0f887ffcc1657ed50c765"
+  },
+  {
+    "id": "orbitrep01000",
+    "n": 111,
+    "k": 74,
+    "r": 37,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804285,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 37
+    },
+    "sha": "fe5bc5ed3780cb0899176fa00ac8a00c13d505455f6d7cd13a6f3ac4173fd271",
+    "rref": "b0821652e025d0de34b7157ce3d8a0ee1eef90ddc7e69c80b8b38840da9fe9fc"
+  },
+  {
+    "id": "orbitrep01001",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804286,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 30
+    },
+    "sha": "9d02db1c0a89fb803fa2461bf4a028066eff0090872d2d1f79380ffe42bb1f9d",
+    "rref": "6dd9a724c160cf849f74f58239112b8049ed75288b2491f2b7657f155f07e80a"
+  },
+  {
+    "id": "orbitrep01002",
+    "n": 125,
+    "k": 75,
+    "r": 50,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804287,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "8a10d636949d95bc9359a043ad17d0003e7aba8dc2e68239b4eb9c76f879f984",
+    "rref": "fc327b48ffaa14ea27a6005bd6c733d8133da7963f79d85d9c9a5031db9b7f86"
+  },
+  {
+    "id": "orbitrep01003",
+    "n": 132,
+    "k": 88,
+    "r": 44,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804288,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 44
+    },
+    "sha": "67f29e4d1f893370bf625eb7f483533985fbcbb585216a2739f5e29ee5b2d93b",
+    "rref": "6a0fd5d15bc0a9eb1587861385ba8a01421a7c56e6c5a8a2da46d66eef12b9b1"
+  },
+  {
+    "id": "orbitrep01004",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804289,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 34
+    },
+    "sha": "22d9d26dde9165e4e30b44e031e5ec9fe43ab78e64ef179302e03ff724a846ab",
+    "rref": "8da91c82cd5b756de64139db53a06860e23f45bce4d44e9e571edc17d62d2e49"
+  },
+  {
+    "id": "orbitrep01005",
+    "n": 140,
+    "k": 84,
+    "r": 56,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804290,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 28
+    },
+    "sha": "73e65cc5c543dd16d4b11023b8ca7b0ccc30e0e679245ede863389615713313b",
+    "rref": "73adfcc70958abd5a5bfb4b444dc2d4614663b407d00c5d04560c2e8e6cd6382"
+  },
+  {
+    "id": "orbitrep01006",
+    "n": 147,
+    "k": 98,
+    "r": 49,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804291,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 49
+    },
+    "sha": "dfa797e73ecbec1d26c7e38d5b9f53584f35dbfd05b9c92f3f91a38978994d6b",
+    "rref": "87cf9fce58426b6b4baae9226db58c73d19b432a95a18bf4ee49591e13e67d7e"
+  },
+  {
+    "id": "orbitrep01007",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804292,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 37
+    },
+    "sha": "4a8c2c715f9b4d7dde94d6a996dbe3ec0f00f7096c01620e46f4ed6b9eaa3172",
+    "rref": "72044ac82d9db2b67ec8737c3b240941423eb80e854c3e96a211755bd1fa7a20"
+  },
+  {
+    "id": "orbitrep01008",
+    "n": 150,
+    "k": 90,
+    "r": 60,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804293,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "5a0228a5ca6570ebb5be1d003e0f791a41fd5faaa4c449598abe467b09c2a73b",
+    "rref": "a81f27a1b0b8f463531c4cc00026a23d774a579197bb3275d5f4a910a71efcea"
+  },
+  {
+    "id": "orbitrep01009",
+    "n": 156,
+    "k": 104,
+    "r": 52,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804294,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 52
+    },
+    "sha": "2d367770a3e3737dcaa42ceba93c1afab07f1edb0ffec7b9a94eebcfb0645c6a",
+    "rref": "ca9a7db3a350994f80371019e7d527cb1e96edbe7d713941ca46ff90864de870"
+  },
+  {
+    "id": "orbitrep01010",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804295,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 28
+    },
+    "sha": "08e9ec2111db1b036c5e527fb0a08d39a1ffe7ae1d0d2b2f924c507061bf5077",
+    "rref": "3a3d5af7e550f9d12c1591e95e3fb36a7931d8e8e27d743d4254c5e57ed78e39"
+  },
+  {
+    "id": "orbitrep01011",
+    "n": 120,
+    "k": 72,
+    "r": 48,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804296,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 24
+    },
+    "sha": "e414a3b454a8929a238c8be28b5b5501b5db85aeafcab7f7c97a955bf635f3e2",
+    "rref": "15ab073af796b4280176038748a1cf31a1ed234850fddcd062b820a8b81e86d0"
+  },
+  {
+    "id": "orbitrep01012",
+    "n": 126,
+    "k": 84,
+    "r": 42,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804297,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 42
+    },
+    "sha": "4a9643b4a4633842d1c96d767ad70eb2ab78645179afd9c3a7c4bc5d9f641b3f",
+    "rref": "776130ea956e60273a3f38e0ea562a998c6e9720d0a6fa305b3dc4eded409e6e"
+  },
+  {
+    "id": "orbitrep01013",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804298,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 33
+    },
+    "sha": "1fc9c4d18bc76b82d0c0b4a8f6add3f253a4489507b3859c1b72971149d58630",
+    "rref": "d818d8c9be6f220d01d4ac1cce99e95d0ece8a8a3059a6cd102f1d7b896913cd"
+  },
+  {
+    "id": "orbitrep01014",
+    "n": 140,
+    "k": 84,
+    "r": 56,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804299,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 28
+    },
+    "sha": "88d5c4b4b7d483e5f9cf5d4bffce96fea5bea681883e57607bf2e64220511af4",
+    "rref": "cd94411184e3abef34dda1080b83e16ab9a62749352fc2601ccc5931805aaf81"
+  },
+  {
+    "id": "orbitrep01015",
+    "n": 144,
+    "k": 96,
+    "r": 48,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804300,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 48
+    },
+    "sha": "8745346ffe25dca9b9f900f26d8030438b3fef7050a2872d424ef233cb0364a6",
+    "rref": "da610409fb339338db7073fb19515071606e1dc337245530f8e49d81acc7ff5e"
+  },
+  {
+    "id": "orbitrep01016",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804301,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 37
+    },
+    "sha": "34dd6409a2a79765ce5d546eb3ad26b8d82347468e8251958deb6eaf7388f828",
+    "rref": "2ade0d4d6dade70712c26dd5f2bd38e819cae926c2364068f77c86fd40248d42"
+  },
+  {
+    "id": "orbitrep01017",
+    "n": 150,
+    "k": 90,
+    "r": 60,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804302,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "b03da356f3237106d44411b57a92a331973c8043764132ec893f4a8f0dc954e1",
+    "rref": "00b41a4c063782503376bbac450ddfed4a2129e040ec789d81f2a047ef8c2bb4"
+  },
+  {
+    "id": "orbitrep01018",
+    "n": 153,
+    "k": 102,
+    "r": 51,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804303,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 51
+    },
+    "sha": "8fe3564f6eccf6b4806ca8b31867e48f076a0faf0dfeeb95d7bb12afe3a2f517",
+    "rref": "38a12fb7f475ba33237c52c0e1e53c61ca8af1101428e18fc203e7ee44ee9977"
+  },
+  {
+    "id": "orbitrep01019",
+    "n": 156,
+    "k": 78,
+    "r": 78,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804304,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 39
+    },
+    "sha": "3bd445849ab6def0502bbebba7a7dc417c2073fd6d5545552368f2906118f850",
+    "rref": "04b8ddd396b484d218849999d698dce1bb322c540927b05a6f795976df6e3382"
+  },
+  {
+    "id": "orbitrep01020",
+    "n": 110,
+    "k": 66,
+    "r": 44,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804305,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "df3af5a236e0e259b5a7c28d6f4ed8fef68924f1a80ddf34063649cff255a4d9",
+    "rref": "d401364d797cae43216779ea1795a1b0af048fdd3d8cbc884ca9308810d4d40d"
+  },
+  {
+    "id": "orbitrep01021",
+    "n": 123,
+    "k": 82,
+    "r": 41,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804306,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 41
+    },
+    "sha": "efdc2e4d56be134e1396d12dd6739461dc5a29ded3b56bb80a3d3d72f9f49e5c",
+    "rref": "d30a61ccd980de0f33c1365b7c047e11d1a21d6227ab880f8486087f8a839bc9"
+  },
+  {
+    "id": "orbitrep01022",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804307,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 32
+    },
+    "sha": "cc3fe3a1bb243ff0cf489fb306044ad9fc0fc9795cf5fa9ac4199cbcaea2174c",
+    "rref": "a8a5bdf2077a4bde3a242b2f991c6d473719f79570f003b2c37574beb23f0f52"
+  },
+  {
+    "id": "orbitrep01023",
+    "n": 135,
+    "k": 81,
+    "r": 54,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804308,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 27
+    },
+    "sha": "bfa7c815d759edd0535d34e1671e2cb41a917c1086dfd58bfb3cd5b35062d289",
+    "rref": "ddbcfe01375066d8208991c300bb677b72c0fac8e1538e16573e0857a0fb1ca7"
+  },
+  {
+    "id": "orbitrep01024",
+    "n": 138,
+    "k": 92,
+    "r": 46,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804309,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 46
+    },
+    "sha": "4534cae231f8b8374556fcb7e52378ac53c43f093a61c30a5ea57bc46a10d8b0",
+    "rref": "a686a100f9d9c6f8e1c407b38f6564c2cd51b9c3a5b4ab418d112d9c69430f95"
+  },
+  {
+    "id": "orbitrep01025",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804310,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 36
+    },
+    "sha": "5776aced014855da927c685b1d9dae9f8f5b5e32c80d4f4f1ede18e6cefe8ca0",
+    "rref": "96f731cb98785a580358ed56e322d1c7b127ddd12dca5592e7a20533ceb974c0"
+  },
+  {
+    "id": "orbitrep01026",
+    "n": 150,
+    "k": 90,
+    "r": 60,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804311,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "1ccc2e0501861ce47019cfd35f66ecc803b278d2341bc1974d436f424f0adce7",
+    "rref": "492271e74be537efaef8df9f5d7c79dc4b8aa60c1553ce587ac691d849b6f675"
+  },
+  {
+    "id": "orbitrep01027",
+    "n": 150,
+    "k": 100,
+    "r": 50,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804312,
+    "params": {
+      "j": 1,
+      "l": 3,
+      "z": 50
+    },
+    "sha": "6084adc19d18e86e0d7617308bbce2411062beb6102559f5e2bf31e292b11035",
+    "rref": "d00ef3b7ca46155ee4a19a9ba3ea5f883487da6512ff6423bfbc23e465d0564d"
+  },
+  {
+    "id": "orbitrep01028",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804313,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 38
+    },
+    "sha": "a479a7fa34da8f49286f667039e7ba0fe080e39b479a4dd1c00c9559f6ec053a",
+    "rref": "157a123093d8f3f1d456a98be023fead98c95ad60d25b564df2e0f7d9eefa0f8"
+  },
+  {
+    "id": "orbitrep01029",
+    "n": 155,
+    "k": 93,
+    "r": 62,
+    "w": -1,
+    "family": "qc-few",
+    "seed": 572804314,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 31
+    },
+    "sha": "7b017648a768b2f514799ef654ed725fcc08205b969f9569d982f4494c9ea514",
+    "rref": "c8b66306ff49ca5ff1e3209a6d9deb39daa3a0d9d800ce86ff13171fda3c4805"
+  },
+  {
+    "id": "orbitrep02000",
+    "n": 110,
+    "k": 44,
+    "r": 66,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805285,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "dca0f2c7c239b28cbfac7eac405c25143de0af5ebbbec0294774c5644af62bb9",
+    "rref": "c27fa2a217bb2495d8bf0bbe030d61b1b746e2f927109de16f8ab5661dba6a92"
+  },
+  {
+    "id": "orbitrep02001",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805286,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "b77900777fff1db5d85d80affd8b5953f410725485e5be92e4b72b78adf35ac6",
+    "rref": "75e80d4a505192a4a66898926a2d0a00471e693e71e7d01cd953fbcff14265c8"
+  },
+  {
+    "id": "orbitrep02002",
+    "n": 126,
+    "k": 54,
+    "r": 72,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805287,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "e4530be55229f0231fd9d15db9ae6d86590a68b426c4f1559f72fddde9825fa5",
+    "rref": "d6f75c4288951092988c9124a28a9022d536208963119dd92b76715738640056"
+  },
+  {
+    "id": "orbitrep02003",
+    "n": 133,
+    "k": 76,
+    "r": 57,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805288,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "fd1948a6eab1f2630b5ec3c561701182db2040d2bbdf304f5f686fbbca79c657",
+    "rref": "297eb4ee24de0b509176417eba7268bb7490ad69428bcaa899f8a15aa9552ccd"
+  },
+  {
+    "id": "orbitrep02004",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805289,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "e3c2463429d637ad5ecc6423df7943b77836fd63b7924f29b389660202a8f12b",
+    "rref": "8021b3464f54c2375701f61a35690af3cfadedd9d331d700b97d61a7e2ad1527"
+  },
+  {
+    "id": "orbitrep02005",
+    "n": 140,
+    "k": 56,
+    "r": 84,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805290,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 28
+    },
+    "sha": "d3d5dc3e01d456c92dd8e504101d0429e9362d2c842c742b1b682d6c82ae4320",
+    "rref": "35b0c9054edaf43dd7b3858e0512fe14c5a92a3fc990cf4b9b6891582249c4ab"
+  },
+  {
+    "id": "orbitrep02006",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805291,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "8151719e4865fdfd18c36557a9470349c1c2e23c4a3dce308d8ca6aac715ae98",
+    "rref": "318a35b08ef04787f509cee20de4242854d54a82529e5f0cae6c1379329b1ada"
+  },
+  {
+    "id": "orbitrep02007",
+    "n": 147,
+    "k": 63,
+    "r": 84,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805292,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "8259b48ff062cc532edb1539d37a84b3233a227496a4a135c2b00112a39f41df",
+    "rref": "2f6e5a0baa16cda36e944432e7fc3ea5e9b79d3214c3e76e8b8bf115c42db8a2"
+  },
+  {
+    "id": "orbitrep02008",
+    "n": 154,
+    "k": 88,
+    "r": 66,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805293,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "39fc18c49254ffbd6d8e1d636bdab786f2e21410ce1bc30fae954d659681e836",
+    "rref": "a58450264d3be8be733b39397003635b91749f0892e180154c3b4577069ee0e5"
+  },
+  {
+    "id": "orbitrep02009",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805294,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 19
+    },
+    "sha": "d1266f1635850c5db8fc18a83a3047de6ab73fe8cace8a06c564f567b6f154ea",
+    "rref": "a5fa1868cff52e4f2259766ea117caadfbbf571f0d20c69d42869d9c10263255"
+  },
+  {
+    "id": "orbitrep02010",
+    "n": 110,
+    "k": 44,
+    "r": 66,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805295,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "1bd996ebc7cd648323e913709fda56562c8edcb9d40213ff23c4d7e46e872898",
+    "rref": "e93c85bedd32bc9f546ca47610e78fcce0e03d323335d91c2cdb60b393967fab"
+  },
+  {
+    "id": "orbitrep02011",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805296,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "002802c05b388ef0c91be819d88598a7555042a15d1c52cba4a451cb701b3693",
+    "rref": "f769f4f7aa14947e308576853f9646b9a07707b4021603e4d68b7c35b1e3496b"
+  },
+  {
+    "id": "orbitrep02012",
+    "n": 126,
+    "k": 54,
+    "r": 72,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805297,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "05f74b34a6ac59891f84a4ad50a49b980c11cd5677d19c5aea8c7992eecad43b",
+    "rref": "94a3b2ca1ae6f2b61f46e2555717807bc3b34f7c11ab6c8ab3a6d339dbdc6f25"
+  },
+  {
+    "id": "orbitrep02013",
+    "n": 133,
+    "k": 76,
+    "r": 57,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805298,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "9c68f91f4ca479b759430da887302b40ffc9c06f8c8379228bf4c4ac78eb6904",
+    "rref": "56dcb62df26913aad31376c93dfff6926697315ef461207a57792115a36771a3"
+  },
+  {
+    "id": "orbitrep02014",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805299,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "e9703448bca2f634608b791068598efe0145a6ce719f193b2308258ce1c1b55c",
+    "rref": "a5d5f4836426b1687408284441e3cc56d016c7fae50ff852e650b950784497ac"
+  },
+  {
+    "id": "orbitrep02015",
+    "n": 145,
+    "k": 58,
+    "r": 87,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805300,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 29
+    },
+    "sha": "d06d0cc545bd727c61b019e9dd194edb1b31b4b51ca3c11087500bf94ec5ca3d",
+    "rref": "1c8573883e64ee7d03e16ef6a31e99706808fb1c99dead333d9596b075fdb7ad"
+  },
+  {
+    "id": "orbitrep02016",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805301,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "ff8f8ba0718b817e91a06a53e40885ce8ce97ea73687959e42923b75a7d7f6ba",
+    "rref": "b090298f3b59c4dab437d6ee37bb3136ed17a46f817487d7b512d82b4b99ae1e"
+  },
+  {
+    "id": "orbitrep02017",
+    "n": 147,
+    "k": 63,
+    "r": 84,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805302,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "54b0b107fab868ae584dc26b90c292761803748ed950ae053b62e071460b61de",
+    "rref": "e1d5f3ad871691deac7ee73ec0337b2ce1007f1a2c34ece8a8b13d0c3bb61b97"
+  },
+  {
+    "id": "orbitrep02018",
+    "n": 154,
+    "k": 88,
+    "r": 66,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805303,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "a5293627c6ea0ff8c68d4a4b021cc1858c15a1a5eba605f7011281c4c3ce9571",
+    "rref": "ea28924218060460209dd6eb5d86fc4bde331060da6baf00eac3602e5a2539fb"
+  },
+  {
+    "id": "orbitrep02019",
+    "n": 160,
+    "k": 80,
+    "r": 80,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805304,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 20
+    },
+    "sha": "e277e6c18d1915c5f265e5292a990651ab097b65fab84179862dd9059b57aa4e",
+    "rref": "53fc5f2ed192f47a815ecaac7b2b3832a337924c8bfc43ed5ce4c100c64092f1"
+  },
+  {
+    "id": "orbitrep02020",
+    "n": 110,
+    "k": 44,
+    "r": 66,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805305,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "3847826405b1df7999112809def9f1e80fcb67d5217d4c8d90430c8d621cca5d",
+    "rref": "c2a3c2bf3ce7436768aa09b0112d689d4f380cba21e7da519f051a03e3708793"
+  },
+  {
+    "id": "orbitrep02021",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805306,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "a89ccf7bffee1c687b4cefbb4e07c711e273ea02cb21768036c812a6c31cc3bc",
+    "rref": "86759a13c355ad5c066b8b3b95bff6c817af376e1bbca68f60877266864482cc"
+  },
+  {
+    "id": "orbitrep02022",
+    "n": 126,
+    "k": 54,
+    "r": 72,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805307,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "b689a556e72253faa473c3eb5bab6d6ea05387534e9d6d6e202a1a04f077a41d",
+    "rref": "f89e84dd8ba741049b9efc8fbcb10a339a953b3ea02dac2d39733fcac4099358"
+  },
+  {
+    "id": "orbitrep02023",
+    "n": 133,
+    "k": 76,
+    "r": 57,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805308,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "96ac28ef4a62077adda5a5160dff15cc28e7511aefecd945ff96f7a055f9fdb5",
+    "rref": "e9075bb19a833fda24b5909b5c595d8427e968d9a1d47d311dd4d45c91953ef0"
+  },
+  {
+    "id": "orbitrep02024",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805309,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "96704f83b857713cc978149d8973a986863fc720a8cb8ad46c3b38ed4e0044d4",
+    "rref": "496f3394b529799494bb7bec0205358b91094864d06fa117d7f19610e057b0f1"
+  },
+  {
+    "id": "orbitrep02025",
+    "n": 145,
+    "k": 58,
+    "r": 87,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805310,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 29
+    },
+    "sha": "cc281905bcfb0355b4a8fbc780449484b4202db20ea958dcd575e5f92c4edb5d",
+    "rref": "63564a14bd361e6d8ef28a41bda62f9f78b0a1d2b8293ea7119131f603ddb81e"
+  },
+  {
+    "id": "orbitrep02026",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805311,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 25
+    },
+    "sha": "5bbf0fb3e752a25cef4c6a5767e675a509dce5a886993c351d5f8076709cf13b",
+    "rref": "2bd1831e1dec224388bffb5d320021ab1bcc147f837d924d40b2f77e4df62b79"
+  },
+  {
+    "id": "orbitrep02027",
+    "n": 154,
+    "k": 66,
+    "r": 88,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805312,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "3fad5b656f33481b529984fcfef83d33430525cb8b76d1eddb8f728d1692598d",
+    "rref": "bc9ffae1d1100ac14c072793778121724a667d49cebf14e005709bc3436561fe"
+  },
+  {
+    "id": "orbitrep02028",
+    "n": 154,
+    "k": 88,
+    "r": 66,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805313,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "c1e6539309be55c95fde1e7c990bea93148163ce8eb310e5a784bc0a25459e1d",
+    "rref": "200b88c584433b0867818cce0fa55f350a91e6f84671eb777a9f14e87880ab8b"
+  },
+  {
+    "id": "orbitrep02029",
+    "n": 160,
+    "k": 80,
+    "r": 80,
+    "w": -1,
+    "family": "qc-many",
+    "seed": 572805314,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 20
+    },
+    "sha": "e295939fa7269a948c036938fbb25494de34947bd03414e673298a942db5bf57",
+    "rref": "b3277caebf5bd45ba0be74452f0f91a3a6ba1a948aa2adfd57afccc4e74a5cec"
+  },
+  {
+    "id": "orbitrep03000",
+    "n": 110,
+    "k": 66,
+    "r": 44,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806285,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "e53f3cbbc75847f893e291660c10e991465065c5d9e4d7809a638834ded53747",
+    "rref": "62c18eb6bd23fbc10ba61723f7c3d37560d700b5d0a2cf426369eb168eae2965"
+  },
+  {
+    "id": "orbitrep03001",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806286,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 30
+    },
+    "sha": "86904a269c355453718f1b63be873ac4df8a3d6038300258bee341a46005801e",
+    "rref": "76223945827e8e3672f0f7ac769ea791763363ed8b66b1393c5ba1a3be908ffc"
+  },
+  {
+    "id": "orbitrep03002",
+    "n": 125,
+    "k": 50,
+    "r": 75,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806287,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "e964ccbb9cbd9373fd4eeed45a441fbbc02483a96d3358d2f7d64c7c7cc031de",
+    "rref": "e1ab9b21f356807855cf0bef96e5c5a6263a1bd4413603f684dc2819bf96dbbc"
+  },
+  {
+    "id": "orbitrep03003",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806288,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "196023a327bc77c860f7c2effe58b833353e3924eecd77471ff560456e8e4035",
+    "rref": "641cb7e15a3eee4fc0d10a6b1fcd15070312d47b74088dec56515038d91cfb85"
+  },
+  {
+    "id": "orbitrep03004",
+    "n": 140,
+    "k": 60,
+    "r": 80,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806289,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "245f2dd296694bbdc772637850c81434df93917f774028b1a87e2aef4066bda2",
+    "rref": "91e217b1f19eae8b1cf9307041d7eaf71dec207b5b974dc5107a2bd8195401b5"
+  },
+  {
+    "id": "orbitrep03005",
+    "n": 140,
+    "k": 84,
+    "r": 56,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806290,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 28
+    },
+    "sha": "075dbfa6d10a77c4fafd1f840b0b305969b86f5fa77461bb17428d44e8c7d927",
+    "rref": "72def5475729c5d78cc58773647f9cfd52651ce4a0ff4f624a225739159dc4cc"
+  },
+  {
+    "id": "orbitrep03006",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806291,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 36
+    },
+    "sha": "e0821f23f986c7a208d72ad32e215048db21ca24fd46393c83a15ca1d4df8a1d",
+    "rref": "63c317bcdbb2607dfb6dd5f5474c3772d11d8ca6c1b4ffb8457a979573435a2c"
+  },
+  {
+    "id": "orbitrep03007",
+    "n": 150,
+    "k": 60,
+    "r": 90,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806292,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "1b4109dc3d1edd7d71437239c25039945ac1fd8e8d79b2cca7bda83dc9d51ba3",
+    "rref": "6aa2c8e809e389adef866c98a2ff8777b9b0d8a11f73b2fa1147e683415ab1e0"
+  },
+  {
+    "id": "orbitrep03008",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806293,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 25
+    },
+    "sha": "5c868e3124f42542c813cd92b8a82375383c7513a10c59dd5916863c0c9f2b40",
+    "rref": "663db18adf4d6ed2c241cda7f722e61d4ecd104551fda31ea59b29c453511df2"
+  },
+  {
+    "id": "orbitrep03009",
+    "n": 154,
+    "k": 66,
+    "r": 88,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806294,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "a97d04de551c5c0a2a23a93f89bcb8b33db23143f60d670de0e45396ab37056e",
+    "rref": "ed586ccf15d38af740518a77d06e21c788c7db9eb8b18b0780f7d4d8333cada8"
+  },
+  {
+    "id": "orbitrep03010",
+    "n": 110,
+    "k": 67,
+    "r": 43,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806295,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "ce4f0f125ffdb7ff07f91269f12958814645d5dcd735dd783d8a0b623ce4eb1a",
+    "rref": "86eaa5f58549968e6e9833b0ecbb46ac4cbd0901a29d80d74687505c5dcc2882"
+  },
+  {
+    "id": "orbitrep03011",
+    "n": 120,
+    "k": 61,
+    "r": 59,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806296,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 30
+    },
+    "sha": "bc9d8be30505405443d6041ea2cad01fa72b1fc0a710d753e4cb6085e1081a2e",
+    "rref": "efce23125deda4378417d8d5ab86f6590df6992817b07c6a9a57895fb2846380"
+  },
+  {
+    "id": "orbitrep03012",
+    "n": 125,
+    "k": 51,
+    "r": 74,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806297,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "4b6eeb13df7147cbf5bf86bbfa67113c06177da3b38b0d402008ae5242bc6f14",
+    "rref": "ffa6e3b5b51aba7c14caa3c8319e4e13d8c3509abf778112979ac38004628caa"
+  },
+  {
+    "id": "orbitrep03013",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806298,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "40dad87777a5f20a0e1d1b7800f55277bebee372ec3b6d20e7676f825c1d559f",
+    "rref": "d94a50f757eda4ab4970fd252df3612a27a78a4b883343334951139e404e1030"
+  },
+  {
+    "id": "orbitrep03014",
+    "n": 140,
+    "k": 60,
+    "r": 80,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806299,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "3488144c67c64987f21d6a37bddb91fe4cd5722d20ed6268f3cd7fb0694cafc3",
+    "rref": "cace1eaefad3179f61d0050a8f76bb8d22d8eb7d4054859b312fee9d5b6a2f42"
+  },
+  {
+    "id": "orbitrep03015",
+    "n": 145,
+    "k": 87,
+    "r": 58,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806300,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 29
+    },
+    "sha": "acf79982a2ff7aee4bd1e4189d4ad09da4746a9f07d15b54ef327c144fec07d6",
+    "rref": "4ef5a6c26b4df20995275eaaafec9f4ec8f103f99c5c7a4447772c3ea390212a"
+  },
+  {
+    "id": "orbitrep03016",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806301,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 37
+    },
+    "sha": "0458ce1f9dd046c6ada259b357402cd5ff00fd6bcdbffbdccbb402176cd2b600",
+    "rref": "faf7daa44d463a83f9f103a568ebb08c49448f29f15d0fe451c4867cccd49c6c"
+  },
+  {
+    "id": "orbitrep03017",
+    "n": 150,
+    "k": 61,
+    "r": 89,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806302,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "d29c7b137cb55503150348367d82429b2a773cb43189edfaee921767f354ab23",
+    "rref": "d2656e909a773f7bb5faf9c55411198baf674a856a24501048eb3bde52c633cc"
+  },
+  {
+    "id": "orbitrep03018",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806303,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 25
+    },
+    "sha": "eae69581b888d04a3b99e2d9bbfa1183956b8809b0ed71296de00c8baf1e6ba0",
+    "rref": "88558fb53ba9d8ceaece30dc44f9e3d6ab264756ccb31b56ad8a858d8f9a348f"
+  },
+  {
+    "id": "orbitrep03019",
+    "n": 154,
+    "k": 66,
+    "r": 88,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806304,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "f618e39f4bdca5b65ff6e3aaa9b3a3d17cfd828e399425f0a919f51993ad490c",
+    "rref": "9d1e3934f0c00a8b15cc4062c65d9964a6544af87d0b8c8cc39d2af76406a454"
+  },
+  {
+    "id": "orbitrep03020",
+    "n": 110,
+    "k": 66,
+    "r": 44,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806305,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "01cc13a401b207d9fe2ee0f29fc5d55a45cd244a26ad45d847e18ddbcd5ecead",
+    "rref": "379fca40a8badbef64634aa390eca0384db9120f8f90fd056cc87537754b7ae1"
+  },
+  {
+    "id": "orbitrep03021",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806306,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 30
+    },
+    "sha": "8d41b157a28c54e810b1cf29eca4144aa9adb35ea30d5d02d4453d2c7c1c3a8d",
+    "rref": "9f6cdf96fd215461fb2dc9af16986db6f1a002422f5d70870cab9d33b798224c"
+  },
+  {
+    "id": "orbitrep03022",
+    "n": 130,
+    "k": 52,
+    "r": 78,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806307,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 26
+    },
+    "sha": "d9c9cb83729ecc8eb6dffe5d2aaa12cd83f78dcfcfc25104797c84aaf512399f",
+    "rref": "489c81e5a34f1488c0108f915e984b7d4de7f633f7c7f339f2bbe31ec07462de"
+  },
+  {
+    "id": "orbitrep03023",
+    "n": 132,
+    "k": 67,
+    "r": 65,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806308,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "cfd1839d34c1754fdb0d2cffa365002cd0f49c64ed810d8e1a1712ec78784c05",
+    "rref": "1e2e73cf06692efd6c5b7f0053afb7faf20103d32d5ee489d8be192c65bb64f9"
+  },
+  {
+    "id": "orbitrep03024",
+    "n": 140,
+    "k": 60,
+    "r": 80,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806309,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "c365b974139bedcf2ad15cc8a0b6ea1a7febd058bc4392e9967af873ea07ce7d",
+    "rref": "21c5c16e874a4ce0f166809967bf14a71b4574303e632dc9a3ea0d3df7cc43bd"
+  },
+  {
+    "id": "orbitrep03025",
+    "n": 145,
+    "k": 87,
+    "r": 58,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806310,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 29
+    },
+    "sha": "0f8e888b757047cdaad4a6f8a07a8058876a38dd78d00d11a9ee420e438a2b18",
+    "rref": "0763a7df8d2d72551d1c9d426761920dea797e5e263119cd91d8024f8b75bd51"
+  },
+  {
+    "id": "orbitrep03026",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806311,
+    "params": {
+      "j": 2,
+      "l": 4,
+      "z": 37
+    },
+    "sha": "43971c348bec301720c56d3b75d087841c3c7c19185c0e9a20a6fe199a3d62f8",
+    "rref": "c5aac9fc1db3d505626480d5505da983479e0fe74e1f470c07b270b8c7ab979b"
+  },
+  {
+    "id": "orbitrep03027",
+    "n": 150,
+    "k": 60,
+    "r": 90,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806312,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "6de2afd3872a153edd2f7383b07e690377e0a3e213d18ed3b442e756f84fbb20",
+    "rref": "14815fe6fb3f13df0ac0c121860287105c5f9917cc0c81f48e990e5f7a804369"
+  },
+  {
+    "id": "orbitrep03028",
+    "n": 156,
+    "k": 78,
+    "r": 78,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806313,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 26
+    },
+    "sha": "2219d3c3198176897dab56018c72f0eee12a228daab1098d68fe8aac5418eaec",
+    "rref": "151d3207fdc1f60104e0557c817895f62857d846b90ee64b9dfcd7d113c1054c"
+  },
+  {
+    "id": "orbitrep03029",
+    "n": 154,
+    "k": 66,
+    "r": 88,
+    "w": -1,
+    "family": "qc-different",
+    "seed": 572806314,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "8ece1bbc175b20c945d47202d01154e14342f55e933c18509bffb9c3bb04e28b",
+    "rref": "c622443799fc32e03e521e40f3ba07593ae77267a1e135ae2d68bd795290cee0"
+  }
+]

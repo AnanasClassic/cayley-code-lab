@@ -1,0 +1,49 @@
+\section{Fixed weights}\label{sec:fixed}
+The constants in the entropy results depend on a lower bound for
+the density. When $t$ is fixed, the exact ordered optimum and a
+simple counting argument give the following different asymptotics.
+Write $U(m,t)$ for minimum volume without any order restriction,
+using two nonempty records with disjoint supports.
+
+\begin{proposition}\label{prop:fixed}
+For each fixed $p\ge1$, as $m\to\infty$,
+\begin{align*}
+ V(m,2p)&\sim 2m^p/p!,&
+ V(m,2p+1)&\sim \frac{m^{p+1}}{2^p(p+1)!},\\
+ U(m,2p)&=\Theta_p(m^p),&
+ U(m,2p+1)&=T(m,2p+1,p+1)+O_p(m^p).
+\end{align*}
+Here $T(m,k,s)$ is the least number of $s$-sets such that every
+$k$-set contains one of them, a Turán system.
+\end{proposition}
+\begin{proof}
+For rank $j$ in~\eqref{eq:mass} the two summands in the minimum
+have orders at most $m^{j-1}$ and $m^{t-j}$, and there are at most
+$m$ states at that rank. For $t=2p$ only $j=p,p+1$ matter in the
+leading term. At rank $p$, for $y/m\to z$ with $0<z<1$,
+$\min(A,B)/m^{p-1}\to z^{p-1}/(p-1)!$. Bounded convergence of the
+associated step functions gives the integral $1/p!$. The other rank
+contributes the same by symmetry. For $t=2p+1$, only $j=p+1$
+matters. The analogous integral is
+$\int_0^1\min(z,1-z)^p\,dz/p!=1/(2^p(p+1)!)$.
+For fixed $t$ these are also the unrestricted \emph{ordered} optima
+by Theorem~\ref{th:sharp}.
+
+For unordered pairs and even $t$, use
+$|\mathcal A||\mathcal B|\ge\binom m{2p}$ and the ordered upper bound.
+For odd $t$ every representation uses at least one record of size
+at least $p+1$. Shrink each such record to any one of its
+$(p+1)$-subsets. These sets form a Turán system, so its minimum
+size is a lower bound. Conversely use a smallest Turán system on
+one side and all $\binom mp$ possible remainders on the other.
+\end{proof}
+
+A double count gives $T(m,2p+1,p+1)=\Omega_p(m^{p+1})$, since each
+chosen set is contained in at most $\binom{m-p-1}p$ supports. Thus
+the ordered construction has optimal polynomial order in the general
+model at each fixed weight. The leading constant can change.
+The companion note \emph{Two lists generating the four-sets} gives
+a separate proof that $U(m,4)=4m^2/7-9m/7+O(1)$ and determines it
+exactly for all sufficiently large $m$. In comparison $V(m,4)\sim m^2$.
+This comparison does not imply that the four-set construction is
+faster on actual projections.

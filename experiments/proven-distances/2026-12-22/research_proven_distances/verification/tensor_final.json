@@ -1,0 +1,14 @@
+{
+  "excluded": 349,
+  "first_reason": {
+    "Gram rank or parity": 237,
+    "distance interval": 48,
+    "hull square": 9,
+    "parity": 54,
+    "projection": 1
+  },
+  "nk": 98,
+  "parents": 248,
+  "rows": 349,
+  "second_pass": 63
+}

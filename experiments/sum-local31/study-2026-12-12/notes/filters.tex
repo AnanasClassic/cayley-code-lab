@@ -1,0 +1,164 @@
+\input{style}
+\renewcommand{\docsection}{Extremal combinatorics}
+\renewcommand{\docname}{Parity tests under prefix budgets}
+\hypersetup{pdftitle={Parity tests under prefix budgets and the mass of two affine flats}}
+\begin{document}
+\paperhead{RESEARCH DRAFT \quad / \quad BINARY VECTOR SPACES}
+{Parity tests under prefix budgets and the mass of two affine flats}
+{Exact bounds for weighted Hamming balls and biased product measures}
+
+\noindent\textbf{Abstract.}
+Consider independent binary linear tests in a fixed order. Suppose
+we cap the number of answer strings that may survive at each depth.
+We show that inspecting individual coordinates in order of decreasing
+cost, always keeping the cheapest extensions, maximizes the number
+of surviving points in every weighted Hamming ball simultaneously.
+The proof uses nested information sets and an adjacent exchange.
+When the later tests may depend on earlier answers, the conclusion
+can fail even with two accepting leaves. We compute the exact
+maximum mass of two disjoint affine flats of the same codimension
+for every nonincreasing radial measure on the binary cube.
+For intersecting flats a polynomial restriction argument gives
+an exact bound for the same class of measures. The unrestricted
+optimum is the better of the two constructions. We give finite checks and describe how the
+cost model arises in the search for minimum-weight words.
+
+\paragraph{Setting.}
+Suppose two binary strings are compared through a short address,
+then through a signature, and finally in full. An address difference
+or a signature difference is a test of their sum in $\FF_2^r$.
+A small number of permitted addresses limits the number of buckets
+that need to be inspected. A cap on the number of accepted
+address--signature combinations limits the fraction of independent
+uniform differences that pass to the final check. The question is
+how many light differences can pass at given caps. For two distinct
+indices, we also ask how to place their acceptance regions when
+recovering the same vector twice gives no extra benefit.
+
+\paragraph{Three comparisons.}
+For a Bernoulli vector in $\FF_2^{20}$ with probability $1/5$ of
+a one at each position, the following are exact optima rounded
+to four decimal places. Each region is defined by $h$ independent
+binary equations.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$h$ & Two parallel flats & Two disjoint flats & Two arbitrary flats\\
+\midrule
+2 & 0.8000 & 0.8960 & 0.8960\\
+3 & 0.6400 & 0.7629 & 0.7629\\
+4 & 0.5120 & 0.6324 & 0.6514\\
+8 & 0.2097 & 0.2709 & 0.3074\\
+10 & 0.1342 & 0.1741 & 0.2032\\
+\bottomrule
+\end{tabular}
+\end{center}
+The fixed linear order, the two-leaf decision tree and the two
+independent systems give distinct optimization problems. The count
+of permitted patterns is the resource used in the results below.
+Processor time depends on how the patterns are indexed.
+\clearpage
+\input{flat-chain}
+\input{flat-two}
+
+\section{Use in minimum-weight search}
+Let $G=[I_k\mid A]$ be a binary systematic generator. To compare
+two messages $u$ and $v$ supported on disjoint halves, form the
+addresses of $uA$ and $vA$. For a fixed matrix of linear forms $T$,
+a query for $v$ probes the address $TvA$ translated by a short
+list of offsets, with vectors transposed as needed. The admissible
+differences form a union of parallel affine flats. With two maps,
+one can probe any pair of affine flats of the same codimension.
+A hit on the difference gives a candidate $u+v$ of codeword weight
+$\wt(u)+\wt(v)+\wt((u+v)A)$, which is checked in full.
+
+If the entries of $A$ are independent fair bits and $u+v$ is
+nonzero and fixed, the residual $(u+v)A$ is uniform. The event that
+the total weight is at most a target restricts it to a Hamming
+ball. Thus Theorem~\ref{th:flag} applies to a single index, and
+Theorem~\ref{th:disjoint} applies to two disjoint regions. A signature
+test on separate bits fits Theorem~\ref{th:disjoint} by integration.
+For instance, take $a$ signature bits, $b$ further hidden bits,
+a signature cap $\tau$, and a residual budget $W$.
+Up to a constant the mass on the indexed coordinates is
+\[
+           f(t)=\sum_{s=0}^{\tau}\binom as
+                        \sum_{j=0}^{W-s-t}\binom bj.
+\]
+We use the convention that impossible binomial coefficients and
+empty sums vanish. This function is nonincreasing. The Bernoulli
+case provides a different model in which each mismatch has a fixed
+probability. Its closed form is useful when one prefers to avoid
+choosing a target weight.
+
+The assumptions matter. Both flats charge the same number of
+equations, while storing two indices may require twice as many
+insertions. Buckets of limited capacity can lose records. In a long
+search the systematic matrices obtained by exchanging basis elements
+are dependent. The theorems make no prediction about how much time
+each design takes or how much the best weight after a long trajectory
+will change.
+
+\paragraph{Relation to other questions.}
+Parity decision trees and affine partitions have an established
+complexity theory. Examples include the Fourier estimates
+in~\cite{gtw} and the direct-sum questions in~\cite{direct}. A related
+information-theoretic question concerns the entropy of a Bernoulli
+vector conditional on a flat~\cite{wu}. Intersection statistics
+in~\cite{xu,chao} optimize the frequency of a prescribed intersection
+size under a uniformly sampled flat. Our objective fixes a distribution
+and maximizes the mass of one or more specified regions. Multi-probe
+lookup~\cite{lv} and multi-index search in Hamming space~\cite{nor}
+provide algorithmic settings in which these questions arise. The
+results here concern linear measurements, cardinality budgets and the
+two-flat problem. We make no priority claim for the search mechanisms.
+
+\section{Finite verification}
+The accompanying programs perform two independent enumerations
+on small cubes. Each computation uses integers throughout.
+\begin{itemize}
+\item In dimension four, invertible lower triangular changes of the
+test answers merely relabel every prefix. Enumerating all complete
+flags therefore suffices. For each of 315 flags and all $2^{16}$
+choices of the set of accepted leaves, the verifier counts the
+distinct prefixes at each depth. Taking these counts as caps gives
+the strongest applicable case of the theorem. It checks every
+order statistic of the accepted costs against~\eqref{eq:flag}, for
+costs $(1,1,1,1)$, $(7,4,3,1)$, $(5,5,1,0)$ and $(8,4,2,1)$.
+All $82\,575\,360$ comparisons of lists passed.
+\item In every dimension from one through six, the second program
+generates every linear subspace by adjoining vectors and then lists
+all its cosets. It visits $123\,071\,022$ unordered pairs with
+repetition, for positive common codimension. It stores a histogram
+of the union by weight, along with a disjointness flag. There are
+$11\,644$ distinct profiles when dimension and codimension are
+included. A separate script computes the maxima from these profiles
+for all ball radii, 24 random nonincreasing radial functions per
+shape, and all probabilities $p=i/50$ for $0\le i\le25$. These
+give 1,162 tests each of the disjoint and intersecting formulas, of
+which 546 also check the Bernoulli closed forms. All agreed.
+\end{itemize}
+These checks test the formulations on small instances. The proofs
+carry the conclusions to arbitrary dimensions. A question left
+open here is a sharp formula for three or more indices with arbitrary
+dependencies between their tests. Even three lines through the
+origin in a binary plane cannot all be made coordinate lines by one
+change of variables.
+
+\begin{thebibliography}{9}\small
+\bibitem{gtw} U. Girish, A. Tal and K. Wu.
+Fourier growth of parity decision trees. \arx{2103.11604}.
+\bibitem{direct} T. Besselman, M. Göös, S. Guo, G. Maystre and W. Yuan.
+Direct sums for parity decision trees. \arx{2412.06552}.
+\bibitem{wu} Y. Wu. Entropy of Bernoulli measures conditioned on affine
+subspaces and a problem of Ancheta--Massey. \arx{2608.22837}.
+\bibitem{xu} Z. Xu. Affine subspace statistics in the hypercube. \arx{2604.13402}.
+\bibitem{chao} T.-W. Chao, Z. Xu and D. Zakharov. Asymptotically sharp
+bounds for affine subspace statistics in $\FF_2^n$. \arx{2607.25920}.
+\bibitem{lv} Q. Lv, W. Josephson, Z. Wang, M. Charikar and K. Li.
+\href{https://vldb.org/conf/2007/papers/research/p950-lv.pdf}{Multi-probe LSH}.
+VLDB, 2007.
+\bibitem{nor} M. Norouzi, A. Punjani and D. J. Fleet.
+Fast exact search in Hamming space with multi-index hashing. \arx{1307.2982}.
+\end{thebibliography}
+\end{document}

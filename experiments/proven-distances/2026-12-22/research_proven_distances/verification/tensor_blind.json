@@ -1,0 +1,33 @@
+{
+  "D20_cells": {
+    "nk": 124,
+    "open": [
+      "dup23068"
+    ],
+    "reasons": {
+      "Gram": 328,
+      "no cyclic factors": 258,
+      "open": 3,
+      "parity": 65,
+      "projection": 2,
+      "square": 15
+    },
+    "rows": 671
+  },
+  "all_cyclic": {
+    "nk": 129,
+    "open": [
+      "common483601",
+      "dup23068"
+    ],
+    "reasons": {
+      "Gram": 329,
+      "no cyclic factors": 253,
+      "open": 4,
+      "parity": 68,
+      "projection": 2,
+      "square": 15
+    },
+    "rows": 671
+  }
+}

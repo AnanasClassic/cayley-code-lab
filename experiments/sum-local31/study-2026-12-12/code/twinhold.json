@@ -1,0 +1,5330 @@
+[
+  {
+    "id": "twinhold00000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911437,
+    "params": {},
+    "sha": "57bbf1582978a257f9af68f41689b59e7d1d8e3621bc7c8cf6eac37cdc889b1b",
+    "rref": "d17b4ab0c79e994595b385cfe6b7e445c585dccc94b53922e8a4525f11bcb962"
+  },
+  {
+    "id": "twinhold00001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911438,
+    "params": {},
+    "sha": "e9a5046f58c49110af4c812814c552a6f1cb305649e916ec98f8e7b831dd9112",
+    "rref": "8cb461cb212c78ebc53f87d075e91c990b206a613d7f3470fbeacc0d2fbea863"
+  },
+  {
+    "id": "twinhold00002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911439,
+    "params": {},
+    "sha": "59df57b85d0035ccd993473d20d19fcab033f7a86d8fc04ef7a70803afb1d9d3",
+    "rref": "8ce4e40869b845379b5d4863d7a96455b1afc7d626fc6ec70a4af49f9dfadc94"
+  },
+  {
+    "id": "twinhold00003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911440,
+    "params": {},
+    "sha": "1add53629e6ae6061b159b160cf0a8ada590225f31dd3f32c57c5df8a75708d6",
+    "rref": "5f555bd8e6d710a783ce0efae11fac31f708979d6d04e4b93fb10cfc42e8b402"
+  },
+  {
+    "id": "twinhold00004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911441,
+    "params": {},
+    "sha": "0b0d0d0c6ed1c560e5eb4f88ac0b9c71d640cdf3e96694fe98c31a52ce4aba7c",
+    "rref": "b5fccd427b16a0975b813026d01f2021879f4b378984e7a441fdcca1dc77827d"
+  },
+  {
+    "id": "twinhold00005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911442,
+    "params": {},
+    "sha": "59774605f88818082f5a2976bad78ede52a2eeab2514f05f3dceec43861844ac",
+    "rref": "194b2eb9e216160a96be84fc68bf272cec85aa793e07e045aee853151ff1ba83"
+  },
+  {
+    "id": "twinhold00006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911443,
+    "params": {},
+    "sha": "6fe4055ed638addfeee213d3d1ef6b695dc1e12438fb1a3c991e4a34bd174d0b",
+    "rref": "98d369b8925cbaf9386e077cf90f1c38315a620d409c740d8f77ce1c686ac78f"
+  },
+  {
+    "id": "twinhold00007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911444,
+    "params": {},
+    "sha": "3e699f2daed5afb028f154bab20b37c2700c24b967e214b56f0601a9fbae0420",
+    "rref": "4633d537b65f66971bc5f892c210fc193995b7561e26f845eea63da1344ca014"
+  },
+  {
+    "id": "twinhold00008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911445,
+    "params": {},
+    "sha": "4b81fd17f782bf8bde6afc06eeea3734f86179b1a957685760c064ae3a6642df",
+    "rref": "f05f56e4c90545f635b88e6a2e6a3c78918ea75218141530e5c32939c5ba145a"
+  },
+  {
+    "id": "twinhold00009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911446,
+    "params": {},
+    "sha": "5d0140e82a57a5d0d9652aa9fae4bb5fad930550efe5cd2094a29d75b815f536",
+    "rref": "cacd77e99575ee6c9972bcaf80c120a075e9839817d3f6591beecc9ed2098231"
+  },
+  {
+    "id": "twinhold00010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911447,
+    "params": {},
+    "sha": "6c64cac31eec542ced4780fb82b684db0e2845d1924edd6d26f74e73402f3194",
+    "rref": "40c3975812ea67815b84ad0d701af793ffec5b8adfa86db463367495abb1d7f8"
+  },
+  {
+    "id": "twinhold00011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911448,
+    "params": {},
+    "sha": "9cbb68d1c35ad47cfb8a2801cbbb3324dcd5d2349efeefdda1bb009ff68f6dce",
+    "rref": "c3fed83ad05b500f5169a6ae5f98ccc97001bca8c8c7733f284f54c8863bc5b4"
+  },
+  {
+    "id": "twinhold00012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911449,
+    "params": {},
+    "sha": "0e4f186a80d262cf174251d3ba42bfc21827c07f678de84d820173aca479998e",
+    "rref": "c4859ade66511ff50250a2610682f93b0b10fe041c346565b88e50d07b4b2ebd"
+  },
+  {
+    "id": "twinhold00013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911450,
+    "params": {},
+    "sha": "761551e58a7a2d17984eddb6505579f9914662ee4d65374e72eeb12d971fe2a7",
+    "rref": "666f2fd3af42f1448d2780ece3436ec510635a96cb5719ecb3c74eb6b443d3bd"
+  },
+  {
+    "id": "twinhold00014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911451,
+    "params": {},
+    "sha": "18c9b90e18bca31cff9411b3371772933e324bf0b29c26e67941c4ced868836f",
+    "rref": "2938c171d2a405f60f392e794c6c2f715306807b878567a194f82e79586504af"
+  },
+  {
+    "id": "twinhold00015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911452,
+    "params": {},
+    "sha": "08e0416a4dc325e6230bf6275fe967a0e2cdefe72e1df5c4ea677cedf632330c",
+    "rref": "2b54d852dd82ae7f41b14394c3bdb6f43756484cfd07d904afe0c7d983e73c96"
+  },
+  {
+    "id": "twinhold00016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911453,
+    "params": {},
+    "sha": "6aad214c6b9d69eb3c21922eb59ec2e3507c73ca90bf97464f5053d534a584a5",
+    "rref": "06e4375f4ce6c1b7ad075083fcfc58069af69acd76a2c53649a54c52698b3836"
+  },
+  {
+    "id": "twinhold00017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911454,
+    "params": {},
+    "sha": "ee4a7da44813e6eb6f7d937e2b42b0c48ccecae9702b5991bff0c8e97d66f1df",
+    "rref": "283043e1a3414fa662fd6ce8c5fa7ad470ae66784c9c5e5bba27e99acf26549d"
+  },
+  {
+    "id": "twinhold00018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911455,
+    "params": {},
+    "sha": "d994af18172c8ab79a42ee8856a89e752ca165e0ce1e8d28458d3f73db724af6",
+    "rref": "c67375062e981f5ea74eb527a32c13f8a83eb7f0117756cd72810d7cb6c42076"
+  },
+  {
+    "id": "twinhold00019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911456,
+    "params": {},
+    "sha": "2053378f854d637661e917c58a1eebb262d812f9e682df6c64c33014f111fff3",
+    "rref": "be6a9dbc78cece7e353510630f7e6b159f9b23f664e72e42577345d041abe0d8"
+  },
+  {
+    "id": "twinhold00020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911457,
+    "params": {},
+    "sha": "e2007b23c04c4190a27396230117366931098bec458d27ed4fe35418ae8194f8",
+    "rref": "22e7e1317d0b2f1ca6e3b96a77e249afd2942df7b5b1a0ae5d19321c9006a8de"
+  },
+  {
+    "id": "twinhold00021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911458,
+    "params": {},
+    "sha": "8a7363769c617d0bd75e4a6b2972cedb6db51d2e7950e81ff3bd0d868c17ef26",
+    "rref": "4e06428ac38b7af1f6f1dc74dcabe72cc912c9dfb8eb5606fa2ed5a21b20ff20"
+  },
+  {
+    "id": "twinhold00022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911459,
+    "params": {},
+    "sha": "2ab2a46e442534c92dbe362690e681222a064581d1fcbbabe57170cbd4ad7271",
+    "rref": "29ccca4bcc0aada74c0418d9e414191c5223530f749a9b1497007974ed44f6fd"
+  },
+  {
+    "id": "twinhold00023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "dense",
+    "seed": 172911460,
+    "params": {},
+    "sha": "afa7fc8a01b19f8e34c946a8d8ce94e9ce90df68e750fb1fb34eba5397ece597",
+    "rref": "595027d2e0970a5402cdf4813153e9032f378a27d11d6e4cd0ec0eab6db41feb"
+  },
+  {
+    "id": "twinhold01000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912437,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e7c821501e60099ca9252d2c24d7f055cf6c62f45f3308266ee97a77c65284e0",
+    "rref": "749aa53ab2f1427e565618cee8c20ef11cf0a8ab1e62556a34f124cbb49e3187"
+  },
+  {
+    "id": "twinhold01001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912438,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "115ec2e0e63f760a05d2770737a728d3d30abf67c8905872bfb0fd677f369990",
+    "rref": "990072c4c9ed9fcff984023d855f11599fd0ce2142d843dfdaab080254d7ba67"
+  },
+  {
+    "id": "twinhold01002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912439,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "2461de7f000490bdb97fcb313b11180037d59161e965de2bdf951a6f290950b5",
+    "rref": "282c378400d5743f1ddfd6fdf4ead004cf0fc3eac06c55e592eb4c6f308e0b1b"
+  },
+  {
+    "id": "twinhold01003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912440,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "a2e8097a53042b822edef063c845a2483e64b7e6f4f7f1752190f77fd8de87fd",
+    "rref": "b669f055a99cc794b355d728f2814c2e8bd0e3b482df0834409cd72474bd6469"
+  },
+  {
+    "id": "twinhold01004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912441,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e26acda2ce7f6338fda93c3da6bf15310b04be14c306642be470359481c0b753",
+    "rref": "72364898c01a343ee7c759762331d94a82dfdab9fb8d77b39bb6fadd5fb55c96"
+  },
+  {
+    "id": "twinhold01005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912442,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "d21021f112530467b05b199465a4f58bb3203a376fdccaa06a08d3632813da33",
+    "rref": "c2eeec350083adad63659741f546c01d372b78e0c6567ddd4dd98137b74494e7"
+  },
+  {
+    "id": "twinhold01006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912443,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "fa3e1d8a4bb5bccbbde542fdff898818cb0e0292cb43d42715b8e2542de68d87",
+    "rref": "598674c02edc38c874e4d08697cf6e60794093274fdcfb3540b0a273e8709e27"
+  },
+  {
+    "id": "twinhold01007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912444,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "a4ad6d0d5beb3cee237a73c749ee87e24c6a9b5ef380f35887e6cc1e8b8e90f6",
+    "rref": "cb09884e78eab67958999a1c6b74e725ae38ad30a5278d3ae10adfa4c284452d"
+  },
+  {
+    "id": "twinhold01008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912445,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "4da53bc3fe691efe0d4bf4e4d70a14dbf824f1a484896c20c95c501c94043044",
+    "rref": "5df49837ba638094caf10389ed69d4bb6f9da5f74872d762c7d8edd91995759a"
+  },
+  {
+    "id": "twinhold01009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912446,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "d95f2efa10b91816475a40cec430c83427ca76c0716895fbc85c5db87614350d",
+    "rref": "9086964ad8ee756f7b1ce3ab75d55d3d38a3d3d8b5959c0e83b068ad833cf705"
+  },
+  {
+    "id": "twinhold01010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912447,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e9f043069bfcdeed0bb5d3edc99e3c90413690f45cad37f5bff0f98b05a03fe6",
+    "rref": "49b64e893bd9b0095320b3389bb36e5bd8f7e60bd679d093c26117036eb1b771"
+  },
+  {
+    "id": "twinhold01011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912448,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "5c15a353cedebc120207886752089271528fd7570906db404b45020dd11df376",
+    "rref": "8f51e80521d183119c8291e21a6de92c2b03fb5397b4aa5814125480e33b4cb0"
+  },
+  {
+    "id": "twinhold01012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912449,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "883d32d815359f02251e6aa2a523cd20575d86855edced60d7864cd74c79d0cc",
+    "rref": "8a5cca298cf1cad8e08c92a4e2458b369f693b003a58cc403c6da6cb0371faa1"
+  },
+  {
+    "id": "twinhold01013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912450,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "f03c0a400d2f88721ecab793267a6214e65d84e107573efadd8a5f09609e5162",
+    "rref": "e03abffcf9487cad5f413680b935e69952a2b65e3be84ec3fd985dacb0b8f92c"
+  },
+  {
+    "id": "twinhold01014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912451,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "b3049bce4e607fc2a7561a21f588b4e46c416e541d2f5f88241d3c03dfb5b43a",
+    "rref": "5bd9ba03cf183273c5d9b90ee23da7efc7449565bf8f4cf08ba9b4d7203fe9e3"
+  },
+  {
+    "id": "twinhold01015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912452,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "057c742ffb26c55d4ea23d116a650908062976a92e59b45821404cf67ae7cf54",
+    "rref": "c57a9bebf9e86205191d981d781afb0f02bcff27c23867cf76d1f6a5c84f5292"
+  },
+  {
+    "id": "twinhold01016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912453,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "4000eae8c21f58953411eadbc1af2e4da2d1f8ab869420331aca4d5a879c3747",
+    "rref": "56282b3b86068391165bd477d8c27d44e7a887cd8cda1f190e8cf7cbb3307662"
+  },
+  {
+    "id": "twinhold01017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912454,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "5ba0f5f181999bb59011477cd9815ab71f4663c8ba7a591dc6be9764404a6ba5",
+    "rref": "7ed606f26944282a81c9c066023c09379ecbf8a06729fade4529f364fe06f38e"
+  },
+  {
+    "id": "twinhold01018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912455,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "7edf376d59da3e02ff59f9458316b2d58a97d767265caed8349537c119e7ced3",
+    "rref": "d2b577672c734619fc4e5c802efcf7c69e90ac930cc09a9ccb89659523bd4999"
+  },
+  {
+    "id": "twinhold01019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912456,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "d2b205f14e28a7faa973e7299d5bd9ff4369c06be001cff9b54dd9ac6fefc9ed",
+    "rref": "07e6f89a1ce4fd536f5b7d4244e195482a56bfcc131ea77fd8d64cc5b93c85d9"
+  },
+  {
+    "id": "twinhold01020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912457,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "d692bef695b9e7bdb00b62379e839fd0692f2cf5830f7720dc9e1c960c3fa18a",
+    "rref": "78a6b958b0aae2ca5aa9e60350b04ac3413e219e6edb9397b409ece71147f1d0"
+  },
+  {
+    "id": "twinhold01021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912458,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "f72b3b9dcaf6e8d9128139e233517f1290dce689d475f19a2d31409922804b3f",
+    "rref": "22a5b6a9a44108ceb8f6e124053b27039974e7c5731acf43a3db8a3d0a5840f5"
+  },
+  {
+    "id": "twinhold01022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912459,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "35209c2c0852f9606569263845683c131a69b09e94dd357a61c63e225a7c0919",
+    "rref": "d21aecec347dbdf8b3c4824a4dc5a9554f6ff02d218425dfb10b7d9cb04ea4e9"
+  },
+  {
+    "id": "twinhold01023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 172912460,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "9f2eacacb8cb7d31cf03e73ccf1afeeb03c505f20e15e75c283b3bd029636a4a",
+    "rref": "03929e809e4faab7610a229f2d099c9e3fd26d8ebdb8f5c2f633ad7dd3d66ac0"
+  },
+  {
+    "id": "twinhold02000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913437,
+    "params": {
+      "inserted": 15
+    },
+    "sha": "c13c503580049584fb637d914d00bdd3df565e8f009faf55976fd2553a043b20",
+    "rref": "2c0fb5c3a9143225210faf0309355d9138302ebd1a564947a411003b16742799"
+  },
+  {
+    "id": "twinhold02001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913438,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "6387ead0e95935998d87dc4c8d5f07ab05a1976359d8a2522d2efefefe74d449",
+    "rref": "6eb7d746bf91ac063d423c2690464c3b5deedd58abf2b285e114c1babf2c972d"
+  },
+  {
+    "id": "twinhold02002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913439,
+    "params": {
+      "inserted": 10
+    },
+    "sha": "fdabdfb2a4e2c778abe7706a1e49d71b1238d81f763107187c754824e9ab6ce1",
+    "rref": "833d99fd19613ee40dbcdedee6334906298322d662c4809237e4d9f2e113f142"
+  },
+  {
+    "id": "twinhold02003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913440,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "758966a681f0171dff3d8f2e22365bee1674b14b41ac7ce8a2cf2d89f35eb0e6",
+    "rref": "dc7ebd4245a0edd39ae5f85d0b0cd7919dda84c898e7de23da262fd38fb1c881"
+  },
+  {
+    "id": "twinhold02004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913441,
+    "params": {
+      "inserted": 6
+    },
+    "sha": "1b17fedbeb14c4275d90477aa8346e10af18bcba3011bf59b33a3622ba299f5c",
+    "rref": "114359275a33706e589b825e6c5a68a0aa8a71e2bba6a3e9806a733ccfe00c81"
+  },
+  {
+    "id": "twinhold02005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913442,
+    "params": {
+      "inserted": 5
+    },
+    "sha": "28566052546c105b23bc24eeec9e80e7088e4fefdec6c36ced7d2261d4c0aa04",
+    "rref": "f52dd1b4fbba87f5b6bb302f929647b6430ce66a6f2b7f4d74b961f1a15d4be6"
+  },
+  {
+    "id": "twinhold02006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913443,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "ca98e24dda9cce72a81dc019ec79943ee0db1417e0987b8aed0fcf20da3403be",
+    "rref": "8bce5c8eb3d5d21021e077882b3847e7bccc6c594ec9e7506824bbb9d852f8ed"
+  },
+  {
+    "id": "twinhold02007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913444,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "0e916e3561bedce3e8035c90a503a135608a2d5e74b8abb6e76cd6a4203a80ac",
+    "rref": "fd5e48b433f503af4a5938fc6d455569491911ee3762e7a4b23bd48f1bfab1e2"
+  },
+  {
+    "id": "twinhold02008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913445,
+    "params": {
+      "inserted": 5
+    },
+    "sha": "4ad586c550c170a1d91af2bb7d895cfda1c6c752ec4eb7dd31aa8892a795992d",
+    "rref": "bd0f2864be3f45868b32d03c96780f9d28fdf0328844502c4f98f7f11b87c9d3"
+  },
+  {
+    "id": "twinhold02009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913446,
+    "params": {
+      "inserted": 19
+    },
+    "sha": "5f82e3c8b6ff4855917d0354f2250243c0f07b98404171302da2abdac24aec88",
+    "rref": "c6ea5b81642286ce238025578299d04783f1731a05a59f24112522dc4574a8fe"
+  },
+  {
+    "id": "twinhold02010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913447,
+    "params": {
+      "inserted": 16
+    },
+    "sha": "b527f4055a784c19cf332287f0c05b403335fa4bc0ec27431b26ed771043e8bf",
+    "rref": "88e4d07f9528c11da1d8b64d69c77bfd46ec0113c2c06a11c2c0c56f05e7c896"
+  },
+  {
+    "id": "twinhold02011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913448,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "31fb1e9734ca5bb5474992bf2908ba3599abbdbff4c9c9580756b0a5de11b672",
+    "rref": "3e51a5cccccabde8d293907009b92f5040fbf46bcc1a9bb955c0c02a3b66776e"
+  },
+  {
+    "id": "twinhold02012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913449,
+    "params": {
+      "inserted": 20
+    },
+    "sha": "58cb65614c5519fffdab417de79e0e76dc6b36a4f66453d885f859a629e074d3",
+    "rref": "989bdf03ecac836a43f0c15b301bfb27bbcca2e251cba5386353d7a12bd5923a"
+  },
+  {
+    "id": "twinhold02013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913450,
+    "params": {
+      "inserted": 16
+    },
+    "sha": "7e0817b881fcb1400d9ad4fed65d9daf5c1bc624b6d63382da0bcd29c5df1e1d",
+    "rref": "d2ef88ad81e8a5254708f15854828ea6e540993fdc232be668d741a75642d3fc"
+  },
+  {
+    "id": "twinhold02014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913451,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "2cfc6be7f11dd7f6d1ceb494e440118991a621e93cfa141577fc5df79482accb",
+    "rref": "93951d8d7caa770ada31d3deb0311fb6387234a9be511cddd43620a810a69853"
+  },
+  {
+    "id": "twinhold02015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913452,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "89e56d12f12b43dc4b7d2583758076d92233ba1898a82e0549863895bc963e10",
+    "rref": "037d448cde5246b19223014b5547e4b2b6f2d553433e7b7c1cfb3de87fde7787"
+  },
+  {
+    "id": "twinhold02016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913453,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "8aec75ea7bc3bc1e52caa1607596904104ef05d142e5084a9ff6c13817b8ca0f",
+    "rref": "9e1c844066ec434d56899fbf52c6089c31da7cee5350b0b2b77d14cf7faadb5f"
+  },
+  {
+    "id": "twinhold02017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913454,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "72ff7bef69937adba9841fca67c9ff74392dab58d1b33a59c2882ac700d2b5c8",
+    "rref": "944e1c6339fd48a2aa004ed4914682b263c7f82a3f73c8a37a8fd47a22486bb2"
+  },
+  {
+    "id": "twinhold02018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913455,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "21a8d65dffb1950c475eea440d94f8a3c40c2fff972af915b0ab8f1b9259548d",
+    "rref": "b9e82a893c4ba0a9971c8317f9df0a0fb25ad37d2006a781b102b0e093567ab4"
+  },
+  {
+    "id": "twinhold02019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913456,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "a46fb7aa787724fd2a90e2955571f1ccc411787f9e3de8e286abb0f55a4d4b0c",
+    "rref": "e99613fbcba15075611f2a7d6a0724882ac71e2ce7cac0955bbfc4fc6acfcb96"
+  },
+  {
+    "id": "twinhold02020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913457,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "9804452f8531118ee0edcbf39b4db742d535b9969aacef4d89c3f6a1241913ee",
+    "rref": "31bbbc0ab389b0d878fc3c9023cd7238e649d4745f8d20c8561c407c4e9e2c20"
+  },
+  {
+    "id": "twinhold02021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913458,
+    "params": {
+      "inserted": 23
+    },
+    "sha": "c89280f3ab9b0e01e0a8dec2fc814e7a15855f0fd69321ce7ad6597116ddb148",
+    "rref": "4a6211e592232b1fbb03079c6702d1d489107f2051fcf0d0348df69a09044b33"
+  },
+  {
+    "id": "twinhold02022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913459,
+    "params": {
+      "inserted": 19
+    },
+    "sha": "46c827a76cca8ba8af439180edb285d9df2ab0fd3952f0b9242c120925a1508b",
+    "rref": "75ce746666cc65fc84fe59f9ca1e5e5aa956e666cccecdff42176bf0a8c0de7d"
+  },
+  {
+    "id": "twinhold02023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "planted",
+    "seed": 172913460,
+    "params": {
+      "inserted": 16
+    },
+    "sha": "1272c68978e64b87e2b5eee6c7e33ca481e71a2be9fea203ef34674a2c865e2d",
+    "rref": "dc0e85da9a124a63ebe7bcc456ed01fcac827b7c31218355f850b8696425c021"
+  },
+  {
+    "id": "twinhold03000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "even",
+    "seed": 172914437,
+    "params": {},
+    "sha": "e44c855ca6c45d578059cfc1c483fa27a3bc33b2fa425522f0a27cf49c83ae21",
+    "rref": "bb1ccc6680374bb5ea2c35cba42c67d2d33a36b754f43e6fe74ac33a9dcf029c"
+  },
+  {
+    "id": "twinhold03001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "even",
+    "seed": 172914438,
+    "params": {},
+    "sha": "e7617ff17e7e9a52ed9b8f7f683abf18ff3a69d76580e160887670e5ef212694",
+    "rref": "9016724752f20e5fec96748f0459b5fde58d0f48ea696ffd2a8125058819fa68"
+  },
+  {
+    "id": "twinhold03002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "even",
+    "seed": 172914439,
+    "params": {},
+    "sha": "7706ea0c435b4741b6aaf979578ebd471124de6007866cea69cc2735df8a49b7",
+    "rref": "c31a70cec4dbc126080e3a6823d9f2b93690642c98babde6b438bfacd85f708e"
+  },
+  {
+    "id": "twinhold03003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "even",
+    "seed": 172914440,
+    "params": {},
+    "sha": "e993470d01447f374a60888a581e0ce7665444bb02e6fbf518dcd3e55cdf69b8",
+    "rref": "f942e694decc066e47655138e260051445ad67da67dc61b6bf725eae23000147"
+  },
+  {
+    "id": "twinhold03004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "even",
+    "seed": 172914441,
+    "params": {},
+    "sha": "716a60efbc05c9da21ba80be49ec0ccfc1f9a9edad5563a0036acc2d456132c9",
+    "rref": "f311859443a2df357c6f61f02762ae9092740c03a53d96e133e3c4980ff92103"
+  },
+  {
+    "id": "twinhold03005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "even",
+    "seed": 172914442,
+    "params": {},
+    "sha": "081474423205126e414091f626030fed981fecd8aaaf23540383d737020eb8e2",
+    "rref": "e607f975032798be7eb88b72e188d1ced756512d6f814f5dfad17f0d52ad9c81"
+  },
+  {
+    "id": "twinhold03006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "even",
+    "seed": 172914443,
+    "params": {},
+    "sha": "ba0542b636332812e5131c057c09ca41ebce9aa904419f0d2d29f8a376d23c9e",
+    "rref": "40354f1df8cbab404b67518a4e4ceeb1a35c58f56a8bebc00192da7bd349c1ab"
+  },
+  {
+    "id": "twinhold03007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "even",
+    "seed": 172914444,
+    "params": {},
+    "sha": "80d2008ccab6650b1c37e4cb9f1d20dcd5f9639155264cc8c030facbfa7dda35",
+    "rref": "d9a6d28b8bbbe5489ad8a27974566128c07c9719912ac418dea00b2ca5599f99"
+  },
+  {
+    "id": "twinhold03008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "even",
+    "seed": 172914445,
+    "params": {},
+    "sha": "8f68626cd0d8237e006e6ffb660f1c76ae20e812bfe07924aa9c53d320d127a6",
+    "rref": "97cea2e4f4766767593848df9664c715503b7b8886493e67b596382adcf8fe48"
+  },
+  {
+    "id": "twinhold03009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "even",
+    "seed": 172914446,
+    "params": {},
+    "sha": "190dfb6e7ea4cf75ed2e93a2ea637426fcbb99ca616f113d309dc5635ad28185",
+    "rref": "4ef1bd11ecd126004d406239c907b515eebc0fdc3bff6b1af80bbb897005c0dc"
+  },
+  {
+    "id": "twinhold03010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "even",
+    "seed": 172914447,
+    "params": {},
+    "sha": "04a5de3a7cd6d9b3c11b9a98951f43e6de939f1a850cfa113bf178b1fdd67c95",
+    "rref": "b19820fd82013796e68cf3e06891f8c251fc41fe4458a903b1c7c1904f92d247"
+  },
+  {
+    "id": "twinhold03011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "even",
+    "seed": 172914448,
+    "params": {},
+    "sha": "e236fba390d46f4eaa6bfe2502670d72a9862ef305fd539718f55a94e60942cb",
+    "rref": "a2f2401e8e56f45542649575afe1cd282dbcc693d7a13375c9ef9da4dba64fb1"
+  },
+  {
+    "id": "twinhold03012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "even",
+    "seed": 172914449,
+    "params": {},
+    "sha": "5fa7124cf890fda136194e0cfdbdcbd01a807a769d514bd5466b3c59ad4cd621",
+    "rref": "a6f24732542d9ccdf42d4431cb1803ea697adf9b8c09a48dfd2cd6b64b83e014"
+  },
+  {
+    "id": "twinhold03013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "even",
+    "seed": 172914450,
+    "params": {},
+    "sha": "8e692c59ff397ff3747d9258f95566c7179cf864a95fabf87bc455291429570c",
+    "rref": "fa092f0fdde449a353b74d61679d162b653dc583a30ca22c7c2d951eebf29c29"
+  },
+  {
+    "id": "twinhold03014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "even",
+    "seed": 172914451,
+    "params": {},
+    "sha": "c50027f7ac6687eb7e5a11a7b94b06991a3c16d8e21aaf6e11689773ffc8a72c",
+    "rref": "bd3a6be2b29c150428df905bf20c2d5377c18955f86d7507abd07fa959856f1f"
+  },
+  {
+    "id": "twinhold03015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "even",
+    "seed": 172914452,
+    "params": {},
+    "sha": "c36b5149f715216ebcc488f9f3d290f5cb29debc0642cc03d9b3904df2620c08",
+    "rref": "0c26f367f62ab49714a985d5a22b12120510aceed46b455201fabf9482e119e1"
+  },
+  {
+    "id": "twinhold03016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "even",
+    "seed": 172914453,
+    "params": {},
+    "sha": "dd3040e49c460aec28129ed01f3ac073eb04ed0f2ae9f8d50acd5ff522400ef1",
+    "rref": "3c73c21c53821edc85e65a800c2ed648d9f532775873c08a9820f6cc52690227"
+  },
+  {
+    "id": "twinhold03017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "even",
+    "seed": 172914454,
+    "params": {},
+    "sha": "92648c59d9825536ba8e1355b5d6f50e3b835b86cc7a31b3f7ba2edd96ccfcf2",
+    "rref": "60d5412f499b6dc972ae0c4b0af2f4060a0d54a984d23466f09bb9ffe3c6538a"
+  },
+  {
+    "id": "twinhold03018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "even",
+    "seed": 172914455,
+    "params": {},
+    "sha": "a9430b5b05060f63d77af2c2305d9086a6db3495696423661a8fdfbdf039be86",
+    "rref": "08d6623acacdf0b92913daf0ae8e97d2014ba1e7621d6b98ad38edfddeb69ff5"
+  },
+  {
+    "id": "twinhold03019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "even",
+    "seed": 172914456,
+    "params": {},
+    "sha": "7acc343b16fcc20446685b5224bdc562b4197b255681bd8ece9f59bb6dee1477",
+    "rref": "7f2a00bd2ad3eff439bc9b6100370a4dfa98321de93cd2f1b11258184e5db4a0"
+  },
+  {
+    "id": "twinhold03020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "even",
+    "seed": 172914457,
+    "params": {},
+    "sha": "032913e3d911a755a1aeea5d29cef450172e2b89f2afb4a31d17f952f499560c",
+    "rref": "20711de9f3eb110776300cd75924073609f8e7519f6aa8c8877113e605709cae"
+  },
+  {
+    "id": "twinhold03021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "even",
+    "seed": 172914458,
+    "params": {},
+    "sha": "b984678be40861ad54274d472629ac1d8ff2bcc8a1c5d22acfa138d08d7d751b",
+    "rref": "60dac706b07db3f49f073018448854de0ab360d868569faa6670c3bd867db67b"
+  },
+  {
+    "id": "twinhold03022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "even",
+    "seed": 172914459,
+    "params": {},
+    "sha": "2bbc11c5f9dd3020c88915edff33c88f7b72b951d7c02ae24a1cbb6689d7b766",
+    "rref": "972fdb00c021f1e835ac50b165a41e08554dd9f421e7857f923a732ab80b78f4"
+  },
+  {
+    "id": "twinhold03023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "even",
+    "seed": 172914460,
+    "params": {},
+    "sha": "a69ada093e5b47fd36fd36f401674246598571c1b7da92fd2c9faabf80b4063a",
+    "rref": "2ba362ac22a92d00d61124bf49decf45ad820087f74cf04538c1c320b046b60b"
+  },
+  {
+    "id": "twinhold04000",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915437,
+    "params": {},
+    "sha": "fa0a3b1fa92717354897e97b665384b290d4f78760571927334fed992a0db207",
+    "rref": "eca48f8eed2bd003af52dcf4f2eb5871a9fbeae9bb50deac2c91cfd5e7d60173"
+  },
+  {
+    "id": "twinhold04001",
+    "n": 100,
+    "k": 50,
+    "r": 50,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915438,
+    "params": {},
+    "sha": "49cd0daaab4e6cd665c51e66f757b2e2a7b05bed275a7d674ba3fbd885cdeaec",
+    "rref": "150d15b9a3914f2bcf466c8d295946afdad4b446b9f45c1946f7424bc3d6d461"
+  },
+  {
+    "id": "twinhold04002",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915439,
+    "params": {},
+    "sha": "5888eea57a67c5137eabc847a5832ba4dab7101bf5962409f2c1a7bce7ce0c64",
+    "rref": "3d63e09effc959e13b94145d1a70e9bfbc0185cdda8f0320b6f8728452491ffc"
+  },
+  {
+    "id": "twinhold04003",
+    "n": 106,
+    "k": 53,
+    "r": 53,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915440,
+    "params": {},
+    "sha": "882dd90a38fd42658fa74fff6f16b18ec1dbe1c6cb60d11777dba0b9f4fdfb0f",
+    "rref": "6148b5cc501c94831a4bf60007c68988166d909698ba9697de817bae6675073a"
+  },
+  {
+    "id": "twinhold04004",
+    "n": 110,
+    "k": 55,
+    "r": 55,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915441,
+    "params": {},
+    "sha": "266fc4bdf643243fcd3caf4c88bde8209ca12fe032562e5996f037c08d847322",
+    "rref": "c8aa37580e8e6c0c2c33fa88ea055246c6093f2d075096c2ca79b13a0b72797c"
+  },
+  {
+    "id": "twinhold04005",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915442,
+    "params": {},
+    "sha": "f35b24f0df915892ac1d1fc61d77c82d955a3de6b2da5207d3c10c9afeb47f6a",
+    "rref": "6d9321414b11700d5612bc7b4c96bab69136a932d09b07e5260a24db93043d5e"
+  },
+  {
+    "id": "twinhold04006",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915443,
+    "params": {},
+    "sha": "52a22337a77c41116bff1523c7b2bb2b1cdd7ff2555a7512a4955ee906673d9a",
+    "rref": "f86024b42825e2e3e21674962b2bf04cc91fcc0bcfd5479e737452bef9ce97dc"
+  },
+  {
+    "id": "twinhold04007",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915444,
+    "params": {},
+    "sha": "f0345670abce1e579a5d3bf70fa8620683d0e794a916898a15dfb35658105da1",
+    "rref": "a777cb5f0dc5df96703dfaacee5431315ea71d5b677a1ff36bb064c18382d9d4"
+  },
+  {
+    "id": "twinhold04008",
+    "n": 118,
+    "k": 59,
+    "r": 59,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915445,
+    "params": {},
+    "sha": "8c0c8444715b9356d80283c3cb66e20c7a2cdd4bd83454897702964637a4d2a3",
+    "rref": "ac770bb9ad77d60e19251843817dd81ac5c449defafb02f2cc609daeec590543"
+  },
+  {
+    "id": "twinhold04009",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915446,
+    "params": {},
+    "sha": "56b304e9ba75bb5fe168fd91d79c0a8a5c3829fec76c8380bd3cdd96c7f764e5",
+    "rref": "8068de47d90ee774bc46a784a9ee34f6853f6deb423d048be8941489d5bb26a9"
+  },
+  {
+    "id": "twinhold04010",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915447,
+    "params": {},
+    "sha": "8a73dc791dbc5d81b60e1c016bd54b7be1bb814c791a0a395cae3a02c90628a5",
+    "rref": "ae630d6d068e41f1fbe5be75e460781ff78733b79dcff7e9fb76f9d639ef47bf"
+  },
+  {
+    "id": "twinhold04011",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915448,
+    "params": {},
+    "sha": "d2c983f80422929f62dfb230e5046d282c9ad0f9cbdeb3631b4af3ad025c10bb",
+    "rref": "3545fb9e80ed2f83864692544c38bb3913712b636fe98e4973264aec83743619"
+  },
+  {
+    "id": "twinhold04012",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915449,
+    "params": {},
+    "sha": "02c9ab667c848fc7c35651f9284691f1a1f3c78c9545daf68e05a868c05d2ddd",
+    "rref": "dbe27b47490ef535693e48a4e3016151915c8288165615d971386237be6df773"
+  },
+  {
+    "id": "twinhold04013",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915450,
+    "params": {},
+    "sha": "cebd5f63204b70f67658c251cc01e09a20e8a666fca146e5d92f28eddb0d1118",
+    "rref": "a7797e7257429f3407d63cc6529ad82c3f288557368d9b243690ec207570ec84"
+  },
+  {
+    "id": "twinhold04014",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915451,
+    "params": {},
+    "sha": "2fe3f9128cd8bfc43281ff91bfa642c6c4d510ab566c39dd3354cdafe94113d7",
+    "rref": "a9885d13c701254d0e73817b4b5ee0b8d9708ce84f8d76395bcb6672eee6b765"
+  },
+  {
+    "id": "twinhold04015",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915452,
+    "params": {},
+    "sha": "8b5b42eddb98ce6279ce323ebc93d1686f0724c68f629c9a733dd87f2e428d97",
+    "rref": "3081371e8960eb7d9c64b117db0e9c168d5a945e79a616c57c8cdc27ff0bdd61"
+  },
+  {
+    "id": "twinhold04016",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915453,
+    "params": {},
+    "sha": "0a8c81bad5cc2bf5f2fc9bea9ad9ef63daf5028cb8b77fcfa20e684371b94c1d",
+    "rref": "5b902b9d8da2d39005825ace98703b97babc0d386696c1262fd66cb8fe79dfd9"
+  },
+  {
+    "id": "twinhold04017",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915454,
+    "params": {},
+    "sha": "380f64735677d76d6dbbc97d9843c81cad85a2e6f9e76a78969e8a549b6c1fda",
+    "rref": "abc215bbd88082250e226fd35c424a73ce89326c9449edd145da2b1de8d00d70"
+  },
+  {
+    "id": "twinhold04018",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915455,
+    "params": {},
+    "sha": "299fbcf12a309b945ea8d3cf49b41b741e0b095bf1b34fc56f5d6ed5e6860a9b",
+    "rref": "ecbf5ce774649c08556ad609259590c82617b22969afa03b9447960eaa5fe0a5"
+  },
+  {
+    "id": "twinhold04019",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915456,
+    "params": {},
+    "sha": "4d8f01dc2420afef563ad3e3a011319fe47e8538ce98d06e31ba83068e86c1ca",
+    "rref": "5809579658ae65e9913806d58d7a16d723de9709d28c935d5aaac7f6c65840b1"
+  },
+  {
+    "id": "twinhold04020",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915457,
+    "params": {},
+    "sha": "7ef701074069a372a8a09996d24ef8fb4e88cff494a119e623c63d4d0b7866a5",
+    "rref": "f89614d443cc6c533bc3f59c6e141d76dc9fd49bce92b0eceee147123391eda5"
+  },
+  {
+    "id": "twinhold04021",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915458,
+    "params": {},
+    "sha": "4667c2d68db6bcd11590a08db66aec42f4c0d76310fdee50d2cb2202b145b850",
+    "rref": "dd864b4c830ea25adf55d7f434b16f1743798cbef8e21742107b4e6580025c21"
+  },
+  {
+    "id": "twinhold04022",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915459,
+    "params": {},
+    "sha": "1097af9dfbe6f34f13e72a65468eeed3df5cd90a2df67bf829144f710143a1c9",
+    "rref": "0038a45a8f829c7a945084fbc8f7b1c99488738bbff0fa24c2a366cab3381a31"
+  },
+  {
+    "id": "twinhold04023",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 172915460,
+    "params": {},
+    "sha": "91d0a3aa910a2150ee8cbc3a9ddb39900b97869773d253f04b5cfa572763b53d",
+    "rref": "8bcb4cfea97094752280d0fa278a6d65d172ee09e71257f5553a97dfa757cd2d"
+  },
+  {
+    "id": "twinhold05000",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916437,
+    "params": {},
+    "sha": "4b749050bfee8b665279a79b210bbcc1e762a2207a7a81ba285851a2e18efbca",
+    "rref": "1ae6d6ac799df5020f6282261ac1ea02f04a449084846783ebe098995b07526d"
+  },
+  {
+    "id": "twinhold05001",
+    "n": 100,
+    "k": 50,
+    "r": 50,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916438,
+    "params": {},
+    "sha": "4a43f8102601e6f96aca8678641d4c04d87870dafe3f86e4a0c8f4413ab22559",
+    "rref": "1f714a516eac0445ca92f2ed1c7c7e2ca7d1869a50ecacededf352aed8e707ac"
+  },
+  {
+    "id": "twinhold05002",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916439,
+    "params": {},
+    "sha": "8126963b71b37a31b3fe4d2054c388a7c8986504133f53cb5ad38f582f1790ff",
+    "rref": "31466f1691c6b9967a6e645761c60541102c4ccc429877fbd8f302961ab89554"
+  },
+  {
+    "id": "twinhold05003",
+    "n": 106,
+    "k": 53,
+    "r": 53,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916440,
+    "params": {},
+    "sha": "c55072ffe4d5b6bb3e3faa1bc29d299d1cab52d71fe82d31a2c4e24b9786727e",
+    "rref": "903c3a93249a6fd09623532e3209de0f73520779bdb6d3ff71170f64cf0d8943"
+  },
+  {
+    "id": "twinhold05004",
+    "n": 110,
+    "k": 55,
+    "r": 55,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916441,
+    "params": {},
+    "sha": "8c89a474ffb3a616222fdbb5bc7391deaa026d1558f7f28c4694f632db8fef20",
+    "rref": "946a3f34b8891c839f71218a867486b590ba1d0373e32c0abae3606e0edb7a6b"
+  },
+  {
+    "id": "twinhold05005",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916442,
+    "params": {},
+    "sha": "15dfbb7c3f4612290f4d67fd040a0f41f30ca4b215c2fb52da5268db31cd90d4",
+    "rref": "d9ff707704a19bb18bb89974e01aa1e2ba66ca3aad2ca226b158eb71de7d44fb"
+  },
+  {
+    "id": "twinhold05006",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916443,
+    "params": {},
+    "sha": "de2ade49e84ed738abe283738dea3bec7046eb6260160ddfd72ec1cb555aaa85",
+    "rref": "b6aed69e88ff6b70677812a63ad746745a9c632192df4857a880607bc8f38ce4"
+  },
+  {
+    "id": "twinhold05007",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916444,
+    "params": {},
+    "sha": "c4dd9d1ea0b7db1d7b485f1562d088428493c553bb79b2c2ecaec06113f44a60",
+    "rref": "31ca478fb040c2241bb8b03b0dee70705a7654c04d9d4af06e06348e6839dfbe"
+  },
+  {
+    "id": "twinhold05008",
+    "n": 118,
+    "k": 59,
+    "r": 59,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916445,
+    "params": {},
+    "sha": "d9d131c2bf3805e52b1516022497dbd4fb7b4d9022a11f4ce4f176b0327b4b94",
+    "rref": "5c60e8f9cc0f29c1a72e942888321fb42dbae86c268ac9562490ac192ed4985f"
+  },
+  {
+    "id": "twinhold05009",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916446,
+    "params": {},
+    "sha": "34ef4c8003a24e4807100396c97347f8ef8f55571341781c387a602c6259c0df",
+    "rref": "38f95cda37a0e49a3441b7c9b4856156be03d842360c214f4396cc6bd30fbe53"
+  },
+  {
+    "id": "twinhold05010",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916447,
+    "params": {},
+    "sha": "aeee6396677ed073fd9dfd672cadac306c38cd42404a5ba47af0395d8ff3e764",
+    "rref": "5a9579dba3baf73d11ed9fe3b8443be6c4f7c05662830cc79074e773b310dd36"
+  },
+  {
+    "id": "twinhold05011",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916448,
+    "params": {},
+    "sha": "01067c93e753a44532e81e83690904ac7867e424a3db38213f0deb5fb6da8d17",
+    "rref": "3060a55ee385644433057822e261d4fbfb6de289f3ce1482a586bfc777368eea"
+  },
+  {
+    "id": "twinhold05012",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916449,
+    "params": {},
+    "sha": "a9b2da2936d3e4fcf223a4f572978bacd354afe9bed34b8e55471e186041c4fd",
+    "rref": "13fde85b9e107a894bb2ec7ade85ce4510e530c0406463cff713358cc8213fb1"
+  },
+  {
+    "id": "twinhold05013",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916450,
+    "params": {},
+    "sha": "850486bfad647c84b3511af2e073efea46a786315f6234368e6ad9f58bc45052",
+    "rref": "76fde5c72addf8f1fea947557b250ea5d6cd29a838aa162609425becf49d4676"
+  },
+  {
+    "id": "twinhold05014",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916451,
+    "params": {},
+    "sha": "443a86a96c8ef8b4ba98ac083d3ed4a581c1b373494faa68c81d4deda22d5a25",
+    "rref": "86cd2f924efaa1a538156856c8686bcaf86c1862d1b7f7f44a88268875eacd98"
+  },
+  {
+    "id": "twinhold05015",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916452,
+    "params": {},
+    "sha": "5d7c1928524bd4fc67f903154979806c8f2a80ad430541eaea58226a19108298",
+    "rref": "be7ce3bb50f85acf3913396cc08073eff0dd2e06be95452fc66255c49b471c6f"
+  },
+  {
+    "id": "twinhold05016",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916453,
+    "params": {},
+    "sha": "fdf1141967239ab6f07afa40fd1ed7de4417227f81b334fba1a875cb4810403a",
+    "rref": "6da71024cd4873a29b4fbd0d249fd0c7090e19670e3b1cc0389cc9b0dad91a9f"
+  },
+  {
+    "id": "twinhold05017",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916454,
+    "params": {},
+    "sha": "9ece0307d3abf160e5ed15e77decdb4c1b8166a4fb8414e1f4a92885488868e9",
+    "rref": "0c4ea0e30d5baf5145201c811ae9bda1cd146b4002e14309468eb20975c19126"
+  },
+  {
+    "id": "twinhold05018",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916455,
+    "params": {},
+    "sha": "93d59f66aba1c9d0f205f01e8a5dd55bd78d06901561bbac0c9ff6aa03633dff",
+    "rref": "38071a0e54a698152685bddf79f88f7442e2ccf79ffc1c1f816142abc7c0b767"
+  },
+  {
+    "id": "twinhold05019",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916456,
+    "params": {},
+    "sha": "d00a4057b8a60aa23e77047f44dff0fce8de84f1ae1a692f699e5ed0fd697417",
+    "rref": "2f25ee650c5d8d8cd1216b81298413bdabe6916bf7dc786d4251b1ef1623a88d"
+  },
+  {
+    "id": "twinhold05020",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916457,
+    "params": {},
+    "sha": "2294958943b71e9616760d9cfbbd388ba12ca5e379758ce8754ec6c6dcd6fa11",
+    "rref": "610d72cfd7839a6ff6b9d01981dcf022eaa6f7817fa83262c311bb1fb6229664"
+  },
+  {
+    "id": "twinhold05021",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916458,
+    "params": {},
+    "sha": "dad6796a1e5deea3eaffd6bc339d97580a1e420fc6ac76c1a806e9ce4c3609eb",
+    "rref": "02f8b5772fef5ad10bf45dcd1cdf1bf773e3699d09a3fee8b3d83e25519d2c23"
+  },
+  {
+    "id": "twinhold05022",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916459,
+    "params": {},
+    "sha": "c2de10c821e0b55cbf57c391855ade2ae8cae018bea8a1b35254ea4fe6ea8496",
+    "rref": "9371333864d99692c00583305db03d942f6943744741b2db5eaae1877d56cef1"
+  },
+  {
+    "id": "twinhold05023",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "circulant",
+    "seed": 172916460,
+    "params": {},
+    "sha": "24a131ddcd3c0c107f8f5d1ef13364f3aab388e7a44ae71a1f891a906aa6e8dc",
+    "rref": "eb23f1a07c1009b4ed7aff33983af1dc13db4865240591d87b200883e2c391b5"
+  },
+  {
+    "id": "twinhold06000",
+    "n": 100,
+    "k": 60,
+    "r": 40,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917437,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 20
+    },
+    "sha": "7607a1d11fb0bbb2b2ce5ba1affdf2de3a1906fbb3225c0b4d172fbfbcb2ab46",
+    "rref": "cf07ee1f9008762fedac8d0ac610d8f7be225db79cad2ff5b43830221f49d746"
+  },
+  {
+    "id": "twinhold06001",
+    "n": 100,
+    "k": 40,
+    "r": 60,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917438,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 20
+    },
+    "sha": "26535f470dee68cbd0554c8a6765bbe9ce9347c493f676361a81f76197c80c8b",
+    "rref": "5f16bbc3b3df41ca64dd74dac62b45a277296871cdf4462de5a6a0fc82970858"
+  },
+  {
+    "id": "twinhold06002",
+    "n": 102,
+    "k": 68,
+    "r": 34,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917439,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 17
+    },
+    "sha": "480ba47a66ba8a3fe5211a06c23ae7f9fbb7d98dc071cd141030e016bcd05848",
+    "rref": "b14ec0bd0bfecbb3ec881cd8236ffaa7dc5839b7eaab186dad0fc164dcd46e83"
+  },
+  {
+    "id": "twinhold06003",
+    "n": 105,
+    "k": 60,
+    "r": 45,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917440,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "96ded04f611238b1dc24d3dde30df9e09ad62604fd997a02b4553bc0ba630d31",
+    "rref": "0e8de59a85a769c22e78b684399d1a7cafedfcea8b42820660cf762a1f8f8237"
+  },
+  {
+    "id": "twinhold06004",
+    "n": 112,
+    "k": 48,
+    "r": 64,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917441,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "34fdf7053220fea146d2e248120dda474b02f335f2a6ff2ff1e73b603a95b82e",
+    "rref": "77c6121ebf6b2d41ce7dd2cba9d5c7fdf5b9849c47cce8f330ab1b0c208a7aec"
+  },
+  {
+    "id": "twinhold06005",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917442,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "1fcc7cad067b7bf264eee72df34c82b916688ae0a854fd5915f4be476c02788d",
+    "rref": "bd1a94785e0c85c5f5a15ddf633869e68a69645a61a510848ade0b626e7ec564"
+  },
+  {
+    "id": "twinhold06006",
+    "n": 110,
+    "k": 66,
+    "r": 44,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917443,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "73f71eef25ea8e6a0bb10fd3e265bf333d8987ff08a96537bb30d9642c118824",
+    "rref": "e45564531fed8070975f52d7e78c64721fa413e869014a1d8c0f53614e8e7c11"
+  },
+  {
+    "id": "twinhold06007",
+    "n": 115,
+    "k": 46,
+    "r": 69,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917444,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 23
+    },
+    "sha": "fe35897311731d63b62d95193b86e64e5f07fd889d29852afd8fcd85fafb38a6",
+    "rref": "538d3e6d4c8a38b05026c0c8debd24d73c0c58d90359692bcfa85b597c488153"
+  },
+  {
+    "id": "twinhold06008",
+    "n": 120,
+    "k": 80,
+    "r": 40,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917445,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "1003278dda0d34f0032cf3175d7700e6756fd25021e0b9b41e375c13fdd25cb1",
+    "rref": "c45def395d0e1bb7ab13e2289ddc53b3c3808990680c8069e4ed309277e8d4bf"
+  },
+  {
+    "id": "twinhold06009",
+    "n": 119,
+    "k": 68,
+    "r": 51,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917446,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "b927d425cfca900c06138e2cf81953a2d180db754f727d687ffc8e2e8dbff6f7",
+    "rref": "2a07474faf94733e5cf0ebbc18ba718ea910d35cd970310b0c9caf9e16912942"
+  },
+  {
+    "id": "twinhold06010",
+    "n": 126,
+    "k": 54,
+    "r": 72,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917447,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "b136ae302333de129ef27649a7b6fd9a79e62fbd2b9f60f9a08a858f9a5449e4",
+    "rref": "2626dc1e34d083a8b32bc0fbfb84ccc98506129c9a26565d340ea7defec84574"
+  },
+  {
+    "id": "twinhold06011",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917448,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "2f65f8088d7d09f30b0e32c19a3bf52e5104677e31b80baca712ef22c06ecb73",
+    "rref": "83c3cb6e155629d922940234b45ce354f000cef0541508af576805aa442b6a39"
+  },
+  {
+    "id": "twinhold06012",
+    "n": 125,
+    "k": 75,
+    "r": 50,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917449,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "92a5fbc8ea703f5a11f55de139608ea469a73a86f0dbf7cd38398b7bf126c7d1",
+    "rref": "005636d25e64c9954bfd5440c7cee0655aa1417d7536c5389b8d9f44fae99aa2"
+  },
+  {
+    "id": "twinhold06013",
+    "n": 130,
+    "k": 52,
+    "r": 78,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917450,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 26
+    },
+    "sha": "aef034ea8f574399da9681f6e8bd7f32e9a6a9ebd1cbc1fed63b32b4f756ad80",
+    "rref": "6f109649effcd2d75ed08a1053a5313a63506c0cee909c2f2bf2643bd882c92a"
+  },
+  {
+    "id": "twinhold06014",
+    "n": 132,
+    "k": 88,
+    "r": 44,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917451,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "6b695c0d9f75cdd4fa311d66de60ca1482abf817bb1b27f8552e0067a0dc58f0",
+    "rref": "23c878e76d5b9db34d2c7e9b1d1c6580eb25940d8ef80076a235d68ac39180b0"
+  },
+  {
+    "id": "twinhold06015",
+    "n": 133,
+    "k": 76,
+    "r": 57,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917452,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "6fad0d724d592350efbe0ff9a27e208010ef75105465a9b7f96cceac1c57a786",
+    "rref": "5d91da9ba0d349e29884d64bd874b57f1fe81401a58fb96e8ce630f0264de073"
+  },
+  {
+    "id": "twinhold06016",
+    "n": 140,
+    "k": 60,
+    "r": 80,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917453,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "5732b56bca71a9e1ebf5516afe8f42e89f9834d8fa9220fb6f7b11a7e07bda08",
+    "rref": "2c5c125ea6eb8ecb27c40c4b55f88c3bbce19e8e6b0cd5085f7fe90496fb4c20"
+  },
+  {
+    "id": "twinhold06017",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917454,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "5293f7fabe1a9e30839c26b9345d820d8ef0eedd7856fb73fa0fe30b2380116a",
+    "rref": "bbb91c2d49be2b30669d83a321d396cb6834b6f080a1090bc52b9921e9c87e2c"
+  },
+  {
+    "id": "twinhold06018",
+    "n": 140,
+    "k": 84,
+    "r": 56,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917455,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 28
+    },
+    "sha": "f6f6f648b9abc0203f1d6e4584ee451c80b137cae518b43029e1d269b17dfc07",
+    "rref": "5e78271af7c59cc697718dd820ff920be180499ae6f0cdbf2ca6dbf8354fead5"
+  },
+  {
+    "id": "twinhold06019",
+    "n": 140,
+    "k": 56,
+    "r": 84,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917456,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 28
+    },
+    "sha": "019a1bd086d1e844049d27127b072091d16af0a47183ad8d3b66170ae6c3683f",
+    "rref": "1e1ecab68f1bd6e83732496007a4e6ce1408eb162ccc1242780214d46e059b69"
+  },
+  {
+    "id": "twinhold06020",
+    "n": 144,
+    "k": 96,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917457,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "98f2cc562f3d78c2eb9b8b3c619ca70265587c0558ab42fc6cb345f0769c9f63",
+    "rref": "fc794dc3ee056084cfe977a833bc4314724150b8b302b5ac5ac7beb5b5e260d9"
+  },
+  {
+    "id": "twinhold06021",
+    "n": 147,
+    "k": 84,
+    "r": 63,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917458,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "1b5bb065c564748cf2c37dddbf080c19d6497f6fa75a2b3bd221b5b833374b00",
+    "rref": "2d68450d17977e71d3022bb139342bd1c95ed1cb87bf334e319d69bf76ff1e5d"
+  },
+  {
+    "id": "twinhold06022",
+    "n": 147,
+    "k": 63,
+    "r": 84,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917459,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "5779ff967b72db3ec073b38f45f81a38412ed5e90ec50406bd06fcafcf832569",
+    "rref": "29e7b6bd92d13cee75156ab8f511b74dafe4af8d75583db068fd606bdcd8a807"
+  },
+  {
+    "id": "twinhold06023",
+    "n": 156,
+    "k": 78,
+    "r": 78,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 172917460,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 26
+    },
+    "sha": "83e1369750937283f0c76967214070a24c31dc72c1809ce7dca6cb2a6dad1b78",
+    "rref": "6592a64242453146773e73242ed02330233a182a1f660c4014cf7dffe145b34b"
+  },
+  {
+    "id": "twinhold07000",
+    "n": 96,
+    "k": 50,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918437,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "21aa25a9170eb2167a48733c47766e8efe3cd76054a1f5e39d382d6b21b93ad2",
+    "rref": "0abbd2603d7e8da3e28b35b1370801b282a1557a1e79a51d85ebe5400c48e942"
+  },
+  {
+    "id": "twinhold07001",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918438,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "bac029a327705a17a8d0451c3142f9b770cdbc1d26c730f05660855c54e57b32",
+    "rref": "52a83956b825cee989c611bf8f66bd063621f85fd2b3a3e059b187b06927cfe6"
+  },
+  {
+    "id": "twinhold07002",
+    "n": 104,
+    "k": 67,
+    "r": 37,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918439,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "53f47322f4fcc576ba24271380a9f899b053bad077e733d8fdeb2bad9fbfd349",
+    "rref": "170c3e4e48e6be33be16ad63d11add3aa03f3922736159cb6df0f9d368f44a05"
+  },
+  {
+    "id": "twinhold07003",
+    "n": 105,
+    "k": 48,
+    "r": 57,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918440,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "3ba67b259eff871edf4b001fd96b377a7c0a5e7b040b177ddb3b3bf902d27c1d",
+    "rref": "a160f04f3fdef5e340219142c73651bbea9f1b014305b0074c1e1eba4addd6b7"
+  },
+  {
+    "id": "twinhold07004",
+    "n": 108,
+    "k": 52,
+    "r": 56,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918441,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 12
+    },
+    "sha": "fed79ba2ce7e260019730492d9d6d0030b3ef9dfd1920a53a92fd85d99ef5f92",
+    "rref": "29a81e6a6445296ac0d73b2d863d2a743820d23127408de5e602768cb6bc3f76"
+  },
+  {
+    "id": "twinhold07005",
+    "n": 110,
+    "k": 59,
+    "r": 51,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918442,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 11
+    },
+    "sha": "4dd032409965d565fa898498b885784c0affdce9e0d3e0a85849ef4b648cf695",
+    "rref": "9c96beebdb532a717562e7232a732b63a8e8ac4732564630a21c938183f60fdd"
+  },
+  {
+    "id": "twinhold07006",
+    "n": 114,
+    "k": 59,
+    "r": 55,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918443,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "e34c87359952c97fb0963a171fad29bbc80a307d96cdd747ea91a05fa91b4ff0",
+    "rref": "d1250c512a75ce4d4217e96aa1dfb9f8e5c325fd3f81ccb4cecbb11f78f397ff"
+  },
+  {
+    "id": "twinhold07007",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918444,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "f90ca698a781bb433f4746d16d5e15ca7d5fc61b19d5bef0095883b8e829300f",
+    "rref": "8f3334731c9f13c2924e7db5290cd2f529f1210af0db078f783d9694156817d7"
+  },
+  {
+    "id": "twinhold07008",
+    "n": 120,
+    "k": 77,
+    "r": 43,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918445,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 15
+    },
+    "sha": "15bd93f8734b1bc63b8f9702215c03250ad8d2875a4a530f97070c589250aa87",
+    "rref": "e38abed9db05058e9138ca3725562a8355f93018305778ae2b181f1bff9c67ea"
+  },
+  {
+    "id": "twinhold07009",
+    "n": 119,
+    "k": 54,
+    "r": 65,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918446,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "136bf5f2fab14ae8969e2063b80c9babc5cd9e484021d9922aed90ec36ad02cf",
+    "rref": "0a184c72462ba9ecf73cd93fd23a76d369fe79c4b7aa1933e393f2596ba4b647"
+  },
+  {
+    "id": "twinhold07010",
+    "n": 126,
+    "k": 60,
+    "r": 66,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918447,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 14
+    },
+    "sha": "80d4c9d7f14984566bab115d38f33beb7322e64cccdad54eb05670e25ec7492e",
+    "rref": "444186ea6dae4d734cfa450fe6716b9e4c908bc6bb2c6ad902f22b280feda670"
+  },
+  {
+    "id": "twinhold07011",
+    "n": 130,
+    "k": 69,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918448,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 13
+    },
+    "sha": "3f0ea1be96fc96267b9445a475b66c0b25ebf44d2434b90c85575067232b19e2",
+    "rref": "5faa045d0c7e5f4d346a8d84c3212e93b1dfee32cedc092be0f7285fe7cbbe8b"
+  },
+  {
+    "id": "twinhold07012",
+    "n": 126,
+    "k": 65,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918449,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "a44a40b040e27a5e12b9730bb7097374e27d4b6d4c10991e5ce0341e80600654",
+    "rref": "c45d07d99ea6417ea0cddbe278b797a1b38f4194928cf514c3de2681f6220526"
+  },
+  {
+    "id": "twinhold07013",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918450,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "2f0fc369d8c2af7970c4ab6bf52d06287d957905347dd8d1beee32eed1b228f6",
+    "rref": "c41cf962e8efd639f9d0da15cfe3c90470f0396086cfcb775ac7d7d21e5002d5"
+  },
+  {
+    "id": "twinhold07014",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918451,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "7043ee9c0ca040a8391dd50e31a47ee57b02ef3c2f466c87714fee551c4f9062",
+    "rref": "84df7e4fe1ee27520775550eca11766985bbf6293212349feb4c48d7d26025ba"
+  },
+  {
+    "id": "twinhold07015",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918452,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "fccc6020be5e7de2bb9e0f50650ccf891d1e518e322cc25f2b7bb827271907e5",
+    "rref": "07db869ac77dd5c8544d9cb7f656de795b05ff4fdbec37050d7ed1104ac4b66e"
+  },
+  {
+    "id": "twinhold07016",
+    "n": 135,
+    "k": 64,
+    "r": 71,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918453,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "86ae6ddd9c482988bb8c7000853b8e42889fb6f44c2069e6b5a8e943847e3188",
+    "rref": "d3f2dc5dbcadb763400dfc74eef16afa98be87d54ca4d13a8e8a5160443bb522"
+  },
+  {
+    "id": "twinhold07017",
+    "n": 140,
+    "k": 74,
+    "r": 66,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918454,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "ebd6fffe0009a7754009e36beb34af14c27bf4c8527274234e0f32228644a5d4",
+    "rref": "63ac731e75623202a9f95fd7beab7f147ac3de2c4cabcdc2a58163262047068f"
+  },
+  {
+    "id": "twinhold07018",
+    "n": 138,
+    "k": 71,
+    "r": 67,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918455,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 23
+    },
+    "sha": "61b147ee21fc22eb5717632689e15f7198767e7d758f5e36bfa85cffd8fe59ec",
+    "rref": "2a1b0b7ccc597b74c08a8686f940fdc756311eda059ab16b9ff50c199ee9319d"
+  },
+  {
+    "id": "twinhold07019",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918456,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "14781eaa975cbfd62a21d0bf03d433884cb4fe1c4101002b224c5cc6f66adaf1",
+    "rref": "a0a1ab29a0e965b6c5f84e37ddea5368a2e9af33afad8b23e0ac024f88e518c4"
+  },
+  {
+    "id": "twinhold07020",
+    "n": 144,
+    "k": 92,
+    "r": 52,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918457,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "dc1701690ac25e809fb569a77f6a852fc6b830d17aaf9ba13bfc797d60b01671",
+    "rref": "0c879ed37a7bc2cc1dbe51c50484689748acf95586eef1602ee7074e53e6e72a"
+  },
+  {
+    "id": "twinhold07021",
+    "n": 147,
+    "k": 66,
+    "r": 81,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918458,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "b74b021ded2c34e4d75b0a64957833951a4c7dabf166dc76a5570bd2935a3da6",
+    "rref": "402f11c9825a7ab44361eb4c423c78d6e74bb627f3ca3e96d3dcc11d029fc4b8"
+  },
+  {
+    "id": "twinhold07022",
+    "n": 153,
+    "k": 72,
+    "r": 81,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918459,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 17
+    },
+    "sha": "7ef96e8fd954a5e202c5516b83a5b5f8fd3c28a0be30eb5247d54518f92cdddc",
+    "rref": "937473d5a62485ddae2448c64f663ffc4de6f9c5e8571e8714e70ba43a3a5449"
+  },
+  {
+    "id": "twinhold07023",
+    "n": 150,
+    "k": 79,
+    "r": 71,
+    "w": -1,
+    "family": "permutations",
+    "seed": 172918460,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "5a260ba487dc3fab1a627328f1c0838ba972f6c26032ce01e1e64aaba02918a1",
+    "rref": "4d9db635308a0a71c44bf02951110f1d0a52368d64ec4d19dd7582e62d32e912"
+  },
+  {
+    "id": "twinhold08000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919437,
+    "params": {},
+    "sha": "aeb308ab90bbf86e29a6fb1b6100e2c9a4d13152134a692cfa8e9371560249b3",
+    "rref": "cad922aab863311450e2b6d24d146f6c0c264cbdfbc62fca46d75fad1d46d7e1"
+  },
+  {
+    "id": "twinhold08001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919438,
+    "params": {},
+    "sha": "df2560384c68478dd22aba39b6b89fe90b255a639b3b762587393617ea11778a",
+    "rref": "11efdd6582a3915031550ff07cb20e010bdd4d3a1c654ce36c5c2b92fbac4838"
+  },
+  {
+    "id": "twinhold08002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919439,
+    "params": {},
+    "sha": "ee69a01f61498248f6bc064c25e8217d3e49d69b21223981d6789dcb3f582911",
+    "rref": "c477599e710ea4093f2d3c58cb60a959701e2ae59710da27a02b5bdb14844cc8"
+  },
+  {
+    "id": "twinhold08003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919440,
+    "params": {},
+    "sha": "8c25fa07bc6fdab8c89478a52c8285f14f61f3603f862b04053cb6e943b18b78",
+    "rref": "54d6f249e8663cabe98f96956941948156e82bc2fcac0374c21c0395fa69927c"
+  },
+  {
+    "id": "twinhold08004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919441,
+    "params": {},
+    "sha": "96ceb5526fc25da40ec19be6dfc8984a7ceef7e6dee9d512cd07b0b75fda077e",
+    "rref": "75ddc78453fd23034c25cb6a1656a8ff9493d049291cdbf3aab81c893c888c25"
+  },
+  {
+    "id": "twinhold08005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919442,
+    "params": {},
+    "sha": "b84e05e56e6bc9c30ad7f287c03feb1e0d977788f4cfa723df29315506a28159",
+    "rref": "0bd509e8ba15dfaada5d26dcf33f6545781cb7292cc3a49be974ebb435fc1d70"
+  },
+  {
+    "id": "twinhold08006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919443,
+    "params": {},
+    "sha": "adb7f5ccb69c0633ea5e241bf0c23cf9492b12a7156e6eee959f44af3ef62a03",
+    "rref": "5d5828dfa9dcbb7cc7d467f33c9eb585de1e1d73450ead9d37bcf9b00bbd5ee0"
+  },
+  {
+    "id": "twinhold08007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919444,
+    "params": {},
+    "sha": "f356c897b597c5dab598f52a7cd36a7fd5640425f3fae00ef3b8abab3e5d7947",
+    "rref": "3b1116ce9056074a5ebbd354c091a1a24d4c37fb5b928cd3e4fa3a6ed1f2f002"
+  },
+  {
+    "id": "twinhold08008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919445,
+    "params": {},
+    "sha": "65e8af0c7b594aca31b9915ad310ffe7979166e26248c1906bcf58802b460692",
+    "rref": "9fea81105640064e41fc4b72746259b190b4ba5e51d284eaa8397f764a0bc29c"
+  },
+  {
+    "id": "twinhold08009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919446,
+    "params": {},
+    "sha": "9b00090b625da20f43985486b299f31a1245b1f81a2d83fd31e858e79b947869",
+    "rref": "5f04ea63df47cc517b4348bb39dee96f609f6e443dd862c2edcedb529efdb04d"
+  },
+  {
+    "id": "twinhold08010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919447,
+    "params": {},
+    "sha": "4d27a057d0b1717db4ff6b7865269bbd3e6df2d618db431eb68682ba2ad845bf",
+    "rref": "e8699cf5ab3bff6d5af7e7b07049e2f427549faaf9bc056fb05437925daeb5d1"
+  },
+  {
+    "id": "twinhold08011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919448,
+    "params": {},
+    "sha": "32dd753b10ee2a52cb4ed58c27fa9cdf4879de580a8f4466d7e95e75fb925ccd",
+    "rref": "a05c4ab906622f1f9def483039c72987c9c31e6eb8b163477d99cc4f9ba5689a"
+  },
+  {
+    "id": "twinhold08012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919449,
+    "params": {},
+    "sha": "713caed949023ea1313cf4cb44ce81f7a84653e437ea8af148fed6160cdd4b41",
+    "rref": "013b21e7ad1bdbfd3974aa8d9c97565efb63479a8f021ce556dda64dc86cd039"
+  },
+  {
+    "id": "twinhold08013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919450,
+    "params": {},
+    "sha": "fb435e58964db20dd4a01de7f3ba1137cc4ae1d802809dc45a0524724743c9f0",
+    "rref": "efa8e42fbfc31b43a21103eb6dd7452728c63641dbc1126314f8f270e41248f6"
+  },
+  {
+    "id": "twinhold08014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919451,
+    "params": {},
+    "sha": "65885990018fbec8340acda3082819db19118159c9cba98e576a7d717facdf40",
+    "rref": "74a160bad9f050e28a4041f09e066c08faabbc844df13abd298274d77daac669"
+  },
+  {
+    "id": "twinhold08015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919452,
+    "params": {},
+    "sha": "16656a15bff56f787b6f291ae1188831d789cbf5603c1186ad271f891a58036f",
+    "rref": "04c721a34112f419eb2f9e1366d15d94ae03ac3fefe39c3e0c76f42d6e7177cd"
+  },
+  {
+    "id": "twinhold08016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919453,
+    "params": {},
+    "sha": "3719b296d361ec1a067164e98111748e5d636d8452d95cf9afbad9ea927901d3",
+    "rref": "af86a51b7e7369c4a9e211c9e0156408e3694a78203fdfabf84466bcee504550"
+  },
+  {
+    "id": "twinhold08017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919454,
+    "params": {},
+    "sha": "77009a4bcbc9a602a1a936c22b0baaaa6570a9a333e10c39fd0722649903e55f",
+    "rref": "7467945dccca2ddca67df8c5d1020780ed5f046aca830dbe9d1034f29f15bd6f"
+  },
+  {
+    "id": "twinhold08018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919455,
+    "params": {},
+    "sha": "60eca2120a075757a48f20698c299b71905c23e78f2ebbcdd850fed25d062a30",
+    "rref": "1e80ecad3f298e8c8e0ecf049020a2598a2f47ddc2b5921fd37c1be691c31b40"
+  },
+  {
+    "id": "twinhold08019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919456,
+    "params": {},
+    "sha": "db35ed9e98cf8c682d9a2421b85a9cfd1bebe5e663a4085aa17175837117226c",
+    "rref": "d190c5959b26058b7c62fafffbf9740972075339e08d8615b2dfde8c04ee2e29"
+  },
+  {
+    "id": "twinhold08020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919457,
+    "params": {},
+    "sha": "4552705bf82d7fbd2ea7ffa838f2ee50de4e104756900de6cf2277d6862b9ce4",
+    "rref": "ea8d63c04aad2b0527178239aba62f9ee6c5770d0fc8762fd87e4f4847061269"
+  },
+  {
+    "id": "twinhold08021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919458,
+    "params": {},
+    "sha": "ab74097a53c3aebfa97ba8ee232adc5294eca971991e67ec97bd5cc616829020",
+    "rref": "45bbc75f51def58555a5b68fb0329572cb207c51fc9a9a5b6b4bc12aa7fece14"
+  },
+  {
+    "id": "twinhold08022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919459,
+    "params": {},
+    "sha": "35a247a55cdd67f838cbca835cb0d3414c8f1f5bc94d4f1559e297aa11076409",
+    "rref": "18b8852afc5b4020d2e3765179c70de340ffbec19bcf2ccee320a5f528df29cc"
+  },
+  {
+    "id": "twinhold08023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "irregular",
+    "seed": 172919460,
+    "params": {},
+    "sha": "a742a25356d817c876f124104b73c55885b45bf0a07cb6927df3c5e6a4b6e62d",
+    "rref": "bcc76a66a0991638f40210363b5f6db47532069e910e324f4237e81ca0dc612d"
+  },
+  {
+    "id": "twinhold09000",
+    "n": 86,
+    "k": 30,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920437,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "234eb0ebec95ac287f045f47a7d887e66d9982f03254351755f8194cca83944e",
+    "rref": "853c9ac572e3b579dd81b50f428bbb11132a9ce0992aaa7c22d261ed72bc3b24"
+  },
+  {
+    "id": "twinhold09001",
+    "n": 105,
+    "k": 49,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920438,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "a3faab7715da5cb93a1ba3b309646cdd90abab222db3128ff0aad5df52c8e17a",
+    "rref": "6c893411563685bba806134044196f7841994eccf20083d34617875f81aadca0"
+  },
+  {
+    "id": "twinhold09002",
+    "n": 87,
+    "k": 45,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920439,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "ba10f2c977a9410ff8397355aa62e1270afd3f2ecb1c9b8830654dc6d3eef18d",
+    "rref": "e4e031548a173995f842baa2aadc6ddaba202fe3fc298f9c14bd8624eb558e92"
+  },
+  {
+    "id": "twinhold09003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920440,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "3467426ed7f0f205a9cf9df0d8cd49a4f0a23e41a54cb4f142239e11b146ce93",
+    "rref": "803997f6234ee2134d6d5834584fbb2131dbb92f6a50074db537b45268bacdce"
+  },
+  {
+    "id": "twinhold09004",
+    "n": 88,
+    "k": 53,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920441,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "4a0afb00337240146cd7521627afbc331cc32107f97c9363467cd274e1dd6155",
+    "rref": "42717c93433e994595dff48e94040dfe5b66c492b9c754676d764bcbb3ef7dd2"
+  },
+  {
+    "id": "twinhold09005",
+    "n": 107,
+    "k": 72,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920442,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "6e010c289752ad19daef8e928f6b9d844b959e91ad71abe23f104a08b416fa4b",
+    "rref": "bb11bab4667eb6fde418801ccd828868afb140292c19889ad794a5cd9cc4673a"
+  },
+  {
+    "id": "twinhold09006",
+    "n": 89,
+    "k": 47,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920443,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "41f87c2b2179ae07d123e524bfbafe346789481c48a67fc56f4b24da4780f028",
+    "rref": "b11c4e1087ba333d10139a6d788be323b41d182c4e9a614d5dc05bb8530b4d4d"
+  },
+  {
+    "id": "twinhold09007",
+    "n": 108,
+    "k": 66,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920444,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "0ca0435421e04528c0363b4a2531350d90bb6c50a7c9649ade5be2f1bd13c866",
+    "rref": "5da5750ae84897a603ac576ee639f18f416c2a2824c2a76267115d9c277f393d"
+  },
+  {
+    "id": "twinhold09008",
+    "n": 90,
+    "k": 62,
+    "r": 28,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920445,
+    "params": {
+      "bch_t": 4,
+      "m": 7
+    },
+    "sha": "f0c75dc891689b696b8380a74cde2036dd1c76bbb715cb783a3556ae8ca0616b",
+    "rref": "aa89af02d77dcf0cfc8ff6e8fd56a1c0263c50afbfeffd8acfb3fff4ab4a10c5"
+  },
+  {
+    "id": "twinhold09009",
+    "n": 109,
+    "k": 46,
+    "r": 63,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920446,
+    "params": {
+      "bch_t": 10,
+      "m": 7
+    },
+    "sha": "b334803f947f314172394101fb64c3432094447116b3c0997d0d68d7a603bd2e",
+    "rref": "e8aec573c2016d2ca481fb762aa4a753c23a27ab14adb14b9d2de8ae1cdf64ef"
+  },
+  {
+    "id": "twinhold09010",
+    "n": 91,
+    "k": 35,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920447,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "1d2df91e903a548142d87c2a0dd5e01ffd467ecd8cf8a2d7393a4b8dc669605a",
+    "rref": "6b9f03c0faa1fa622b94c35d7e44fd54b59d89fd5b418f55ce3574ce4bdca0bc"
+  },
+  {
+    "id": "twinhold09011",
+    "n": 110,
+    "k": 54,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920448,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "8267e8a6fe22ebe75af5a2690e4bc70df1208aef913e94f8582e78125dc8502b",
+    "rref": "d1662b6dfd9c092f729bda0ff9914f075d43490eaa14954b369d37bd7dcc2ab4"
+  },
+  {
+    "id": "twinhold09012",
+    "n": 92,
+    "k": 36,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920449,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "1209e60cef34a1bc3816f92f5aa6a53725d24414ec490edefcce533fb9dd658e",
+    "rref": "4691d0fcb63f2b058fdd60d23b4160f76884233c1e8f2487d2937c0194315fc2"
+  },
+  {
+    "id": "twinhold09013",
+    "n": 111,
+    "k": 55,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920450,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "e520c3449c4127b392367e0a97845669b5fe223071f55a57585f233d82bb6267",
+    "rref": "76c4ac9867e7a39f2a460e7c275aaf443b89654a2d8b1157c14264040d6bd670"
+  },
+  {
+    "id": "twinhold09014",
+    "n": 93,
+    "k": 44,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920451,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "b904a244193f9481e5a9cec62f5e98a8b75b65a0c6b7b53c916ca437ac702c72",
+    "rref": "da1f522add727629957cbb3a727a7aefd937f7f9c2e516b7e2d09b7d6a9f01da"
+  },
+  {
+    "id": "twinhold09015",
+    "n": 112,
+    "k": 63,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920452,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "2c430a7ba0f25d43d93fa246e96513f4e12075bdfb22d1be534a013b0840b559",
+    "rref": "4566a60cb0f4d4ea3a92b3b1765068e159c76891c54eaf3f37eaa154eb5b607a"
+  },
+  {
+    "id": "twinhold09016",
+    "n": 94,
+    "k": 59,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920453,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "9a4dba0653ee09cde1ad29aadc8292f2222630663391150952b7b6367fed4c2b",
+    "rref": "02bf1197fafd25278bcea80a93363f98e93eb6ebe21314fe7f4b3d68260bad08"
+  },
+  {
+    "id": "twinhold09017",
+    "n": 113,
+    "k": 78,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920454,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "1b2c87d0b2693a4aa9e5dd15e3eb1e9b01d9788edc70acf3fdfe7e6d5f921ee2",
+    "rref": "ed45fd6806849b2eb490e779aa0d786feb714be08a6418924ffca94b4a99ac2d"
+  },
+  {
+    "id": "twinhold09018",
+    "n": 95,
+    "k": 53,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920455,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "1212fe1604f429a59566f0b94b76953225b258c57efe3b62929acb9f5665ba7f",
+    "rref": "97ce99e7b03ee31f5656da1102b2841a5312a38edc139e34d3c257e92332ae7b"
+  },
+  {
+    "id": "twinhold09019",
+    "n": 114,
+    "k": 72,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920456,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "aeac1a79974f44c400f490b491fef5804403dd68aa0977bf45f795382680e035",
+    "rref": "31fa2a4f6cd9994e27e1175de17500b87c69530b17f64541f2686158e963bbeb"
+  },
+  {
+    "id": "twinhold09020",
+    "n": 96,
+    "k": 68,
+    "r": 28,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920457,
+    "params": {
+      "bch_t": 4,
+      "m": 7
+    },
+    "sha": "e6e221c5a69fcdde79b4662a77a33669628b647427d6df800d94f91424e93c01",
+    "rref": "35512f1d57bfc7378dd8ac1635458418535c7ac2bd7a05ada891199ffb008861"
+  },
+  {
+    "id": "twinhold09021",
+    "n": 115,
+    "k": 45,
+    "r": 70,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920458,
+    "params": {
+      "bch_t": 11,
+      "m": 7
+    },
+    "sha": "2ae25a6d0f093949bd8e39904ff7f2ebc66f674c26f22eb193f0fbc37f1894cd",
+    "rref": "baa0c0c55ea6aff1c595c1de41fc22764bdde2ad30224874a838ad94d0ae92ca"
+  },
+  {
+    "id": "twinhold09022",
+    "n": 97,
+    "k": 41,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920459,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "117ea6eb7234813bff4b898194fd5061cf4e896a92f1a476baf84e5fcce4e993",
+    "rref": "f9d0a88b1c2ba523dd6e11ace7493606dd0d4eb3949177c44675428c4a9b8737"
+  },
+  {
+    "id": "twinhold09023",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 172920460,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "41a7cdf2078eb776e914dab3bae37b4cd3046db4d6eeca21a5588c092e742f68",
+    "rref": "eb6986b64853f2a92df24aa7c0a786c966a2a5acc70eea8ede853bc1cf451143"
+  },
+  {
+    "id": "twinhold10000",
+    "n": 85,
+    "k": 29,
+    "r": 56,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921437,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "5d9ad9cf21180cc857d767e854459da999c7527ef62a0ec4f2b3f12dc84a4366",
+    "rref": "28eec47159991dc763ea81b0a368bdddabecd7f7c1bce72a9264e6260efb0fb0"
+  },
+  {
+    "id": "twinhold10001",
+    "n": 102,
+    "k": 64,
+    "r": 38,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921438,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "fcdb220d0320b42d7bebc24ca3b1b587d2dca94859a3e7a48ce9e8ac39894831",
+    "rref": "0d6f327f5eefc4cc9e9e1dcbdeea7b0d1b9db2e2b3cbb5fc9fd15829134e5c66"
+  },
+  {
+    "id": "twinhold10002",
+    "n": 119,
+    "k": 64,
+    "r": 55,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921439,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "4fea771b96af92231fef176e374e0aa400119effeba52376e4b3c6b59f1c3080",
+    "rref": "8093077e38de20a69ffbc3d454959630fe527434fa71325e04a33b628a0ba1f1"
+  },
+  {
+    "id": "twinhold10003",
+    "n": 99,
+    "k": 29,
+    "r": 70,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921440,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "638fa1b29e016f08bc5eb7fec63fa8bcb8b3f7bd0970eb52d8ee4916d8585ca3",
+    "rref": "18e6937c5bf794cef1c2becb256f3d55166969837c3ee76debb38731abd19c03"
+  },
+  {
+    "id": "twinhold10004",
+    "n": 116,
+    "k": 64,
+    "r": 52,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921441,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "70c845b199c29c1b2f63056b0f25a5619333b5739085097b16349e6eb06b56cd",
+    "rref": "67b09e2fc8293c57811393598444384a0ab956a062639a2ee2919f70fe314c7d"
+  },
+  {
+    "id": "twinhold10005",
+    "n": 96,
+    "k": 64,
+    "r": 32,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921442,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "bd6842af6b57df5e0afe62833c53e9fa85eea1a9332bec422ed47a1edab1af56",
+    "rref": "323c5022510fbae21c6c66872f2b7c6d58db982f3a6dd340abb98cfb6259a77e"
+  },
+  {
+    "id": "twinhold10006",
+    "n": 113,
+    "k": 29,
+    "r": 84,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921443,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "eecd6f9bb340ac7e680eb5435a6e047a55c14804d7f57abc9ac1af9322eb4b9e",
+    "rref": "e4686cc82b780ffa3ab68e1140ad1b96729400df37d2c000b908b77d4f2526d3"
+  },
+  {
+    "id": "twinhold10007",
+    "n": 93,
+    "k": 64,
+    "r": 29,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921444,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "543813d9e1e857cd4fd8690a2f872372793f57094a8b8a3e174812605a031199",
+    "rref": "5144a2d36a31dd942bf7d5ef568634de9e4de94a53404f744576f1166a87a14b"
+  },
+  {
+    "id": "twinhold10008",
+    "n": 110,
+    "k": 64,
+    "r": 46,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921445,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "af06c5dfe86440bb263033ee48431ced26d8e2f05995f77eb660d5eb8e051a86",
+    "rref": "94dbc748b663df63671aa133a6a321902dbacc98277ef1226cb8c03592450f61"
+  },
+  {
+    "id": "twinhold10009",
+    "n": 90,
+    "k": 29,
+    "r": 61,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921446,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "b4f64bb5f43d7c320a474bdf3861f8bc3ee6d12086966b02fe97e9e80b89b12a",
+    "rref": "16dce27500fd118e767be85ad5113f3dd881fb5cfa73138c40bb956ea269e56f"
+  },
+  {
+    "id": "twinhold10010",
+    "n": 107,
+    "k": 64,
+    "r": 43,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921447,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "27587ea101d6c243956c31448a3663bf7cfce103e992c46ae1c89bb707a5d00f",
+    "rref": "b25dfc490253d4dc9f47a1ce733593df03bc192ee1040ee9812fbe80d602c178"
+  },
+  {
+    "id": "twinhold10011",
+    "n": 87,
+    "k": 64,
+    "r": 23,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921448,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "001f42eea71ad3e1bafe39983f9018586607de8292cc618dc130d270d634cc35",
+    "rref": "5d870a7132ee1dcd2d5a936373d6acccf3331358e21069488ed92c743378f9bf"
+  },
+  {
+    "id": "twinhold10012",
+    "n": 104,
+    "k": 29,
+    "r": 75,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921449,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "110685f815a013d35111a88d825525f22972c253d99f4e4762656908552da53c",
+    "rref": "97ea039cdd822f0ea7b79bd5b10e57a4edfb7f016ae974b4f872ee4caa081473"
+  },
+  {
+    "id": "twinhold10013",
+    "n": 121,
+    "k": 64,
+    "r": 57,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921450,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "6a52dec9fddb4e3b8f18c88ccd15aef6cca90370639b596a36f69d35fc294263",
+    "rref": "b2e601f5fbe91c928ed2be58f9fe56f150d00ddc71ab430800f9a206f52271c2"
+  },
+  {
+    "id": "twinhold10014",
+    "n": 101,
+    "k": 64,
+    "r": 37,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921451,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "f534bf2dd279ddff5404b06e3089977a50cf66cce83ca26552ee2fd4d3ba2315",
+    "rref": "fce314bdee5d19545535f81a8a49ea2a2d7ee350b61d95bf6627cbcdaec101bc"
+  },
+  {
+    "id": "twinhold10015",
+    "n": 118,
+    "k": 29,
+    "r": 89,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921452,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "b68905c738d7ca6bc3441a389830144605f1a7946973599319a6443e6e7a2c18",
+    "rref": "c6c2cfab1731101565126f34dbc3b850f57695005a3a6baf0647166b7ea52d38"
+  },
+  {
+    "id": "twinhold10016",
+    "n": 98,
+    "k": 64,
+    "r": 34,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921453,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "f693fe4752feeed16c80892e910438a1f59b2ea376101d6ec7dfaa1f29193dee",
+    "rref": "72a0cd0dd0262b5562bfb679a06ab655588840a0c03f02ba4d515d3192b8f09f"
+  },
+  {
+    "id": "twinhold10017",
+    "n": 115,
+    "k": 64,
+    "r": 51,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921454,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "10aaf996ecadc5da33df14a530fe5ea880566b93e629ff0a7bfd1b8c5f177e39",
+    "rref": "a1e234b9314984e918243bfb383b2e035f1e80324c4746b88287801bfb27c83d"
+  },
+  {
+    "id": "twinhold10018",
+    "n": 95,
+    "k": 29,
+    "r": 66,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921455,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "e36e73681f5c53f150b2106aeaa45f6a2b4a1c7b5167b279470a3afcefd42508",
+    "rref": "e8f21dd493b6b608dd70a4de60ae8a2d9965048e551c3ba2e1df78543a6771cb"
+  },
+  {
+    "id": "twinhold10019",
+    "n": 112,
+    "k": 64,
+    "r": 48,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921456,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "e61f40a2eb7db45f5193ad73e609b35328286c6dfdf570e7ad6b6a331d33a36d",
+    "rref": "55283d206cd6c5026f4053134adb19f6e8c3eadbb248384681ca46b26c2f2cf6"
+  },
+  {
+    "id": "twinhold10020",
+    "n": 92,
+    "k": 64,
+    "r": 28,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921457,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "4dbc7953200238b7e3d77c4178a8ceb66765d7fa97928b13d2a68c78b00de1de",
+    "rref": "0f727701f6ae8cae5d4f701ea3b2d2a7fe711c3e105b4978c660010cbe85563e"
+  },
+  {
+    "id": "twinhold10021",
+    "n": 109,
+    "k": 29,
+    "r": 80,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921458,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "e3d533293b749ef3f793b5000c95488b60e7cd024eede85c95b4a7345218b0c8",
+    "rref": "22a85df270f500a29e88f9beca79104037e0e1ff21d04d594f24b991189b49cd"
+  },
+  {
+    "id": "twinhold10022",
+    "n": 89,
+    "k": 64,
+    "r": 25,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921459,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "d6c2b464e42c11afe77ed4fac8b7024edbb6081e0940ae1d766ec4c2e79d94da",
+    "rref": "eb45584d76110e2f89b44f556112b425323efd965219e8eab9b391f6a4ccd271"
+  },
+  {
+    "id": "twinhold10023",
+    "n": 106,
+    "k": 64,
+    "r": 42,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 172921460,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "6dd62489e0f6d7b9d455ff441291fd9977f48d8ce9c3144543d887429f0ff594",
+    "rref": "b7ba00e495f627a8ceb00e6e1d939e0084f3b6bdd13454175f4b0b6d5b94f426"
+  },
+  {
+    "id": "twinhold11000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922437,
+    "params": {},
+    "sha": "6f71899a7771102ab8680d05dfd5751de2349c8772116d16bc519156e170ed2f",
+    "rref": "6e23967e7c74d05e39ed99cfb899948e8560e670954ab503a8df561e7e0e438e"
+  },
+  {
+    "id": "twinhold11001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922438,
+    "params": {},
+    "sha": "7d6229ad58582300be67c2afa93c39105a8b3784a9cf328565fad0604d4df090",
+    "rref": "64ad96a1ae67907f06431d7859dfb231a659f1c6448c070e7ccd65be23dca5a9"
+  },
+  {
+    "id": "twinhold11002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922439,
+    "params": {},
+    "sha": "fc875a97236df7bca0fc8580905952a32ba2288b885f1b2f31f5a59f204ba518",
+    "rref": "232b8f91d07f173b77b74a2ef3e2a60eb29abd3fecc0f161093fee40a69dc938"
+  },
+  {
+    "id": "twinhold11003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922440,
+    "params": {},
+    "sha": "ec3d2edbfe7df30e03f649da03c136bbfde6caf8b4a64a51bb3127dcac623f61",
+    "rref": "24d3dbc6fad935756a6b8c69394520362b038a99b6369bf864b7ea1bcc394439"
+  },
+  {
+    "id": "twinhold11004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922441,
+    "params": {},
+    "sha": "931e69a739758a94b4628d209753de2c24de9d8404f0774f04735934a995758e",
+    "rref": "a2568e8852f04dd12c315e5b3f9f85353b1aa7165bbc9d0ba6635804f10e1a0e"
+  },
+  {
+    "id": "twinhold11005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922442,
+    "params": {},
+    "sha": "a65fb2cf969b65c88ed042379678bc144eff7ee735b20916ec9653fd56d6c170",
+    "rref": "dcc30c9438c872f23f7cf52ec1fbcd4f6ad8267a25da59de52e60e20fca683a0"
+  },
+  {
+    "id": "twinhold11006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922443,
+    "params": {},
+    "sha": "8d0fb41929920f18e235c5cf57ba0ae61c87a5b96e15ff34d7cba2fdfc2ef0d1",
+    "rref": "5a65b25fe569248cabedf6c6776e77d306c7a1b3326f20cc3bb8e8e18615507b"
+  },
+  {
+    "id": "twinhold11007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922444,
+    "params": {},
+    "sha": "2c577147bcfba21555ab06a407fc578f420d176e3e7b949306bcf193b2e64ae2",
+    "rref": "e31b321cb9bf391826d1a42a3e45db7730910fc2d2a88700b42a0f6d7813d81d"
+  },
+  {
+    "id": "twinhold11008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922445,
+    "params": {},
+    "sha": "e110013e7e906ac49304d9a39864078253dd54c6a7bf64493941f2ef51979644",
+    "rref": "f4f8720cad97066ce66c858a8e3b2ea80b0ba77a1c6e8c26bc6373bd50807ff0"
+  },
+  {
+    "id": "twinhold11009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922446,
+    "params": {},
+    "sha": "86a270c0f45e70e94be9891048cbe50c57f8a97e9b856fbc3c7b4a50e927f8b6",
+    "rref": "efe87b7652eef6e362bf66dee345b634ac4116d67cbe98073f613f367d4cc3c1"
+  },
+  {
+    "id": "twinhold11010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922447,
+    "params": {},
+    "sha": "a7d49e8be7241a7f00d27df29dabdfe1332637713573cdb0fe38489b161768d3",
+    "rref": "9a2c4bf8f82236912345cef9fc0e44592d80996884b593f8ce2dae1871f0e1c4"
+  },
+  {
+    "id": "twinhold11011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922448,
+    "params": {},
+    "sha": "8820bd35785902d353d20b7a7b70178f8dc296e361a93141067c56c25d4a4c75",
+    "rref": "6e4925d0b6974b992584029f1db1d19540504edaa8e830379100fb01952dbc63"
+  },
+  {
+    "id": "twinhold11012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922449,
+    "params": {},
+    "sha": "86b159f046b7f05b1864cc6519f06c7a02559a718e7e4852ec60429a9556fd22",
+    "rref": "75761b18fe3293dfe68e3274bb9f4074ccbd93bcae92f320011b24948ffa21f4"
+  },
+  {
+    "id": "twinhold11013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922450,
+    "params": {},
+    "sha": "e8702e5baf02aac08efea7b76cbce33a4954abcdee64b4b17f8b2042d4b2b769",
+    "rref": "d38cabedba347d55cd479b39f2d7f01322030618d123e37b9cc379d8ccfe1819"
+  },
+  {
+    "id": "twinhold11014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922451,
+    "params": {},
+    "sha": "38c7cf7206bba56b0e1155966c58f28ee8a36782bdc45be2d0151a7bd9e434f7",
+    "rref": "7b845167c174790ba4d90118568460478c425dccbdaa9349d0bb881bd04e5cb1"
+  },
+  {
+    "id": "twinhold11015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922452,
+    "params": {},
+    "sha": "4722a7b0c9d11fbe994bb3a1f06571f5b6aa3444c3f6ad747be3d63c5c571367",
+    "rref": "d927f3650015bad061c1c5dbded3d85f8a0f25125a4f22c81c31ee076a70a0fa"
+  },
+  {
+    "id": "twinhold11016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922453,
+    "params": {},
+    "sha": "1601d4bdb8ab0ddaf3ff6a7c48c9cefeb1e1b7c326314eb9d0cd60359db6b426",
+    "rref": "a255974bf2972e27902135add933fc8caaaab0cd87f8c59ed26f245b758f7d74"
+  },
+  {
+    "id": "twinhold11017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922454,
+    "params": {},
+    "sha": "9b8343965b045f00546b433e54e40c3d035760c7beb28e0ad834db9b29e18c63",
+    "rref": "9a8c1191b9b34ab961bcd04aa5cbc633aa55ccd813a0fe9ceb4d51a35a071250"
+  },
+  {
+    "id": "twinhold11018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922455,
+    "params": {},
+    "sha": "a1b763e3f2d72810cbb0be33196cc8a5880153cf1a6d474778b22ddfead1261e",
+    "rref": "5c3f25bd1558b3155567d7b4cbddfea92302eda5397f108c13925b6269044203"
+  },
+  {
+    "id": "twinhold11019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922456,
+    "params": {},
+    "sha": "6ef8b3c6129c4586ec20d4a2786c4459b981d6c071f005d58a10d8afa5f567c1",
+    "rref": "bb465a59aee282ee9e054819814085dabe8d2540e8ac3f25bdb7d4543d1b30d4"
+  },
+  {
+    "id": "twinhold11020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922457,
+    "params": {},
+    "sha": "7567033cf90b48bc9dd9d51527286151855331c5fb3621c8495f0747946864f1",
+    "rref": "bf620be7341453e8466ce28456994846e50703acd3ea34b82a66f5e9ccc02519"
+  },
+  {
+    "id": "twinhold11021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922458,
+    "params": {},
+    "sha": "331ad20b96ed178ec99eadffdd479106cc99d409216edeedd24d20669781019c",
+    "rref": "c85bd107ff7a9e40faf751b4add1a791cfc7435d1c6ce6e0d001e3162dad467b"
+  },
+  {
+    "id": "twinhold11022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922459,
+    "params": {},
+    "sha": "f220a859de294c2106919f692710bf035195430fe7445ae2bbc313b636370bc9",
+    "rref": "957aff1c995fec8b6d5c81af47e67d6b4b5fb9a59ad2448b2f7997bbae458342"
+  },
+  {
+    "id": "twinhold11023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 172922460,
+    "params": {},
+    "sha": "b705d7487b9dbb86b4e8b879cdfd07dffb75bcee3f2f391fc0976b84f2ab0c25",
+    "rref": "687f123d347957be2d9ac0ce72273f4299af0379105477420e4de35e7c44ef61"
+  },
+  {
+    "id": "twinhold12000",
+    "n": 98,
+    "k": 34,
+    "r": 64,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923437,
+    "params": {},
+    "sha": "78c285901923234198b7d1a77792a96e8331588102835bdbffa06ba44be0084d",
+    "rref": "30f5170deb7db2e629b780ef982cb8c0adb4d614bf302523faab85e3099b37a2"
+  },
+  {
+    "id": "twinhold12001",
+    "n": 100,
+    "k": 42,
+    "r": 58,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923438,
+    "params": {},
+    "sha": "ed8254b8f3f125672a03963fbd51d37d80f62c63b0175729dcb7d0e9da8073b2",
+    "rref": "cf31f64104b54dcdfd27997d59ffa6a1cc129204c03c260cce14356c68488745"
+  },
+  {
+    "id": "twinhold12002",
+    "n": 104,
+    "k": 51,
+    "r": 53,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923439,
+    "params": {},
+    "sha": "04046e2989e113bef29913e7a6d20245fa5ae8b98a0188b78a1e0b5e2b2f7e64",
+    "rref": "b53ecaf054fb595b1522b11ec892ebc63951fd7583e161824b0923202ead2809"
+  },
+  {
+    "id": "twinhold12003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923440,
+    "params": {},
+    "sha": "e0ea1175e7ec303a9ba5d31dad076232a1fc921476c3118ac0d724112e3e1bae",
+    "rref": "a7bfbc9a9e354e7f323e9bb38e3811199abbfa56c0a907426360508cced5f73b"
+  },
+  {
+    "id": "twinhold12004",
+    "n": 110,
+    "k": 68,
+    "r": 42,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923441,
+    "params": {},
+    "sha": "5b6756d160ad24f9c3f4baf640fd26484a6cee150bc045dce55fb9ebf36e7e68",
+    "rref": "ecbea0e10aac2784417c5b218d3e5d5b8d67ed199ba9a841004d49843ce7c1d8"
+  },
+  {
+    "id": "twinhold12005",
+    "n": 113,
+    "k": 76,
+    "r": 37,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923442,
+    "params": {},
+    "sha": "fe2db739d647fa1a267925288a8d90feb99d0f4c0b903ac8ba458c5b7fa323f9",
+    "rref": "fe87c1abc364818267c6be9923bec5a85230e0ae02f138aa4d9f7808bf19f514"
+  },
+  {
+    "id": "twinhold12006",
+    "n": 112,
+    "k": 60,
+    "r": 52,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923443,
+    "params": {},
+    "sha": "c07b8ed811028cfe9723082b118505d494202870d81643fb565221fef9d0be39",
+    "rref": "c2fb574f1ae019051e49aaaf98f5df0c165f06133e0fca0ab27cc182615d40b8"
+  },
+  {
+    "id": "twinhold12007",
+    "n": 114,
+    "k": 70,
+    "r": 44,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923444,
+    "params": {},
+    "sha": "c4cef9c3607cffd4cebb607b45115d6efd9115d81208e84c2963aeaf0d7651c9",
+    "rref": "32dc7aa15eb28c4bea1999d072ce71c2adffd973fd872e613c0c43e0ecb0bfc5"
+  },
+  {
+    "id": "twinhold12008",
+    "n": 118,
+    "k": 80,
+    "r": 38,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923445,
+    "params": {},
+    "sha": "ec58884d455b00a715b3b2cc63506936af5ae7ef7c3c93522f6129f8bccdad31",
+    "rref": "4e794c07acccdafb94c37e8d9b4a30e140bafecbd9595bdca7010c38b60f688a"
+  },
+  {
+    "id": "twinhold12009",
+    "n": 120,
+    "k": 42,
+    "r": 78,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923446,
+    "params": {},
+    "sha": "17d84ee293487f60e031d5ce52940a6e1bd21a0fcee44ede4dac153a36ac6156",
+    "rref": "a50b8a516f4ec9fd4ef158de4948f52c97cf6934b5240c76a281bb3b438bdaec"
+  },
+  {
+    "id": "twinhold12010",
+    "n": 124,
+    "k": 52,
+    "r": 72,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923447,
+    "params": {},
+    "sha": "fa714521b6b931a8270f467d06959f3d85f20523c6d67a5c3bc04a5158be40dd",
+    "rref": "863e166b43094a0db854b32e5733ff432dc63c7bda6e7c83322f45a772b73a1f"
+  },
+  {
+    "id": "twinhold12011",
+    "n": 127,
+    "k": 62,
+    "r": 65,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923448,
+    "params": {},
+    "sha": "750cf54da17675a942fa31abca5d7947eab3582bdf9181c5c93785ff1bced251",
+    "rref": "998c3fb775dd34543fe6e0258604218f39b63e6c1962ba22bcfa36b1ac4e7d2c"
+  },
+  {
+    "id": "twinhold12012",
+    "n": 126,
+    "k": 44,
+    "r": 82,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923449,
+    "params": {},
+    "sha": "9e976607a89b37c2f1166f101d7b33e781465b6180694fac8e9d3b9d5cd7108f",
+    "rref": "0c68a87928978d816b2e18e5b094380d74e0747ec36d71bfa930816c4e527c08"
+  },
+  {
+    "id": "twinhold12013",
+    "n": 128,
+    "k": 54,
+    "r": 74,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923450,
+    "params": {},
+    "sha": "d2f1616cfcaae4062a3b3adc728e754dc55eca2cfde6877d774519faf9dbede8",
+    "rref": "a7e0a94611ecf0cc48b1ab363db14b269d8ed028ac8b2d16997434c2435309a4"
+  },
+  {
+    "id": "twinhold12014",
+    "n": 132,
+    "k": 65,
+    "r": 67,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923451,
+    "params": {},
+    "sha": "a044be27a3d9fba02498fff4e062086f07efb3b75af3dbb82651bf072aacc58d",
+    "rref": "fef519eeebe7824a8b7ef5fe015b68981e1d168d609e93e4fd1aeb761b44f34f"
+  },
+  {
+    "id": "twinhold12015",
+    "n": 134,
+    "k": 72,
+    "r": 62,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923452,
+    "params": {},
+    "sha": "8db9cbf6042c8da6ab3d68c66767aee2088b5e05254097743d1c15a6f155f9b9",
+    "rref": "3143f5082d6007bc75c1b64df0eb19ffd599904722cf965c137695d7badd3dfe"
+  },
+  {
+    "id": "twinhold12016",
+    "n": 138,
+    "k": 85,
+    "r": 53,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923453,
+    "params": {},
+    "sha": "4375e39e508b6f9c715d6dafdbd76806fc3b34c890150607a2de8df76d8c8e25",
+    "rref": "2698eb98fb87705eafef4936e23667d94e5cb72edca4b701ceebecc8e6da1dff"
+  },
+  {
+    "id": "twinhold12017",
+    "n": 141,
+    "k": 95,
+    "r": 46,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923454,
+    "params": {},
+    "sha": "594fc32407f73dc5f0d0fde597934cc761584b14cc70632849a5e08cb2386d06",
+    "rref": "58494b9009e3d6582035e06b1ed30552691ac0178cd38a4e372aa43dbefd9c45"
+  },
+  {
+    "id": "twinhold12018",
+    "n": 138,
+    "k": 74,
+    "r": 64,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923455,
+    "params": {},
+    "sha": "b5fb5ff5212af031a9756fccc80405775faa92ad2f7787166ffc6dbb74acd7ba",
+    "rref": "8c729829a93e1adf84f0b17ed3270ac77f4e9b93886c8f01662f343c8e14d5d3"
+  },
+  {
+    "id": "twinhold12019",
+    "n": 140,
+    "k": 86,
+    "r": 54,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923456,
+    "params": {},
+    "sha": "a355c22e897b5d41a21643eb9ffb232a4f193c05dbaea26ba2f6004f3c678a1f",
+    "rref": "6aa189b3458b57fca855fd1e20f497884e73b260932de5be1a8f79e43572ffac"
+  },
+  {
+    "id": "twinhold12020",
+    "n": 144,
+    "k": 97,
+    "r": 47,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923457,
+    "params": {},
+    "sha": "b5f226736c8d51aeb74a331371430c21900c208b8503f3153929f788c9d6deb9",
+    "rref": "af7453a3a75fb1903b5b737d83ab76a09dd30afca7bec7033a8d60de71942e4f"
+  },
+  {
+    "id": "twinhold12021",
+    "n": 146,
+    "k": 51,
+    "r": 95,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923458,
+    "params": {},
+    "sha": "ad29f245c6fefd3b1b51028facfe55f4baa6d93374583287ce516a1f83d7ad65",
+    "rref": "a80d2789a68e87dd486c727820df4135f2610d6b81057ed28f6925f8e613ba09"
+  },
+  {
+    "id": "twinhold12022",
+    "n": 150,
+    "k": 63,
+    "r": 87,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923459,
+    "params": {},
+    "sha": "7b55e85df15cfa88ad18cdf163be51b0103da2bea64c7e5cac9eee049dceeecf",
+    "rref": "b7a4f51870b93cdb69905dc3a8caf4925f413a5615d46e1c6defc0789fbe06d5"
+  },
+  {
+    "id": "twinhold12023",
+    "n": 153,
+    "k": 75,
+    "r": 78,
+    "w": -1,
+    "family": "repeated",
+    "seed": 172923460,
+    "params": {},
+    "sha": "f8fd289c3458825a48c20d89069d678fa30e7bbda925cacdb0643e3644d33826",
+    "rref": "34ce9bec49e82dc37e917e308369dfcf01863ac3f1c3bfd93e301631a3489171"
+  },
+  {
+    "id": "twinhold13000",
+    "n": 96,
+    "k": 50,
+    "r": 46,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924437,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "175f5597ccfcbf8f8090855882f003d5b3f3796fe4d579a2b19665eb3bc49d6b",
+    "rref": "7bbf10149aba42e12dae7981c477dc2b5b50671651f45dec09f70fcc88895f29"
+  },
+  {
+    "id": "twinhold13001",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924438,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "b6cc7b66ad4e1525530ce1740deee72413a908c7266a4e9f6c98dc42e302ab1e",
+    "rref": "f06a8b00c5a2552288735a69e1260acaca5193d8d262505296aafa615aed66a6"
+  },
+  {
+    "id": "twinhold13002",
+    "n": 104,
+    "k": 67,
+    "r": 37,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924439,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "d3e01c02fa329a271bdf974642a2a3b897067957c56dea02871b0ed28a0e0d84",
+    "rref": "df8e6e6721cc2baba55a770925acd6d2381e3be4a823b9d8abe035c03c1da7d5"
+  },
+  {
+    "id": "twinhold13003",
+    "n": 105,
+    "k": 48,
+    "r": 57,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924440,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "fc893a25f07d1802c62feddf83165865975cbf309d7732b719d4c585f7202c19",
+    "rref": "32d1c3e98bd85623412fc49329c76f3c3f191fa99c1a03e9b9ef3f8f28bca149"
+  },
+  {
+    "id": "twinhold13004",
+    "n": 108,
+    "k": 52,
+    "r": 56,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924441,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 12
+    },
+    "sha": "2bfc5b3dc5f307663b42039a24507f868e6619fdd6e10aca1ac5891dde51ff15",
+    "rref": "1e0a06ecc8990d16bf55a4b9b6c1746cf7a0b45c9a44e352bf010c549b6adc3b"
+  },
+  {
+    "id": "twinhold13005",
+    "n": 110,
+    "k": 59,
+    "r": 51,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924442,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 11
+    },
+    "sha": "714d72180b4d9140d5761e6529bb5bf2335d6158e8fb74971fdb2ae732db593a",
+    "rref": "5ce650c37149971a79fff486e4fe3bae1785be00521cf2e15f75dcc4ba5a86c9"
+  },
+  {
+    "id": "twinhold13006",
+    "n": 114,
+    "k": 59,
+    "r": 55,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924443,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "26f02f0731d59460d6f2a980c84aebf3debb0a56fbafdd1df49aa56bfda337d2",
+    "rref": "1fe3100f59eb61a4f1b6240c6c8a166b1081f6a79761d64f61db310f8dcd6546"
+  },
+  {
+    "id": "twinhold13007",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924444,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "62497e632e7861baef72e2f799c19425ea48c499b61cddcb309557c00951ab89",
+    "rref": "e66a18e22c485292243a12e5a5b0fe14830ca944eb84863f513896804e84e509"
+  },
+  {
+    "id": "twinhold13008",
+    "n": 120,
+    "k": 77,
+    "r": 43,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924445,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 15
+    },
+    "sha": "a8813437f3fd882ad93dba8a259062ed15b2bafb2c7fd00bfc3fb5d16087b2b0",
+    "rref": "a1227805dfcf7d8527583e5818fc96ea0df41ce6a7c49f1c20ff5b1164cb8867"
+  },
+  {
+    "id": "twinhold13009",
+    "n": 119,
+    "k": 54,
+    "r": 65,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924446,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "91ddb02d932044cee11ce237637f564a4fc5af0c4733ee92ab119e00ed9b9af9",
+    "rref": "2d038af520ea51879b81f6a14bec7a39c607668545b2fbe7ae19b377c362bf31"
+  },
+  {
+    "id": "twinhold13010",
+    "n": 126,
+    "k": 60,
+    "r": 66,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924447,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 14
+    },
+    "sha": "1f08c2e8de8d9122f69db2fb548286b25090f2114309b22e6327ce616110a59a",
+    "rref": "8e79e7929391bb1337016922e8b51a68f28fa97c941737991916630bbe8beb9b"
+  },
+  {
+    "id": "twinhold13011",
+    "n": 130,
+    "k": 69,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924448,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 13
+    },
+    "sha": "a1d28b3eea0fd1d04842bf6b2a5d5b05d12793accc8e59e447f4ebb83f7627af",
+    "rref": "6854ac98889e0f36d598ed774c18fd87a3e61f581e33e047e31c35c65744afb8"
+  },
+  {
+    "id": "twinhold13012",
+    "n": 126,
+    "k": 65,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924449,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "761aac79d5cf113c4e935289cdb02bcf1a0e8fac496fea3470a6e7462d9825f2",
+    "rref": "65c15abcb0165318ddcfc75c98aba9ca309bc6b46fd8568b85b8d77628d44ce9"
+  },
+  {
+    "id": "twinhold13013",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924450,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "2800dba4ea9feb0dfb2592aeb6a03bc6d9b93e300e41d7ec9fc9264d6084e232",
+    "rref": "c1614f5871e4cd7c4fb44992395befba6a3d3b28995da4bf0d23d79f98762c0b"
+  },
+  {
+    "id": "twinhold13014",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924451,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "b850fdfc40a67969b671c77e6bbcdf24ee3a4e5d41ef176d86a3e356db684986",
+    "rref": "7bea55c8df6e847e1d8104604fc49579582f9fee4b514ba118f0d52e2dbc6985"
+  },
+  {
+    "id": "twinhold13015",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924452,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "5e592bb898d23f10a4b3d3671ac19cc12ec1e8dc746c3b756bae9a24693a0353",
+    "rref": "c648af7e2e8fa865b2e90ef7988fb0f23e35505a1b9f5b8008d1619c67e0350d"
+  },
+  {
+    "id": "twinhold13016",
+    "n": 135,
+    "k": 64,
+    "r": 71,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924453,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "39a30138fa44d67dd439da63e26a10453e1a838fd9f9f503949f795e23b525f9",
+    "rref": "2698c6e949dcf637df999e0d68729c36ed4ad8fd2e2d0a90cbad07cee6f4f60e"
+  },
+  {
+    "id": "twinhold13017",
+    "n": 140,
+    "k": 74,
+    "r": 66,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924454,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "509d24efbe648d3209b0ccf7125c13a7189b2b686781ecbc8f0a1f4f40d64c50",
+    "rref": "56577af3060b8666d35e4d4a278912c6ce05e659ec812373056353688eac557e"
+  },
+  {
+    "id": "twinhold13018",
+    "n": 138,
+    "k": 71,
+    "r": 67,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924455,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 23
+    },
+    "sha": "0c57a94d70a99fb301c1486e2f74fefdece666b3d669988c019ebe88181f1df7",
+    "rref": "d425de6407de49849c681b57aae43bbf1c1d4f92ee53ddfe4c50f1ae7b678867"
+  },
+  {
+    "id": "twinhold13019",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924456,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "054a80868ed6f8dd59c0733651e7033c672a40ec61cff52c26d69b0239fc2bd0",
+    "rref": "c6270fce07444f98c770dcabe229e993e7e0fb887edb1884647a0e35f7ec984d"
+  },
+  {
+    "id": "twinhold13020",
+    "n": 144,
+    "k": 92,
+    "r": 52,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924457,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "14b965c844e5562070c12c53aacea1e92db6b300704cb5fa22443ddfc1df24f5",
+    "rref": "9257ab1bf7641a22b34bae929aa66eb663a5d50d201e0a4461beef31feb82c35"
+  },
+  {
+    "id": "twinhold13021",
+    "n": 147,
+    "k": 66,
+    "r": 81,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924458,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "23b6e928d687bc44e7c76a77b73fa24a6139e4500f64f4827d1a2daaec75295b",
+    "rref": "98424ae1d091048b3e53a24ab00ed06eda276ef8b053ed28a0cf620d25702327"
+  },
+  {
+    "id": "twinhold13022",
+    "n": 153,
+    "k": 72,
+    "r": 81,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924459,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 17
+    },
+    "sha": "871cbdde9c7853b676431aaa0c3660949b9314b6dacf3c4e3bd04bc54a33628e",
+    "rref": "4b44e2c602bfaaa1e0f9aec05d7bb2251bcd8a61c1b687c5d06287e00a84a204"
+  },
+  {
+    "id": "twinhold13023",
+    "n": 150,
+    "k": 79,
+    "r": 71,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 172924460,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "bda67b7dc95d04a149fbc6e77ced7f3ac9de4eca37f0987af1c225c330890c93",
+    "rref": "1a00929c458c5117ad8dbd96f08bd6ce83cbc4a2aee9afd472d09157997a3a2e"
+  },
+  {
+    "id": "twinhold14000",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925437,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "dd739ccc2aae80fc3487c70adc9f041fafbc73cf9601e78a70af45414e3ba9cf",
+    "rref": "c48644d2ba5a8b298a1af007a0dea1bf4d82cb59cb60e7e6a2d0ffe62be68410"
+  },
+  {
+    "id": "twinhold14001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925438,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "203cade090575094d804daf4a1ce0917b7792a91f523d9ecb1040000c43701af",
+    "rref": "a312d11d34ac88b814da89959e540835b14e12052bc6b6f29eee50f7b4f8fa6c"
+  },
+  {
+    "id": "twinhold14002",
+    "n": 104,
+    "k": 65,
+    "r": 39,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925439,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "9bc87af4583646b09ec72187b0185743813ee5232796f66d1a850db0f3b28f42",
+    "rref": "b4d2cb9af93539632c5f91aad35ff1c673d043c30234684ae1193a8f1deff3bf"
+  },
+  {
+    "id": "twinhold14003",
+    "n": 105,
+    "k": 46,
+    "r": 59,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925440,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "dc01a3a1afeb316157ddb83a5013cbe8c8b90c45877c7f33a1b91df4214b3059",
+    "rref": "fe6f9a40d3f399d50c425aa30e61926758e7d985a6b03492ab0f922eb1e275d0"
+  },
+  {
+    "id": "twinhold14004",
+    "n": 108,
+    "k": 48,
+    "r": 60,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925441,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 12
+    },
+    "sha": "eb91c33ae20eea264f459ba4d293e8c6a4a657e6ff5f6705c8fa0ff6e62712d9",
+    "rref": "7bc59fd7b2364559b54103997aff8798358e34d567b972bfb842904c823eb211"
+  },
+  {
+    "id": "twinhold14005",
+    "n": 110,
+    "k": 55,
+    "r": 55,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925442,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 11
+    },
+    "sha": "e4f5abeae770ee6f2a55a8d971a995bbb490602a15f57926473574a8ce0bfb3a",
+    "rref": "9136b2f2b0254b1b7bfadd002d00f2aba2566c24309b92f643e12f8e33d2d3c1"
+  },
+  {
+    "id": "twinhold14006",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925443,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "5437389e91b4d16ccac9a7c3d729cdb442059f8d4877362d31410924f99f1ef9",
+    "rref": "fbdc8dd014d6a5539caacab4c1a47833461ed8c94ce346f21f98cf8f06fe30eb"
+  },
+  {
+    "id": "twinhold14007",
+    "n": 112,
+    "k": 57,
+    "r": 55,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925444,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "3b3fc9cc99d290886b340c1baaf0cd40288281e74f97494a7ae8ae347beef9c5",
+    "rref": "741a5ccb0000062fbf984586bd719580771ea32a48e373e189b451edb15ebcf8"
+  },
+  {
+    "id": "twinhold14008",
+    "n": 120,
+    "k": 75,
+    "r": 45,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925445,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 15
+    },
+    "sha": "b358c3405262bfa4cf438000023ee349e58bd52787bb828dde6d9c815edb4ebc",
+    "rref": "e7a8b6aeb9097e98e4ef0c9af9744b6bfaf84f1e2758e74ea6717903aa342c58"
+  },
+  {
+    "id": "twinhold14009",
+    "n": 119,
+    "k": 52,
+    "r": 67,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925446,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "e0af0a7e554341dee41b46d23d55140b6c12608c4081ce41e40c78066cb0ff38",
+    "rref": "c0a2bafc262693140aefc837fb97d84ceff3ab179751e65c7a43643021ee3606"
+  },
+  {
+    "id": "twinhold14010",
+    "n": 126,
+    "k": 56,
+    "r": 70,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925447,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 14
+    },
+    "sha": "eecc20676c58ec1ec8baac979fa192e90c35721123fa46213a93058e51eb4195",
+    "rref": "05f1b851cd6535c72110baf92f604f1c91ac9cdb268335eba4d4e3383e0f8b9d"
+  },
+  {
+    "id": "twinhold14011",
+    "n": 130,
+    "k": 65,
+    "r": 65,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925448,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 13
+    },
+    "sha": "100ee579c65b9e2ba8688b85175a65ab82c59d1b41c12634356b7e231f066f2f",
+    "rref": "42ac4c0f5c7e7c0873c561295baed538e31fe712e10944fdf209486b3cb8e480"
+  },
+  {
+    "id": "twinhold14012",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925449,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "cb7115237dcee54c203cf02f2f26a958e7ed83578921d11c78d43c1c9d6087e2",
+    "rref": "3900d4714f8989e372ffdf8c5e3ca806f5e73a393089bd9f0f1136438ae1b266"
+  },
+  {
+    "id": "twinhold14013",
+    "n": 128,
+    "k": 65,
+    "r": 63,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925450,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "c1cd6a2a12cb2a74d19bdbc29a6b11d1c6f681e384f255b55e6bc7be5eb363d2",
+    "rref": "5c9dfeb95e71d19b209f520c27a88e33ec24cd115355980bdf2597194d913c2a"
+  },
+  {
+    "id": "twinhold14014",
+    "n": 128,
+    "k": 80,
+    "r": 48,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925451,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "0a9239eba69467a7ba819dd472cf2d5694fa6c93b2937f04682f982d00b6ef8d",
+    "rref": "3157b93da4349dfb4342b05875ba1f2e69e735340c4e1cfefb496736df72f25c"
+  },
+  {
+    "id": "twinhold14015",
+    "n": 133,
+    "k": 58,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925452,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "93c71499c9a967681ab13bf497eb3b03a5e82b8c597709feab958398c6e88d8a",
+    "rref": "d6aca4f2c488dc84948be5345957a9b615946022b1b3bc4d6611f8a7180940d0"
+  },
+  {
+    "id": "twinhold14016",
+    "n": 135,
+    "k": 60,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925453,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "18026b1f6defa52ea0e5b9a6c2821e7a2bce033f5101ffce8de30f1056a166d8",
+    "rref": "ffd2a0630a446f903c2e55953e908701d4ae1206a3f51739274654dad23b5b54"
+  },
+  {
+    "id": "twinhold14017",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925454,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "0bb7b25b8f415eb6b50b74ad72066ddb6f4b4cd498fa980ea4858f13e7ea7a67",
+    "rref": "5cbc6286ac4c9c241d22a83d6b1194fe291231480714e73d7c3d8039379b2130"
+  },
+  {
+    "id": "twinhold14018",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925455,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 23
+    },
+    "sha": "dc4b556ce478b2cd1fc87290639f123a6a853efcdf108fde98c6da5129828215",
+    "rref": "538a3b4120b2ed0762e974e1db760aebc6269258b3b688e71459dd315846c827"
+  },
+  {
+    "id": "twinhold14019",
+    "n": 144,
+    "k": 73,
+    "r": 71,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925456,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "edd93a8d8f4fe35bddd2d6d90063f77ed1d8b1174c1b402746e380472c085fa7",
+    "rref": "d898b29e691dcc8fff17832167d6d13b3085306347e713b640c194778d225d3d"
+  },
+  {
+    "id": "twinhold14020",
+    "n": 144,
+    "k": 90,
+    "r": 54,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925457,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "5487712be2b886d49b21ac309770d1b89e0257e6d3c17f8679a12e59b537c7f0",
+    "rref": "99c72af047d8c6324986be03348ed9a55a0a1ec7d4bb70165811cc9a510b456f"
+  },
+  {
+    "id": "twinhold14021",
+    "n": 147,
+    "k": 64,
+    "r": 83,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925458,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "e18d9f31af0e36f6cdd4394698f781e91314dc6fb7844baa8e3ebb05aeb2aa8f",
+    "rref": "8b10e47eb94e4d4f49a106d162369d2eab2934d1e4ab827edabd538b1b0d591a"
+  },
+  {
+    "id": "twinhold14022",
+    "n": 153,
+    "k": 68,
+    "r": 85,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925459,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 17
+    },
+    "sha": "cea6e8b32cf87b1ffb8e40d2528dabe9fb7d5a4386034dab0ec5bde6497b5fcd",
+    "rref": "884091c4e7a01c2211ca04f9c7797c74d3da0ce63ea272fca8792fafbe61ff36"
+  },
+  {
+    "id": "twinhold14023",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 172925460,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "0ca4ad03149c9a46a14a4fbe4d39ca60cc8fbf519ff619e9174f0929bf5e383e",
+    "rref": "4fe4710d85579a5ded3a45afb62b9dbcaa28c06091235761e9adb6275a891b61"
+  },
+  {
+    "id": "twinhold15000",
+    "n": 96,
+    "k": 50,
+    "r": 46,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926437,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "430840d2a9afa2e268f9b4b1f482ffad5df0af5bf4c87a1152496cc6f48ebfe7",
+    "rref": "342871e0ac7b15115e839a6acba601ec9df9ac804b224de48df8a91d3f24df3a"
+  },
+  {
+    "id": "twinhold15001",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926438,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "2644b7a070c3d30b1ad3e507885c57dde107a03935aa0a6c96c8e06de700f318",
+    "rref": "9a131b9be13a1e3b9e8b248f0489485f7d06b0ee325b4b21b2108349dda66669"
+  },
+  {
+    "id": "twinhold15002",
+    "n": 104,
+    "k": 67,
+    "r": 37,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926439,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "3d7feca390844ba152f2b31cc4031b074a61ca60ef3ae72681bcfe2035726be8",
+    "rref": "809c460424b1f301879ea3659e1a857a783fac076ecdd3b210cd2e1990bb96ae"
+  },
+  {
+    "id": "twinhold15003",
+    "n": 105,
+    "k": 48,
+    "r": 57,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926440,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "fc222ef3a959ea7cad4ed21b0e52f33be5a74da76f7a8bb6637b8de7c89f8565",
+    "rref": "c832236abe94223fac5a1ac0a9d891181199ebaba84eb12505f92192eaa96d03"
+  },
+  {
+    "id": "twinhold15004",
+    "n": 108,
+    "k": 52,
+    "r": 56,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926441,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 12
+    },
+    "sha": "cbb41f0706a483c759b5cd1f9b4f1123d5d805d5cba80a37a60473ae41009438",
+    "rref": "a4bd800b4514a8bbae131a1611cc44416c702c6ed655b1742e1d52882ee7c13d"
+  },
+  {
+    "id": "twinhold15005",
+    "n": 110,
+    "k": 59,
+    "r": 51,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926442,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 11
+    },
+    "sha": "5447263f5f8ab0d37cdd14a2e95b7704fefff06c32cbf6c65dc0beac2f08431c",
+    "rref": "bf464ed909b2df502e17e1afeb8dc8a8037048e30e9e66c8e5aa45589f0bb474"
+  },
+  {
+    "id": "twinhold15006",
+    "n": 114,
+    "k": 59,
+    "r": 55,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926443,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "d118d2b606121fd00eff92d0d455edb4b382e662541ec7461f444e3cae5ec4e7",
+    "rref": "011425035c6be3299498a698509864bbc8193519ef5782165b3bdc87aa0c76cf"
+  },
+  {
+    "id": "twinhold15007",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926444,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "fea3de565d0dec51f537a3326e10d50e7a48886c7796c23e4e7d71f6d3d08597",
+    "rref": "2dcfc8533eeace71bfd8e2f1300d0847678a326c6ce302029ab994e6e09cd423"
+  },
+  {
+    "id": "twinhold15008",
+    "n": 120,
+    "k": 77,
+    "r": 43,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926445,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 15
+    },
+    "sha": "239c3f98270ef38a68b9e7867001f80d150368e61f1e59c51093ebc5b6ce9bbd",
+    "rref": "b90f319935610e47bfddc2035445246df3f1da325b20f3bfc0e4b23cace78df5"
+  },
+  {
+    "id": "twinhold15009",
+    "n": 119,
+    "k": 54,
+    "r": 65,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926446,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "69b3021bfa90f639d06a68f3906b886a89ec36813c19b710c952449f67dd2cff",
+    "rref": "1b442dc71becce5e7635a74b6505b005b8485aaf300816981b0be2617ce8e227"
+  },
+  {
+    "id": "twinhold15010",
+    "n": 126,
+    "k": 60,
+    "r": 66,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926447,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 14
+    },
+    "sha": "f4d01e7af83415fbc65ec76b4d73757d1f75072214ecdc03223cf81e694ba3b3",
+    "rref": "cc1d31ab432e06349d6c721b0376958d29e1af343415ce5292f89cd56e30067d"
+  },
+  {
+    "id": "twinhold15011",
+    "n": 130,
+    "k": 69,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926448,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 13
+    },
+    "sha": "4b5104664aae45d3cba2d7e11ab744ac1a457ac4354a41ac0af9efe726636a6f",
+    "rref": "f02b37c04cc76bd1fffee8fcd93c2f7ab5f2255d1fee099b7917dc9cf36e99dc"
+  },
+  {
+    "id": "twinhold15012",
+    "n": 126,
+    "k": 65,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926449,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "2cf17c12e5ebe56b8d801db08a18da4ba5a36d23fd85ec9af2ebc901783ca0d0",
+    "rref": "f4095196aa5b0840b06b5a2ad804ed3224cc20e61ad17a287998f3cb278215b1"
+  },
+  {
+    "id": "twinhold15013",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926450,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "9512078e833fbdbe76bf4b7cfe9e39a2c7945ac3de39070a9ee4b0949369d7de",
+    "rref": "501a4547f4e51f243abdae34962dfe9b80a2694ffb537a182655e3d1e61621a9"
+  },
+  {
+    "id": "twinhold15014",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926451,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "b148b205ba0a47a633d655f68c276d776d559a9f776d27d1c587f717d3b30471",
+    "rref": "d437d19f6da054605e87d2f06d79fa5653ee27939d26febec88ec10c93c7cf6a"
+  },
+  {
+    "id": "twinhold15015",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926452,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "7e10423d3e6771cce27a453e23bf9b9675deddc07f49b47357ad7c9d6c501fa8",
+    "rref": "5ae27ccb0e4162e0c986c900173d35f110edbeae28a3627040c1df1c0873f9e4"
+  },
+  {
+    "id": "twinhold15016",
+    "n": 135,
+    "k": 64,
+    "r": 71,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926453,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "5232e8f1fe5e5e5f3d4498761a31b6f2581af7ba478354488ff668fa4c4877a8",
+    "rref": "4a1c8bcf1dbec35986507f6caa4c622a4197043b60c1d2a7fd705dcf7afa7579"
+  },
+  {
+    "id": "twinhold15017",
+    "n": 140,
+    "k": 74,
+    "r": 66,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926454,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "a132dc1d844ecb0c0ca91834e2626d43162e59ddc2d7fb3955e51e6ff77a313f",
+    "rref": "3596c31f5d5388f661bfc36bab2a1401b009d2bdf874483f26ae408088c740d8"
+  },
+  {
+    "id": "twinhold15018",
+    "n": 138,
+    "k": 71,
+    "r": 67,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926455,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 23
+    },
+    "sha": "6f054ad0908161837ceeb6f745084218ff9481788ec2332990a8a6a9b94f5c0f",
+    "rref": "10ca6f1c829b33651a015311b2a4946bfdb04a434db60136f21b179c21f4f7f3"
+  },
+  {
+    "id": "twinhold15019",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926456,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "92713636660956197ac613f3e684135fea37f19042f4c7ad0ea369c61735efa8",
+    "rref": "d41371f14da83fed5c948d99815eba7b7de03cddcc192c8d3b391084c2176cbb"
+  },
+  {
+    "id": "twinhold15020",
+    "n": 144,
+    "k": 92,
+    "r": 52,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926457,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "8f105ca3801301c8a5ba5af855ae7916fe57d3e197f178a7ba7b5b0d68124332",
+    "rref": "5bf07d3fb1190408d4ea6bff02b72763c3a4b8bee920bbc92e830c1525c346c6"
+  },
+  {
+    "id": "twinhold15021",
+    "n": 147,
+    "k": 66,
+    "r": 81,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926458,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "a028f99e73ab437890096fa7ac78392e2ef8494667791bfcd85e1453bf6e7444",
+    "rref": "76dd02404042a58a2d98264117f4ad1dac0724038ff576c3423ae1ce64d810b6"
+  },
+  {
+    "id": "twinhold15022",
+    "n": 153,
+    "k": 72,
+    "r": 81,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926459,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 17
+    },
+    "sha": "aa5a777ff220a268a19b9b72f51ce7f231b7a8ba718aa7cef9242a37cdf5db86",
+    "rref": "d858628cd915e3d65deb52b302c973d6432568e666e9dd1132304b8eb5941fbb"
+  },
+  {
+    "id": "twinhold15023",
+    "n": 150,
+    "k": 79,
+    "r": 71,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 172926460,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "1f8bc1f2bd358640298d5173620998e5e848db8a2b3e8eb8e084eb3ba616e0f9",
+    "rref": "46cee0ef550b58095debf5af788c01fa10c81626c1579c9d529c266d0c1fb6cc"
+  }
+]

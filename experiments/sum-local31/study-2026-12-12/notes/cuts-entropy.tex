@@ -1,0 +1,164 @@
+\section{Information shared by the two records}\label{sec:information}
+\begin{theorem}[Entropy inequality]\label{th:info}
+Suppose $X,Y$ are random disjoint physical supports with union $Z$ in the target layer. If $|X|,|Y|\ge \epsilon B$ almost surely for a fixed $\epsilon>0$, then
+\begin{equation}\label{eq:entropy}
+   E-\HH(Z)+I(X;Y)\ \ge\ \log B-O(1).
+\end{equation}
+The constant can depend on $\epsilon$, the alphabet collection and $K$. No uniformity of $Z$ or unique representation is required.
+\end{theorem}
+
+\begin{proof}[Conclusion of Theorem~\ref{th:product} given Theorem~\ref{th:info}]
+Two upper bounds are the number of pairs and the size of the layer. The number of targets with a representation using a record of weight below $\epsilon B$ is at most
+\[
+  (a+b)\sum_{j<\epsilon B}\binom{p_{\max} B}{j}
+   \ \le\ 2\sqrt{ab}\exp\left((1-\delta)E/2+O(\epsilon\log(1/\epsilon))B\right),
+\]
+where $p_{\max}=\max_i p_i$. Choose $\epsilon$ small enough to make this exponentially smaller than the middle bound. On the other $M>0$ generated targets take $Z$ uniform and choose a deterministic representation. Now $\HH(Z)=\log M$ and $I(X;Y)\le\log(ab)-\log M$. Substitution in \eqref{eq:entropy} gives the middle bound. If a positive fraction is covered, taking both budgets equal to the sum of the two actual list sizes proves the final assertion.
+\end{proof}
+
+We prove the entropy inequality in the rest of this section. Decompose each alphabet into Cartesian factors on disjoint subsets of its physical positions until no further nontrivial decomposition is possible. Coordinates identically zero may be deleted. Write $m$ for the resulting number of sites, so $B\le m\le p_{\max}B$. The reference law factors in exactly this way by weight additivity. Neither the information $E$ nor the physical nonzero positions have changed. We use $i$ and $\nu_i$ for these new sites and their laws. Each physical coordinate has positive probability of one, uniformly bounded below by $p_*>0$. Put
+\[
+  J=|X|=D-|Y|,\qquad
+  \Delta=E-\HH(Z)=\KL(\mathcal L(Z)\Vert\Pi),\qquad I_0=I(X;Y).
+\]
+Here $\mathcal L$ denotes law, $\KL$ relative entropy, and $\Pi$ the same product reference as in \eqref{eq:gibbs}. It suffices to consider
+\begin{equation}\label{eq:small}
+              \Delta+I_0\le \log m+A
+\end{equation}
+with $A=0$. Allowing any fixed $A\ge0$ will also give a structural conclusion. All constants below may depend on $A$.
+
+\subsection{Two weight constraints}
+For an auxiliary variable $W$ giving $J$ and a set of sites $T=T(W)$ put
+$V=\big||Z_T|-J\big|$, $L=1+\E V$. Two estimates will be used:
+\begin{align}
+ \Delta+I(Z;W)&\ge\log m-\log L-C, \label{eq:quota}\\
+ \E_{W,R}\KL(\mathcal L(Z_R\mid W,R)\Vert\Pi_R)
+    &\le C+\log L\quad\text{if } I(Z;W)\le I_0 .\label{eq:restriction}
+\end{align}
+Here $R$ includes each site independently with probability $8/9$, independently of $(Z,W)$.
+
+To prove them take either $R=\varnothing$ or the random restriction. Split the divergence
+$\E_W\KL(\mathcal L(Z\mid W)\Vert\Pi)=\Delta+I(Z;W)$
+at $R$ by the chain rule. For its second term retain $(W,R,Z_R)$ but replace the remaining symbols by fresh product symbols. Except with probability $O(L/m)$ both $T$ and its complement have at least $c m$ sites outside $R$. Indeed, if either has fewer than $\epsilon B/(2p_{\max})$ sites before restriction, then $V\ge \epsilon B/2$ by the two size assumptions. Apply Markov's inequality and a binomial tail bound. On the good event the two missing weights are conditionally independent and have point probabilities $O(m^{-1/2})$ by Lemma~\ref{lem:local}. The replacement probability of $|Z|=D,|Z_T|=j$ is therefore $O(1/m)$ for each $j$ on this event. Summing the exponential tails shows that the replacement expectation of $\mathbf1_{\{|Z|=D\}}\exp(-V/L)$ is at most $CL/m$. Use
+$\KL(P\Vert Q)\ge\E_P f-\log\E_Q e^f$
+with $f$ the logarithm of this last test function. This inequality follows from divergence against the tilted law. The original expectation of $f$ is at least $-1$. Thus the second term is at least $\log m-\log L-C$. This proves \eqref{eq:quota} with the empty restriction. Subtraction using \eqref{eq:small} proves \eqref{eq:restriction}.
+
+\subsection{Private predictions of the partition}
+Let $A_1,A_2$ be descriptions of $X,Y$, respectively, obtained using independent private randomness and including $J$ on both sides. Let $P=P(A_1)$ and $Q=Q(A_2)$ each predict the sites of the first side. Use the error
+\begin{equation}\label{eq:error}
+ e=\E\bigl[|P\triangle Q|+|\{i\in P:Y_i\ne0\}|+|\{i\notin Q:X_i\ne0\}|\bigr].
+\end{equation}
+The expected weight error for either prediction is at most $p_{\max} e$. The following consequences of resampling hold:
+\begin{align}
+ I_0-I(A_1;A_2)&\le C+\log(1+e), \label{eq:share}\\
+ \exists W=(X',\text{private randomness})\colon\quad
+ I(Z;W)&\le I_0,\quad \E V\le Ce,\quad I(X;Y\mid W)\le C+\log(1+e).
+ \label{eq:resample}
+\end{align}
+In the first case, given $A_2$ resample $A'_1$ conditionally independently of the rest. The predicted set from $A'_1$ has expected weight error at most $2p_{\max}e$ on $Z$, by comparing with $Q$. Also $I(Z;A'_1)\le I(A_2;A'_1)=I(A_1;A_2)$. Combine \eqref{eq:quota} with \eqref{eq:small}.
+
+For the second case resample $X'$ given $Y$ independently of $X$, with fresh private randomness for its prediction $P'$. Take $T=P'$ and use $J=|X'|$. Comparing with $Q$ again bounds the error. The Markov chain gives
+$I(Z;W)\le I(Y;X')=I_0$ and $I(X;Y\mid W)=I_0-I(X;X')$.
+To bound the latter, extend the chain by first sampling $Y_0$ given $X$ independently of $(Y,X')$ and make the same predictions with fresh private randomness at each vertex. On $Z_0=X\sqcup Y_0$, the prediction from $X'$ has expected weight error at most $3p_{\max}e$, by following the predictions from $X$ through $Y$ to $X'$. Each adjacent pair has the original joint law. By data processing $I(Z_0;W)\le I(X;X')$. Apply \eqref{eq:quota} to $Z_0,W$, which share the same $J$, and use \eqref{eq:small}. This proves \eqref{eq:resample}.
+
+\subsection{Site information and noisy disclosure}
+Use the following channel independently on each side and at each site. With probability $1/2$ keep the physical vector, otherwise replace it by a uniform vector of the same length. Write $U_i,V_i$ for the noisy observations of $X_i,Y_i$. This finite channel is invertible as a matrix and has all entries positive.
+
+For any history $F$ independent of the current fresh noise given the inputs, consider one conditional law at $F=f$. The current noise is always taken freshly and independently. Write
+\[
+ d_i=\|\mathcal L(Z_i\mid f)-\nu_i\|_{\rm TV},\qquad
+ \ell_i=I_f(U_i;Y_i)+I_f(V_i;X_i).
+\]
+The conditional mutual information between the complete $X,Y$ decreases on adding $(U_i,V_i)$ by at least $\E\ell_i/2$. Indeed, revealing $U_i$ first decreases it by $I(U_i;Y\mid F)$, at least the first term in expectation. Revealing $V_i$ afterwards cannot increase it. Reverse and average.
+
+For each physical bit let $u,v$ be the two conditional probabilities of one before noise. Conditioning the first noisy bit on the second true bit being one changes its probability of one by $u/2$, by disjointness. By Pinsker's inequality and the reverse roles,
+\begin{equation}\label{eq:paybit}
+                   \ell_i\ge (vu^2+uv^2)/2 .
+\end{equation}
+Thus using the more probable side at each bit makes an expected number $r_i$ of errors in placing the occupied bits with
+\begin{equation}\label{eq:rare}
+ r_i=\sum_{\rm bits}\min(u,v)
+   \ \le\ C_\eta\ell_i+C\eta d_i^2,\qquad 0<\eta<p_*/2.
+\end{equation}
+In fact use \eqref{eq:paybit} when $u+v\ge\eta$, and otherwise $d_i\ge p_*/2$ and $\min(u,v)\le\eta$. The constant in front of $\eta d_i^2$ is independent of $\eta$.
+
+\begin{lemma}[Control of the predicted symbol law]\label{lem:disclose}
+If predictions of error $e$ exist, for any order of disclosure and
+$F_i^0=(J,(U_j,V_j)_{j<i})$ we have
+\begin{equation}\label{eq:noisy}
+ \sum_i \E\|\mathcal L(Z_i\mid F_i^0)-\nu_i\|_{\rm TV}^2\le C(1+\log(1+e)).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use $W$ from \eqref{eq:resample} with fresh disclosure noise and put $F_i=(W,(U_j,V_j)_{j<i})$. Set $S=\sum_i\E d_i^2$ for these histories. Construct a sequential reference law with the same $W$. At step $i$ draw an independent symbol from $\nu_i$ and put each occupied bit on its more probable side according to the actual law conditional on the given history. This allocation can split a site. Apply both noise channels. Let $K_0$ be the divergence of $W$ and the true transcript from this reference. For each history the distributions of the input pairs differ by at least $d_i$ in total variation, since their unions do. Invertibility of the product noise channel in bounded dimension gives a lower bound $c d_i$ on output variation. The chain rule and Pinsker yield $K_0\ge c S$.
+
+Realize each channel by ignoring its input with probability $1/3$, using a uniform vector in that case, and otherwise replacing by a uniform vector with probability $1/4$. The net replacement probability is $1/2$. Let $R$ consist of sites with at least one nonignored input. Augment both laws by the ignore flags and the true union symbols on $R$ before noise. These symbols are independent with law $\Pi_R$ under the reference conditional on $W$ and the flags. By \eqref{eq:restriction} and \eqref{eq:resample} the divergence for these additional variables and $W$ is at most $C+\log(1+Ce)$.
+
+Conditioned also on the past transcript, the reference places each known symbol according to the predicted bit assignments. On ignored sites the output laws coincide. Elsewhere the true output law is a mixture over assignments. The correctly placed component matches the reference. Every other component has divergence bounded by a constant because even the nonignored channels have all entries bounded below. By convexity in the first argument this costs at most a constant times the probability of at least one wrong bit. Averaging over the extra information costs at most $C\E r_i$ at that step. The reference allocation uses only $F_i$, unaffected by the additional conditioning. Consequently
+\[
+ c S\le K_0\le C(1+\log(1+e))+C_\eta\sum_i\E\ell_i+C'\eta S.
+\]
+The sum of the information payments is bounded by $2I(X;Y\mid W)$ by telescoping. Choose $\eta$ so small that $C'\eta<c/2$, use \eqref{eq:resample} and absorb. Dropping $W$ but retaining $J$ can only decrease the left side in \eqref{eq:noisy}, by convexity. This proves the lemma.
+\end{proof}
+
+\subsection{From bits to whole factors}
+The previous step allowed predictions of different sides for bits within a site. Here the Cartesian decomposition becomes essential.
+
+\begin{lemma}[One-site decision]\label{lem:decision}
+Let $A_1,A_2$ contain past observations from each side, and use $F=(A_1,A_2)$ in $d_i,\ell_i$. Write $u_0,v_0$ for the probabilities of nonempty $X_i,Y_i$ given $F$ and $a_0,b_0$ for the corresponding probabilities given only $A_1,A_2$, respectively. Predict inclusion in the first region by $a_0\ge p_*/4$ and $b_0<p_*/4$. The conditional expected contribution at site $i$ to \eqref{eq:error} is at most
+\begin{equation}
+ C\bigl(d_i^2+\ell_i+(a_0-u_0)^2+(b_0-v_0)^2\bigr).
+ \label{eq:decide}
+\end{equation}
+\end{lemma}
+\begin{proof}
+If $d_i=\ell_i=0$, then $X_i,Y_i$ are independent under the conditional law. Indeed independence of $U_i$ and $Y_i$ implies independence before noise by invertibility. By disjointness each physical position can be used by only one side. Since the union has law $\nu_i$ of full support on $\mathcal A_i$, its alphabet is the Cartesian product of the two sets of possible partial words on those positions. Irreducibility forces one side to be identically zero. Every physical position on the other has probability at least $p_*$ of being occupied.
+
+The set of these finite laws and the reference parameters in $[-K,K]$ is compact for each of finitely many alphabets. Continuity therefore ensures that for sufficiently small $d_i^2+\ell_i$, one side has each bit marginal at least $3p_*/4$ and the other has nonempty probability below $p_*/16$. By \eqref{eq:paybit} the latter probability is in fact at most $C\ell_i$, on summing over the bits. If the private estimates differ from their joint estimates by at most $p_*/16$, the predictions agree on the major side and the expected error is just the minority nonempty probability. In all other cases the bounded contribution is absorbed by the right side of \eqref{eq:decide}.
+\end{proof}
+
+\subsection{A disclosure level with bounded error}
+For a fixed set of sites $S$ give the parties
+$A_1=(J,U_S)$ and $A_2=(J,V_S)$. To predict a site in $S$, leave that site out of both descriptions. Thus the predictions for all sites are functions of the two respective descriptions. At sites outside $S$ use these descriptions directly. For $S$ uniform of size $h$ let $e_h$ be the average error and let $e_*=\min_h e_h$. All information quantities are first computed for fixed $S$, then averaged. Define
+\[
+ G_h=\E_{|S|=h}\big[I_0-I(A_1;A_2)+I(X;Y\mid A_1,A_2)\big].
+\]
+Both terms decrease weakly as sites are added. The second is bounded by the first by the chain rule for $A_1,X,Y,A_2$ in Markov order. Thus by \eqref{eq:share} and Jensen,
+\begin{equation}\label{eq:potential}
+ 0\le G_h\le C+2\log(1+e_h),\qquad G_0\le 2I_0=O(\log m).
+\end{equation}
+For $i$ uniform outside $S$ write $z_h=\E d_i^2$ with history $(A_1,A_2)$. There exists a fixed design of error at most $e_*$. Apply Lemma~\ref{lem:disclose} with its predictions and average over random orders to obtain
+\begin{equation}\label{eq:zsum}
+                  \sum_{h<m}z_h\le C(1+\log(1+e_*)).
+\end{equation}
+
+The increase in $I(A_1;A_2)$ on adding site $i$ is at least
+$I(U_i;A_2\mid A_1)+I(A_1;V_i\mid A_2)$ by the chain rule. It bounds $c\E[(a_0-u_0)^2+(b_0-v_0)^2]$ from below by Pinsker, since the nonempty probability after noise is a constant plus half the true probability. The decrease of the conditional information is at least $\E\ell_i/2$. By Lemma~\ref{lem:decision} the average contribution to error outside $S$ is at most $C(G_h-G_{h+1}+z_h)$ per site. The same calculation with $h-1$ applies to the held-out sites inside $S$. Consequently for $1\le h<m$,
+\begin{equation}\label{eq:averaging}
+         e_h\le Cm(G_{h-1}-G_{h+1}+z_{h-1}+z_h).
+\end{equation}
+
+Use $g(x)=x/(1+x)$ for $x\ge0$. The sum of $g(G_{h-1})-g(G_{h+1})$ over the interior indices is at most two. At most $2G_0$ indices have $G_{h-1}-G_{h+1}>1$. By averaging these bounds together with \eqref{eq:zsum}, there is an interior index with
+\[
+ \begin{split}
+ G_{h-1}-G_{h+1}&\le1,\qquad
+ g(G_{h-1})-g(G_{h+1})\le C/m,\\
+ z_{h-1}+z_h&\le C(1+\log(1+e_*))/m.
+ \end{split}
+\]
+Here $m(G_{h-1}-G_{h+1})\le C(1+G_h)^2$ by the difference formula for $g$. Substituting in \eqref{eq:averaging} with $e_*\le e_h$ and using \eqref{eq:potential} gives
+$e_h\le C(1+\log^2(1+e_h))$. Hence $e_h=O(1)$. Choose a fixed design no worse than this average. Equations \eqref{eq:quota} and \eqref{eq:resample} now give $\Delta+I_0\ge\log m-O(1)$, completing Theorem~\ref{th:info}. \qed
+
+\begin{corollary}[Factor splitting at near equality]\label{cor:stability}
+Under the size assumptions of Theorem~\ref{th:info}, if \eqref{eq:small} holds with fixed $A$, then
+\[
+   \E\#\{i:X_i\ne0,\ Y_i\ne0\}=O(1)
+\]
+for the irreducible sites. There is also a random partition $T$ of the sites specified by an auxiliary variable $W$ with $I(Z;W)\le I_0$ and $I(X;Y\mid W)=O(1)$ such that
+$\E(|X_{T^c}|+|Y_T|)=O(1)$.
+\end{corollary}
+\begin{proof}
+Each split site contributes at least one unit to \eqref{eq:error}. The prediction $Q$ misplaces at most $C e$ expected bits by the same error count. The resampled prediction $T$ in \eqref{eq:resample} has expected disagreement at most $e$ sites with $Q$. Use the bounded-error design just obtained.
+\end{proof}
+For instance, an even-parity alphabet of length at least two is irreducible. A nontrivial partition has an allowed pair with a single bit in each part, while the word with just one of these bits is forbidden. Thus a system using volume within a fixed factor of optimum cannot typically split a growing number of such groups. This conclusion concerns representations of targets, even if the stored library also contains unused records.
+

@@ -1,0 +1,94 @@
+\section{How much does the order of the columns matter?}\label{sec:orders}
+Here we keep the algebra of a round fixed. Greedily take an
+information set in a given column order, then inspect each row
+of the systematic generator. The only decision is the distribution
+of the order. The results compare correlated orders with the
+ordinary uniform permutation and with independent priorities
+having arbitrary fixed positive rates.
+
+Let $\mathcal Z_i$ consist of all subspaces obtained by requiring
+a subset of the physical forms to vanish. These are the members
+of $\Aa_i$ in model $\Ph$ containing the origin. Write $\pi_i$ for
+the $A$ marginal of $Q_i$. In this section $Q_i$ is supported on
+$(x,A)$ with $A\in\mathcal Z_i$ and $x\in A$. Keep $F,G,D,J$ from
+Section~\ref{sec:model}.
+
+\paragraph{Choice of order.}
+In class $\ZZ$ one can specify any order, with all orders
+independent of the random outer subspace. This permits coordination
+between the priorities of different columns. A greedy information set
+in ambient space uses the first $K$ linearly independent columns,
+allowing for the inner encoders alone. Its local zero sets have
+total dimension $M-K$. In the actual search, test independence
+on the given subcode and continue until the set has size $K$.
+An equivalent implementation eliminates checks in reverse order
+and takes the complementary positions. This follows by the
+complementarity of the two systems of bases and greedy optimization
+with opposite priority weights.
+
+In class $\OO$ a fresh ordering is generated each round by sorting
+independent exponential clocks. The rates are positive, fixed within
+each type and allowed to differ by position within the inner encoder.
+Unit rates give a uniform shuffle. For equal forms use the sum of
+their rates, since only their first arrival can be used. At time
+$t>0$ the forms that have arrived in one block impose a random
+zero set. Write $L_{it}$ for its law, positive on all of
+$\mathcal Z_i$. Define
+\begin{equation}\label{eq:ordkl}
+ R_{it}(x,A)=L_{it}(A)\frac{\mathbf 1_{\{x\in A\}}}{|A|},
+ \qquad
+ I_t(Q)=\sum_i\alpha_i\KL(Q_i\Vert R_{it})
+       =J-G+\sum_i\alpha_i\KL(\pi_i\Vert L_{it}).
+\end{equation}
+This reference law draws a subspace by running the clocks and a
+uniform vector in that subspace. It does not involve the outer
+subcode.
+
+\begin{theorem}[Optimization over column orders]\label{th:ordering}
+Keep the model of Theorem~\ref{th:main} and let the number of
+rounds be $2^{\tau B+o(B)}\ge1$. The optimal limiting weights per
+unit $B$ and exact-hit exponents in the two classes are
+\begin{align}
+ \DD_{\ZZ}(\tau)&=\min\{D:J=r,\ F\ge r,\ r-G\le\tau\},&
+ E_{\ZZ}&=\min_{J=r,\ P=\nu}(r-G),\label{eq:zord}\\
+ \DD_{\OO}(\tau)&=\min\{D:J=r,\ F\ge r,\ I_t(Q)\le\tau,\ t>0\},&
+ E_{\OO}&=\min_{J=r,\ P=\nu,\ t>0} I_t(Q).\label{eq:iord}
+\end{align}
+All minimizations are over the joint laws just specified.
+The sense of convergence, the converse and the expected waiting
+time on a typical code are as in Theorem~\ref{th:main}.
+The formulas hold with just one examination of the $K$ systematic
+rows per round. Neither exponent nor limiting weights can be improved
+within its class by exchanging $o(B)$ positions after the greedy
+choice and testing sums of $o(B)$ rows, even if these extra moves
+and tests are adaptive. The number of positions changed is measured
+relative to that initial basis at every test.
+
+In particular $\DD_{\ZZ}(0)$ is the generalized-weight expression
+\eqref{eq:ghw}. For the independent clocks,
+$\DD_{\OO}(0)=D(R_{t_0})$ at the unique time $t_0$ with
+$J(R_{t_0})=r$. In both cases $\DD(\tau)=u_*$ exactly when
+$\tau$ is at least the corresponding exact-hit exponent.
+\end{theorem}
+
+\begin{theorem}[Strict loss from independent priorities]\label{th:ordgap}
+Suppose some inner encoder has a minimally dependent set of
+at least three distinct nonzero columns. For every choice of fixed
+positive rates,
+\[
+   E_{\Ph,*}\le E_{\ZZ}< E_{\OO},\qquad
+   \DD_{\Ph}(\tau)\le \DD_{\ZZ}(\tau)<\DD_{\OO}(\tau)
+           \quad(0\le\tau<E_{\OO}).
+\]
+The strict inequalities compare algorithms that can use the same
+elimination and exactly the same inspection of the resulting rows.
+The gap need not be uniform as the inner codes, rates or outer
+dimension fraction vary.
+\end{theorem}
+
+A single parity check on three or more bits already satisfies the
+hypothesis. Ordinary random dense binary matrices, described by
+one inner bit per block, do not. In the latter case the constraints
+determine the full-space mass $r$ in both order classes. Taking
+the time for which this is its expected mass gives zero extra cost
+in \eqref{eq:ordkl}, so the two formulas agree at every budget.

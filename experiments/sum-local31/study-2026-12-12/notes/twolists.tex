@@ -1,0 +1,112 @@
+\input{style}
+\hypersetup{pdftitle={Two-list covers of a uniform layer},pdfsubject={Exact ordered covers, an entropy bound, and minimum distance}}
+\begin{document}
+\paperhead{RESEARCH DRAFT \enspace / \enspace COMBINATORICS AND CODING}
+{Two-list covers of a uniform layer}
+{An exact formula, a coverage bound, and an application to minimum distance}
+
+\noindent\textbf{Abstract.}
+Consider two families of nonempty subsets of $[m]$. We ask that every
+$t$-set be the disjoint union of a member of each family. For ordered
+concatenation we determine the exact minimum total size when
+$2\le t\le m/2$. The upper bound lets the split rank depend on the
+support. A fractional packing of marked supports proves optimality
+without a closure assumption, even when an arbitrary subset of
+split ranks is prescribed. For arbitrary disjoint unions at
+densities bounded away from zero and one we determine, up to constants,
+the maximum number of distinct supports generated under two given
+list budgets of comparable exponential scale. The key step is an
+entropy inequality for disjoint random sets. We also obtain a
+description of representations near the intermediate bound.
+On 336 binary codes, using all feasible ranks in place of at most
+three consecutive ranks reduced mean capped proof time from
+151 to 135 milliseconds. The geometric speed ratio was 1.011.
+
+\section{The choice of a split}
+Let $[m]=\{1,\ldots,m\}$ and $2\le t\le m$.
+One standard way to list supports of size $t$ is to take the first
+$p$ selected coordinates and the last $t-p$ coordinates separately.
+It needs two lists of lengths $\binom{m-t+p}p$ and
+$\binom{m-p}{t-p}$. If the support must satisfy binary linear equations,
+one can sort or index the two lists by sums of columns and merge equal
+sums, discarding pairs in the wrong order. The split rank $p$ need
+not be fixed. For example, the following counts use a different rank
+for different supports, chosen before any of the linear equations
+are considered.
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$m$ & $t$ & Best fixed rank & Variable rank & Ratio\\
+\midrule
+12 & 5 & 156 & 108 & 1.44\\
+100 & 8 & $6\,643\,920$ & $2\,212\,972$ & 3.00\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We count each different record once on its own side. For the ordered
+model, every element of the left record must precede every element of
+the right record. In the general model their elements may interlace,
+but the two records must still be disjoint. A represented support is
+counted once even when several pairs generate it. Unless explicitly
+stated, no restriction on the data structure used to store the records
+is imposed.
+
+Write $d=t/m$, $h(d)=-d\log d-(1-d)\log(1-d)$, with $0\log0=0$,
+and $B=\exp(mh(d)/2)$. Logs are natural. Three results describe
+different aspects of the problem.
+\begin{enumerate}
+\item In the ordered model, summing the smaller of two binomial
+coefficients at each possible rank and position gives the optimum
+for $m\ge2t$ (Theorems~\ref{th:closed} and~\ref{th:sharp}).
+For $t\ge3$ this formula ceases to be optimal below that threshold.
+We also optimize over a prescribed number of split ranks
+(Theorem~\ref{th:checkpoints}).
+\item At a fixed positive distance from the endpoint densities, even
+fully interlaced pairs need $\Omega(B)$ records to represent a constant
+fraction of the layer. The matching construction is ordered. A direct
+count of possible pairs would give only $\Omega(B/m^{1/4})$.
+Theorems~\ref{th:info} and~\ref{th:frontier} give the more general
+two-budget result.
+\item A near-optimal representation of the full layer, with both
+record sizes linear in $m$, admits a collection of $O(\sqrt m)$
+labelled partitions explaining all but any fixed fraction of the
+representations. Each explained representation misplaces only
+$O(1)$ selected elements relative to one partition
+(Theorem~\ref{th:dictionary}).
+\end{enumerate}
+
+\paragraph{Related questions.}
+The Boolean-lattice generator problem asks for representations of
+\emph{all} subsets, allowing up to a fixed number of disjoint members
+from a common family \cite{ellis,sudakov}. Here only one layer is
+required, and the two families have separate roles. The number of
+disjoint pairs of members of set systems has also been studied
+extensively \cite{hunter}. Several disjoint pairs can have the same
+union. The distinct union count at fixed total weight matters here.
+In the sparse regime an odd weight leads directly to a covering
+problem for uniform hypergraphs (Section~\ref{sec:fixed}).
+
+For linear codes, support enumeration and matching, including
+the use of longer puncturings and sliding bipartitions, are established
+methods \cite{dumer}. Enumeration on information sets and systematic
+sets yields other exact distance algorithms \cite{her,bb}. The
+ordered optimum proved below concerns the record cost of a complete
+two-list representation of \emph{all} supports at a prescribed
+weight. It does not bound the time of those methods or the complexity
+of finding the minimum distance of an arbitrary code. Section~\ref{sec:price}
+includes a model for different operation costs, and
+Section~\ref{sec:study} compares actual elapsed times.
+
+\input{cut}
+\input{duality}
+\input{selected}
+\input{entropy}
+\input{frontier}
+\input{structure}
+\input{fixed}
+\input{priced}
+\input{measure}
+\input{full-proof}
+\input{two-refs}
+\end{document}

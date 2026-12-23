@@ -1,0 +1,12 @@
+representation counts: 50 one-group shapes and 225 two-group targets, 32 pairs per target
+n=4096 raw, padded, representations: [1048576, 274341298176] [1048576, 274877906944] [2, 2088968] factor 33554432/261121
+conditional counts over 512 matrices: D = 92 U = 245/4 V = 19
+disjoint = False weighted sum 13435/8192 relaxation 41515/8192
+disjoint = True weighted sum 835/4096 relaxation 835/4096
+Floyd and explicit orbit: 6220 cases, probability of visiting a fixed pair between 1/16 and 51/512
+two starts joined at one additional layer: 694 good paths
+[24,12,4], exact minimum 4 multiplicity 30
+FixedSplit seed 17122026 trials 128 quartets 19 optimal 7 records [(6, 8), (11, 6), (19, 4)]
+first minimum and witnesses: (3194880, (150624, 9439904, 167296, 10488640))
+Random seed 17122026 trials 128 quartets 0 optimal 0 records []
+asymptotic rounded shape at 4096 and 2e9 (no searches): (1, 0) (4508, 1)

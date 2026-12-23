@@ -1,0 +1,224 @@
+\section{Rare events indexed by sparse vectors}
+\label{sec:laws}
+
+Let $A$ be a $k\times r$ matrix of independent fair bits. Let
+$\mathcal S$ be any set of distinct nonzero row vectors in
+$\FF_2^k$, each of weight at most $d$. For every $u\in\mathcal S$
+prescribe an arbitrary acceptance set $E_u\subseteq\FF_2^r$.
+Define
+\[
+ I_u=\mathbf 1_{\{uA\in E_u\}},\qquad
+ p_u=2^{-r}|E_u|,\qquad
+ \epsilon=\max_u p_u,\qquad
+ X=\sum_{u\in\mathcal S} I_u,\qquad
+ \lambda=\sum_{u\in\mathcal S}p_u .
+\]
+Delete indices of probability zero. The empty family is trivial.
+The $I_u$ are pairwise independent, so
+$\operatorname{Var}X=\sum p_u(1-p_u)$. Dependence starts at triples.
+Throughout, logarithms are natural unless a base is given.
+
+\begin{theorem}[Uniform limits for individual acceptance sets]
+\label{th:rare}
+Suppose $\epsilon\to0$ and $d=o(\log(1/\epsilon))$.
+The dimensions, the vectors and all the acceptance sets may vary.
+\begin{enumerate}
+\item For bounded $\lambda$ the total variation distance from
+$X$ to a Poisson variable of mean $\lambda$ tends to zero.
+\item If $\lambda\to\infty$ then $(X-\lambda)/\sqrt{\lambda}$
+converges to a standard normal, with convergence of every fixed
+moment.
+\item For every positive $\lambda$, in all these regimes together,
+\[
+                 \Pr(X>0)=(1+o(1))(1-e^{-\lambda}).
+\]
+\end{enumerate}
+The claims are uniform over the indicated families. It suffices that
+one common change of basis makes the indexing vectors sparse.
+\end{theorem}
+
+For example, consider the complete list of messages having one
+through four ones, or a deterministic subset of this list.
+One can count the codewords of $[I_k\mid A]$ below $w$ by taking
+$E_u$ to be a Hamming ball of radius $w-\wt(u)$. More generally a
+different known cost can be charged for each message. The proof
+allows the target sets to have widely different sizes.
+
+\subsection{Two counting bounds}
+
+We give details to account for the difference between sparse vectors
+and a whole vector space. In a tuple of vectors each occurrence has
+its own index, even if a vector occurs several times. A coloop means
+an occurrence outside the span of all the others. A circuit is a
+minimal dependent subtuple.
+
+\begin{lemma}[Weighted incidence count]\label{lem:incidence}
+Fix $m\ge1$ and a set $U$ of at most $ad$ coordinates.
+Let $\mathcal T$ be the ordered $m$-tuples from $\mathcal S$
+in which every coordinate outside $U$ occurring at all occurs at
+least twice. Then
+\[
+ \sum_{(u_1,\ldots,u_m)\in\mathcal T}\prod_{i=1}^m\sqrt{p_{u_i}}
+       \le 2^{md(2a+m-1)/2}\lambda^{m/2}.
+\]
+\end{lemma}
+\begin{proof}
+Draw a tuple with probabilities proportional to the summands,
+assuming their sum $Z$ is positive. For each coordinate outside $U$
+record the subset $J\subseteq[m]$ of positions containing it.
+Equivalently form the random sets $C_J$ of such coordinates, one
+set for each $|J|\ge2$. Let $Y_i=(C_J:i\in J)$.
+All entropies here are in natural units. By the chain rule, revealing
+the $C_J$ in a common order and conditioning on fewer earlier sets
+in each $Y_i$ can only increase the conditional entropies. Since
+each $C_J$ is seen at least twice, $2H((C_J)_J)\le\sum_i H(Y_i)$.
+This is the entropy covering inequality \cite{shearer}.
+
+Write $V_i$ for the random vector in position $i$. Given $V_i$,
+each of at most $d$ outside coordinates in it needs at most
+$m-1$ bits to identify its set $J$. Consequently
+$H(Y_i)\le H(V_i)+d(m-1)\log 2$. The remaining entries on $U$
+need at most $mad$ bits for the whole tuple. We obtain
+\[
+ 2\log Z=2H((V_i)_i)+\sum_i\mathbb E\log p_{V_i}
+ \le md(2a+m-1)\log 2+
+            \sum_i\big(H(V_i)+\mathbb E\log p_{V_i}\big).
+\]
+The term in parentheses is at most $\log\lambda$ by the
+nonnegativity of relative entropy with respect to the distribution
+$p_u/\lambda$. Exponentiation gives the stated bound.
+\end{proof}
+
+\begin{lemma}[A circuit saves a factor]\label{lem:circuit}
+Fix $\ell$ and $r_0$. Consider ordered $\ell$-tuples of rank $r_0$
+that contain a circuit of $s\ge3$ distinct vectors. For each tuple
+bound its contribution by the least product of $p_u$ over its
+bases. The sum of these bounds for a fixed $s$ is at most
+\begin{equation}\label{eq:circuit}
+                 C_{\ell,d}\,
+                 \epsilon^{s/2-1}\lambda^{r_0+1-s/2},
+           \qquad C_{\ell,d}\le 2^{O(\ell^2(d+1))}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Specify the $s$ positions, and choose $r_0-s+1$ others extending
+the circuit span to the whole tuple span. After fixing these
+vectors there are at most $2^{\ell^2}$ possibilities for all
+remaining entries. Any one member of the circuit can be omitted
+in forming the basis. On the circuit the minimum product is at
+most the geometric mean of the $s$ products, hence at most
+\[
+           \prod_{i=1}^s p_{u_i}^{1-1/s}
+             \le\epsilon^{s/2-1}\prod_{i=1}^s\sqrt{p_{u_i}}.
+\]
+The circuit sums to zero, so every used coordinate occurs at least
+twice. Apply Lemma~\ref{lem:incidence} with $U$ empty.
+Summing the products for the extra basis positions costs at most
+$\lambda^{r_0-s+1}$. These bounds include the stated order of the
+constant.
+\end{proof}
+
+\subsection{Proof of the limit laws}
+
+For a tuple of rank $r_0$, the residuals of any basis are mutually
+independent and uniform. The joint success probability is thus at
+most the least product on a basis. For a tuple of distinct vectors
+with $r_0<\ell$, a circuit has size at least three. In the $\ell$th
+factorial moment of $X$, the contributions from dependent tuples
+and also the corresponding products of their marginal probabilities
+are both bounded by the sum of \eqref{eq:circuit}. For fixed $\ell$
+and bounded $\lambda$ this is $O_{\ell,\sup\lambda}
+(2^{O_\ell(d)}\sqrt\epsilon)=o(1)$. For the independent tuples
+we have equality with the product. In expanding $\lambda^\ell$,
+repeated indices contribute at most
+$\binom{\ell}{2}\epsilon\lambda^{\ell-1}$ for $\ell\ge2$.
+All fixed factorial moments therefore differ from those of
+$\operatorname{Pois}(\lambda)$ by $o(1)$. On any subsequence
+where $\lambda$ converges, the method of moments gives the Poisson
+limit. Convergence of point probabilities and tightness give total
+variation convergence. Subsequences give the first assertion.
+
+For the centered moment of order $\ell$, a tuple containing a coloop
+has zero contribution by independence and centering.
+For any other tuple, the absolute expectation of its product of
+centered indicators is at most $2^\ell$ times the least product
+on a basis. Indeed the remaining factors have modulus at most one,
+and $\mathbb E|I_u-p_u|\le2p_u$ on a basis. In what follows
+$\ell$ is fixed, $\lambda\to\infty$ and we divide the sum by
+$\lambda^{\ell/2}$.
+
+\paragraph{Rank below $\ell/2$.}
+Choose any basis and fill the remaining positions from its span.
+The sum before division is at most $2^{O(\ell^2)}\lambda^{r_0}$,
+which suffices.
+
+\paragraph{Rank above $\ell/2$.}
+Choose a subset $F$ of the tuple positions maximizing
+$|F|/2-r(F)=\delta\ge0$, where $r$ denotes binary rank.
+The empty set is allowed. Set $m=\ell-|F|$.
+For any subset $D$ of the remaining positions,
+\[
+                     r(F\cup D)-r(F)\ge |D|/2 .
+\]
+Fix a basis in $F$ and extend it by scanning the remaining
+positions in order of increasing $p_u$, retaining independent
+extensions. Call this extension $J$. After each prefix of size $j$
+at least $j/2$ positions have been retained, by the rank inequality.
+Summation by parts against the decreasing sequence
+$\log(\epsilon/p_u)$ thus gives
+\[
+       \prod_{i\in J}p_{u_i}
+          \le\epsilon^{r_0-r(F)-m/2}\prod_{i\notin F}\sqrt{p_{u_i}}.
+\]
+Enumerate the choices in $F$ by its basis at cost at most
+$2^{O(\ell^2)}\lambda^{r(F)}$. Outside the union of their supports,
+every remaining coordinate that occurs must occur at least twice,
+as there is no coloop. Lemma~\ref{lem:incidence} bounds the sum
+of the square-root products. After normalization the bound is
+\[
+       2^{O(\ell^2(d+1))}
+       \epsilon^{r_0-\ell/2+\delta}\lambda^{-\delta}=o(1).
+\]
+It includes all possible choices of $F$ and of its basis.
+
+\paragraph{Rank exactly $\ell/2$.}
+If the distinct vectors have a dependence, apply
+Lemma~\ref{lem:circuit}. After division its bound has the factor
+$(\epsilon/\lambda)^{s/2-1}$ and tends to zero. Otherwise the
+distinct vectors are independent. Each must occur at least twice
+since there is no coloop, so each occurs exactly twice. For any
+pairing, the sum is
+$(\sum_u p_u(1-p_u))^{\ell/2}+o(\lambda^{\ell/2})$.
+Indeed the omitted dependent assignments to the $\ell/2$ pairs
+have smaller rank and are bounded by the same basis count as in
+the low-rank case. The surviving normalized moment is the number
+of pairings. For odd $\ell$ no such term occurs. These are precisely
+the moments of a standard normal.
+
+Finally, if $\lambda\to0$, pairwise independence and the first two
+inclusion-exclusion bounds give
+$\lambda-\lambda^2/2\le\Pr(X>0)\le\lambda$.
+If $\lambda\to\infty$, the probability of zero is at most
+$1/\lambda$ by Chebyshev's inequality. On compact subintervals
+of $(0,\infty)$ use the first assertion. This proves all parts of
+Theorem~\ref{th:rare}. A common basis change preserves the law
+of $A$. \hfill\qedsymbol
+
+\paragraph{Marked counts.}
+The same proof gives a joint version. For each index allow a fixed
+number of disjoint events, for instance different target addresses.
+Use their union to define $p_u$. With bounded total mean and
+convergent individual means the counts converge jointly to
+independent Poisson variables of those means. In the mixed factorial
+moments a repeated index in different categories contributes zero,
+and the remaining estimates are unchanged. In the normal regime
+take any fixed linear combination of the indicators at each
+index and center it. After rescaling by a fixed constant the factor
+is bounded by one and has mean absolute value at most $2p_u$.
+The only surviving terms are pairings, now weighted by the
+individual variances of the combination. Covariances between
+different categories at the same index sum in modulus to at most
+$\epsilon\lambda$. Dividing by $\sqrt\lambda$ gives independent
+Gaussian limits whenever the individual mean fractions converge,
+with the corresponding fractions as variances.
+

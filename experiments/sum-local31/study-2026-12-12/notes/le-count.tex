@@ -1,0 +1,104 @@
+\section{Counting types inside a global affine set}
+For the finite problem put $\alpha_i^{(B)}=B_i/B$ and $r_B=(M-K)/B$.
+Use a subscript $B$ on $F,G,J,D$ to indicate the finite proportions.
+A type specifies the counts of each local value separately in
+every inner type. The number of types is polynomial. The usual
+multinomial bounds give class size $2^{BF_B(P)+O(\log B)}$,
+uniformly including boundary types.
+
+\begin{lemma}[Typical composition]\label{lem:nu}
+The first claim of Theorem~\ref{th:main} holds. There exist shrinking
+neighbourhoods of $\nu$ containing every minimum type with high
+probability, whose expected total number of nonzero codewords is
+$2^{o(B)}$.
+\end{lemma}
+\begin{proof}
+A fixed nonzero ambient vector has membership probability
+$q_B=(2^K-1)/(2^M-1)$. Two distinct nonzero vectors are independent
+as vectors over $\FF_2$. Their joint membership probability is
+$q_B(2^K-2)/(2^M-2)\le q_B^2$. Thus the count in any fixed set of
+nonzero vectors has variance at most its mean. A type staying a
+fixed amount below $r$ in entropy is absent with high probability,
+even after a union bound. A type with $F(P)>r$ by a fixed margin
+has concentrated count $2^{B(F_B(P)-r_B)+o(B)}$.
+
+Along \eqref{eq:nu} entropy decreases from $m$ to zero. Indeed,
+for $\lambda>0$,
+\[
+ \frac{d F(\nu)}{d\lambda}
+ =-\lambda\ln(2)\sum_i\alpha_i\operatorname{Var}_{\nu_i}(W_i)<0 .
+\]
+The entropy identity is
+\[
+ F(P)=r+\lambda[D(P)-u_*]-\sum_i\alpha_i\KL(P_i\Vert\nu_i).
+\]
+Consequently the unique lightest feasible marginal with $F\ge r$
+is $\nu$. Perturbing it slightly towards uniform laws and rounding
+to a type gives positive entropy slack at arbitrarily small
+excess cost. Compactness gives the asserted convergence, uniformly
+over the minimum words. Choose a neighbourhood shrinking slowly
+enough for this statement to persist. The bound on its expected
+count follows by continuity and the polynomial bound on types.
+\end{proof}
+
+\begin{lemma}[Single fiber]\label{lem:fiber}
+Let $S$ be any affine fiber of a rank-$K$ map in the prescribed
+model, and let $\mathcal T(P)$ be a type. If the intersection is
+nonempty, some laws with marginals $P$ satisfy $J_B(Q)=r_B$ and
+\begin{equation}\label{eq:fiber}
+ \lgt |S\cap \mathcal T(P)|\le B\,G_B(Q).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Take $Y$ uniform on the intersection. Order all blocks and let
+$\pi_j$ project to the first $j$ blocks. Conditional on the
+realized prefix of $Y$ of length $j-1$, consider all possible
+$j$th blocks in $S$ consistent with that prefix, before imposing
+the type. Call this random affine set $A_j$. Its dimension
+$t_j=\dim\pi_j S-\dim\pi_{j-1} S$ is independent of the prefix
+value. In the coordinate model the constraints already factor by
+block, so $A_j$ is a coordinate fiber. In the linear model all
+local affine sets are allowed. The sum of the $t_j$ is $M-K$.
+
+For type $i$ sample a position uniformly among its $B_i$ blocks
+independently of $Y$, and let $Q_i$ be the resulting law of
+$(Y_j,A_j)$. Its first marginal is exactly $P_i$. The chain rule
+and two relaxations of the conditioning give
+\[
+ \HH(Y)=\sum_j\HH(Y_j\mid Y_{<j})
+ \le\sum_j\HH(Y_j\mid A_j)
+ \le\sum_i B_i\HH_{Q_i}(X_i\mid A_i).
+\]
+The last step discards the identity of the sampled position within
+the type. This proves \eqref{eq:fiber}, including the case of maps
+mixing different blocks.
+\end{proof}
+
+\paragraph{Converse for a prescribed budget.}
+For a fixed plan it suffices to union bound over the listed fibers
+and types, multiplying their size bounds for nonzero words by
+$q_B$. With high probability only types with $F_B\ge r_B-o(1)$
+exist, by Lemma~\ref{lem:nu}. For the rest the probability of a hit
+with $W/B\le u+o(1)$ is at most
+\begin{equation}\label{eq:product}
+ \min\{1,\ 2^{-B(\cost(u)-\tau-o(1))}\},
+\end{equation}
+where the vanishing entropy tolerance can be chosen, for
+example, as $B^{-1/3}$. Indeed a sequence of intersections
+violating the required upper bound on $G_B$ by a fixed amount
+would have a subsequential limit feasible in \eqref{eq:time}
+with strictly larger objective. When the limiting feasible set is
+empty there are eventually no such intersections. This argument
+is uniform in the plan. Random plans independent of the subcode
+obey the same bound after averaging. For an exact hit one restricts
+instead to the shrinking neighbourhood from Lemma~\ref{lem:nu}
+to obtain \eqref{eq:product} with $u=u_*$. The probability of
+exceptional codes is added separately. These arguments prove the
+two converse claims, since $\cost(u)\le\tau$ is equivalent to
+$\DD(\tau)\le u$.
+
+For any fixed $\epsilon>0$ the conditional probability of an exact
+hit by $2^{B(E_*-\epsilon)}$ rounds tends to zero in probability
+over the code by Markov's inequality. This also supplies the lower
+bound on the conditional expected waiting time. For $E_*=0$ the
+trivial lower bound of one round suffices.

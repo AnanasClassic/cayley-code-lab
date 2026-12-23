@@ -1,0 +1,17 @@
+{
+  "CD102_tensor": 22,
+  "CD102_tensor_direct": 55,
+  "CD20_tensor_direct": 149,
+  "C_tensor": 1,
+  "D102_tensor": 4,
+  "S_direct": 0,
+  "S_tensor": 98,
+  "composite_obstructions": 31,
+  "limit_arithmetic": 226,
+  "limit_proper": 197,
+  "pairs": 275,
+  "panels": 285,
+  "prime_lengths": 15,
+  "prime_pairs": 18,
+  "rows": 671
+}

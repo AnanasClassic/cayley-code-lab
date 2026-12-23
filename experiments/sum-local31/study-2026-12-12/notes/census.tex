@@ -1,0 +1,133 @@
+\input{style}
+\renewcommand{\docname}{Covers by information blocks}
+\renewcommand{\docsection}{Binary linear codes and cyclic shifts}
+\hypersetup{pdftitle={Optimal block covers and a census of low-weight words in five quasi-cyclic codes}}
+\newcommand{\orb}{\mathcal O}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\bbin}[2]{\binom{#1}{#2}}
+\begin{document}
+\color{ink}
+\paperhead{Coding theory \enspace / \enspace exact search \enspace / \enspace 13 December 2026}
+{Optimal block covers and low-weight\\words in five quasi-cyclic codes}
+{A finite counting problem, two independent enumerations and controlled comparisons}
+
+\noindent\textbf{Abstract.}
+Consider an $[\ell m,m]$ binary code in which each of $\ell$ disjoint
+blocks is an information set. A permutation group acts simultaneously
+and transitively on their positions. We count block queries sufficient
+to find every word of weight at most $W$, up to this action. We solve
+the fixed covering problem under the sole constraint of common block
+parity and give an exact refinement for the family of all codes with
+the specified action. For a cyclic group the refinement splits by
+polynomial gcd, including at even lengths. We prove a sharp bound on
+the cost of generating representatives by a prefix test. Two programs
+agree on the first two nonzero weights and multiplicities of five
+codes published by K.~Kumar. In particular we find $A_{35}=1378$ and
+$A_{37}=1218$ for the specified codes of lengths 159 and 174.
+We determine their full coordinate permutation groups. On a separate
+panel of 160 codes, accounting for parity in every earlier block
+reduces the number of distance checks by 17.6\% relative to accounting
+for the parity of the sum.
+
+\section{Model and scope}
+Let $C$ be the nullspace of a binary check matrix. Its minimum distance
+is the least Hamming weight $d$ of a nonzero word, and $A_t$ denotes
+the number of words of weight $t$. We use disjoint information sets,
+as in the Brouwer--Zimmermann method and its extensions~\cite{bz}.
+The existence of a partition into $\ell$ such sets is the higher-order
+complementary information set property of Carlet et al.~\cite{cis}.
+We further require the same permutation $\gamma$ in every block to
+preserve $C$, for all elements of a transitive group
+$\Gamma\le S_m$. We assume $m,\ell\ge2$.
+
+Write $V=\FF_2^m$. Projecting to the first block identifies $C$ with
+$V$, so its words have the form
+\[
+                  (y,A_2 y,\ldots,A_\ell y).
+\]
+Each $A_i$ is invertible and commutes with every $\gamma\in\Gamma$.
+Conversely these two properties suffice. The row functional
+$\one^\top A_i$ is nonzero and invariant under $\Gamma$.
+Transitivity makes it $\one^\top$. Hence every nonzero word has
+positive block weights of the same parity. The argument also allows
+arbitrary invertible transitions preserving this functional when the
+action is trivial and parity is given separately.
+
+\paragraph{Question.}
+A query chooses a block and a $\Gamma$-orbit of nonzero values in that
+block. A representative determines the word and hence its entire orbit.
+Which fixed set of queries suffices for \emph{all} codes in the family,
+using a specified $W$? This is a covering problem. A program given a
+particular $H$ can exploit extra equations, choose queries adaptively,
+or test groups of messages in one operation. Our optima apply to the
+number of queries in the stated model. They do not bound CPU time.
+\input{cis-proof}
+\input{cis-rings}
+\input{cis-data}
+\input{cis-table}
+
+\clearpage
+\section{Limits and provenance}
+The cyclic prefix test, the original codes, their design groups and
+their distances have prior sources. The two counts absent from the source
+are for the exact published generators. Other codes with the same
+parameters may have different spectra. We make no assertion about
+unpublished work, priority, or the optimal distance at any length.
+A comparison of arithmetic counts for a fixed target does not give a
+speed ratio for a general solver. The panel omits the problem of
+recovering a block order after an arbitrary coordinate permutation.
+A code with no verified simultaneous shift requires another algorithm.
+
+\paragraph{Three different costs.}
+For a fixed target the charge in Theorem~\ref{thm:all} counts one
+query per chosen block orbit. A prefix scan may evaluate several
+representatives of that orbit. The adaptive search may also visit
+layers above the eventual target before it finds a good word. The
+archive separates the static counts, the adaptive counts and the
+timed runs. In these five examples the reference prefix runs for
+counting happened to use the static totals at $W=d$. This agreement
+need not persist after changing the information blocks or the code.
+
+\paragraph{Scope for further reductions.}
+The gap between the last two columns of Table~\ref{tab:charges}
+is largest at length 159. The two columns describe models that know
+different symmetries. To translate the smaller count into a practical
+algorithm one needs a generator of representatives for the affine
+action that is cheap per generated element. Canonicalizing each
+already generated cyclic message under every multiplier still pays
+for producing the larger list. Further gains from linear relations
+between blocks would require using the actual transition matrices
+before deciding which messages to query.
+
+\begingroup\small
+\renewcommand{\refname}{References and source data}
+\begin{thebibliography}{9}
+\setlength\itemsep{.2em}
+\bibitem{bz} S. Bouyuklieva and I. Bouyukliev.
+An extension of the Brouwer--Zimmermann algorithm for calculating the minimum
+weight of a linear code. \emph{Mathematics} 9 (2021), 2354.
+\dlink{10.3390/math9192354}.
+\bibitem{cis} C. Carlet, F. Freibert, S. Guilley, M. Kiermaier, J.-L. Kim and P. Solé.
+Higher-order CIS codes. \arx{1406.4547}.
+\bibitem{cameron} P. J. Cameron. \href{https://webspace.maths.qmul.ac.uk/p.j.cameron/notes8.pdf}{IPM course, Notes 8}.
+Orbit counts on subsets and inclusion maps.
+\bibitem{dup} S. Duplichan.
+A database of binary cyclic codes for constructions, and 666 improved binary linear codes.
+\arx{2612.07889}, Theorem 1 and reference 3. See also
+\emph{An exact minimum-distance algorithm for binary cyclic codes} in
+\dlink{10.5281/zenodo.24792742}.
+\bibitem{biz} M. T. L. Bizley.
+\href{https://www.actuaries.org.uk/system/files/documents/pdf/0055-0062.pdf}{Derivation of a new formula for the number of minimal lattice paths \ldots}
+\emph{J. Inst. Actuaries} 80 (1954), 55--62.
+\bibitem{kum} K. Kumar.
+\href{https://generalised.si/research/candidate-binary-codes}{Candidate binary linear codes of lengths 111 to 174}.
+Generalised Superintelligence, GSI-R-0017, 16 November 2026. Data files, tables of codes
+and verification section.
+\bibitem{leon} J. S. Leon.
+Computing automorphism groups of error-correcting codes.
+\emph{IEEE Trans. Inform. Theory} 28 (1982).
+\dlink{10.1109/TIT.1982.1056498}.
+\end{thebibliography}
+\endgroup
+\end{document}

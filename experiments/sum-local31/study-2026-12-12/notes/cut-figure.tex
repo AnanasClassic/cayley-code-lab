@@ -1,0 +1,46 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=8.5mm,y=6.9mm,font=\small\sffamily]
+ \foreach \y in {0,...,7}{
+   \node[muted] at (\y,0) {\y};
+ }
+ \node[anchor=west,deep,font=\small\sffamily\bfseries] at (-.52,.98)
+       {Gap before the selected position};
+ \foreach \j/\b in {1/8,2/6,3/4,4/2,5/0}{
+  \node[muted] at (-1,-\j) {$\j$};
+  \foreach \y in {0,...,7}{
+   \ifnum\y<\b \def\shade{paleblue}\else \def\shade{paleorange}\fi
+   \fill[\shade] (\y-.48,-\j-.48) rectangle (\y+.48,-\j+.48);
+  }
+ }
+ \node[muted] at (-1,0) {$j$};
+ \draw[ink,very thick,rounded corners=1.2pt] (7.5,-.5)--(7.5,-1.5)--(5.5,-1.5)--(5.5,-2.5)--(3.5,-2.5)--(3.5,-3.5)--(1.5,-3.5)--(1.5,-4.5)--(-.5,-4.5)--(-.5,-5.5);
+ \draw[thick,deep] (1,-1)--(2,-2)--(2,-3);
+ \draw[thick,rust] (6,-4)--(7,-5);
+ \draw[thick,ink,dashed] (2,-3)--(6,-4);
+ \foreach \x/\y/\a/\fillcolor in {1/1/2/deep,2/2/4/deep,2/3/5/deep,6/4/10/rust,7/5/12/rust}
+    \node[fill=\fillcolor,circle,inner sep=.8pt,text=white,minimum size=5.1mm,font=\sffamily\bfseries\footnotesize] at (\x,-\y){\a};
+ \begin{scope}[xshift=7.65cm]
+  \node[deep,anchor=west,font=\small\sffamily\bfseries] at (-.7,.98){Records by split rank};
+  \node[anchor=north west,inner sep=0pt] at (-.64,.42){
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{@{}rrrr@{}}
+   $j$ & \textcolor{deep}{Left} & \textcolor{rust}{Right} & Total\\
+   \midrule
+   1 & 8 & 5 & 13\\
+   2 & 21 & 20 & 41\\
+   3 & 20 & 21 & 41\\
+   4 & 5 & 8 & 13\\
+   \midrule
+   All & 54 & 54 & \textbf{108}
+  \end{tabular}};
+  \node[anchor=west] at (-.7,-4.83){$\textcolor{deep}{(2,4,5)}\ \vert\ \textcolor{rust}{(10,12)}$};
+ \end{scope}
+\end{tikzpicture}
+\caption{A cut for $m=12$, $t=5$. The circled numbers are selected
+coordinates. Their gaps are $(1,2,2,6,7)$. The dark boundary gives
+thresholds $(8,6,4,2,0)$. The support changes sides between ranks
+three and four. The table counts the records needed for the entire
+layer.}
+\label{fig:cut}
+\end{figure}

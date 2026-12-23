@@ -26,6 +26,13 @@
 
 [Сравнение на 31 матрице](experiments/common-benchmark/README.md) · [каталог матриц и эталонов](experiments/common-benchmark/catalog.csv) · [единый CLI, исходники, матрицы и журналы](artifacts/Linear-codes-common-benchmark.zip). Шесть фиксированных методов, выбор на 16 матрицах и отдельная проверка на семи новых CALGO и восьми новых плотных кодах 100 × 200.
 
+## Декабрьские исследования
+
+- [SUM и local31, 12–16 декабря](experiments/sum-local31/README.md) — два собственных метода поиска слова минимального веса: отчёты, черновики заметок, код.
+- [Нижние границы сложности, 16–18 декабря](experiments/linear-code-theory/README.md) — исследовательская записка с доказательствами и проверки.
+- [SUM Linear против Sisyphus, 16 декабря](experiments/sum-linear-vs-sisyphus/README.md) — скорость, память, сравнение на равном времени.
+- [Коды с доказанными расстояниями, 22–23 декабря](experiments/proven-distances/README.md) — конструкции, каталог, проверка меток.
+
 ## Результаты
 
 | Условие | Наблюдение |

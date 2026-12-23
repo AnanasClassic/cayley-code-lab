@@ -1,0 +1,73 @@
+﻿source,mode,labels,families,n,nk,triples,rate_bins,pairs_rate,rows_rate,delta_bins,rows_delta,row_label_den,rows_nk_delta,rows_nkd
+C,direct,A+B,mixed/other,128,140,140,0 1 2 3 4 5 6 8,272,668,0 1 2 3 4 5,224,224,0,0
+C,direct,A,mixed/other,128,140,140,0 1 2 3 4 5 6 8,272,668,0 1 2 3 4 5,56,56,0,0
+C,tensor on target nk only,A+B,construction,1,1,1,4,55,115,0,17,224,0,0
+C,tensor on target nk only,A,construction,1,1,1,4,55,115,0,17,56,0,0
+C,sum on target nk only,A+B,construction,2,12,14,2 3 4 5,231,580,0 1,158,224,6,0
+C,sum on target nk only,A,construction,2,12,14,2 3 4 5,231,580,0 1,56,56,0,0
+C,plotkin on target nk only,A+B,construction,0,0,0,,0,0,,0,224,0,0
+C,plotkin on target nk only,A,construction,0,0,0,,0,0,,0,56,0,0
+D102,direct,A+B,cyclic only,99,1183,1806,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6,224,224,207,207
+D102,direct,A,cyclic only,99,1183,1806,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6,56,56,39,39
+D102,tensor on target nk only,A+B,construction,2,4,6,2 3 4,166,442,0 1,158,224,0,0
+D102,tensor on target nk only,A,construction,2,4,6,2 3 4,166,442,0 1,56,56,0,0
+CD102,direct,A+B,mixed/other,177,1313,1942,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6,224,224,207,207
+CD102,direct,A,mixed/other,177,1313,1942,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6,56,56,39,39
+CD102,tensor on target nk only,A+B,construction,11,22,28,2 3 4 5,231,580,0 1,158,224,1,0
+CD102,tensor on target nk only,A,construction,11,22,28,2 3 4 5,231,580,0 1,56,56,1,0
+CD102,sum on target nk only,A+B,construction,50,110,684,2 3 4 5 6 7,261,657,0 1,158,224,74,3
+CD102,sum on target nk only,A,construction,50,110,684,2 3 4 5 6 7,261,657,0 1,56,56,8,3
+CD102,plotkin on target nk only,A+B,construction,1,1,2,5,65,138,0,17,224,0,0
+CD102,plotkin on target nk only,A,construction,1,1,2,5,65,138,0,17,56,0,0
+D20,direct,A+B,cyclic only,258,15107,57451,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,207,207
+D20,direct,A,cyclic only,258,15107,57451,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,39,39
+D20,tensor on target nk only,A+B,construction,68,124,641,1 2 3 4 5 6 7,275,671,0 1,158,224,18,4
+D20,tensor on target nk only,A,construction,68,124,641,1 2 3 4 5 6 7,275,671,0 1,56,56,6,4
+CD20,direct,A+B,mixed/other,258,15176,57579,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,207,207
+CD20,direct,A,mixed/other,258,15176,57579,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,39,39
+CD20,tensor on target nk only,A+B,construction,68,130,698,1 2 3 4 5 6 7,275,671,0 1,158,224,24,4
+CD20,tensor on target nk only,A,construction,68,130,698,1 2 3 4 5 6 7,275,671,0 1,56,56,6,4
+CD20,sum on target nk only,A+B,construction,79,152,3892,2 3 4 5 6 7,261,657,0 1,158,224,98,10
+CD20,sum on target nk only,A,construction,79,152,3892,2 3 4 5 6 7,261,657,0 1,56,56,24,10
+CD20,plotkin on target nk only,A+B,construction,36,52,594,2 3 4 5 6 7,261,657,0 1,158,224,7,6
+CD20,plotkin on target nk only,A,construction,36,52,594,2 3 4 5 6 7,261,657,0 1,56,56,7,6
+C_A,direct,A+B,mixed/other,36,38,38,0 1 2 3 4 5 6 8,272,668,1 2 3 4 5,207,224,0,0
+C_A,direct,A,mixed/other,36,38,38,0 1 2 3 4 5 6 8,272,668,1 2 3 4 5,39,56,0,0
+C_A,tensor on target nk only,A+B,construction,0,0,0,,0,0,,0,224,0,0
+C_A,tensor on target nk only,A,construction,0,0,0,,0,0,,0,56,0,0
+D102_small,direct,A+B,mixed/other,60,122,125,0 1 2 3 4 5 6 7,275,671,2 3 4 5 6,66,224,0,0
+D102_small,direct,A,mixed/other,60,122,125,0 1 2 3 4 5 6 7,275,671,2 3 4 5 6,0,56,0,0
+D102_small,tensor on target nk only,A+B,construction,1,2,2,2,42,156,1,141,224,0,0
+D102_small,tensor on target nk only,A,construction,1,2,2,2,42,156,1,39,56,0,0
+S,direct,A+B,cyclic only,256,10296,21697,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,0,0
+S,direct,A,cyclic only,256,10296,21697,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,0,0
+S,tensor on target nk only,A+B,construction,56,98,360,1 2 3 4 5 6 7,275,671,0 1,158,224,5,3
+S,tensor on target nk only,A,construction,56,98,360,1 2 3 4 5 6 7,275,671,0 1,56,56,5,3
+S,sum on target nk only,A+B,construction,78,150,1201,2 3 4 5 6 7,261,657,0 1,158,224,13,5
+S,sum on target nk only,A,construction,78,150,1201,2 3 4 5 6 7,261,657,0 1,56,56,13,5
+S,plotkin on target nk only,A+B,construction,31,45,210,2 3 4 5 6 7,261,657,0,17,224,7,4
+S,plotkin on target nk only,A,construction,31,45,210,2 3 4 5 6 7,261,657,0,17,56,7,4
+CS,direct,A+B,mixed/other,256,10316,21728,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,0,0
+CS,direct,A,mixed/other,256,10316,21728,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,0,0
+CS,tensor on target nk only,A+B,construction,56,102,389,1 2 3 4 5 6 7,275,671,0 1,158,224,5,3
+CS,tensor on target nk only,A,construction,56,102,389,1 2 3 4 5 6 7,275,671,0 1,56,56,5,3
+SL,direct,A+B,cyclic only,256,10313,21714,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,39,39
+SL,direct,A,cyclic only,256,10313,21714,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,39,39
+SL,tensor on target nk only,A+B,construction,56,98,360,1 2 3 4 5 6 7,275,671,0 1,158,224,5,3
+SL,tensor on target nk only,A,construction,56,98,360,1 2 3 4 5 6 7,275,671,0 1,56,56,5,3
+CSL,direct,A+B,mixed/other,256,10333,21745,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,39,39
+CSL,direct,A,mixed/other,256,10333,21745,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,39,39
+CSL,tensor on target nk only,A+B,construction,56,102,389,1 2 3 4 5 6 7,275,671,0 1,158,224,5,3
+CSL,tensor on target nk only,A,construction,56,102,389,1 2 3 4 5 6 7,275,671,0 1,56,56,5,3
+CSL,sum on target nk only,A+B,construction,78,150,1318,2 3 4 5 6 7,261,657,0 1,158,224,13,5
+CSL,sum on target nk only,A,construction,78,150,1318,2 3 4 5 6 7,261,657,0 1,56,56,13,5
+CSL,plotkin on target nk only,A+B,construction,31,45,210,2 3 4 5 6 7,261,657,0,17,224,7,4
+CSL,plotkin on target nk only,A,construction,31,45,210,2 3 4 5 6 7,261,657,0,17,56,7,4
+CSLX,direct,A+B,mixed/other,256,10552,22160,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,224,224,39,39
+CSLX,direct,A,mixed/other,256,10552,22160,0 1 2 3 4 5 6 7 8 9,275,671,0 1 2 3 4 5 6 9,56,56,39,39
+CSLX,tensor on target nk only,A+B,construction,63,119,548,1 2 3 4 5 6 7,275,671,0 1,158,224,7,3
+CSLX,tensor on target nk only,A,construction,63,119,548,1 2 3 4 5 6 7,275,671,0 1,56,56,7,3
+CSLX,sum on target nk only,A+B,construction,78,150,1364,2 3 4 5 6 7,261,657,0 1,158,224,13,5
+CSLX,sum on target nk only,A,construction,78,150,1364,2 3 4 5 6 7,261,657,0 1,56,56,13,5
+CSLX,plotkin on target nk only,A+B,construction,31,45,210,2 3 4 5 6 7,261,657,0,17,224,7,4
+CSLX,plotkin on target nk only,A,construction,31,45,210,2 3 4 5 6 7,261,657,0,17,56,7,4

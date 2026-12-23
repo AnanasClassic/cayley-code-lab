@@ -1,0 +1,203 @@
+\section{An optimal schedule under common parity}
+First require coverage of every tuple of nonzero block values of
+common parity and total weight at most $W$, for $0\le W\le\ell m$.
+The tuple need not occur in a code. Let $c(t)$ be the number of
+orbits of $t$-subsets under $\Gamma$. A query hits a tuple when the
+specified block value is in the specified orbit. We may instead
+charge $c(t)$ for scanning the entire layer by a prescribed
+representative generator, including duplicate representatives. In
+that interpretation the available actions are entire layer scans.
+
+\newpage
+\begin{lemma}\label{lem:prefix}
+Within any class of values that may be combined arbitrarily across
+blocks, suppose the admissible weights are $t_1<\cdots<t_h$ with
+costs $c(t_i)>0$. Some optimum queries whole initial segments of
+these layers separately in each block. If no block is exhausted and
+the first omitted weights are $q_1,\ldots,q_\ell$, the condition is
+$\sum_i q_i>W$. A full scan of any one block suffices.
+\end{lemma}
+\begin{proof}
+When each block misses an orbit, we can pick one of its first missed
+weight independently in each block. This gives a missed tuple of the
+smallest possible weight. Removing all queries at and above each
+first omission keeps this smallest weight unchanged. A fully scanned
+block covers all tuples of the class by itself.
+\end{proof}
+
+Consider one parity at a time, starting at $a=1$ or $2$.
+There are $h=1+\lfloor(m-a)/2\rfloor$ layers. Write
+\[
+  C(j)=\sum_{s=0}^{j-1} c(a+2s),\qquad
+  r=\max\{0,1+\lfloor(W-\ell a)/2\rfloor\},\qquad
+  r=\ell v+b,\quad 0\le b<\ell .
+\]
+
+\begin{theorem}\label{thm:balance}
+Suppose $c(t)=c(m-t)$ for $0\le t\le m$ and $c(t)$ is nondecreasing
+up to the middle. The minimum charge for this parity is
+\begin{equation}\label{eq:cost}
+    \min\left\{C(h),\;(\ell-b)C(v)+bC(v+1)\right\},
+\end{equation}
+where a term with zero coefficient is omitted. Add the two answers
+for the two parities. The hypotheses hold in particular for orbit
+counts of any permutation group on the $m$ positions.
+\end{theorem}
+\begin{proof}
+If a block is exhausted, retain just that block. Otherwise write $p_i$
+for the number of layers paid in block $i$. By Lemma~\ref{lem:prefix},
+$\sum_i p_i\ge r$. Drop surplus layers until equality holds. A balanced
+profile gives the second option in~\eqref{eq:cost}. If that option
+itself exhausts a block the first is at least as good.
+
+Suppose the largest and smallest entries $s,u$ differ by at least two.
+Set $x=a+2(s-1)$ and $y=a+2u$, so $x>y$ and $x\le m-2$.
+If $x+y\le m$, replace $(s,u)$ by $(s-1,u+1)$. The change
+$c(y)-c(x)$ is nonpositive. This step strictly decreases the sum of
+squared entries.
+If $x+y>m$, then $u>0$ and we may instead use $(s+1,u-1)$.
+Here $c(x+2)\le c(y-2)$ by symmetry and monotonicity.
+The sum $x+y$ is unchanged by repeating this second operation on the
+same pair. Until a block is exhausted the smaller entry must remain
+positive, since $x\le m-2$ excludes $y=a$. We therefore reach either
+a balanced profile or an exhausted block with no increase.
+
+For orbit counts, complementation gives symmetry. For completeness,
+on real functions on $t$-subsets let $U_t$ send a basis vector to the
+sum of all one-point extensions. A direct count gives
+\[
+ U_t^\top U_t-U_{t-1}U_{t-1}^\top=(m-2t)I.
+\]
+Use the zero operator at the lower endpoint. Hence $U_t$ is injective
+for $2t<m$. It maps invariant vectors to invariant vectors. Their
+dimensions are the orbit counts, giving the standard monotonicity
+argument~\cite{cameron}.
+\end{proof}
+
+\paragraph{First lightest block.}
+Give the blocks indices $j=0,\ldots,\ell-1$. The balanced option is
+especially simple. Scan layer $t$ in block $j$ exactly when
+\begin{equation}\label{eq:rule}
+                        \ell t+2j\le W.
+\end{equation}
+Indeed, for $t=a+2s$ this is equivalent to $\ell s+j<r$.
+Alternatively choose the first block attaining the minimum local
+weight $t$ in a candidate word. Each earlier block has weight at
+least $t+2$. The later blocks weigh at least $t$. This argument
+gives~\eqref{eq:rule} without any optimization and proves its safety
+when $W$ decreases during a run. One can use the minimum of the two
+options per parity at a fixed target. The measured program uses the
+balanced option throughout.
+
+\paragraph{Example.}
+With three blocks and $W=35$, at weight 11 we scan blocks 0 and 1.
+Block 2 would need two earlier weights at least 13, for a total of 37.
+A test using only strict inequality on the two earlier weights and
+the parity of the sum would still scan that block.
+
+\section{The cost of a cyclic prefix test}
+For a simultaneous cyclic shift, each block value is a binary
+necklace up to rotation. Denote the number of necklaces of length
+$m$ and weight $t$ by $N(m,t)$. A fast generator can tolerate some
+duplication. Write $D(m,t)$ for the number of binary strings whose
+first $i$ positions have weight at most $\lfloor it/m\rfloor$ for
+every $i$, and whose total weight is $t$.
+Rotating after a maximum of
+$m\cdot\text{prefix weight}-it$ always gives such a string.
+This is the cyclic prefix observation used in coding by
+Duplichan~\cite{dup}. Here the slope is fixed by the exact weight
+of an information block. The orbit-counting formula is
+\[
+ N(m,t)=\frac1m\sum_{e\mid\gcd(m,t)}
+       \varphi(e)\binom{m/e}{t/e}.
+\]
+It counts strings fixed under each rotation, with $\varphi$ denoting
+Euler's totient. The two endpoint layers have count one in both models.
+
+\begin{theorem}\label{thm:dyck}
+For $0<t<m$ put $g=\gcd(m,t)$. Then
+\begin{equation}\label{eq:sharp}
+       \frac1m\binom mt\le N(m,t)\le D(m,t)
+             \le\frac{1}{m-g+1}\binom mt .
+\end{equation}
+The last equality holds precisely when $g=1$ or
+$\min(t,m-t)=g$. The sequence $D(m,t)$ is symmetric, and for
+$0<t<m/2$ one has
+\[
+           D(m,t)\le \binom m{t+1}/m\le N(m,t+1),
+\]
+with equality throughout exactly when $m=2t+1$.
+\end{theorem}
+\begin{proof}
+The first two inequalities follow by counting orbit sizes and
+using the rotation above. Reversal followed by complementation
+gives symmetry.
+Put $m=Lg$, $t=pg$, $q=L-p$, and $B_i(p)=\binom{Li}{pi}$.
+We use the rational path formula of Bizley~\cite{biz},
+\begin{equation}\label{eq:biz}
+      D(Lg,pg)=[z^g]\exp\left(\sum_{i\ge1}
+                     B_i(p)\frac{z^i}{Li}\right).
+\end{equation}
+To see this directly, split a constrained path at every return to
+the boundary. Returns can occur only at multiples of $L$, since
+$\gcd(p,L)=1$. If $P(z)$ counts nonempty pieces with no intervening
+return, the series for paths is $1/(1-P)$. Its logarithm counts a
+path with $j$ pieces with weight $1/j$.
+Among all $B_i(p)$ unrestricted strings, a string with $j$ maxima of
+the prefix discrepancy at indices $0,\ldots,Li-1$ has exactly $j$
+admissible starting indices. Each resulting path has $j$ pieces.
+Weight each pair of string and admissible starting index by $1/j$.
+The total is $B_i(p)$, and each constrained path has $Li$ inverse
+pairs, including when it has a short period. This proves~\eqref{eq:biz}.
+
+For fixed $L,g$ divide~\eqref{eq:biz} by $B_g(p)$. Each term in
+the exponential expansion is a positive constant independent of
+$p$ times $\prod_j B_{i_j}(p)/B_g(p)$ for a composition of $g$.
+Merge the parts two at a time. At each merge of $a,b\ge1$ the
+factor in this quotient is
+\[
+ \frac{B_a(p)B_b(p)}{B_{a+b}(p)}
+    =\frac{F(p)F(q)}{F(L)},\qquad
+             F(z)=\binom{(a+b)z}{az}.
+\]
+The sequence $F$ is strictly log-convex. Indeed, up to a constant
+the ratio $F(z+1)/F(z)$ is
+\[
+ \frac{\prod_{i=1}^{a+b}(z+i/(a+b))}
+      {\prod_{i=1}^{a}(z+i/a)\prod_{i=1}^{b}(z+i/b)}.
+\]
+Sort the shifts in numerator and denominator. Each numerator shift
+is at most its denominator counterpart, by
+$\lfloor(a+b)x\rfloor\ge\lfloor ax\rfloor+\lfloor bx\rfloor$
+for $0\le x\le1$. The first inequality is strict. Thus this ratio
+is strictly increasing for $z\ge0$. Every merge factor is maximized
+at $p=1$ or $p=L-1$, strictly so at these endpoints relative to
+the interior. When $g>1$ a term with a merge occurs.
+
+At $p=1$ count zeros as $+1$ and ones as $-(L-1)$. Prepending one
+zero turns a constrained path into a strictly positive path of sum
+one. Among all rotations of any such multiset there is precisely
+one strictly positive start, just after the last minimum of partial
+sums before the end. Therefore $D(Lg,g)=\binom{Lg+1}g/(Lg+1)$.
+Dividing by $B_g(1)$ gives $1/(m-g+1)$, proving the bound and
+the equality cases.
+Finally $m-2t$ is a positive multiple of $g$ when $0<t<m/2$.
+Thus $m(m-2t-1)\ge(m-t)(g-1)$, strictly unless $m-2t=1$.
+This is exactly the required comparison with the next binomial
+coefficient using~\eqref{eq:sharp}.
+\end{proof}
+
+\begin{corollary}
+For a positive optimum in the common-parity model, the cheaper of
+the balanced and complete scans per parity with the prefix test
+costs less than twice the minimum number of cyclic queries.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:balance} applies to $D$, including $D(m,0)=D(m,1)=1$.
+For any interior layer $D/N\le m/(m-g+1)<2$. Apply this bound
+to the schedule that is optimal for $N$ and then optimize for $D$.
+The layerwise constant is sharp in the limit. At $t=m/2$ the upper
+bound is attained and the terms $e>1$ in the necklace formula have
+sum at most $m2^{m/2}$ before the division by $m$, negligible compared
+with $\binom{m}{m/2}$.
+\end{proof}

@@ -1,0 +1,20 @@
+{
+  "H8_ambient": {
+    "nullity": 1,
+    "rank": 11448,
+    "vars": 11449
+  },
+  "independent_plotkin": 57,
+  "nonzero_direct_sums": [
+    384,
+    385,
+    496,
+    536
+  ],
+  "zero_positions": [
+    361,
+    437,
+    448,
+    487
+  ]
+}

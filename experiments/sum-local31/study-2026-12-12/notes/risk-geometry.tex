@@ -1,0 +1,149 @@
+\section{Coordinated coordinate projections}
+\label{sec:geometry}
+A mask is an $m$-element subset of the $n$ coordinates. For
+$0\le a\le m$, a round with one mask calls a search which,
+on completion, finds every short word with at most $a$ ones in
+that mask. It may also establish membership in the known span
+instead of returning the word if only the final span matters.
+For a uniform mask the inclusion probability at weight $d$ is
+\begin{equation}
+  p(d)=\frac{\sum_{i=0}^a \binom mi\binom{n-m}{d-i}}{\binom nd}.
+  \label{eq:hyp}
+\end{equation}
+Throughout, an impossible binomial coefficient is zero.
+
+We may group $b$ masks into a round. Fix their relative geometry
+beforehand and apply a single fresh uniform permutation of $[n]$
+to all $b$ masks. Let $F_d$ count the $d$-subsets having at least
+$a+1$ points in \emph{each} fixed mask. The exact probability of
+hitting a particular word in at least one mask is then
+$1-F_d/\binom nd$. This is nonincreasing with $d$ by taking nested
+prefixes of a random permutation. Thus the value at $D$ works
+in Theorem~\ref{th:rank}. A round counts as complete only if
+every constituent search finishes. No independence of the masks
+within the round is used. If $F_D=0$, a completed round covers
+every support deterministically. Taking complements of the masks
+then gives a general covering design with intersection requirement
+$D-a$ on all $D$-sets~\cite{montecalvo}. We also optimize the
+number of misses when full coverage is impossible.
+
+\subsection{An exchange and its consequences}
+Associate to each coordinate $i$ a set $A_i\subseteq[b]$ of masks
+containing it. Its load is $|A_i|$.
+
+\begin{lemma}[Separating nested columns]\label{lem:separate}
+Suppose two coordinates have types $A\subset B$ where
+$|B\setminus A|\ge2$. Move one index from $B\setminus A$ out
+of $B$ and into $A$. Every mask keeps its size and $F_d$ cannot
+increase, simultaneously for every $d$. Different thresholds
+may be used in different masks.
+\end{lemma}
+\begin{proof}
+Supports containing zero or two of the coordinates have identical
+counts in all masks. Fix the remaining $d-1$ coordinates of a
+support that contains just one. If a deficit of at least two
+remains in any mask, neither choice can complete a miss. Otherwise
+let $K$ be the set of masks whose demand for a miss is one short.
+The number of choices that complete a miss before the exchange is
+$\Ind_{K\subseteq A}+\Ind_{K\subseteq B}$. The new types have
+intersection $A$ and union $B$. If both new types contain $K$,
+both old ones did too. If one does, $B$ did. This proves the
+inequality after summing over the other coordinates.
+\end{proof}
+
+Each exchange decreases the sum of squared loads by at least two.
+In particular, if $bm\le n$, a terminal configuration is disjoint:
+a column of load at least two would imply an empty column.
+If $b(n-m)\le n$, a terminal configuration has disjoint
+complements by the same reasoning with a full column. These
+constructions are optimal for every $d$ and $a$.
+
+\begin{corollary}[Two masks]\label{cor:two}
+For two masks of size $m$ the minimum feasible overlap
+$o=\max(0,2m-n)$ minimizes $F_d$. In fact, for
+$\max(0,2m-n)<u\le m$, the excess misses at overlap $u$
+relative to $u-1$ equal
+\begin{equation}
+ \sum_{j=0}^{a}
+ \binom{u-1}j\,\binom{m-u}{a-j}^{\!2}
+               \binom{n-2m+u-1}{d-1-2a+j}.
+ \label{eq:overlap-increment}
+\end{equation}
+\end{corollary}
+\begin{proof}
+In the proof of the lemma take an unused column and a shared one.
+Exactly one miss is lost when the remaining $d-1$ positions
+meet each mask in exactly $a$ positions. Split those positions
+into $j$ shared ones, two sets of $a-j$ exclusive ones, and the
+positions outside the union.
+\end{proof}
+
+In particular the best pair cannot be worse in hit probability
+than two independent draws. The latter average the same miss
+count over all overlaps. This comparison alone gives no prediction
+of total time to termination, including the last batch, the cost
+of individual masks, interruptions and pilot work.
+
+\begin{theorem}[Three masks]\label{th:three}
+For three equal-sized masks an optimum for $F_d$ exists with
+loads differing by at most one. For $n<3m<2n$ put $y=3m-n$.
+Up to row and coordinate permutations it suffices to search
+\[
+  \max(0,y-m)\le z_1\le z_2\le z_3,\qquad z_1+z_2+z_3=y .
+\]
+Use $z_i$ columns in the two masks other than $i$ and
+$m-y+z_i$ columns only in mask $i$. Given $d$ and a common
+threshold $a$, an optimal triple can be found with
+$O(d n^2+\operatorname{poly}(d))$ integer arithmetic operations
+for $d\ge1$.
+\end{theorem}
+\begin{proof}
+For at most three masks, any two columns whose loads differ
+by at least two are comparable. Apply Lemma~\ref{lem:separate}
+until no such pair remains. The two outer ranges were settled
+above. In the middle range the terminal loads are one and two.
+There are $y$ double columns since the total load is $3m$.
+The row sums give the claimed single-column counts, and all
+vectors of counts satisfying the constraints are realizable.
+
+For each type $A$ with count $w_A$, let $x_A$ be the number of
+selected positions of that type. We have
+\begin{equation}
+ F_d=\sum_{\substack{\sum_A x_A=d\\
+             \sum_{A\ni i}x_A>a\ \text{for all }i}}
+                   \ \prod_A\binom{w_A}{x_A}.
+ \label{eq:types}
+\end{equation}
+There are six possible nonempty types here. As a function of
+$(z_1,z_2)$ with $z_3=y-z_1-z_2$, this is a polynomial of total
+degree at most $d$. It can be evaluated at any grid point in a
+number of operations polynomial in $d$. Write $l=\max(0,y-m)$.
+If $y-3l<d$, enumerate the feasible points directly. Otherwise
+evaluate on the triangle $(l+i,l+j)$ for $i,j\ge0$, $i+j\le d$,
+temporarily omitting the sort restriction. This determines all
+mixed forward differences of total order at most $d$ at $(l,l)$.
+Advance one row at a time by Pascal addition on the differences,
+at cost $O(d^2)$ per row. Within a row, advance a univariate
+table with $O(d)$ additions per point. Since $d\le n$, this has
+the claimed total cost. The count excludes the bit complexity of
+large integers.
+\end{proof}
+
+\paragraph{Example.}
+Take $n=30$, $m=14$, $d=8$ and $a=3$. The terminal triples
+described by the theorem give 19 parameter choices.
+The extreme $(0,0,12)$ misses 495\,495 supports and the symmetric
+$(4,4,4)$ misses 513\,180. The minimum, 469\,260, occurs at
+$(1,1,10)$. Equalizing the coordinate loads therefore leaves
+a nontrivial optimization of the pair intersections.
+
+\paragraph{Checking the finite calculations.}
+The reference program enumerated every triple of equal-sized masks
+up to a common permutation of coordinates for $n\le11$, retaining
+the row labels. It compared 62\,015 combinations of cell counts,
+weights and thresholds with direct integer counts, with literal
+support enumeration on 10\,912 cases through $n=8$. In 1\,952
+parameter settings the optimum agreed with
+Theorem~\ref{th:three}. An additional 500 checks compared the
+forward-difference algorithm with enumeration of its entire
+reduced grid. The tests also check~\eqref{eq:overlap-increment}.

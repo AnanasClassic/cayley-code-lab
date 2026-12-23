@@ -1,0 +1,5 @@
+n=24 k=12 independent codes=128 seed=171224 excluded full-rank codes=1
+d hist [(1, 1), (2, 10), (3, 49), (4, 68)]
+pools containing the designated minimum in an independent quartet = 10
+mask coverage random=0.496834 ranked=0.483764 diff=-0.013070 paired_se=0.010561
+probability of choosing an extendible pair random=0.005859 ranked=0.001953 diff=-0.003906 paired_se=0.002376

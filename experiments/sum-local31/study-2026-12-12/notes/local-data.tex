@@ -1,0 +1,277 @@
+\section{Extending the search to local constraints}
+\label{sec:localdata}
+
+A block of dependent coordinates may leave a visible trace even
+when no two generator columns agree. The solver searches for
+checks of weight at most ten in the row space of $H$. It tests
+the input rows, then individual rows and pairs in systematic
+presentations of the check space. There are up to 20 passes,
+stopping after four if no small check is found. Every fourth pass
+for $n\ge256$ favours columns occurring in earlier checks.
+The solver processes detected checks in increasing order of weight,
+retaining independent extensions. It visits positions on their
+supports in that order, resolving ties at random, and takes
+independent generator columns up to the prescribed cap.
+The resulting set $F_0$ and its closure are used as in
+Section~\ref{sec:complement}. A missed check can change the
+search policy. It cannot invalidate a word, since the method still
+uses a generator of the original code and checks the output on $H$.
+
+\subsection{How many fixed positions should the lists use?}
+
+The third panel has $322\le n\le563$ and $109\le k\le252$.
+We add checks to globally coupled random parents. We include
+disjoint checks of sizes 2, 3, 4, 6, 8 and 10, varying sizes,
+a common position in multiple checks, overlapping supports,
+small Hamming blocks, two linked checks, a group with an inserted
+word, and parents without added checks. There are 18 new matrices
+per group. Across the 648 starts on the twelve modified groups,
+the solver used its local rule 621 times, including 37 of 54 runs
+on checks of size ten. All 54 starts on unmodified parents used
+the plain fallback.
+
+We used 78 earlier matrices to select configurations at 0.72
+seconds, with two starts per matrix. For each of three fractions
+of $F_0$ retained in the lists we selected one of four tables and
+one of two caps on $|F_0|$. The caps are half of $k$ or no additional
+restriction, always leaving at least 12 mobile positions. Retaining
+no fixed rows is called \emph{short}, retaining half is \emph{partial},
+and retaining them all is \emph{full}. At each restart partial
+draws a new random subset of fixed rows. The leading score of
+partial on the tuning set motivated its use as the main comparator.
+The \emph{plain} control tunes only the table, and \emph{copies}
+is the earlier policy restricted to repeated coordinates.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrlr@{}}
+\toprule
+Budget & Pair & First & Second & Difference and 95\% interval & Holm $p$\\
+\midrule
+$10^8$ slots & Partial, random & 56.48 & 60.88 & $-1.050\ [-1.168,-.918]$ & $<.001$\\
+$10^8$ slots & Partial, mixed & 56.48 & 56.30 & $+.046\ [+.012,+.081]$ & .034\\
+$10^8$ slots & Full, plain$^*$ & 56.69 & 60.22 & $-.822\ [-1.025,-.585]$ & $<.001$\\
+3 seconds & Partial, plain & 51.50 & 53.99 & $-.573\ [-.761,-.368]$ & $<.001$\\
+3 seconds & Partial, short & 51.50 & 51.60 & $-.017\ [-.050,+.017]$ & .704\\
+3 seconds & Partial, full & 51.50 & 51.56 & $-.012\ [-.044,+.019]$ & .704\\
+3 seconds & Partial, copies & 51.50 & 53.29 & $-.413\ [-.600,-.209]$ & .003\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The weights are raw means over 234 matrices, differences in
+percentage points. The slot comparisons use the same direct
+table with 32 slots per bucket and threshold 19 for both methods.
+The asterisk distinguishes the matched pair from the separately
+tuned full and plain arms. In each of the 702 matrix--seed blocks
+the matched methods agree on table sizes, insertions and queries
+per basis. The audit also checks 4\,212 native and scalar pairs
+of histories through their common complete bases.
+
+\paragraph{Separating two mechanisms.}
+Random uses equally many fixed positions chosen without reference
+to local checks. Partial wins, ties and loses on 205, 23 and 6
+matrices at equal slot count. Mixed keeps the same positions as
+partial but allows the entire residual to participate in filtering.
+The performance ordering reverses with the budget. At equal slot
+count mixed is slightly better. Partial processes 2.85 times as
+many slots per second in geometric mean, interval $[2.63,3.08]$.
+At three seconds partial has mean 51.50 versus 52.27 for mixed.
+One explanation for the cost of mixed is that a large part of
+the residual is constant on the mobile subcode and yields little
+filtering. Sampling outside the closure reduces full checks.
+
+\paragraph{Transfer and limitations.}
+Removing the pair and unmodified groups leaves 198 matrices.
+In this secondary comparison partial attains 51.62 versus 53.94
+for plain. On the full panel, scalar builds give 52.89 versus
+55.15. However, the comparison to simple shortening is inconclusive,
+as is the comparison to keeping every fixed row.
+There is also a substantial adverse case. In the inserted group
+the first coordinates are paired in local triples so that an
+inserted even-weight word pays nothing on the added positions.
+Partial loses to plain on 13 of these 18 matrices, with mean
+50.85 versus 35.78. Such a word can have many active information
+positions on $F_0$ despite a low overall weight. Any allocation
+that relies solely on fixing this set is vulnerable.
+
+
+\subsection{Projecting an independent subset of the local closure}
+\label{sec:protect}
+
+A large $b$ in \eqref{eq:projection} makes lifting costly. Given
+$T$, choose an independent subset $E$ of the \emph{columns of $H$}
+in $T$, in random greedy order, of size
+$\min(\operatorname{rk}H_T,r-64)$ for $r\ge64$. Then restriction
+to the complement of $E$ is injective on the original code.
+Indeed the difference of two words with the same restriction is
+supported on $E$, so independence forces it to vanish. Consequently
+the projected dimension is exactly $k$, and at least 64 residual
+coordinates remain. Randomly choosing a new $E$ changes which
+part of the local weight is absent from the first test.
+
+The test panel crosses five local constructions (pairs, triples,
+checks of size five, mixed sizes, row and column checks of grids)
+with eight insertion conditions and nine parent configurations.
+This gives 360 new matrices, $356\le n\le635$, $130\le k\le255$.
+The \emph{close} group inserts a word of weight 0 or 3 outside the
+designed local block. The \emph{near} group uses outside weights
+7, 12 and 16. The remaining conditions put roughly two thirds
+of the design weight outside, put the entire word outside, or
+make no insertion. We call these three the \emph{rest}. The
+detected closure can differ from the designed block. Targets
+are weights of actual inserted words and may exceed the distance.
+
+The joint method adds two stages before partial. First, for
+$b\le17$ it searches the layers of projected weight zero on
+the complement of $T$, extending through weight four when $b\le8$
+and $r-\operatorname{rk}H_T\ge32$. For larger $b$ it examines
+singles and pairs on 256 bases of the subcode supported in $T$.
+This is the \emph{inner} stage. Second, it selects $E$ four times,
+examining singles and pairs on 256 bases per projection, with
+12 pivot proposals per update and a threshold of 16 on the sum
+of the information weight and the weight on a residual sample
+of up to 64 bits. Successful candidates are lifted explicitly.
+Both stages together have a time cap of half the budget after
+detection, ending by 70\% of the total time. The entire computation
+including the final partial search has a budget of 1.75 seconds.
+A \emph{raw} comparison takes $E=T$ and uses the general lifting
+rule of Section~\ref{sec:complement}. All 3\,240 paired
+scalar histories agreed with the native ones up to the last
+common complete basis of the main search.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrlr@{}}
+\toprule
+Set & Comparison & Joint & Other & Difference and 95\% interval & Holm $p$\\
+\midrule
+All & Partial & 43.00 & 48.28 & $-1.253\ [-1.388,-1.122]$ & $<.001$\\
+All & Plain & 43.00 & 55.66 & $-2.910\ [-3.097,-2.719]$ & $<.001$\\
+Near & Partial & 44.24 & 49.38 & $-1.255\ [-1.569,-.954]$ & $<.001$\\
+Near & Plain & 44.24 & 55.36 & $-2.583\ [-2.957,-2.215]$ & $<.001$\\
+Near & Raw & 44.24 & 44.48 & $-.050\ [-.094,-.016]$ & $<.001$\\
+Near & Inner only & 44.24 & 49.38 & $-1.255\ [-1.569,-.954]$ & $<.001$\\
+\midrule
+Near$^*$ & Random & 60.90 & 63.95 & $-.854\ [-1.451,-.292]$ & .010\\
+Near$^*$ & No deletion & 60.90 & 64.29 & $-.927\ [-1.530,-.358]$ & .010\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last two rows compare the result immediately before the main
+search with the filter disabled. Every run in those rows examines
+exactly $512\binom{k+1}{2}$ candidates in four batches, on average
+10\,532\,352 full checks. The random comparison deletes equally many
+independent coordinates drawn from the entire matrix. No deletion
+uses the original code directly. Each comparison includes the same
+initial and inner stages. Mean total time before the main search
+is 0.219, 0.219 and 0.220 seconds, respectively.
+
+\paragraph{Rare successes and typical losses.}
+At matched work the directed projection attains the target or
+better in 104 of 405 near runs, versus one run for each control.
+Yet on mean weight per matrix it wins on only 41 of 135 matrices
+and loses on 94 against each control. Its few large improvements
+are enough to decrease the mean. This distinction matters when
+designing a policy for new inputs. At the full time budget the
+combination wins, ties and loses on 46, 86 and 3 near matrices
+against partial. It reaches 148 targets versus 29.
+Over all 945 starts with an inserted word it reaches 488 versus
+146. The gains concentrate in close (mean 37.00 versus 50.41)
+and near. In the rest there are 133 ties and two losses, with means
+45.763 and 45.758. These last subgroup results are descriptive.
+An exploratory fourfold increase in projection steps yielded
+180 targets in near, with mean 42.95 there. This makes the longer
+allocation an important comparator for subsequent experiments.
+
+\subsection{Selecting records by their known local weight}
+
+We next compare the local-cost choices on the same underlying
+walk. For $m$ mobile and $q$ fixed rows assigned to one side,
+put $s=\lfloor\alpha q+1/2\rfloor$. Each side retains
+$\binom{m+s+1}{2}$ records from all singletons and pairs on
+its $m+q$ rows. The \emph{records} rule takes the cheapest records
+under the known cost $a$. The alternatives select $s$ fixed
+rows at random or take the $s$ cheapest individual rows, then
+use all records induced by those and the mobile rows. We apply
+each rule to a split that respects the components of $D$
+(\emph{joined}) and a random split (\emph{loose}). Within a
+component-respecting split the known part of the final weight
+is additive. Ties in ordering records are randomized. A new
+split is generated for each restart.
+
+For each of the six combinations we gave four kernels and
+$\alpha\in\{.25,.50,.75\}$ the same tuning budget on the same
+78 development matrices as before. Both records rules selected
+$\alpha=.25$, threshold 18 and eight nearby buckets
+of eight slots each. These buckets are selected in order of
+Hamming weight of the address difference, breaking ties by
+integer order. Both cheapest-row alternatives also selected these
+settings. The random-row control chose these settings under the
+joined split and a different direct table with $\alpha=.75$ under
+the loose split. Fixed-work contrasts use the settings of the
+records rule on both sides. Timed contrasts allow separate tuning.
+
+The last test panel has 288 new matrices of lengths 336 to 738
+and dimensions 121 to 277. There are 16 examples per construction.
+The thirteen earlier constructions are repeated at changed
+parameters. Five additions use grids, cycle edges, triple copies,
+irregular intersections and nested binary blocks. We verified
+8\,640 pairs of matched lock and table counts and 5\,184 scalar
+prefix comparisons. The clock includes all setup and list construction.
+We include all ten planned contrasts.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrlr@{}}
+\toprule
+Split & Control & Records & Control & Difference and 95\% interval & Holm $p$\\
+\midrule
+\multicolumn{6}{@{}l}{At $10^8$ slot comparisons}\\
+Joined & Random rows & 66.92 & 67.04 & $-.025\ [-.043,-.007]$ & .057\\
+Joined & Cheap rows & 66.92 & 67.00 & $-.017\ [-.034,+.0005]$ & .204\\
+Loose & Random rows & 67.06 & 67.19 & $-.025\ [-.043,-.007]$ & .059\\
+Loose & Cheap rows & 67.06 & 67.13 & $-.014\ [-.031,+.004]$ & .285\\
+\midrule
+\multicolumn{6}{@{}l}{At 2.5 seconds}\\
+Joined & Random rows & 61.47 & 61.61 & $-.027\ [-.043,-.012]$ & .010\\
+Joined & Cheap rows & 61.47 & 61.55 & $-.017\ [-.033,-.0005]$ & .204\\
+Loose & Random rows & 61.49 & 61.84 & $-.067\ [-.093,-.042]$ & $<.001$\\
+Loose & Cheap rows & 61.49 & 61.53 & $-.010\ [-.025,+.005]$ & .285\\
+Joined & Partial & 61.47 & 61.64 & $-.033\ [-.058,-.008]$ & .085\\
+Loose & Partial & 61.49 & 61.64 & $-.029\ [-.055,-.002]$ & .185\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At equal time both variants improve on separately tuned random
+row selection. None of the four matched slot comparisons rejects
+at the 5\% family level. Under the joined split, records processes
+0.994 times as many slots per second as random rows and 0.995
+times as many as cheap rows in geometric mean. The observed benefit
+over cheap rows is small and uncertain after the ten-test
+adjustment. On the 80 cases from the five added constructions,
+joined records has mean 62.13 versus 62.55 for partial and 72.70
+for plain. But on the sixteen adverse insertions it has 61.15
+versus 56.63 for plain. These descriptive comparisons reinforce
+the need to protect directions that fixing rows removes.
+
+\section{Conclusions and limitations}
+
+On these panels the large effect belongs to recognizing dependent
+coordinates and deciding which part of the code to search. The
+locality of a good word can reverse the preferred decision.
+Erasing independent columns in the suspected region creates a
+complementary search with unique lifts. In the targeted stress
+test its gain in the mean coexists with a loss on most matrices
+when it is used alone. The simpler rule that selects cheap rows
+remains competitive with more detailed selection of records.
+
+The model guarantees concern first moments, survival in a single
+table and a fixed-word diagnostic. They do not predict the hitting
+time of a correlated pivot walk. The experiments use finite
+synthetic panels, single-thread CPU implementations, and budgets
+of a few seconds. Estimating the prevalence of the adverse case
+in a given application and adapting the time split without a known
+target remain open.

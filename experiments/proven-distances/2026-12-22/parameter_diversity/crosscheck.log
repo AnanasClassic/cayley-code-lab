@@ -1,0 +1,10 @@
+support all 676880 OK
+support no_rep 510767 OK
+checked slices plotkin 6
+checked slices sum 8
+checked slices tensor 10
+window tensor 23432 OK; d at n=256: [4, 8]
+window sum 412092 OK; d at n=256: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 20]
+window plotkin 54445 OK; d at n=256: [2, 4, 8]
+window bch_rule 61697 OK; d at n=256: [16, 32]
+PASS: independent n,d supports, common window, overlaps, sample hashes.

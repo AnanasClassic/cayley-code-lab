@@ -1,0 +1,49 @@
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{Источники и проверка происхождения данных}
+\begingroup
+\small
+\renewcommand{\refname}{Источники и проверка происхождения данных}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{5.5pt}
+\bibitem{dkp}
+I. Dumer, A. A. Kovalev, L. P. Pryadko.
+\href{https://arxiv.org/pdf/1611.07164\#page=6}{Distance verification for classical and quantum LDPC codes}.
+Раздел III.D, с.~6, (14)–(16). Покрытие носителей и оценка сложности на границе Гилберта–Варшамова.
+\bibitem{distance}
+J. Hao, H. Huang, G. Livshyts, K. Tikhomirov.
+\href{https://arxiv.org/pdf/1912.12833\#page=2}{Distribution of the minimal distance of random linear codes}.
+Теоремы 1.1 и 1.2, с.~2–3. Распределение минимального расстояния случайного кода. Более слабая достаточная здесь оценка доказана в лемме~\ref{lem:band}.
+\bibitem{hoeffding}
+W. Hoeffding.
+\href{https://www.cs.rpi.edu/academics/courses/spring06/random/hoefding.pdf\#page=17}{Probability inequalities for sums of bounded random variables}.
+JASA, 58 (1963), 13–30. Раздел 6, теорема 4, (6.2) для выборки без возвращения. Хвостовые оценки в разделе 2, (2.1)–(2.3).
+\bibitem{stern}
+J. Stern.
+\href{https://doi.org/10.1007/BFb0019850}{A method for finding codewords of small weight}.
+Coding Theory and Applications, LNCS 388 (1989), 106–113. Исходная идея разбиения и сравнения проекций. Явный подсчёт размеров списков приведён в следующей работе.
+\bibitem{cc}
+A. Canteaut, F. Chabaud.
+\href{https://www.rocq.inria.fr/secret/Anne.Canteaut/Publications/Canteaut_Chabaud98.pdf\#page=5}{A new algorithm for finding minimum-weight words in a linear code} (сокращённое название).
+\href{https://doi.org/10.1109/18.651067}{IEEE Trans. Information Theory, 44(1), 1998, 367–378}. Раздел III.A об обменах и III.B, (2), с.~371 о цене списков и числе совпадений.
+\bibitem{os}
+R. Overbeck, N. Sendrier.
+\href{https://doi.org/10.1007/978-3-540-88702-7_4}{Code-Based Cryptography}.
+Post-Quantum Cryptography, 2009. С.~110, рис.~3 и текст перед формулой (2). Обзор, использованный только для сопоставления правила выбора ширины.
+\bibitem{ss}
+R. Schroeppel, A. Shamir.
+\href{https://doi.org/10.1137/0210033}{A $T=O(2^{n/2})$, $S=O(2^{n/4})$ algorithm for certain NP-complete problems}.
+SIAM J. Computing, 10(3), 1981. Предшествующий приём экономии памяти на четырёх списках в другой задаче.
+\bibitem{ez}
+A. Esser, F. Zweydinger.
+\href{https://eprint.iacr.org/2022/1329.pdf\#page=20}{New time-memory trade-offs for subset sum}.
+Раздел 4, алгоритм 3. См. также \href{https://iacr.org/submit/files/slides/2023/eurocrypt/eurocrypt2023/57/slides.pdf\#page=11}{иллюстрацию группировки в докладе авторов}. Аналогия касается организации перечисления. Условия на порядок вставок, ранг и массу решений проверены отдельно.
+\bibitem{vardy}
+A. Vardy.
+\href{https://doi.org/10.1109/18.641542}{The intractability of computing the minimum distance of a code}.
+IEEE Trans. Information Theory, 43(6), 1997, 1757–1766. Постановка для худшего случая, используется только для разграничения задач.
+\end{thebibliography}
+\endgroup
+\minor{Локальные первичные материалы}
+{\small\raggedright В \code{linear-bounds.zip} проверены текст \code{bounds.tex} и вложенный архив \code{area600-research.zip}.\par Для сравнения использованы \code{protocol.md}, \code{capacity.md}, исходники \code{sum8192.cpp}, \code{model.cpp}, \code{area.cpp} и \code{experiment.py}, а также сохранённые таблицы.\par SHA-256 и числа строк зафиксированы в \code{results/inputs.json}. Подробности пересчёта приведены в \code{checks/inputs.py} и \code{checks/parameters.py}.
+
+Проверка приоритета ограничена перечисленными работами. Новизна оценок относительно всей литературы не утверждается.\par}

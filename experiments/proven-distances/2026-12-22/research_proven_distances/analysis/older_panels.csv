@@ -1,0 +1,6 @@
+﻿panel,rows,pairs,open,stated_exact,audited_A,linked_frame_frozen,linked_by_parent,unique_spaces,audited_statuses
+PAPER140,140,140,140,130,38,0,0,140,"{""A2"": 38, ""B1"": 92, ""C1"": 10}"
+EXTRA31,31,17,31,23,0,0,0,31,"{""B1"": 10, ""B1-derived"": 3, ""B1-local"": 5, ""B2"": 5, ""C1"": 8}"
+COMMON48,192,192,192,0,17,208,216,192,"{""A2"": 17, ""C1"": 175}"
+SEALED,96,96,0,0,0,,,,"{""unopened"": 96}"
+SCALE360,360,18,360,0,0,0,0,360,"{""no label audit"": 360}"

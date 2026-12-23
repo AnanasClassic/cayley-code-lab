@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "veildev000",
+    "n": 618,
+    "k": 309,
+    "r": 309,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128215,
+    "params": {
+      "extra": 0,
+      "shown": "967191148108bc34db8401736dff1ea7ae6edaa2f5cc5211484ac956eb651a77",
+      "J": 3,
+      "L": 6,
+      "source": "polhold000"
+    },
+    "sha256": "6451ac2317fac2caf34b078ff6e1a37c75a0ebffedf2f8ba7419a9f9d42dbfe1",
+    "rref_sha256": "497f1289d49b7cc1791e694d59bb33be8dbff424150cb4ed21f33d6eef25250d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev001",
+    "n": 973,
+    "k": 556,
+    "r": 417,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128216,
+    "params": {
+      "extra": 0,
+      "shown": "5084b73100b110bde7956448e8932d49e54cbf6aab2e031c92bf09e79c1213b8",
+      "J": 3,
+      "L": 7,
+      "source": "polhold003"
+    },
+    "sha256": "eb4f43c735cc093f36ab5ce31e46e3f0ee00dd81e49adbbd82a626ee4f2339a7",
+    "rref_sha256": "a6e8eedfd897e346fbe6af3b52e8dd974244063652da9db086b25a739abb1c41",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev002",
+    "n": 791,
+    "k": 321,
+    "r": 470,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128217,
+    "params": {
+      "extra": 19,
+      "shown": "6715d00a89361a6c72dd27b5aaf6d28e4070f218a099e12199142e67197391e9",
+      "J": 4,
+      "L": 7,
+      "source": "polhold006"
+    },
+    "sha256": "5bf2b4c1e13a98636493628757043edb45b8645c50609890de2d9dbac8e06603",
+    "rref_sha256": "0b13f1dddba8350c0dcedc8a6fdc5e40b3270f27299a4f5db24f87cb4972b590",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev003",
+    "n": 664,
+    "k": 289,
+    "r": 375,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128218,
+    "params": {
+      "extra": 44,
+      "shown": "faf65921532f663b6cedf2c61e214408174cf5ffdd041a04dc12c3930ff5346f",
+      "J": 4,
+      "L": 8,
+      "source": "polhold009"
+    },
+    "sha256": "3eb5c6debe6b17fe6010a6ac474f857dcfcd428e1405daa64f6d38538e0f7ca5",
+    "rref_sha256": "f977f4bf9a6bd11baf7c83705d8d1cf9b81c4bc7af626de51e0bf469b22e35d9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev004",
+    "n": 1010,
+    "k": 607,
+    "r": 403,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128219,
+    "params": {
+      "extra": 0,
+      "shown": "8a87236aadaf62377e96b0b78b53991c3483c0085b8b7fbfc728c684621a326e",
+      "J": 4,
+      "L": 10,
+      "source": "polhold012"
+    },
+    "sha256": "31268cdbce60b0e731eb37eabb881bc51cfac78f25c76c3cba3099c7c19e66c1",
+    "rref_sha256": "d9429baf071b00a2b022fb5fbe15e693772e70d76977b6f3f0cef19c4419bfe3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev005",
+    "n": 712,
+    "k": 267,
+    "r": 445,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128220,
+    "params": {
+      "extra": 0,
+      "shown": "d35d8c1a271b3edc14035b144361a59dca68e98ba4c1b38de8098d9448da912c",
+      "J": 5,
+      "L": 8,
+      "source": "polhold015"
+    },
+    "sha256": "1815618fac6c6986921aac0f19ae0554f8ee8ce198eb8a064c6c677a823895e5",
+    "rref_sha256": "062ce0a4b6f19c3ee30968780f08b9a1711a55836d2bb801c679ff9553d83eb5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev006",
+    "n": 670,
+    "k": 316,
+    "r": 354,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128221,
+    "params": {
+      "extra": 19,
+      "shown": "78b860ccd0324cf36330af1c4d4d74f8370e4b21045e85225d1d4d02d3058e30",
+      "J": 5,
+      "L": 10,
+      "source": "polhold018"
+    },
+    "sha256": "5d293d0d1498d279dc5a585af7f30762cd4aece5ac4362eb186b54757a321414",
+    "rref_sha256": "b13030762ce323ae16b5565ef641e3ff338de1dc6111154b562934d1371c93f7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev007",
+    "n": 979,
+    "k": 490,
+    "r": 489,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128222,
+    "params": {
+      "extra": 44,
+      "shown": "4e677b311566ae121c183cdc473144bc2492214a9aa17ced10e942d693543a3c",
+      "J": 5,
+      "L": 11,
+      "source": "polhold021"
+    },
+    "sha256": "5e7117c3f936e3f75d1223ab7855abe62f888450d0a6f7b73336158ed0670c14",
+    "rref_sha256": "3a1ac6e749b41868cecc8ac8a632492f4d2b7348c127f8793d88418dfbf08f30",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev008",
+    "n": 830,
+    "k": 333,
+    "r": 497,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128223,
+    "params": {
+      "extra": 0,
+      "shown": "540454593b4b73a94d212c3c5bee06604d13de2ec739f90e4904e04b29ad8ed6",
+      "J": 6,
+      "L": 10,
+      "source": "polhold024"
+    },
+    "sha256": "2451788961efe41a7f3c66655e1a4e4a3806b07a9e4cfec5504e07234211462c",
+    "rref_sha256": "9404ffe6d087a677e356c90d0c9b0758f31117ff4f90424588d800b56bc19180",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev009",
+    "n": 979,
+    "k": 356,
+    "r": 623,
+    "stage": "veildev",
+    "family": "switched",
+    "seed": 17128224,
+    "params": {
+      "extra": 0,
+      "shown": "48c9952999e46d9c1fd7b8f4439c3bb0fd9231a717923c25785fdebc05aaf8ac",
+      "J": 7,
+      "L": 11,
+      "source": "polhold027"
+    },
+    "sha256": "e11f365f092e1806e9ca9d0068de0ec231a712ec80d159b134a2eab9b9bff97a",
+    "rref_sha256": "2199248c537098808ca5ab16563f55106f88d24d3e2fe796dbd6fcb1a0da38a2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev010",
+    "n": 618,
+    "k": 311,
+    "r": 307,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128225,
+    "params": {
+      "extra": 0,
+      "shown": "9b06190b93ac1b1da3e668cf5a4742a5d6982f0fa8ddab3b72d80bff06ca47c8",
+      "J": 3,
+      "L": 6,
+      "source": "polhold030"
+    },
+    "sha256": "9532cba0c3784fabc38cf07738a988942253945fb521eee563b9a9e8e13c0ec6",
+    "rref_sha256": "d7138d86fb9091c6351178655aca865dc035c6cfd95dd6bc1f49e6b398a138ba",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev011",
+    "n": 973,
+    "k": 539,
+    "r": 434,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128226,
+    "params": {
+      "extra": 19,
+      "shown": "f8aaeaa86169488756b3bb10d9a5b0d07ede3c6b5cfc0b3d524fdd6e006d3ca9",
+      "J": 3,
+      "L": 7,
+      "source": "polhold033"
+    },
+    "sha256": "d2af701c2f3a98e04ebac0682de07007bae8c41b2971f0ee790ba428362adbe2",
+    "rref_sha256": "40e254fe35bb3e0c22cfdf33f6750738fde12baf219f53a8aecfa6e7d452f56c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev012",
+    "n": 791,
+    "k": 298,
+    "r": 493,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128227,
+    "params": {
+      "extra": 44,
+      "shown": "f05014a94cf3d32c421ea2c25644d3544aec744e81a6a1ff88b85fe2d63cc314",
+      "J": 4,
+      "L": 7,
+      "source": "polhold036"
+    },
+    "sha256": "6fcca1d7d4756ede049ea696b54ce5dca3119261164a78cb889fc215515ef083",
+    "rref_sha256": "10d289a0f5e6f0dc27db57308fbfc2eaae6822e25df9f8a14869b3925b85b25e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev013",
+    "n": 664,
+    "k": 335,
+    "r": 329,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128228,
+    "params": {
+      "extra": 0,
+      "shown": "44bfb638bf050e7910af32d7b7590abb305a2574c267c7ff288da6c47ab7806e",
+      "J": 4,
+      "L": 8,
+      "source": "polhold039"
+    },
+    "sha256": "71d12bfef0d075c62bdc2b34b618f32a3d101bfa6315f186c0cd0b8d4e6ef252",
+    "rref_sha256": "16df87083dcc92d5c5f6ade3eef7c048101d5bbf1e2cbd8b4a2d25217472a13b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev014",
+    "n": 1010,
+    "k": 609,
+    "r": 401,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128229,
+    "params": {
+      "extra": 0,
+      "shown": "f5c40f2652e77653088e67eeee37950347d0770b20837ef5c4dc400b2eef3486",
+      "J": 4,
+      "L": 10,
+      "source": "polhold042"
+    },
+    "sha256": "82d4e884b72ec797b3a11add96a301d8962194d6b133791ce5870544a5016627",
+    "rref_sha256": "415d6e5e701716da55d1151919f33c509667eddf1907b143b1e33d0ab96f5d64",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev015",
+    "n": 712,
+    "k": 252,
+    "r": 460,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128230,
+    "params": {
+      "extra": 19,
+      "shown": "986759db64664276943060d603f0697836a645958d564ad4c6903456480a15ed",
+      "J": 5,
+      "L": 8,
+      "source": "polhold045"
+    },
+    "sha256": "b7f7c2c6f160b6149151968311ac3e1101217c408b961aa016c27b59db32a4c5",
+    "rref_sha256": "6dad55494b50de753fd9976460d8e7e41184250ddf15d17f2a5ab1e46f5bb7d3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev016",
+    "n": 670,
+    "k": 295,
+    "r": 375,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128231,
+    "params": {
+      "extra": 44,
+      "shown": "a158b02635d87fc60bb132bf2be785de63eccb6eadb3322b1f56037ec7b69dcf",
+      "J": 5,
+      "L": 10,
+      "source": "polhold048"
+    },
+    "sha256": "c8af11d4af5a182a99231a967d6fdc1caf1cf8ec678b92775e046bfa44b08912",
+    "rref_sha256": "d45868c05cd2edc9288420679f17f5b8dcb1beba98067cb1c04c6ef5ca8c1536",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev017",
+    "n": 979,
+    "k": 538,
+    "r": 441,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128232,
+    "params": {
+      "extra": 0,
+      "shown": "645a732a5e4fe54d39c4d229408215395f2791dc6837f9354a1b5e94f5c4b2f0",
+      "J": 5,
+      "L": 11,
+      "source": "polhold051"
+    },
+    "sha256": "f73f1544c347cd815e4866832a765cf5315b8f27b140c07b4fc63d01d1d035be",
+    "rref_sha256": "153aec60b04da1abcf512302b9f694f779b2170f2aaa77f09322db5d5aedd0c0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev018",
+    "n": 830,
+    "k": 337,
+    "r": 493,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128233,
+    "params": {
+      "extra": 0,
+      "shown": "b335d0e386e4c86c791b216f6ac6b57e6f3f2874ad289c450a05fabd15a5d45d",
+      "J": 6,
+      "L": 10,
+      "source": "polhold054"
+    },
+    "sha256": "b04d2097b1566db72943bd1e3d89f934f48c58ec286dd5c56973c2dc9ee56bb9",
+    "rref_sha256": "86707c1e068e567cc2f4dc7706d2983680a1eaefac87c63c6d90c0c80d54ec61",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev019",
+    "n": 979,
+    "k": 343,
+    "r": 636,
+    "stage": "veildev",
+    "family": "short",
+    "seed": 17128234,
+    "params": {
+      "extra": 19,
+      "shown": "0357892f93ca43803065ae527b5e9e81d4ac9fb6ffc86b25969310b9e494a939",
+      "J": 7,
+      "L": 11,
+      "source": "polhold057"
+    },
+    "sha256": "e936bf9b8e917c589858b82ed2c157c19459cb0ce9c752c30e2ac75a8a0c2b9a",
+    "rref_sha256": "ee83c1a2b09383d44c3f33dae1d0274e67bb8086ac2d9208cc1890401a442d21",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev020",
+    "n": 618,
+    "k": 290,
+    "r": 328,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128235,
+    "params": {
+      "extra": 19,
+      "shown": "8b9fc654ff5cf39dead9925972a9e29ce3e83d8977684cabeb4f531c53cdf385",
+      "J": 3,
+      "L": 6,
+      "source": "polhold060"
+    },
+    "sha256": "98e4b4d7d969a8a8dfa88152a53befcf646ed1c02bd9abec6906050d48175be8",
+    "rref_sha256": "ab11b056e834edda577b4ec95be2ab46307fc62936593aeccdf5a75fc839eb0e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev021",
+    "n": 973,
+    "k": 512,
+    "r": 461,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128236,
+    "params": {
+      "extra": 44,
+      "shown": "c140ead88023cfd221161c37255a6a8efc9dea977ae3f4943b2e1e9ae1cd4a01",
+      "J": 3,
+      "L": 7,
+      "source": "polhold063"
+    },
+    "sha256": "bd0459edafec5b38da0627ea338c6cd997fc70477d40eeef1aa07952cee1d0a2",
+    "rref_sha256": "e24b607b4b29c5c2803a31655ef1b7326aa1a4b2d55379c81d31b2063db91a34",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev022",
+    "n": 791,
+    "k": 339,
+    "r": 452,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128237,
+    "params": {
+      "extra": 0,
+      "shown": "2423f116e17cba967dbeadd0e53ba3303fb70c4581e1eb204af1bfeb3939dbea",
+      "J": 4,
+      "L": 7,
+      "source": "polhold066"
+    },
+    "sha256": "3c1b17e30a8a8d6ab812ad0d63a277038b48749bcaa8a2a068ef998296c07bf0",
+    "rref_sha256": "ed8c06bb4f490395d12fbdafe5bd30866e24b8093baf9a8fde182d1f4cab84bc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev023",
+    "n": 664,
+    "k": 332,
+    "r": 332,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128238,
+    "params": {
+      "extra": 0,
+      "shown": "80768dea5f411e1959425131efa57d2dc24e476d5e3db9dc931eab33c418c3f2",
+      "J": 4,
+      "L": 8,
+      "source": "polhold069"
+    },
+    "sha256": "14b609e83a2a50765d37a3cf47821471a40c23f884734cf68f50c7c43db67ba9",
+    "rref_sha256": "42b83509878cecca65625dcf2a9bdc79a6e404828779223f627bfbca8ecd8782",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev024",
+    "n": 1010,
+    "k": 587,
+    "r": 423,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128239,
+    "params": {
+      "extra": 19,
+      "shown": "c21335d74085c36f8497337cfff15c22435fb3ad71fc2b8f04961dca60c4d18e",
+      "J": 4,
+      "L": 10,
+      "source": "polhold072"
+    },
+    "sha256": "c4f437ae7d3a603770fdd576be81647b29b1d36518a760080e48bd46ff91a561",
+    "rref_sha256": "2e6690a76fafa8fe75ea6b1372cbd80a153f9e8ccbad59fb88cdb635598bbe73",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev025",
+    "n": 712,
+    "k": 223,
+    "r": 489,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128240,
+    "params": {
+      "extra": 44,
+      "shown": "8702d2e8b08837a96c6d399dcbfd2c32c845fed6d9c7ad572a864a70333c9639",
+      "J": 5,
+      "L": 8,
+      "source": "polhold075"
+    },
+    "sha256": "733d7f902b67068851d524e4e537d14c7c2d001c5d63713c63c5ceeb6e7a1ebe",
+    "rref_sha256": "a9668bc93c86850d32c7291ecdd70f0113c3458a3091c5807b10305e93000a41",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev026",
+    "n": 670,
+    "k": 335,
+    "r": 335,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128241,
+    "params": {
+      "extra": 0,
+      "shown": "cd7ee7df3997cc04da55fd1635ab225317d095cb21b99aee12e8ac0988a3f8b0",
+      "J": 5,
+      "L": 10,
+      "source": "polhold078"
+    },
+    "sha256": "1cde065fa6bf85957cb0d498523a8ecb51d2f24782a1815883da69287977ed6a",
+    "rref_sha256": "660f261b2847ee9f986f50eeccf36910996b8fe60283ba5034b4bf415e3f57ba",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev027",
+    "n": 979,
+    "k": 534,
+    "r": 445,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128242,
+    "params": {
+      "extra": 0,
+      "shown": "fd740e25c6e1085b5d06a2f8c657b163ebab1bfdd142fca80649f96b0bcc8344",
+      "J": 5,
+      "L": 11,
+      "source": "polhold081"
+    },
+    "sha256": "eac540627a18358cf1b39dc486f4a5d9cea6c882d7c388c3680374d6b5353166",
+    "rref_sha256": "28f4515f969ed9a2f4c0e82a9719108207af8a0fdf043e4b1add046b4d90e226",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev028",
+    "n": 830,
+    "k": 313,
+    "r": 517,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128243,
+    "params": {
+      "extra": 19,
+      "shown": "7ca2993ac429669bbfec66c501b3313150bb5dccf0ef0d1c607d04a0c02921fd",
+      "J": 6,
+      "L": 10,
+      "source": "polhold084"
+    },
+    "sha256": "5b2eb5b41757c995531e46560b9c2b62628aa0152559e0bae09c67c76c4723c6",
+    "rref_sha256": "ce8757e32e33b64b162f13d9ba7d4b9d817a8b925e36a8a334b329a97df65f37",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev029",
+    "n": 979,
+    "k": 312,
+    "r": 667,
+    "stage": "veildev",
+    "family": "mild",
+    "seed": 17128244,
+    "params": {
+      "extra": 44,
+      "shown": "12371275924870b1d8439af5545a83e4414e4390627c6b7e46b9467fbcee410c",
+      "J": 7,
+      "L": 11,
+      "source": "polhold087"
+    },
+    "sha256": "86fde17121f2366cd19295fe3fe12bed4ce41fce70e91219be215c6ba66b790a",
+    "rref_sha256": "8e9e890e4a72f948830629ae16f79f186da6750200de30c312029ae0301b7b1b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev030",
+    "n": 618,
+    "k": 265,
+    "r": 353,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128245,
+    "params": {
+      "extra": 44,
+      "shown": "189472c87a9157e18ae14d1b9cbcdea7730cbd1ee1168d0aaae12ce1207da5c9",
+      "J": 3,
+      "L": 6,
+      "source": "polhold090"
+    },
+    "sha256": "2577270d4094711a3dea45d19143aece8025ec12819c7eb25e2cfc27e35d5063",
+    "rref_sha256": "2e0b552f9be3fdbc4144e11d7bb85eedb28729bece7b15fec255885246f84fc6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev031",
+    "n": 973,
+    "k": 556,
+    "r": 417,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128246,
+    "params": {
+      "extra": 0,
+      "shown": "5211d4e153fdbf43c2c8ba1d957b9ee8c43622136f6cd9887e3cf33dc66443a5",
+      "J": 3,
+      "L": 7,
+      "source": "polhold093"
+    },
+    "sha256": "ec40d446909fed6870a33902bdd1cc65618241e730a7f6f5ae6a591a8b93c171",
+    "rref_sha256": "027f7dce6f3c63d86d58600f0e9c0f6e20b537092e670620b50ed8e6a111a0fd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev032",
+    "n": 791,
+    "k": 339,
+    "r": 452,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128247,
+    "params": {
+      "extra": 0,
+      "shown": "e1f9a8613271bffbf458650b3b76fe5fcc6e40b225465d74490c59a8a7b0ddad",
+      "J": 4,
+      "L": 7,
+      "source": "polhold096"
+    },
+    "sha256": "c2565e057ca0438fc7c556e99730c57e5991332140c057d791dd15e508c18788",
+    "rref_sha256": "25cd43f3733c4f854ce38a9ddb7ef13ec40e925c7d2280ad50226bdf7e4254b8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev033",
+    "n": 664,
+    "k": 313,
+    "r": 351,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128248,
+    "params": {
+      "extra": 19,
+      "shown": "8e5b260dce86d2bcb2da70b497deb8b8fd092391d280272bf189add41caefdb9",
+      "J": 4,
+      "L": 8,
+      "source": "polhold099"
+    },
+    "sha256": "f6cb91fb090dfe2c4c8456a74a0ca5a0373d2453660bf092da08ebe305aab8d3",
+    "rref_sha256": "6d787edc1aa969ea40b72af766c693830311a263a8832c266863ec7ac1a69dfe",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev034",
+    "n": 1010,
+    "k": 562,
+    "r": 448,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128249,
+    "params": {
+      "extra": 44,
+      "shown": "28ad1c1c9b9915bc6a8badad8539a5f0f711ef61921eef65b3f60c4000dcc9dd",
+      "J": 4,
+      "L": 10,
+      "source": "polhold102"
+    },
+    "sha256": "3552ea2d9b0a80517d84c08f552a40efc5b4de9474747449f66a41468bbab140",
+    "rref_sha256": "3a208524b7bc5d571395ef4e1f159735f578b6b3cbdb5683e6e4f14402428d0c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev035",
+    "n": 712,
+    "k": 267,
+    "r": 445,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128250,
+    "params": {
+      "extra": 0,
+      "shown": "83401504358b305310c9f31a3855477a964c99d66b88ce88edb412a92503b6de",
+      "J": 5,
+      "L": 8,
+      "source": "polhold105"
+    },
+    "sha256": "3cb3cc7d03ca44ee3767cbfcdac8416025a6c2ff1d7d8c0467ce169dc1394d95",
+    "rref_sha256": "e6f2ab67eb8733599853e79685b073469c0e703edae6da20f33ff7caadf452e1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev036",
+    "n": 670,
+    "k": 335,
+    "r": 335,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128251,
+    "params": {
+      "extra": 0,
+      "shown": "e4756aa64ae0c6e14128c14661c0f8c69198d993142ad8190e1586a8ad7708a8",
+      "J": 5,
+      "L": 10,
+      "source": "polhold108"
+    },
+    "sha256": "deb74510d8378e2655af2bdf03940b2ff5f34a38143d12522e99ed7aea66ef84",
+    "rref_sha256": "8f71a07459d254a2992834b5783f5a4875154e0c7671fef251cbecd698bd7dd9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev037",
+    "n": 979,
+    "k": 515,
+    "r": 464,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128252,
+    "params": {
+      "extra": 19,
+      "shown": "1738ea08f50eecc11362866bddb234681b1d2d8b7b5039ea50036dfd55084f34",
+      "J": 5,
+      "L": 11,
+      "source": "polhold111"
+    },
+    "sha256": "c23c440c9bea664755c84f51850e349972be47b89847e1ef0a94ec606e9f01f7",
+    "rref_sha256": "5aebd58247fc5909b2484a0d63f050695db0231d5b40d9c45c785d3ef773d5da",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev038",
+    "n": 830,
+    "k": 288,
+    "r": 542,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128253,
+    "params": {
+      "extra": 44,
+      "shown": "75c41ea80b2a7a1119cdf0ce1c40bbe32d0a9f653b4156a0406954d3f2d6b206",
+      "J": 6,
+      "L": 10,
+      "source": "polhold114"
+    },
+    "sha256": "4b4749e3c83a016a78ec7fa34f414883588ec8387c33a7b2b9be89f0b493e478",
+    "rref_sha256": "cd3aa7eab424899e8459540417099075948ee294831c655b2fafa92bd74d84e2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev039",
+    "n": 979,
+    "k": 356,
+    "r": 623,
+    "stage": "veildev",
+    "family": "cols",
+    "seed": 17128254,
+    "params": {
+      "extra": 0,
+      "shown": "2a3b9e5f4ef75abffb08f0b46cab6d95ad199eae4560d83b2f416bc4107e2a0c",
+      "J": 7,
+      "L": 11,
+      "source": "polhold117"
+    },
+    "sha256": "d860330798dcd29e447bb59b5bc73984dea2a49a031844f4b74f960d287b8b3e",
+    "rref_sha256": "0191e77b3afb5f5de44f879e0dc9d40527ec3fa482744b7c7d652e36192bd3e1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev040",
+    "n": 618,
+    "k": 309,
+    "r": 309,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128255,
+    "params": {
+      "extra": 0,
+      "shown": "61fc7f2d1aa594aba83f61e5d4be191ee38e64366de59a2df9138e63fa4ef8c2",
+      "J": 3,
+      "L": 6,
+      "source": "polhold120"
+    },
+    "sha256": "5697e36b94727e9d7d647f7a93feafcd6e9d33e0d978f361888a45dbbee9f436",
+    "rref_sha256": "16c3346dd8ae9cdac0babfc3b43cf562c553ef6d3fbdae87f71d0960eff28236",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev041",
+    "n": 973,
+    "k": 556,
+    "r": 417,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128256,
+    "params": {
+      "extra": 0,
+      "shown": "759e97ce5f2945f4888f8451ee1a1c43c5c50dfd837172883e3a6f43ac08faf4",
+      "J": 3,
+      "L": 7,
+      "source": "polhold123"
+    },
+    "sha256": "97eb5ef2e7a9a64453159eea30db80071fd846f208d5f5a0e3080ebc793490ef",
+    "rref_sha256": "35af7d52cb604a24bbc2051fcb010fb10a73da093b43ea1d170f491052f6fb92",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev042",
+    "n": 791,
+    "k": 321,
+    "r": 470,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128257,
+    "params": {
+      "extra": 19,
+      "shown": "90f802cc6bc44adcebe18965ce140c07e3a821e24a40b013506c4d954e5f79e5",
+      "J": 4,
+      "L": 7,
+      "source": "polhold126"
+    },
+    "sha256": "f53c11e8503388cf0226476f16c6806c7713e266b627ca5ea74554aa96830bbe",
+    "rref_sha256": "201bca8c6d25cb68b0fa66808f31497d2ab3b1d1c03aeab8afedf23c17b3dd6b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev043",
+    "n": 664,
+    "k": 289,
+    "r": 375,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128258,
+    "params": {
+      "extra": 44,
+      "shown": "2682389216bda0d311d4191b55accc4e8f6aef5e5d3a9a791879327dfb663af9",
+      "J": 4,
+      "L": 8,
+      "source": "polhold129"
+    },
+    "sha256": "2ce91069a7791c3457a1f289b2e7d728eb8b23d7650edf39eab782fe58bd66a2",
+    "rref_sha256": "0be478bc4d64ffe8153d216c5d6e479c0bed7f1b295cd814303ab123ea8433d0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev044",
+    "n": 1010,
+    "k": 607,
+    "r": 403,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128259,
+    "params": {
+      "extra": 0,
+      "shown": "2effaa4fc1fe6b137e648062c3d2592db859cdd2cfd1fe324aaa52a07248e19a",
+      "J": 4,
+      "L": 10,
+      "source": "polhold132"
+    },
+    "sha256": "26f5e7cd262fd0f3e850545787b60148486a84778415f2a73d43a1b89bd4a79d",
+    "rref_sha256": "f98062d76157d38a11bd74ceae01f0c29baa871038b9df5d1c48d2cd8ce47ce7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev045",
+    "n": 712,
+    "k": 267,
+    "r": 445,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128260,
+    "params": {
+      "extra": 0,
+      "shown": "67319f831ac9de9b43a0872741bc9b1d5a131d4ba77f76db602153d8e519c9fa",
+      "J": 5,
+      "L": 8,
+      "source": "polhold135"
+    },
+    "sha256": "d3b5dc760dd08de7bdb7d5170b0e5c5231f707d60e38785c78c14813dd469528",
+    "rref_sha256": "6404813316cfc5a080faec53fdbd9bf387ce93d372484e5f0e26c7400b05395a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev046",
+    "n": 670,
+    "k": 316,
+    "r": 354,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128261,
+    "params": {
+      "extra": 19,
+      "shown": "226a879bcaeff2f3ec95df4868e459d1b7961e12cb29b79a40b93b840be802d5",
+      "J": 5,
+      "L": 10,
+      "source": "polhold138"
+    },
+    "sha256": "c964f1f8976e8387481887709ac10f3a6e02ada7f3004aad3663b7f0b68c6ce7",
+    "rref_sha256": "a3da09c5fbcc9485f8c7953f6fe276d2d4660bf2224b1245471612a41e90dcd3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev047",
+    "n": 979,
+    "k": 490,
+    "r": 489,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128262,
+    "params": {
+      "extra": 44,
+      "shown": "f689dd237c55f87f9b821c1b1104d2d076583b0beae397408b17ccf2b84c7662",
+      "J": 5,
+      "L": 11,
+      "source": "polhold141"
+    },
+    "sha256": "1172be049d0bf0b2e72f6788b9ec1883b6df43da100c290f53992bb9fab19530",
+    "rref_sha256": "ab0fdfded796081ce103c36d408ae85947de450b19d926a5970ba6714583052a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev048",
+    "n": 830,
+    "k": 333,
+    "r": 497,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128263,
+    "params": {
+      "extra": 0,
+      "shown": "251efd0e72b999c6a03e17bcd0c57b98948446de5db6a3bc8e054e16e4de6f77",
+      "J": 6,
+      "L": 10,
+      "source": "polhold144"
+    },
+    "sha256": "03db8b29510858389839b399730a90083c3f77d4249d5e0e6b22e66aa67267df",
+    "rref_sha256": "2ee868a42a2240142b8774b13453c555e82e4b4800dde8902db64a973b853a82",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev049",
+    "n": 979,
+    "k": 356,
+    "r": 623,
+    "stage": "veildev",
+    "family": "rows",
+    "seed": 17128264,
+    "params": {
+      "extra": 0,
+      "shown": "39abc77b6f67a498c2c91dbda21800dd99aa32fe16718855c038eba58a4cc115",
+      "J": 7,
+      "L": 11,
+      "source": "polhold147"
+    },
+    "sha256": "3c9bef881b6e89d6cf0e9df0c5b9a7ea7ff698a3989326286758ca601a2672e2",
+    "rref_sha256": "19dec51c0f1f6b418c5820e842aae2243e3bd3b626f027b8e4083ae8d9f49acf",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev050",
+    "n": 618,
+    "k": 309,
+    "r": 309,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128265,
+    "params": {
+      "extra": 0,
+      "shown": "ad61e41721e0d23927f2c723e199f7cdd6640b4a4ab058bd0eec9c7fd991d68a",
+      "J": 3,
+      "L": 6,
+      "source": "polhold150"
+    },
+    "sha256": "f6ed369a3c87a40a910064d6373b68b129e6ec4ec049bdd0d6d93324dbc566a4",
+    "rref_sha256": "1db83ca3211a663d4911eb86dea4783e6756dee4883dc1d5105160ee5c331c8a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev051",
+    "n": 973,
+    "k": 537,
+    "r": 436,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128266,
+    "params": {
+      "extra": 19,
+      "shown": "faf2e356176da65c60bf0adcea2082f0b965ed6e0a0ca4a3e8c181d16f545217",
+      "J": 3,
+      "L": 7,
+      "source": "polhold153"
+    },
+    "sha256": "1944f9b6ec3ea300175a074e77bb2a6d131c246fd25c5b668b5a6a2f5710bde6",
+    "rref_sha256": "9d35d473d5358ac8a157eb529dca2da17be8e6954ced91c2957d37c51ee9a7dc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev052",
+    "n": 791,
+    "k": 295,
+    "r": 496,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128267,
+    "params": {
+      "extra": 44,
+      "shown": "4473231fdb3e70f172006e71c3e7465d39c0963bb59a3ccb8d71670e1c2cebc8",
+      "J": 4,
+      "L": 7,
+      "source": "polhold156"
+    },
+    "sha256": "5bba3caf261434a441168d0a47b021c801fbb6783e4a92821b765b6691ccbb60",
+    "rref_sha256": "249a97a68a753b5d8aa8576a48246a7861781fd0c1d2db7be80057c1efc16b46",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev053",
+    "n": 664,
+    "k": 332,
+    "r": 332,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128268,
+    "params": {
+      "extra": 0,
+      "shown": "c64ac9c717b73b26477a30eaaf23de5f5bee3b759a7747d3a45748882271ba4c",
+      "J": 4,
+      "L": 8,
+      "source": "polhold159"
+    },
+    "sha256": "70dd35d5961b4791ea11d3cd839c64169591d87d3a1646828cfcf543a1f030fe",
+    "rref_sha256": "60f254ac8bed414bf16d0e199fb4688ebe4c7d15fabe4032d92165211e697650",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev054",
+    "n": 1010,
+    "k": 606,
+    "r": 404,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128269,
+    "params": {
+      "extra": 0,
+      "shown": "ea39854bf79c2127a959e12585445ec0ec780bfe8fd2d54b46504fa9fd4ec920",
+      "J": 4,
+      "L": 10,
+      "source": "polhold162"
+    },
+    "sha256": "7f732d3bcc9625db31872fdbb4b558db22e15a3a02f01824d33270d1a65f76c8",
+    "rref_sha256": "2b093d66b408cb4948ebf3dbd9f6551826ee07f41bfd0c13daeec2f07707abf5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev055",
+    "n": 712,
+    "k": 248,
+    "r": 464,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128270,
+    "params": {
+      "extra": 19,
+      "shown": "04ce3a8c466f8074c2d33a1173801f310e3a55a8a9258e141e213882a6c76a0a",
+      "J": 5,
+      "L": 8,
+      "source": "polhold165"
+    },
+    "sha256": "ef33d519b7a8602bfdb833baa3d09afacd691132384d20414e7ca09bbab34066",
+    "rref_sha256": "05aeddd99e4887434f3b94dbb586615432ff3a87cc525f2c5c14dc438eda5745",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev056",
+    "n": 670,
+    "k": 291,
+    "r": 379,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128271,
+    "params": {
+      "extra": 44,
+      "shown": "c8eacaae05f03462b896371bffc3358d80966c40278244003ba568078393bda5",
+      "J": 5,
+      "L": 10,
+      "source": "polhold168"
+    },
+    "sha256": "2da07eb4d6f2df206e66922dba3d800605687ea692b4f4b77f852d88b4987434",
+    "rref_sha256": "109206b6a76071e646408ea3d4b4f31285db5e422f7eca8c627d7f9753ac6eb5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev057",
+    "n": 979,
+    "k": 534,
+    "r": 445,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128272,
+    "params": {
+      "extra": 0,
+      "shown": "cd1ee3719d7ebd047fb118d3cdd473656e7aba5e1b22d0ecd042c66f6075d1f0",
+      "J": 5,
+      "L": 11,
+      "source": "polhold171"
+    },
+    "sha256": "5f83435dc43c4c47a9e2c3bb93d7dde9d0840f53fc2794c8c514e517635afef8",
+    "rref_sha256": "48686cfc86b6f39294e4ecce404378a0328bb620e0573fd6b672c37a33210a49",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev058",
+    "n": 830,
+    "k": 332,
+    "r": 498,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128273,
+    "params": {
+      "extra": 0,
+      "shown": "4688960aabd28fbb2ab395952361d00218a5ffec84029fcda2d9f56f195aa3bc",
+      "J": 6,
+      "L": 10,
+      "source": "polhold174"
+    },
+    "sha256": "9196e478dec863c6161fa3d0c6c4c92e72e333ee5bf7a11762185e1e4ec10c45",
+    "rref_sha256": "2e7c78b903e1a01e01cde60cc796769f70b93dad9a6075999caf96f9e2281c4b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev059",
+    "n": 979,
+    "k": 337,
+    "r": 642,
+    "stage": "veildev",
+    "family": "both",
+    "seed": 17128274,
+    "params": {
+      "extra": 19,
+      "shown": "6520aa6b78057b02b650352709eb2dc62e6db55ee79e4ddb7e5483afc9583d35",
+      "J": 7,
+      "L": 11,
+      "source": "polhold177"
+    },
+    "sha256": "22d504ddb056aa44cc622e0295d150a89bcdea79293f8ac8e1d138eb2fdf74bf",
+    "rref_sha256": "df25f4263c880851f7f126aadf063d25d309cc77e621beff0a8e40266ad6f77f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev060",
+    "n": 618,
+    "k": 290,
+    "r": 328,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128275,
+    "params": {
+      "extra": 19,
+      "shown": "5e7b1ff79c0f9f84b9bc2a6d175bc04c8af034f569c7dff5ae91114319d32f35",
+      "J": 3,
+      "L": 6,
+      "source": "polhold180"
+    },
+    "sha256": "0572a4dd21ad915cece21cbc2527a98491c33674da343f32d383ee51633f9874",
+    "rref_sha256": "6a393e85e5ce2f35961afe50250a5bd4c1bc1be9dbccb8dcea610547529811f2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev061",
+    "n": 973,
+    "k": 512,
+    "r": 461,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128276,
+    "params": {
+      "extra": 44,
+      "shown": "7f0907a6e5d446c3b04d322dd4fee0f2915f4728aea3afb353c737c8f48a9ced",
+      "J": 3,
+      "L": 7,
+      "source": "polhold183"
+    },
+    "sha256": "189c78c109a4ed8d1157052cbc628357af380f14912bb00d5bd007f119d4bfbb",
+    "rref_sha256": "7b074ae6f71840441ac58331e38871156c8ec1f90e5e8d529392e369e59a2655",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev062",
+    "n": 791,
+    "k": 339,
+    "r": 452,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128277,
+    "params": {
+      "extra": 0,
+      "shown": "8ea27434dd1206532a978e1465bb7eb92baf5b10359a0bd84b02e633530d2547",
+      "J": 4,
+      "L": 7,
+      "source": "polhold186"
+    },
+    "sha256": "517a99af8e91175dadc381e295b84de451a1f6dd941f792f2709a025a309d9e7",
+    "rref_sha256": "1f534dad7c19947fe530c67fac2e21c5fd4099a713ac220367718250611f1823",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev063",
+    "n": 664,
+    "k": 332,
+    "r": 332,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128278,
+    "params": {
+      "extra": 0,
+      "shown": "76651dd9eb218496ce030e6ab8a02d32bd3fc05b8e3964a6af9a7cbbba204d45",
+      "J": 4,
+      "L": 8,
+      "source": "polhold189"
+    },
+    "sha256": "e7740227f56cffbfbe46f05c842bb07ce8f2f1a10f897c59af0d4d18cabd0c1c",
+    "rref_sha256": "e8dd290cc4fba271a02118271b292a79bf65c500a030b45f908001ddf7295e71",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev064",
+    "n": 1010,
+    "k": 587,
+    "r": 423,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128279,
+    "params": {
+      "extra": 19,
+      "shown": "a73433954f0f04298df5d0048fe2e5aa681ae3b2f9cc813e20a5999d322123db",
+      "J": 4,
+      "L": 10,
+      "source": "polhold192"
+    },
+    "sha256": "47944d59ff74df74fe9c994dc3a1a3e0360458866fec95fe50b2b3e3b7316a61",
+    "rref_sha256": "8f35897b8a7b78118b02be4e3e4cacda32882d4cc09c75e9e7279fdd7b6b9647",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev065",
+    "n": 712,
+    "k": 223,
+    "r": 489,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128280,
+    "params": {
+      "extra": 44,
+      "shown": "448c8aa9da5dd98b9e06325b8fcaddf7807fde6c31390a150b5a1974386e9e1e",
+      "J": 5,
+      "L": 8,
+      "source": "polhold195"
+    },
+    "sha256": "3e0ff82bd4febc28675067a213e172c58f6945a23c73014fde600c56b18a6ee9",
+    "rref_sha256": "1a23892a482d2c9b0172fdeeaf77f41c671932928ce5a184042f3a3721800093",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev066",
+    "n": 670,
+    "k": 335,
+    "r": 335,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128281,
+    "params": {
+      "extra": 0,
+      "shown": "da78b6b76b28cd27a545afa2da07b9205ca7a8232e5c7787790c1b158f46acf8",
+      "J": 5,
+      "L": 10,
+      "source": "polhold198"
+    },
+    "sha256": "497e10f05295f9472cdb95322f29e9a8872e700d7072fe1351d377a3144aa19e",
+    "rref_sha256": "a2501589fa01e65e891a1cfcb9a06dba4c5c9321fdc655f7cdd72813bc9274ef",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev067",
+    "n": 979,
+    "k": 534,
+    "r": 445,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128282,
+    "params": {
+      "extra": 0,
+      "shown": "b0732f38bbf22e1bf20107fc1d286a4ef4fa77f875a4512e87e9a73a1e5da7db",
+      "J": 5,
+      "L": 11,
+      "source": "polhold201"
+    },
+    "sha256": "cc5d41c31896217f9e68b2081889255ab6bef12d7e6b3cd161b8322980897436",
+    "rref_sha256": "2e3443353ac9f25caa3023a24a0509ff1d629d59ed122a13f1b7720ac1cdc8c7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev068",
+    "n": 830,
+    "k": 313,
+    "r": 517,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128283,
+    "params": {
+      "extra": 19,
+      "shown": "2efc3e053b984f9c79c5ae53cb9d19cb8d35188d1683b97861b3606f751f317d",
+      "J": 6,
+      "L": 10,
+      "source": "polhold204"
+    },
+    "sha256": "cd3d02e9d1674a3add0dc91aefe00e2fda16dcc4380701a3f1269a9b18705e4c",
+    "rref_sha256": "9ade95e34e3605ba4eb24b828b388946c11ebeb3934e1b2bde239308afb13517",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev069",
+    "n": 979,
+    "k": 312,
+    "r": 667,
+    "stage": "veildev",
+    "family": "tails",
+    "seed": 17128284,
+    "params": {
+      "extra": 44,
+      "shown": "ea33aefdccf9066abe037ef7b0cc773c2e4b27d679197d340bd1ff8f84e82542",
+      "J": 7,
+      "L": 11,
+      "source": "polhold207"
+    },
+    "sha256": "73268d6544dde03f06ffc1aa804ec062e237433e39fc74064f1286e61d456e5f",
+    "rref_sha256": "a7546017802e0225a0a24b6b7ee12bbc6336cb27a42d964efdd8e0fe96eadca8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev070",
+    "n": 618,
+    "k": 265,
+    "r": 353,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128285,
+    "params": {
+      "extra": 44,
+      "shown": "3a67bccd8884ff2d14478110c5e7e777211146971241279c64429cdbd27c3c35",
+      "J": 3,
+      "L": 6,
+      "source": "polhold210"
+    },
+    "sha256": "84d4262793c131b7d177b8ad927e250513e4fdb2165265675e09e14a4097770a",
+    "rref_sha256": "88941b9f7263ad29816ed6b5f1c93ded0aaff3d7bfa7f679311d8b4af41481c0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev071",
+    "n": 973,
+    "k": 556,
+    "r": 417,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128286,
+    "params": {
+      "extra": 0,
+      "shown": "5536a9ff78a11ae4bac665d7680603a7a23f86043fee521299a782fbeb8aa5fa",
+      "J": 3,
+      "L": 7,
+      "source": "polhold213"
+    },
+    "sha256": "706b8f577cb794877b68df6d1f8aa8de8dd00720bbe41fd257a639dd9507697f",
+    "rref_sha256": "d4ecfbe0b72ed0dbbb4234ff3ff7f6934110a246e0cbe4294be99141448ac9e5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev072",
+    "n": 791,
+    "k": 339,
+    "r": 452,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128287,
+    "params": {
+      "extra": 0,
+      "shown": "7d3f2cb435382186f8b678a5d29708ffda9c70149c5c6b09ce02252ee758266a",
+      "J": 4,
+      "L": 7,
+      "source": "polhold216"
+    },
+    "sha256": "16f3cfe1bd1ece3c5c13f16caa8931e7a9b28eb24611668bda838d04ee5b9622",
+    "rref_sha256": "4af5b286feef8a2c2c835643d664dde9c7329689d30878e87bdad6c0a4d081d4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev073",
+    "n": 664,
+    "k": 313,
+    "r": 351,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128288,
+    "params": {
+      "extra": 19,
+      "shown": "114bc9890ded827f288d6fd2878084859c4fd6bfe6517e9243d3d7d65e5c05b8",
+      "J": 4,
+      "L": 8,
+      "source": "polhold219"
+    },
+    "sha256": "b9062e75952b68d98318cb9026609491099b0f8f63377787ced4a2a847f640f2",
+    "rref_sha256": "03d81446cb2659cebfca72dd457f2fa9f92b73d3ee24d85968ce38cf09f036ed",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev074",
+    "n": 1010,
+    "k": 562,
+    "r": 448,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128289,
+    "params": {
+      "extra": 44,
+      "shown": "ba024f72b78260ff1eab2c8b73ab01abe7d880028c48862f658ad6da41c13012",
+      "J": 4,
+      "L": 10,
+      "source": "polhold222"
+    },
+    "sha256": "d7e68f22e2fdd04fa3aaa098ed85bc6cc2bb4e3a2df2d6affea73cb0dce73d77",
+    "rref_sha256": "c38a342613455af10ebcf8861d378217e1e4f589164006c001ad91a6368c5d8e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev075",
+    "n": 712,
+    "k": 267,
+    "r": 445,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128290,
+    "params": {
+      "extra": 0,
+      "shown": "d63b86eeb6bc014acb957d006344eb6cfeee361e43b4b916ee9aea282dae4182",
+      "J": 5,
+      "L": 8,
+      "source": "polhold225"
+    },
+    "sha256": "cb8021dc6e857b1106836acc3219245e3a99ba212c672a166d0bfbc2066e0f59",
+    "rref_sha256": "f0a3d893705a3956599d6d075fd1c154d28682f5803ad391cdb12aaf5d5a0864",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev076",
+    "n": 670,
+    "k": 335,
+    "r": 335,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128291,
+    "params": {
+      "extra": 0,
+      "shown": "b2ecf3e454423bd53eb233864425f566a92fcb9c6d59f828f3c36b4261727f29",
+      "J": 5,
+      "L": 10,
+      "source": "polhold228"
+    },
+    "sha256": "5ec062b86f10fcb3392749c72eb6090043e9576f9d1d07779ede74c8cc35eff1",
+    "rref_sha256": "f9a9656adba0cf15cdf1be1bce76dc2159b12b5b128832761ec6dc915869d3ba",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev077",
+    "n": 979,
+    "k": 515,
+    "r": 464,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128292,
+    "params": {
+      "extra": 19,
+      "shown": "525cf589265d8bf9d8aceb8ce5896e536182938aa27e016df21e52a816dd1764",
+      "J": 5,
+      "L": 11,
+      "source": "polhold231"
+    },
+    "sha256": "a2b9b55d35a4c143f0188c1409c94f55537dd067033fa5b8c63143e1e059eeb7",
+    "rref_sha256": "4292c53291620a6dddd56c0482771a3a409f65f71195d37c4ec185a448133b64",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev078",
+    "n": 830,
+    "k": 288,
+    "r": 542,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128293,
+    "params": {
+      "extra": 44,
+      "shown": "de52484aef50996ce57ac72c4e6f38f0a57fa7adad8bd910c4b2b4655ebd5ed9",
+      "J": 6,
+      "L": 10,
+      "source": "polhold234"
+    },
+    "sha256": "9c740617b10caf3e5d5878d2d8bc2871632ec6bd9aa94b0d69c44355a706222b",
+    "rref_sha256": "9137659feaa8fc89dfb3ee0581774988957c0412dcdc8fcc3641f8c175b7300f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev079",
+    "n": 979,
+    "k": 356,
+    "r": 623,
+    "stage": "veildev",
+    "family": "strong",
+    "seed": 17128294,
+    "params": {
+      "extra": 0,
+      "shown": "6c75b034cf6fa528638b7fcd5a986ba326a03a5d295feb7796c406007e538ab5",
+      "J": 7,
+      "L": 11,
+      "source": "polhold237"
+    },
+    "sha256": "f743a3e25fcbf2e86937678e42d105cea45f06b19ab21211b2cbd4430868e05f",
+    "rref_sha256": "da8ca722cd4cbf1c5a5f38fe0356c5eaa98896b2984167f6e4e857e3ad44583f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev080",
+    "n": 618,
+    "k": 311,
+    "r": 307,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128295,
+    "params": {
+      "extra": 0,
+      "shown": "ed5b2f441e3a8d3510778cd9896618b539dc4fae62a74af829957b12c78ca389",
+      "J": 3,
+      "L": 6,
+      "source": "polhold240"
+    },
+    "sha256": "a6c6f3ef77c1cb662759b7b34161ab2b84a3949ae44ce6ac723f8e3377c932ab",
+    "rref_sha256": "6aaa5681d6da6cc2d8ade490c23f76aa7cf35aaea8cb8467520be5e38a143965",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev081",
+    "n": 973,
+    "k": 558,
+    "r": 415,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128296,
+    "params": {
+      "extra": 0,
+      "shown": "f7ed2c031ed3a1d64392aba7b2f27bb07f45c8f490d61f3599dfa64d971ff0df",
+      "J": 3,
+      "L": 7,
+      "source": "polhold243"
+    },
+    "sha256": "ec04517079f4d2b762b0b0cdd21f2232de2d8dd4670b97b658bc15162aec28e6",
+    "rref_sha256": "67803c6e9e6cce2be26c2c85e53be5f67f924cf06f7277f7b2b0624951ab8a69",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev082",
+    "n": 791,
+    "k": 323,
+    "r": 468,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128297,
+    "params": {
+      "extra": 19,
+      "shown": "abcc8ec23c3ee9d15d4caafa5e55005eecb5b65957f7af112ef1d9cc2f003826",
+      "J": 4,
+      "L": 7,
+      "source": "polhold246"
+    },
+    "sha256": "66ebd25be8147e885c1545a9a3b70da29f2a64a4e44274aba87407818c9eb273",
+    "rref_sha256": "5109e99d094bf43ae7ee015a78456dbbd17487579d619158d7d7e95c3b534acb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev083",
+    "n": 664,
+    "k": 291,
+    "r": 373,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128298,
+    "params": {
+      "extra": 44,
+      "shown": "eb063f909d899809f6ee8864aad04f752dd9ab8dfb537d3a05afe18c2bfb4156",
+      "J": 4,
+      "L": 8,
+      "source": "polhold249"
+    },
+    "sha256": "e8036ffd8e876e0ad1895565853bb7ca904b9dec8ca8037e7bfe04d0feb0ebc0",
+    "rref_sha256": "f8942d65327f9e68d90cbcf473216c31320dedb29794a4c1101f489ba9126ba5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev084",
+    "n": 1010,
+    "k": 609,
+    "r": 401,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128299,
+    "params": {
+      "extra": 0,
+      "shown": "fa6ed77e2b75f85a8b77233f3857257b8adc516135e2b716d041d2962b93b1e8",
+      "J": 4,
+      "L": 10,
+      "source": "polhold252"
+    },
+    "sha256": "754f9754159ba62590a5ab53271fd8c3c4aea57e17469eeddee129c441665ef1",
+    "rref_sha256": "ce7a83469ededda7aa9b5f5d2fdeaf28888f505a4e62ae4ccc44ccd258969eb7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev085",
+    "n": 712,
+    "k": 271,
+    "r": 441,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128300,
+    "params": {
+      "extra": 0,
+      "shown": "1d64a03ed8db3526a65de381c76236c8d60db5bb52827b8a26c14f0d361490ff",
+      "J": 5,
+      "L": 8,
+      "source": "polhold255"
+    },
+    "sha256": "f7c7b3bc5d09601cfa8ea0d4092278b0244f85bac0cf94b2bdb456311f8ecdf3",
+    "rref_sha256": "6753dda173ec3d0ab9abbfecf2726ecef1f28c1bfe7e09fdf6c4851d2ad69a00",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev086",
+    "n": 670,
+    "k": 320,
+    "r": 350,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128301,
+    "params": {
+      "extra": 19,
+      "shown": "b1709284d3d6c20b002611b8f53a9a3c1ac4f80cd9c5f77a4e135510d7471730",
+      "J": 5,
+      "L": 10,
+      "source": "polhold258"
+    },
+    "sha256": "1c429e376ddc6c50d241b8c32227a4c3523c535ef02c6956266c765fdbaa36e4",
+    "rref_sha256": "28762a919fcaac450a79ce10f00e5c273cdf92c79bb70dc5e4cea6a0db3a3d4d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev087",
+    "n": 979,
+    "k": 494,
+    "r": 485,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128302,
+    "params": {
+      "extra": 44,
+      "shown": "426c2041fb1d6b779f7a02ceb86ede6a5ddfcad4ce2883b5a0545474ff02f4e0",
+      "J": 5,
+      "L": 11,
+      "source": "polhold261"
+    },
+    "sha256": "38e2f7c4b98eedd5d953fa9fdfdca7e812c159e5c781d08a047a1bf459bc3683",
+    "rref_sha256": "7d976ed68a2ac0429bff8f0e6a445f6d8b475003974928907ef46c6e880a94f5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev088",
+    "n": 830,
+    "k": 337,
+    "r": 493,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128303,
+    "params": {
+      "extra": 0,
+      "shown": "a9020af14d0e68d09f8939dab416b00b61f64031b263bf11c8d9772c38ea2dfc",
+      "J": 6,
+      "L": 10,
+      "source": "polhold264"
+    },
+    "sha256": "411807a5ad791c792a7985e6a60ced19eaa8f207d86a325c0a9702ef984bad5e",
+    "rref_sha256": "9c355c5647356c4fbb90905a64e480f11554b6ce1fc8af526239a4a465af63b1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev089",
+    "n": 979,
+    "k": 362,
+    "r": 617,
+    "stage": "veildev",
+    "family": "QC",
+    "seed": 17128304,
+    "params": {
+      "extra": 0,
+      "shown": "736507c382189e280098da1d6d5fc32789e2bd0398e3a2ed467b8e60a0d860d4",
+      "J": 7,
+      "L": 11,
+      "source": "polhold267"
+    },
+    "sha256": "250be35839ec76f8b2371edb09c00e914a5e2e1f551ad0692217f83055f6e4cb",
+    "rref_sha256": "7538dc50d6969519311a138d7675f76f0c169b24af24818790ec8a4c8296df0b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev090",
+    "n": 618,
+    "k": 311,
+    "r": 307,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128305,
+    "params": {
+      "extra": 0,
+      "shown": "84f47fd51ee852d3862b0f1969a9933f21e6b08a6f196827fab289a5c6aad7e9",
+      "J": 3,
+      "L": 6,
+      "source": "polhold270"
+    },
+    "sha256": "fe3831514469b3e4b0166113184e7996f6dd3299e8098921ee532c3b32be8b12",
+    "rref_sha256": "82477eba47589bce1b73fcf6fa088dcfec2df9a433e237bea0eaef39b1e5676d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev091",
+    "n": 973,
+    "k": 539,
+    "r": 434,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128306,
+    "params": {
+      "extra": 19,
+      "shown": "46a4f46d2e86c87ff71c3ce6773ee4df86d4c87d3ec5b93dec8f59ee16fcbbb3",
+      "J": 3,
+      "L": 7,
+      "source": "polhold273"
+    },
+    "sha256": "8d6352e0cd6422d9f6663963171797e0b36f53c34de0c7822e527cb936ddff5b",
+    "rref_sha256": "a889875222f26aff99e58d8d6de3b0c1c4a6508b6aedd37517ada9f9efc7f84d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev092",
+    "n": 791,
+    "k": 298,
+    "r": 493,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128307,
+    "params": {
+      "extra": 44,
+      "shown": "a10fdaacb895406abd5947d23e9f87173dc56ef7ac832e5ed14f04f6ceb2add7",
+      "J": 4,
+      "L": 7,
+      "source": "polhold276"
+    },
+    "sha256": "e9c44b16b7659c8131133d871e9cd6bf5fc23f21742a73652981cc1a14ed33a4",
+    "rref_sha256": "606d2f4faf9d31a5d866528a3839b79cdc7d230ac20a23e274bd3b121ca2c7ca",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev093",
+    "n": 664,
+    "k": 335,
+    "r": 329,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128308,
+    "params": {
+      "extra": 0,
+      "shown": "f8857c2da25e680a1f598ea608c944b3303626c0e4c6a8eab93704285a31ab70",
+      "J": 4,
+      "L": 8,
+      "source": "polhold279"
+    },
+    "sha256": "2b4f14042888f4b4a7f9d98af4a2b9790eeb91fc7ccf448d7adf76047c22728e",
+    "rref_sha256": "ab4cc114cc16a73d00c3429bfbb273f8d4479062b650ab13b5e7b9bb03361122",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev094",
+    "n": 1010,
+    "k": 609,
+    "r": 401,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128309,
+    "params": {
+      "extra": 0,
+      "shown": "650863a82da3fb226d03481c89a713397e924b10a5b4ce3e51291efab975d7c5",
+      "J": 4,
+      "L": 10,
+      "source": "polhold282"
+    },
+    "sha256": "bd1e7c9f36079de6bb6c67dbf0244552024647181ada2be5404804d7fa686fef",
+    "rref_sha256": "8734e3900d57b90a5f625c7686e7aaea56af311869aad1484b102cf37eaa4add",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev095",
+    "n": 712,
+    "k": 252,
+    "r": 460,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128310,
+    "params": {
+      "extra": 19,
+      "shown": "a3dc270b209ab320c067a6466c72869bca7188d5f79159469a516b859cf502de",
+      "J": 5,
+      "L": 8,
+      "source": "polhold285"
+    },
+    "sha256": "ef7eee2b7d9fcfb1b9360389be85b46a954b7209fbf78f8ea98be308f07b309d",
+    "rref_sha256": "3d021a3f73ffd473db88c45d5607681975e28d803c252b004ea2283f91ce8ee8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev096",
+    "n": 670,
+    "k": 295,
+    "r": 375,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128311,
+    "params": {
+      "extra": 44,
+      "shown": "8c47b8eff0b7c21787369a6f29f822945edb8466586d972c663cf9d63e4d4732",
+      "J": 5,
+      "L": 10,
+      "source": "polhold288"
+    },
+    "sha256": "f5129f2b2337fd7d661a70b8b23e396a0889f91e8e398ba0c642c7f2ee1a1474",
+    "rref_sha256": "75ae43902a118b4ded7fa9bf4ffd74161d85c673a47ec12c1c73db124c5c7d47",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev097",
+    "n": 979,
+    "k": 538,
+    "r": 441,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128312,
+    "params": {
+      "extra": 0,
+      "shown": "645e1dd8bdb540903422db44794b3a58752fd12db18f49b24793ae70af24691b",
+      "J": 5,
+      "L": 11,
+      "source": "polhold291"
+    },
+    "sha256": "29b1e527804717cd5c1dc7db04a1070d242be3f53e792b17687567714db71555",
+    "rref_sha256": "22c99acda2115cba143c3ccbb0984920e6c110d64ad83225ab3bdf68a00337e4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev098",
+    "n": 830,
+    "k": 337,
+    "r": 493,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128313,
+    "params": {
+      "extra": 0,
+      "shown": "4fcc2f3b5d00de599c755a93361193c0dc6873f0fc62a7b6d17a7f497e717e57",
+      "J": 6,
+      "L": 10,
+      "source": "polhold294"
+    },
+    "sha256": "5bd69891672858da1b29756546fa6310b14e848215ca4ba665af4fcee8570b6f",
+    "rref_sha256": "e473e3e78a8c58077b3ad9ac3e6c92d62a92da3160d64f360dec4ba36fd49b45",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "veildev099",
+    "n": 979,
+    "k": 343,
+    "r": 636,
+    "stage": "veildev",
+    "family": "layered",
+    "seed": 17128314,
+    "params": {
+      "extra": 19,
+      "shown": "0b7f8e551e12276d5203139ab288752e64699f8088eac5c60bd744c85a55f86d",
+      "J": 7,
+      "L": 11,
+      "source": "polhold297"
+    },
+    "sha256": "727b624f60aa1b6fb3102794758612829d18036efdf4dd5dacf71a09d4b9e450",
+    "rref_sha256": "9e1280d9dfe2610b87f445bdd8868cd8cea0982fba791c713491ce2f19181803",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

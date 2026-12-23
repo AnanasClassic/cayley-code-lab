@@ -1,0 +1,22 @@
+   0.3s raw pairs Counter({'tensor': 235390753, 'sum': 235390753, 'plotkin': 10190605})
+   0.3s {'method': 'source', 'scope': 'window', 'nkd': 8304, 'nk': 3461, 'nd': 287, 'n': 85, 'k': 161, 'r': 161, 'd': 17, 'delta_lt_10pct': 8269}
+   0.3s {'method': 'source', 'scope': 'all', 'nkd': 21697, 'nk': 10296, 'nd': 2034, 'n': 256, 'k': 255, 'r': 257, 'd': 254, 'delta_lt_10pct': 16818}
+   0.3s {'method': 'source', 'scope': 'no_rep', 'nkd': 21443, 'nk': 10042, 'nd': 1780, 'n': 255, 'k': 254, 'r': 256, 'd': 149, 'delta_lt_10pct': 16818}
+   0.3s source finished 21697
+   0.3s {'method': 'bch_ready', 'scope': 'all', 'nkd': 275, 'nk': 275, 'nd': 189, 'n': 161, 'k': 190, 'r': 221, 'd': 5, 'delta_lt_10pct': 150}
+   0.3s bch_ready finished 275
+   0.3s {'method': 'bch_rule', 'scope': 'window', 'nkd': 61697, 'nk': 61697, 'nd': 972, 'n': 385, 'k': 353, 'r': 353, 'd': 4, 'delta_lt_10pct': 43996}
+   0.3s bch_rule finished 61697
+   0.6s {'method': 'plotkin', 'scope': 'window', 'nkd': 54445, 'nk': 12592, 'nd': 804, 'n': 192, 'k': 353, 'r': 353, 'd': 24, 'delta_lt_10pct': 54285}
+   0.6s {'method': 'plotkin', 'scope': 'all', 'nkd': 109057, 'nk': 26665, 'nd': 2557, 'n': 256, 'k': 509, 'r': 511, 'd': 255, 'delta_lt_10pct': 95094}
+   0.7s {'method': 'plotkin', 'scope': 'no_rep', 'nkd': 105605, 'nk': 25808, 'nd': 2024, 'n': 255, 'k': 507, 'r': 509, 'd': 149, 'delta_lt_10pct': 93521}
+   0.7s plotkin finished 109057
+   5.1s {'method': 'sum', 'scope': 'window', 'nkd': 412092, 'nk': 61428, 'nd': 5354, 'n': 385, 'k': 353, 'r': 353, 'd': 25, 'delta_lt_10pct': 411376}
+   5.2s {'method': 'sum', 'scope': 'all', 'nkd': 1375069, 'nk': 129825, 'nd': 56803, 'n': 517, 'k': 509, 'r': 515, 'd': 254, 'delta_lt_10pct': 1057893}
+   5.3s {'method': 'sum', 'scope': 'no_rep', 'nkd': 1210829, 'nk': 128799, 'nd': 33126, 'n': 515, 'k': 507, 'r': 514, 'd': 149, 'delta_lt_10pct': 1002269}
+   5.3s sum finished 1375069
+  21.8s {'method': 'tensor', 'scope': 'window', 'nkd': 23432, 'nk': 11185, 'nd': 1158, 'n': 290, 'k': 326, 'r': 351, 'd': 18, 'delta_lt_10pct': 23381}
+  31.1s {'method': 'tensor', 'scope': 'all', 'nkd': 77290849, 'nk': 16414360, 'nd': 624136, 'n': 17731, 'k': 17577, 'r': 66111, 'd': 17484, 'delta_lt_10pct': 76343663}
+  37.2s {'method': 'tensor', 'scope': 'no_rep', 'nkd': 74738706, 'nk': 15642006, 'nd': 480587, 'n': 17676, 'k': 17522, 'r': 66005, 'd': 5780, 'delta_lt_10pct': 74257636}
+  37.2s tensor finished 77290849
+  37.8s OK

@@ -1,0 +1,91 @@
+\section{Quantitative comparisons for fixed inner codes}\label{sec:ordnumbers}
+Take $B$ identical blocks of dimension $p$ and length $h_0$, with
+$K/(Bp)\to1/2$. All matrix entries in the inner codes below are
+binary. The outer code is only assumed binary linear and uniform.
+In each displayed case a particularly simple choice is optimal
+at the two endpoints. Measure all the degrees of freedom in a
+uniformly chosen half of the blocks and leave the rest free.
+Adjust one block if needed. The statement concerns the exponential
+rate at the exact endpoint and limiting relative weight at the
+other endpoint.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Inner code & $p$ & $d/n$ & Shuffle at $\tau=0$ &
+ $E_{\ZZ}/h_0$ & $E_{\OO}/h_0$ & Gap \\
+\midrule
+Bit & 1 & .110028 & .250000 & .119865 & .119865 & .000000\\
+Even $[3,2]$ & 2 & .126193 & .286989 & .073822 & .085113 & .011291\\
+Even $[4,3]$ & 3 & .129707 & .292853 & .080613 & .098259 & .017646\\
+Even $[5,4]$ & 4 & .129992 & .291134 & .085804 & .105925 & .020121\\
+Even $[6,5]$ & 5 & .129256 & .287529 & .091039 & .110694 & .019656\\
+Punctured simplex $[6,3]$ & 3 & .136873 & .311631 & .052966 & .066421 & .013455\\
+Hamming $[7,4]$ & 4 & .142381 & .322230 & .057784 & .078372 & .020588\\
+Extended Hamming $[8,4]$ & 4 & .147582 & .334177 & .048253 & .069837 & .021585\\
+Simplex $[7,3]$ & 3 & .141155 & .321320 & .043796 & .057810 & .014014\\
+\bottomrule
+\end{tabular}
+\caption{Limits per physical bit. The optimized relative weight at
+$\tau=0$ is $1/4$ throughout. The last three columns use binary
+logarithms of expected rounds to an actual minimum on a typical code.
+The clock rates are one. Each entry is rounded separately.}
+\label{tab:orders}
+\end{table}
+
+\paragraph{Certificate for the optimized entries.}
+Each zero set of dimension $j$ has support at least $h_0j/p$,
+as verified by subset enumeration. This proves the claim at
+$\tau=0$. At the other endpoint set $f=r/p=1/2$ and
+\[
+ b^p=\big(1-(1-\nu(0))/f\big)^{-1},\qquad
+ z(0)=1,\qquad z(x)=b^p\nu(x)/f \quad(x\ne0).
+\]
+Use the entire space with probability $f$ carrying conditional
+probabilities $z(x)/b^p$, and the singleton zero otherwise.
+The marginals are $\nu$ by construction. The certificate
+\eqref{eq:dualconstraint} holds even for all affine subspaces
+for these examples, so $E_{\ZZ}=E_{\Ph,*}=E_{\Ll,*}$.
+One may implement the exact exponent using whole blocks alone
+for these cases. Within blocks where the target is zero the
+full and singleton choices both occur linearly often. To get
+one nonzero evaluation, exchange one zero singleton with one
+full block carrying a value that has a single one on a prescribed
+local basis. The discussion of rank and the exponent is unchanged.
+For integer rounding when a partial block is required, use a
+zero-valued block.
+
+\paragraph{Checking the clock exponent.}
+For a subset $S$ of the inner columns let $j(S)$ be its rank.
+With $z'>0$ denoting arrival odds, put
+\[
+ B_x(z',a)=\sum_{S:\,S(x)=0}(z')^{|S|}a^{j(S)}.
+\]
+At fixed $P=\nu$, condition on each $x$ and minimize the divergence
+in \eqref{eq:ordkl} with the common mean rank $p-r$. Tilting subsets
+by $a^{j(S)}$ gives
+\[
+ E_{\OO}=\inf_{z'>0}\sup_{a>0}
+ \left\{(p-r)\lgt a+h_0\lgt(1+z')-\sum_x\nu(x)\lgt B_x(z',a)\right\}.
+\]
+Indeed the factor $1/|A|$ contributes $r$, canceled by
+$-\HH(\nu)$. The optimal conditional distribution over subspaces
+is the pushforward of the stated tilt, since rank is determined
+by the subspace. The maximum in $a$ is at the unique tilt having
+the required mean rank, by the strict interior dimension bound.
+
+\texttt{ordercert.py} encloses this infimum without interchanging
+the extrema. For the upper bound fix the odds and bracket the
+optimal tilt. For the lower bound fix a rational tilt. Differentiate
+the objective in the odds and clear the positive denominators.
+After combining equal polynomials, each resulting coefficient
+sequence has just one sign change. The objective first decreases
+and then increases, with a unique positive stationary point by
+Descartes' rule. Enclose it by sign tests. Finally, to compute
+$\DD_{\OO}(0)$ solve the untilted mean rank equation, then average
+half the support of the zero set. The implementation uses
+outward-rounded rational arithmetic for all assertions, including
+the logarithms. Floating point is used only to propose brackets.
+Across the nine rows the check enumerates 698 subsets and 3539
+affine subspaces, counting different rows separately.

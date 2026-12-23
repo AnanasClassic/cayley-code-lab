@@ -1,0 +1,23 @@
+{
+  "mutated_rejects": {
+    "controls/bit_changed": 275,
+    "controls/bit_hash_and_count_changed": 5,
+    "controls/duplicated_row_with_updated_summary": 5,
+    "controls/field": 5,
+    "controls/witness_half": 5,
+    "original/bit_and_hash_changed": 56,
+    "original/bit_changed": 56,
+    "original/defective_premise_cyclic": 1,
+    "original/defective_premise_product": 1,
+    "original/defective_premise_punctured_RM": 1,
+    "original/defective_premise_shortened_BCH": 1,
+    "original/distance_changed": 56,
+    "original/missing_coordinate_and_adjusted_weight": 56
+  },
+  "reference_accepts": {
+    "controls_one_per_d": 5,
+    "original": 56
+  },
+  "scope": "in-memory calls to verify(); not a formal proof or a chain-of-custody test",
+  "total_rejected": 523
+}

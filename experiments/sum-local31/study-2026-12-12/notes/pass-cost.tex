@@ -1,0 +1,114 @@
+\section{Minimum closed lists at finite length}\label{sec:finite}
+The preceding exponent has a finite implementation which
+dispenses with fitting a distribution. It handles arbitrary
+positive integer weights, different local alphabets and
+asymmetric prices. For example, a recovered group of size
+$N$ has $\binom Nc$ local options of even weight $c>0$.
+An unconstrained bit has one nonzero option of weight one.
+
+A record is a sequence of nonzero options at strictly increasing
+item indices. We require every sequence of total cost at most
+$D_0$ to be the concatenation of a left record and a right
+record. Both libraries include the empty record. The left
+library is closed under prefixes, the right under suffixes.
+Only whole options may be transferred between the two sides.
+In the following theorem the left and right prices $a_L,a_R$
+are strictly positive and the order of the items is fixed.
+
+Let $m_i(c)$ be the number of options of cost $c>0$ at item
+$i$, $A_i(x)$ the number of sequences on items strictly before
+$i$ of cost at most $x$, and $B_i(x)$ the analogous number
+strictly after $i$. Use zero counts for negative arguments.
+All counts include the appropriate multiplicities.
+
+\begin{theorem}[Finite formula]\label{th:closed}
+The minimum price of the two closed libraries, including
+the empty records, is
+\begin{align}
+ a_L+a_R+\sum_i\sum_{c=1}^{D_0}m_i(c)
+ \min_{-1\le t\le D_0-c}
+ \left\{a_L A_i(t)+a_R B_i(D_0-c-1-t)\right\}.
+ \label{eq:finiteprice}
+\end{align}
+Take the largest minimizing integer $t_i(c)$ in each term.
+Include a left record ending with this option if the total cost
+before the option is at most $t_i(c)$. Include a right record
+beginning with the option if the cost after the option is at
+most $D_0-c-1-t_i(c)$.
+\end{theorem}
+\begin{proof}
+Fix a nonzero option $v$ at $i$ of cost $c$. Mark its
+occurrence in a target sequence $xvy$. A cut after $v$ or
+later requires $xv$ in the left library, by closure. Every
+earlier cut requires $vy$ in the right library. If some $xv$
+is missing, take a missing one minimizing $\wt(x)$, where
+$\wt$ denotes cost here. All earlier strings $x'$ of cost at
+most $t=\wt(x)-1$ are included as $x'v$. All $vy$ with
+$\wt(y)\le D_0-c-1-t$ are also mandatory. If none are missing
+set $t=D_0-c$. The record classes are disjoint by their last
+or first option, which proves the lower bound.
+
+We need to show that local minimizers give global closure.
+Write $a_i(k),b_i(k)$ for the numbers of sequences of exact
+cost $k$ on the respective sides, zero at negative indices.
+For $h<i$ and a previous option of cost $d$ at $h$,
+\begin{equation}\label{eq:dominance}
+ a_i(j+d)\ge a_h(j),\qquad
+ b_h(D_0-d-j)\ge b_i(D_0-c-d-j).
+\end{equation}
+The first inequality appends the chosen option at $h$.
+The second prepends $v$ at $i$.
+
+Suppose $t_i(c)>t_h(d)+d$. In the objective at $h$,
+raising $t_h(d)$ to $t_i(c)-d$ has strictly positive cost
+by the largest-minimizer rule. This difference is
+\[
+  \sum_{j=t_h(d)+1}^{t_i(c)-d}
+       \big[a_L a_h(j)-a_R b_h(D_0-d-j)\big].
+\]
+By \eqref{eq:dominance}, raising the threshold at $i$ from
+$t_h(d)+d$ to $t_i(c)$ costs at least this much, contradicting
+optimality. Thus a stored left record with penultimate
+option at $h$ always has its immediate prefix stored.
+The same reasoning works if every threshold is chosen
+\emph{smallest} among minimizers. In that case the increase
+at $h$ is nonnegative, whereas the increase at $i$ must be
+strictly negative. In reversed order, with prices interchanged,
+the designated right thresholds are exactly the smallest
+minimizers. This proves right closure.
+
+For each occurrence in a target, its prefix through that
+occurrence or its suffix from that occurrence is present,
+because the two remaining costs sum to at most $D_0-c$.
+Cut after the longest present prefix. The remaining suffix
+is present by the test at the next occurrence, or it is
+empty. This proves attainment.
+\end{proof}
+
+\paragraph{Construction and cost.}
+Compute the exact cost counts by multiplying
+$1+\sum_c m_i(c)z^c$ truncated at $D_0$, once in each
+direction. With at most $M$ positive cost classes per item
+and $b$ items, all thresholds take $O(bM D_0)$ arithmetic
+operations. At a fixed cost $c$, the chosen threshold never
+increases as the item moves to the right among sites offering
+$c$. Indeed every discrete increment of the objective becomes
+weakly larger. This permits enumerating only valid extensions
+of a stored prefix, and likewise in reverse. The count in
+\eqref{eq:finiteprice} attains the exponent in
+Theorem~\ref{th:volume} because the information-cost
+construction there is closed after removing exterior zero
+options and including empty records. These operations preserve
+every split.
+
+To test a bound, store the smaller library and stream the other.
+For each value of $Hx$ retain one cheapest record $x$ on the
+stored side. Check distinct records with equal readings and
+cost sum at most $D_0$, also during insertion. If an incoming
+record on the streamed side equals the cheapest one and a
+different stored record could have worked, that pair would
+already have been detected at insertion. A cheaper replacement
+of an earlier distinct record cannot block this test. Any
+overlap in the supports can only lower the resulting weight.
+Order and closure are used for coverage. They need not be
+imposed on the pairs accepted by the search.

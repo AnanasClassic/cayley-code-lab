@@ -1,0 +1,74 @@
+\section{Independent checks at finite length}
+The source directory contains three separate calculations.
+\texttt{simplexrate.py} computes the quota exponent from
+\eqref{eq:allocation} and the race from \eqref{eq:race}. For a
+$d$-dimensional block, let $N_{j,l}$ count $l$-element subsets of
+rank $j$ among its nonzero points. Starting with $N_{0,0}=1$, count
+ways to add a last point to obtain
+\[
+ l N_{j,l}=(2^j-l)N_{j,l-1}+(2^d-2^{j-1})N_{j-1,l-1}.
+\]
+The term with index $j-1$ is omitted when $j=0$. Each subset
+gets weight $(1-e^{-t})^l e^{-t(2^d-1-l)}$.
+\texttt{costrate.py} independently computes the bit-only race by
+Bernoulli tilting and also checks the variational value using
+binary relative entropy.
+
+\paragraph{Finite prefix probabilities.}
+\texttt{quota\_finite.py} uses neither saddle equations nor fitted
+coefficients for the finite probabilities. It fixes a vector with
+counts rounded from $Bu_i$ and compares two events before random
+outer projection. Zero overlap checks the exponential scale.
+One nonzero evaluation is the rank-compatible version. Both refer
+to the first $K$ locally independent columns. They measure a
+necessary pattern for a particular target and say nothing directly
+about seconds, multiplicity of minima, or a pipeline using lists.
+
+For two bit classes, a recurrence counts the probability mass at
+each step by the number of selected heavy bits and whether the one
+allowed hit has occurred in either class. The next representative
+has probability proportional to the multiplicity times the
+remaining count. All paths producing a second hit are dropped.
+For triples with $U$ active blocks, the polynomial enumerating
+subsets of safe points by cardinality $X$ and rank $Y$ is
+\[
+  (1+3XY+3X^2Y^2+X^3Y^2)^{B-U}(1+XY)^U .
+\]
+An individual safe subset of size $j$ occurs just before the first
+unsafe point with probability $2U/[(3B-j)\binom{3B}j]$. Sum over
+ranks at least $K$ for zero overlap. To count one evaluation of
+weight one, distinguish the one touched active triple. For one,
+two and three seen points it contributes respectively $2,2,2/3$
+weighted choices, averaging over their order. Among a subset of
+size $j$ and rank $K$ with $f$ complete triples, the probability
+the last point raises rank is $(j-3f)/j$. Sum with the factor
+$1/\binom{3B}j$ to count the first prefix reaching rank $K$ exactly
+once. The triple calculation uses integer coefficients and rational
+probabilities. The two-bit-class recurrence is normalized at every
+step in floating point. Both recurrences were also checked by
+exhaustive enumeration of the physical orders in 28 small tests.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Zero overlap} & \multicolumn{2}{c}{One evaluation}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Type & $B$ & Quota & Greedy & Quota & Greedy\\
+\midrule
+Half doubled & 100  & .109064 & .121393 & .068475 & .083129\\
+             & 400  & .102256 & .113807 & .087147 & .099479\\
+             & 6400 & .099718 & .112257 & .098155 & .110740\\
+             & $\infty$ & .099836 & .112331 & .099836 & .112331\\
+\addlinespace
+Triples      & 100  & .220534 & .255472 & .177466 & .207630\\
+             & 400  & .221969 & .256162 & .206117 & .239169\\
+             & 1600 & .221465 & .255409 & .216251 & .249912\\
+             & $\infty$ & .221467 & .255340 & .221467 & .255340\\
+\bottomrule
+\end{tabular}
+\caption{Negative base-two log probability divided by the number
+of \emph{blocks}, at outer rate $1/2$. For the corresponding
+exponents per physical bit divide by $1.5$ for half doubled and
+by $3$ for triples. The finite calculations include rounding.}
+\end{table}

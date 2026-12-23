@@ -1,0 +1,75 @@
+номер	поисковый запрос
+1	"minimum distance" "low-weight" codes 2026 exponent new algorithm decoding random linear codes shortest codeword time record 2026
+2	decoding random binary linear codes "exponent" 0.09 2026 ISD classical fastest algorithm new asymptotic fastest information set decoding 2025
+3	"minimum distance" linear codes exact exponential time algorithm minimum distance problem 2025 2026 random binary full distance 0.1 algorithms
+4	"low weight codeword" algorithm fastest 2026 linear codes "asymptotic" random binary nearest neighbor shortest codewords time 0.095
+5	"2^0.005n" codeword minimum distance weight decoding
+6	"2^{0.005 n}" minimum distance algorithm error-correcting linear code Hamming search complexity
+7	"0.005n" "minimum distance" time complexity encoding algorithm codes ISD linear codeword decoding "0.005n"
+8	"n/200" "decoding" exponential complexity ISD "Prange" codes "2" random linear codes
+9	"0.005" "minimum distance problem" code processing algorithms complexity linear codes exponential algorithms correlation instructions
+10	"0.005" "low-weight codewords" algorithm time complexity O* random binary decoding heuristic cost
+11	"0.005n" "decoding" quantum information set decoding Hamming exponent runtime classical quantum minimum distance syndrome problem complexity
+12	"0.005" "quantum" "ISD" complexity asymptotic time memory exponent Prange decoding quantum walks 0.05
+13	quantum decoding random linear codes exponent ISD "0.05" low weight 2026 state of the art
+14	"minimum weight codeword" "time" "ε" 2^ exponent algorithm minimum distance of a linear code 2^{(.)n} approximate exact algorithms exponential time random binary 0.05
+15	"minimum distance" "linear code" exponential time ε algorithm exact better than exhaustive search 2^(n/2) 0.005 log complexity reduction algorithm minimum distance linear code Hamming
+16	"decoding with preprocessing" "exponent"  preprocessing random codes 0.005 complexity exponent amortized many syndromes ISD 2^epsilon n
+17	"decoding" "0.005" code-based decoding "preprocessing" ISD time memory trade-off exponentially many syndrome decoding decoding one out of many 0.005
+18	"minimum distance" algorithms complexity "0.005" LDPC "distance" quantum code exponential algorithm random window error impulse directed search -noise
+19	"0.005" "low-weight codewords" complexity exponent Dumer binary codeword Prange probability computational complexity 0.0050 Prange minimum distance -leakage -noise -pqc
+20	"0.005" exponent ISD w= "Prange" Stern memory exact decoding 0.005 low weight codeword 0.005 ISD time complexity -leakage
+21	"0,005" "минимального расстояния" вычислительная сложность нахождения двоичного линейного кода кодовое слово Думер Крук
+22	"0,005n" декодирования минимального веса линейных кодов сложность кодовых слов асимптотика Пранге 2 показатель
+23	"0.005n" сложность вычисления кодового слова минимального веса алгоритм показатель декодирования асимптотика ИСД
+24	"минимального расстояния" "показатель" сложности алгоритма Думер Ковaлев случайных двоичных кодов весов кодовых слов список 0,05 поиск минимального веса
+25	декодирование случайных линейных кодов "0,05" "Пранге" алгоритм слов малого веса показатель скорости последнее время 2 n/20
+26	"0.005" "syndrome decoding" "complexity exponent" decoding binary codes coarse-grained related dense low weight 0.005 "algorithm" MMT allocations -leakage site:eprint.iacr.org
+27	"0.005" "decoding" complexity exponent Stern ISD BJMM algorithms site:opencryptology.org -expand-accumulate
+28	"0.005" "ISD" decoding site:eprint.iacr.org "Prange" exponential 0.005 -pseudodistance
+29	"low-weight codeword problem" linear codes Hamming best time exponent 0.1 random low weight codeword algorithm information set random code computation exact distance exponential complexity low weight codeword ISD references
+30	"minimum distance" "full decoding" running time binary linear codes exponent complexity 0.0951 shortest codeword syndrome time conjectured for weight near Gilbert Varshamov rate 0.5
+31	"codes" "low-weight" "0.005" decoding time exponent binary code "0.005" BJMM high error rate full nearest-neighbor random codes large number solutions asymptotic times
+32	"0.005" decoding "0.22" random codes "Prange" high error rate codes "0.005" ISD decoding query
+33	low weight codewords large error rate Both May time exponent rate 1/2 "0.2" solving high weight hamming codes BJMM Near neighbor asymptotic curves time exponent
+34	"0.005" "exponent" site:eprint.iacr.org "Stern" ISD complexity low weight full cryptology 0.005n 0.05n
+35	"0.005"  exponent "decoding" "0.0951" "0.049" ISD algorithm time complexity some rate BJMM full distance 1/2 nearest neighbour memory complexity 0.05
+36	"0.005" "0.0951" full decoding exponent codes Prange syndrome decoding R=0.5 Both May asymptotic memory
+37	"0.005" "low weight" information set decoding linear code minimum algorithm complexity exponent "2" "0.005n" -randomized -EA -pseudodistance site:drops.dagstuhl.de OR site:arxiv.org OR site:inria.fr OR site:hal.science
+38	"0.005n" "codewords" weight complexity time decoding exponential code Hamming distance "weight" -accumulate -EA
+39	"0.005n" ISD Hamming "time" algorithm search codes "exponential" -Accumulate code distance low-weight weight 2^ -pseudodistance
+40	"0.005" "minimum" weight codeword CayleyPy Sisyphus QDistRnd algorithms for low-weight codewords exponents random code scanning method search distance
+41	"0.005" "minimum distance" "information set" quantum LDPC distance verification 0.005 codeword search exponent 0.005n Dumer Kovalev quantum distance finding exhaustive complexity
+42	"CayleyPy" minimum weight codeword complexity exponent 2^ minimum distance Hamming weight linear codes asymptotics 2026
+43	"decoding" exponents "0.005" "RLPN" small rate quantum worst case time 0.005 random linear codes decoding bit algorithm exponent low rate LPN weight
+44	"0.005" low rates "complexity exponent" coding syndrome decoding "Dumer" rate small code Prange 0.005 R 0.01 statistical decoding 0.005 rate complexity
+45	fastest ISD asymptotic binary "0.0951" "2026" "0.094" time complexity solved new best algorithm random binary linear codes error correction full decoding May Esser
+46	"0.0951" "0.09" ISD 2025 2026 "asymptotically" decoding binary nearest neighbor full low weight codewords paper -leakage
+47	information set decoding binary algorithms best asymptotic exponents non-heuristic rigorous provable 2025 2026 worst-case random linear codes ISD full-distance decoding "0.0951"
+48	site:eprint.iacr.org 2025 asymptotic exponent provable decoding algorithms random linear codes BJMM new rigorous asymptotic nearest neighbor ISD 2026
+49	"0.005" site:arxiv.org "minimum distance" decoding algorithms "exponent" covering set ISD 2^ distance verification regular binary low density parity check
+50	"0.005" "distance verification" codes site:mathnet.ru сложность спектр веса линейных кодов
+51	"2^(0.005" Hamming codewords decoding 2^((0.005+ε)n) decoding linear code length time exponent low weight -LeetCode -calculator
+52	"distance verification" LDPC "0.005" "complexity exponent" "0.01" code (3,12) quantum Gallager time exponential exponent
+53	"0.005" estimated complexity linear code minimum Hamming weight finding minimum exponent 2^(n/200) rate 0.99 "Prange" LDPC
+54	"0.005" low weight codeword distance circuits "complexity" "exponent" low rate classical Tanner codes minimum distance finding algorithm
+55	trellis state complexity linear codes minimum distance trellis Viterbi coordinate ordering random linear code almost all profile Kashyap theorem minimal trellis complexity state dimensions Forney
+56	minimum distance linear code trellis dynamic programming exact minimum distance trellis complexity state profile binary code state dimension Forney Viterbi exact minimum distance exponent
+57	"quantum ISD" asymptotic time exponent latest improved 0.058 algorithm 2025 2026 quantum "0.058" memory linear codes
+58	"quantum information set decoding" "exponent" 0.05 time Improved 2025 2026 decoding random binary codes full distance 0.056 complexity memory quantum exponential
+59	"Revisiting Nearest-Neighbor-Based" ISD Esser 0.0951 Both May 2022 authors 0.094 time memory complexity both may+ nearest neighbor 0.094
+60	"0.005" "time exponent" "decoding" time exponent bivariate complexity information set decoding decoding problem time complexity 0.005
+61	"0.005" "0.005n" "asymptotic complexity" decoding "syndrome decoding" time exponents linear codes
+62	asymptotic algorithms for computing minimum distance of linear codes 2^{(0.005+\varepsilon)n} 2^{0.005n+o(n)}
+63	"minimum distance" "codeword" "time complexity" O(2^{cn}) algorithms computing the minimum distance low-weight codeword problem classical and quantum codes exponential algorithms
+64	"complexity exponent" low-weight binary codeword minimum distance verification problem of linear codes approximate complexity quantum 2^{n/200}
+65	"0.99" "(1-R)/2" decoding "complexity exponent" binary linear codes Dumer minimum distance very high rate random codes time lists 0.005
+66	"0.005" "0.99" Dumer minimum distance computation complexity high-rate binary codes (1-R)/2 2^(n-k)/2 information set decoding asymptotic high rate code
+67	"0.005" "0.99" syndrome decoding ISD time complexity extrapolation code ISD rates 0.99 "exponent" GV bound 0.0050 HDL
+68	"2^0.005" finding minimum distance of linear codes algorithms time complexity poly(n) Hamming weight meet-in-the-middle
+69	"2^0.005n" OR "2^{0.005n}" decoding random linear codes minimization time low weight -leakage -EA
+70	"20.005n" algorithm running time linear codes exponent low-weight distance syndrome decoding 2^0.005n
+71	"2^{0.005" OR "2^{.005" "codeword" linear code distance decoding exponent time algorithm low weight real complexity
+72	regular LDPC minimum distance typical equals growth rate first moment threshold concentration upper bound relative minimum distance asymptotic second moment Gallager ensemble binary linear code
+73	"minimum distance" "second moment" typical relative minimum distance LDPC regular concentration weight distribution upper bound Rathi binary minimum distance
+74	"LDPC" proof convergence relative minimum distance simple zero spectral shape second moment typical minimum distance sharp threshold Gallager codes 2026

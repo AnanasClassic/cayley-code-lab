@@ -1,0 +1,720 @@
+﻿scope,method_1,method_2,parent,n,k,family,panel,starts,L,U,status,first_at_U,second_at_U,delta_if_d_U,delta_if_d_lower
+all_cutoffs,Linear,SUM,q7-77-0,539,231,QC (q7),15dec/fresh,3,3,95,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,q7-80-1,560,240,QC (q7),15dec/fresh,3,4,100,C1,2,3,-1,0
+all_cutoffs,Linear,SUM,q7-83-2,581,249,QC (q7),15dec/fresh,3,3,103,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,q7-84-0,588,252,QC (q7),15dec/fresh,3,4,108,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,regular-808-202-4,808,202,regular,15dec/regular,3,4,126,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,regular-1024-256-1,1024,256,regular,15dec/regular,3,4,188,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,regular-888-222-1,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,regular-768-192-8,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+all_cutoffs,Linear,SUM,regular-928-232-3,928,232,regular,15dec/regular,3,4,164,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,regular-608-152-9,608,152,regular,15dec/regular,3,4,70,C1,2,1,1,0
+all_cutoffs,Linear,SUM,common481601,616,333,long-dense,v1/common48,2,3,83,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,common481800,415,298,large-rate,v1/common48,2,3,24,C1,1,2,-1,0
+all_cutoffs,Linear,SUM,common484702,621,156,unequal-forms,v1/common48,2,3,30,C1,1,2,-1,0
+all_cutoffs,Linear,SUM,common480300,361,155,even,v1/common48,2,4,56,C1,1,2,-1,0
+all_cutoffs,Linear,SUM,common480301,568,318,even,v1/common48,2,4,70,C1,0,1,-1,0
+all_cutoffs,Linear,SUM,area26-1200-800-00,1200,800,dense,area26,4,3,133,C1,2,1,1,0
+all_cutoffs,Linear,SUM,area26-600-200-02,600,200,dense,area26,4,3,134,C1,2,1,1,0
+all_cutoffs,Linear,SUM,area26-600-400-00,600,400,dense,area26,4,3,52,C1,3,2,1,0
+all_cutoffs,Linear,Sisyphus,dup15978,195,97,cyclic,15dec/cyclic,15,8,26,B1,15,9,6,0
+all_cutoffs,Linear,Sisyphus,q2-271-3,542,271,QC (q2),15dec/fresh,3,4,80,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-83-1,581,249,QC (q7),15dec/fresh,3,4,106,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-73-3,511,219,QC (q7),15dec/fresh,3,3,89,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-293-3,586,293,QC (q2),15dec/fresh,3,3,89,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-276-1,552,276,QC (q2),15dec/fresh,3,4,82,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,q7-81-0,567,243,QC (q7),15dec/fresh,3,3,100,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-77-3,539,231,QC (q7),15dec/fresh,3,3,95,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-83-0,581,249,QC (q7),15dec/fresh,3,3,106,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-281-2,562,281,QC (q2),15dec/fresh,3,3,84,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-280-1,560,280,QC (q2),15dec/fresh,3,4,84,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-288-0,576,288,QC (q2),15dec/fresh,3,3,87,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,q2-281-0,562,281,QC (q2),15dec/fresh,3,4,84,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,q2-271-0,542,271,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-84-1,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+all_cutoffs,Linear,Sisyphus,q2-276-3,552,276,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-77-2,539,231,QC (q7),15dec/fresh,3,3,77,C1,0,3,-3,0
+all_cutoffs,Linear,Sisyphus,q7-81-2,567,243,QC (q7),15dec/fresh,3,3,54,C1,0,3,-3,0
+all_cutoffs,Linear,Sisyphus,q2-276-0,552,276,QC (q2),15dec/fresh,3,3,82,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-281-1,562,281,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-80-3,560,240,QC (q7),15dec/fresh,3,3,100,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,q2-288-2,576,288,QC (q2),15dec/fresh,3,3,87,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-84-2,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+all_cutoffs,Linear,Sisyphus,q2-276-2,552,276,QC (q2),15dec/fresh,3,3,84,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,q7-80-1,560,240,QC (q7),15dec/fresh,3,4,100,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,q2-288-1,576,288,QC (q2),15dec/fresh,3,4,88,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-280-3,560,280,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-271-2,542,271,QC (q2),15dec/fresh,3,4,78,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-293-2,586,293,QC (q2),15dec/fresh,3,4,90,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q2-271-1,542,271,QC (q2),15dec/fresh,3,3,79,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,q7-80-2,560,240,QC (q7),15dec/fresh,3,3,60,C1,0,3,-3,0
+all_cutoffs,Linear,Sisyphus,q7-73-2,511,219,QC (q7),15dec/fresh,3,3,87,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-0,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-808-202-0,808,202,regular,15dec/regular,3,4,128,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-4,976,244,regular,15dec/regular,3,4,168,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-848-212-4,848,212,regular,15dec/regular,3,4,136,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-2,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-1,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-0,608,152,regular,15dec/regular,3,4,76,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-2,1024,256,regular,15dec/regular,3,4,196,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-3,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-2,928,232,regular,15dec/regular,3,4,154,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-3,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-848-212-7,848,212,regular,15dec/regular,3,4,150,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-0,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-8,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-4,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-8,928,232,regular,15dec/regular,3,4,160,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-848-212-3,848,212,regular,15dec/regular,3,4,144,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-7,1024,256,regular,15dec/regular,3,4,194,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-3,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-0,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-808-202-3,808,202,regular,15dec/regular,3,4,116,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-9,976,244,regular,15dec/regular,3,4,188,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-7,888,222,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-9,888,222,regular,15dec/regular,3,4,144,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-4,1024,256,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-3,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-9,928,232,regular,15dec/regular,3,4,162,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-848-212-5,848,212,regular,15dec/regular,3,4,146,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-808-202-5,808,202,regular,15dec/regular,3,4,120,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-8,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-2,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-4,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-1,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-8,888,222,regular,15dec/regular,3,4,150,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-808-202-2,808,202,regular,15dec/regular,3,4,136,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-808-202-6,808,202,regular,15dec/regular,3,4,128,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-1,608,152,regular,15dec/regular,3,4,80,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-6,768,192,regular,15dec/regular,3,4,104,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-9,1024,256,regular,15dec/regular,3,4,190,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-2,768,192,regular,15dec/regular,3,4,122,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-8,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-6,1024,256,regular,15dec/regular,3,4,184,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-4,608,152,regular,15dec/regular,3,4,68,C1,3,0,3,0
+all_cutoffs,Linear,Sisyphus,regular-848-212-1,848,212,regular,15dec/regular,3,4,138,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-6,888,222,regular,15dec/regular,3,4,154,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-1,928,232,regular,15dec/regular,3,4,166,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-808-202-8,808,202,regular,15dec/regular,3,4,126,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-5,608,152,regular,15dec/regular,3,4,74,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-6,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-5,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-768-192-5,768,192,regular,15dec/regular,3,4,108,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-7,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-4,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-5,1024,256,regular,15dec/regular,3,4,190,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-848-212-2,848,212,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-7,976,244,regular,15dec/regular,3,4,184,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,regular-1024-256-8,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-976-244-1,976,244,regular,15dec/regular,3,4,170,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-928-232-6,928,232,regular,15dec/regular,3,4,148,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,regular-888-222-5,888,222,regular,15dec/regular,3,4,156,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,regular-608-152-9,608,152,regular,15dec/regular,3,4,70,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common480602,392,224,qc-dense,15dec/replay;v1/common48,38,3,38,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,common480601,560,240,qc-dense,15dec/replay;v1/common48,38,3,80,C1,0,26,-26,0
+all_cutoffs,Linear,Sisyphus,common480500,326,163,circulant,15dec/replay;v1/common48,38,3,40,C1,5,1,4,0
+all_cutoffs,Linear,Sisyphus,common480503,550,275,circulant,15dec/replay;v1/common48,38,4,82,C1,8,0,8,0
+all_cutoffs,Linear,Sisyphus,common480603,574,328,qc-dense,15dec/replay;v1/common48,38,3,68,C1,4,0,4,0
+all_cutoffs,Linear,Sisyphus,common480600,468,312,qc-dense,15dec/replay;v1/common48,38,3,32,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common480501,560,280,circulant,15dec/replay;v1/common48,38,3,40,C1,2,12,-10,0
+all_cutoffs,Linear,Sisyphus,common480302,418,263,even,v1/common48,2,4,36,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common482700,340,136,grid,v1/common48,2,3,49,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,common481100,460,198,direct-sum,v1/common48,2,3,32,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common483300,310,107,parity5,v1/common48,2,4,52,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common484302,440,159,parity4-H8,v1/common48,2,4,42,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common480403,514,257,self-dual,v1/common48,2,4,76,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common483902,480,151,ring5,v1/common48,2,3,50,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common480303,439,158,even,v1/common48,2,4,84,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common483302,355,179,parity5,v1/common48,2,4,34,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common483402,294,154,parity6,v1/common48,2,4,28,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common481900,596,256,field-image,v1/common48,2,3,104,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common481202,391,246,repeated,v1/common48,2,3,15,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,common481701,536,98,small-rate,v1/common48,2,3,149,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common482602,688,301,nested,v1/common48,2,3,54,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,common481702,513,135,small-rate,v1/common48,2,3,126,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common484202,417,191,bits-H7,v1/common48,2,3,31,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,common481800,415,298,large-rate,v1/common48,2,3,24,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common480402,386,193,self-dual,v1/common48,2,4,50,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common483400,294,105,parity6,v1/common48,2,4,48,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common483900,490,105,ring5,v1/common48,2,3,89,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common484702,621,156,unequal-forms,v1/common48,2,3,30,C1,1,2,-1,0
+all_cutoffs,Linear,Sisyphus,common483502,497,179,H7,v1/common48,2,3,50,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common484500,431,104,mixed-shapes,v1/common48,2,3,72,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common480401,538,269,self-dual,v1/common48,2,4,78,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common483702,492,155,short6,v1/common48,2,3,48,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common484402,426,180,mixed-ranks,v1/common48,2,3,34,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,common483200,320,103,parity4,v1/common48,2,4,52,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common480300,361,155,even,v1/common48,2,4,56,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common480102,441,278,bernoulli,v1/common48,2,3,40,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,common484701,858,193,unequal-forms,v1/common48,2,3,54,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,common484700,671,115,unequal-forms,v1/common48,2,3,69,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,common484600,688,126,unequal-H7,v1/common48,2,3,71,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common481302,360,184,mixed-rows,v1/common48,2,4,30,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common483600,496,107,H8,v1/common48,2,4,92,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common481802,411,296,large-rate,v1/common48,2,3,23,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,common482902,385,149,concatenated,v1/common48,2,3,34,C1,2,1,1,0
+all_cutoffs,Linear,Sisyphus,common481402,336,145,swaps,v1/common48,2,3,32,C1,2,1,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-400-00,1200,400,dense,area26,4,3,304,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-400-01,1200,400,dense,area26,4,3,302,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-400-02,1200,400,dense,area26,4,3,308,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-480-00,1200,480,dense,area26,4,3,266,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-480-01,1200,480,dense,area26,4,3,271,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-480-02,1200,480,dense,area26,4,3,267,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,area26-1200-600-00,1200,600,dense,area26,4,3,218,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-600-01,1200,600,dense,area26,4,3,218,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-600-02,1200,600,dense,area26,4,3,217,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-720-00,1200,720,dense,area26,4,3,163,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-720-01,1200,720,dense,area26,4,3,164,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-1200-720-02,1200,720,dense,area26,4,3,165,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-1200-800-00,1200,800,dense,area26,4,3,133,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-1200-800-01,1200,800,dense,area26,4,3,132,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-1200-800-02,1200,800,dense,area26,4,3,127,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-2400-1440-00,2400,1440,dense,area26,4,3,368,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-2400-1440-01,2400,1440,dense,area26,4,3,368,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-600-200-00,600,200,dense,area26,4,3,135,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-200-01,600,200,dense,area26,4,3,136,C1,3,2,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-200-02,600,200,dense,area26,4,3,134,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-600-240-00,600,240,dense,area26,4,3,116,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-600-240-01,600,240,dense,area26,4,3,117,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-240-02,600,240,dense,area26,4,3,116,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-300-00,600,300,dense,area26,4,3,91,C1,0,2,-2,0
+all_cutoffs,Linear,Sisyphus,area26-600-300-01,600,300,dense,area26,4,3,91,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-300-02,600,300,dense,area26,4,3,92,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-360-00,600,360,dense,area26,4,3,67,C1,2,0,2,0
+all_cutoffs,Linear,Sisyphus,area26-600-360-01,600,360,dense,area26,4,3,68,C1,0,1,-1,0
+all_cutoffs,Linear,Sisyphus,area26-600-360-02,600,360,dense,area26,4,3,68,C1,1,0,1,0
+all_cutoffs,Linear,Sisyphus,area26-600-400-00,600,400,dense,area26,4,3,52,C1,3,0,3,0
+all_cutoffs,Linear,Sisyphus,area26-600-400-01,600,400,dense,area26,4,3,54,C1,3,0,3,0
+all_cutoffs,Linear,Sisyphus,area26-600-400-02,600,400,dense,area26,4,3,53,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,dup15978,195,97,cyclic,15dec/cyclic,15,8,26,B1,15,9,6,0
+all_cutoffs,SUM,Sisyphus,q2-271-3,542,271,QC (q2),15dec/fresh,3,4,80,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-83-1,581,249,QC (q7),15dec/fresh,3,4,106,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-73-3,511,219,QC (q7),15dec/fresh,3,3,89,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-293-3,586,293,QC (q2),15dec/fresh,3,3,89,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-276-1,552,276,QC (q2),15dec/fresh,3,4,82,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,q7-81-0,567,243,QC (q7),15dec/fresh,3,3,100,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-77-3,539,231,QC (q7),15dec/fresh,3,3,95,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-83-0,581,249,QC (q7),15dec/fresh,3,3,106,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-281-2,562,281,QC (q2),15dec/fresh,3,3,84,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-280-1,560,280,QC (q2),15dec/fresh,3,4,84,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-288-0,576,288,QC (q2),15dec/fresh,3,3,87,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,q2-281-0,562,281,QC (q2),15dec/fresh,3,4,84,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,q2-271-0,542,271,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-84-1,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+all_cutoffs,SUM,Sisyphus,q2-276-3,552,276,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-77-2,539,231,QC (q7),15dec/fresh,3,3,77,C1,0,3,-3,0
+all_cutoffs,SUM,Sisyphus,q7-77-0,539,231,QC (q7),15dec/fresh,3,3,95,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-81-2,567,243,QC (q7),15dec/fresh,3,3,54,C1,0,3,-3,0
+all_cutoffs,SUM,Sisyphus,q2-276-0,552,276,QC (q2),15dec/fresh,3,3,82,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-281-1,562,281,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-80-3,560,240,QC (q7),15dec/fresh,3,3,100,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,q2-288-2,576,288,QC (q2),15dec/fresh,3,3,87,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-84-2,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+all_cutoffs,SUM,Sisyphus,q2-276-2,552,276,QC (q2),15dec/fresh,3,3,84,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,q7-80-1,560,240,QC (q7),15dec/fresh,3,4,100,C1,3,0,3,0
+all_cutoffs,SUM,Sisyphus,q2-288-1,576,288,QC (q2),15dec/fresh,3,4,88,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-280-3,560,280,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-271-2,542,271,QC (q2),15dec/fresh,3,4,78,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-293-2,586,293,QC (q2),15dec/fresh,3,4,90,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q2-271-1,542,271,QC (q2),15dec/fresh,3,3,79,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-80-2,560,240,QC (q7),15dec/fresh,3,3,60,C1,0,3,-3,0
+all_cutoffs,SUM,Sisyphus,q7-83-2,581,249,QC (q7),15dec/fresh,3,3,103,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-73-2,511,219,QC (q7),15dec/fresh,3,3,87,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,q7-84-0,588,252,QC (q7),15dec/fresh,3,4,108,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-0,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-0,808,202,regular,15dec/regular,3,4,128,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-4,976,244,regular,15dec/regular,3,4,168,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-848-212-4,848,212,regular,15dec/regular,3,4,136,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-2,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-768-192-1,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-0,608,152,regular,15dec/regular,3,4,76,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-2,1024,256,regular,15dec/regular,3,4,196,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-3,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-2,928,232,regular,15dec/regular,3,4,154,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-3,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-848-212-7,848,212,regular,15dec/regular,3,4,150,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-0,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-4,808,202,regular,15dec/regular,3,4,126,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-8,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-4,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-1,1024,256,regular,15dec/regular,3,4,188,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-8,928,232,regular,15dec/regular,3,4,160,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-848-212-3,848,212,regular,15dec/regular,3,4,144,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-7,1024,256,regular,15dec/regular,3,4,194,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-3,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-0,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-3,808,202,regular,15dec/regular,3,4,116,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-9,976,244,regular,15dec/regular,3,4,188,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-7,888,222,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-9,888,222,regular,15dec/regular,3,4,144,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-4,1024,256,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-768-192-3,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-9,928,232,regular,15dec/regular,3,4,162,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-848-212-5,848,212,regular,15dec/regular,3,4,146,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-5,808,202,regular,15dec/regular,3,4,120,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-8,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-2,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-768-192-4,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-8,888,222,regular,15dec/regular,3,4,150,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-2,808,202,regular,15dec/regular,3,4,136,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-6,808,202,regular,15dec/regular,3,4,128,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-1,608,152,regular,15dec/regular,3,4,80,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-768-192-6,768,192,regular,15dec/regular,3,4,104,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-9,1024,256,regular,15dec/regular,3,4,190,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-768-192-2,768,192,regular,15dec/regular,3,4,122,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-6,1024,256,regular,15dec/regular,3,4,184,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-4,608,152,regular,15dec/regular,3,4,68,C1,3,0,3,0
+all_cutoffs,SUM,Sisyphus,regular-848-212-1,848,212,regular,15dec/regular,3,4,138,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-6,888,222,regular,15dec/regular,3,4,154,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-1,928,232,regular,15dec/regular,3,4,166,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-3,928,232,regular,15dec/regular,3,4,164,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-808-202-8,808,202,regular,15dec/regular,3,4,126,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-5,608,152,regular,15dec/regular,3,4,74,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-6,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-5,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-768-192-5,768,192,regular,15dec/regular,3,4,108,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-7,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-4,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-5,1024,256,regular,15dec/regular,3,4,190,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-848-212-2,848,212,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-7,976,244,regular,15dec/regular,3,4,184,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,regular-1024-256-8,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-976-244-1,976,244,regular,15dec/regular,3,4,170,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-928-232-6,928,232,regular,15dec/regular,3,4,148,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,regular-888-222-5,888,222,regular,15dec/regular,3,4,156,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,regular-608-152-9,608,152,regular,15dec/regular,3,4,70,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common480602,392,224,qc-dense,15dec/replay;v1/common48,38,3,38,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,common480601,560,240,qc-dense,15dec/replay;v1/common48,38,3,80,C1,0,26,-26,0
+all_cutoffs,SUM,Sisyphus,common480500,326,163,circulant,15dec/replay;v1/common48,38,3,40,C1,5,1,4,0
+all_cutoffs,SUM,Sisyphus,common480503,550,275,circulant,15dec/replay;v1/common48,38,4,82,C1,8,0,8,0
+all_cutoffs,SUM,Sisyphus,common480603,574,328,qc-dense,15dec/replay;v1/common48,38,3,68,C1,4,0,4,0
+all_cutoffs,SUM,Sisyphus,common480600,468,312,qc-dense,15dec/replay;v1/common48,38,3,32,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common480501,560,280,circulant,15dec/replay;v1/common48,38,3,40,C1,2,12,-10,0
+all_cutoffs,SUM,Sisyphus,common480302,418,263,even,v1/common48,2,4,36,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common482700,340,136,grid,v1/common48,2,3,49,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,common481100,460,198,direct-sum,v1/common48,2,3,32,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common483300,310,107,parity5,v1/common48,2,4,52,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common484302,440,159,parity4-H8,v1/common48,2,4,42,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common480403,514,257,self-dual,v1/common48,2,4,76,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483902,480,151,ring5,v1/common48,2,3,50,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common480303,439,158,even,v1/common48,2,4,84,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483302,355,179,parity5,v1/common48,2,4,34,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common483402,294,154,parity6,v1/common48,2,4,28,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common481900,596,256,field-image,v1/common48,2,3,104,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common481202,391,246,repeated,v1/common48,2,3,15,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,common481701,536,98,small-rate,v1/common48,2,3,149,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common482602,688,301,nested,v1/common48,2,3,54,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,common481702,513,135,small-rate,v1/common48,2,3,126,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common481601,616,333,long-dense,v1/common48,2,3,83,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common484202,417,191,bits-H7,v1/common48,2,3,31,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,common481800,415,298,large-rate,v1/common48,2,3,24,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common480402,386,193,self-dual,v1/common48,2,4,50,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483400,294,105,parity6,v1/common48,2,4,48,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483900,490,105,ring5,v1/common48,2,3,89,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483502,497,179,H7,v1/common48,2,3,50,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common484500,431,104,mixed-shapes,v1/common48,2,3,72,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common480401,538,269,self-dual,v1/common48,2,4,78,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483702,492,155,short6,v1/common48,2,3,48,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common484402,426,180,mixed-ranks,v1/common48,2,3,34,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,common483200,320,103,parity4,v1/common48,2,4,52,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common480300,361,155,even,v1/common48,2,4,56,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common480102,441,278,bernoulli,v1/common48,2,3,40,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,common484701,858,193,unequal-forms,v1/common48,2,3,54,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,common484700,671,115,unequal-forms,v1/common48,2,3,69,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,common484600,688,126,unequal-H7,v1/common48,2,3,71,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common481302,360,184,mixed-rows,v1/common48,2,4,30,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common483600,496,107,H8,v1/common48,2,4,92,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common481802,411,296,large-rate,v1/common48,2,3,23,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common480301,568,318,even,v1/common48,2,4,70,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,common482902,385,149,concatenated,v1/common48,2,3,34,C1,2,1,1,0
+all_cutoffs,SUM,Sisyphus,common481402,336,145,swaps,v1/common48,2,3,32,C1,2,1,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-400-00,1200,400,dense,area26,4,3,304,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-400-01,1200,400,dense,area26,4,3,302,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-400-02,1200,400,dense,area26,4,3,308,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-480-00,1200,480,dense,area26,4,3,266,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-480-01,1200,480,dense,area26,4,3,271,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-480-02,1200,480,dense,area26,4,3,267,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,area26-1200-600-00,1200,600,dense,area26,4,3,218,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-600-01,1200,600,dense,area26,4,3,218,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-600-02,1200,600,dense,area26,4,3,217,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-720-00,1200,720,dense,area26,4,3,163,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-720-01,1200,720,dense,area26,4,3,164,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-720-02,1200,720,dense,area26,4,3,165,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-1200-800-00,1200,800,dense,area26,4,3,133,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-1200-800-01,1200,800,dense,area26,4,3,132,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-1200-800-02,1200,800,dense,area26,4,3,127,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-2400-1440-00,2400,1440,dense,area26,4,3,368,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-2400-1440-01,2400,1440,dense,area26,4,3,368,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-600-200-00,600,200,dense,area26,4,3,135,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-200-01,600,200,dense,area26,4,3,136,C1,3,2,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-200-02,600,200,dense,area26,4,3,134,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-240-00,600,240,dense,area26,4,3,116,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-600-240-01,600,240,dense,area26,4,3,117,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-240-02,600,240,dense,area26,4,3,116,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-300-00,600,300,dense,area26,4,3,91,C1,0,2,-2,0
+all_cutoffs,SUM,Sisyphus,area26-600-300-01,600,300,dense,area26,4,3,91,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-300-02,600,300,dense,area26,4,3,92,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-360-00,600,360,dense,area26,4,3,67,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-600-360-01,600,360,dense,area26,4,3,68,C1,0,1,-1,0
+all_cutoffs,SUM,Sisyphus,area26-600-360-02,600,360,dense,area26,4,3,68,C1,1,0,1,0
+all_cutoffs,SUM,Sisyphus,area26-600-400-00,600,400,dense,area26,4,3,52,C1,2,0,2,0
+all_cutoffs,SUM,Sisyphus,area26-600-400-01,600,400,dense,area26,4,3,54,C1,3,0,3,0
+all_cutoffs,SUM,Sisyphus,area26-600-400-02,600,400,dense,area26,4,3,53,C1,0,1,-1,0
+longest,Linear,SUM,q7-77-0,539,231,QC (q7),15dec/fresh,3,3,95,C1,0,1,-1,0
+longest,Linear,SUM,q7-80-1,560,240,QC (q7),15dec/fresh,3,4,100,C1,2,3,-1,0
+longest,Linear,SUM,q7-83-2,581,249,QC (q7),15dec/fresh,3,3,103,C1,0,1,-1,0
+longest,Linear,SUM,q7-84-0,588,252,QC (q7),15dec/fresh,3,4,108,C1,0,1,-1,0
+longest,Linear,SUM,regular-808-202-4,808,202,regular,15dec/regular,3,4,126,C1,0,1,-1,0
+longest,Linear,SUM,regular-1024-256-1,1024,256,regular,15dec/regular,3,4,188,C1,0,1,-1,0
+longest,Linear,SUM,regular-888-222-1,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+longest,Linear,SUM,regular-768-192-8,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+longest,Linear,SUM,regular-928-232-3,928,232,regular,15dec/regular,3,4,164,C1,0,1,-1,0
+longest,Linear,SUM,regular-608-152-9,608,152,regular,15dec/regular,3,4,70,C1,2,1,1,0
+longest,Linear,SUM,common481601,616,333,long-dense,v1/common48,2,3,83,C1,0,1,-1,0
+longest,Linear,SUM,common481800,415,298,large-rate,v1/common48,2,3,24,C1,1,2,-1,0
+longest,Linear,SUM,common484702,621,156,unequal-forms,v1/common48,2,3,30,C1,1,2,-1,0
+longest,Linear,SUM,common480300,361,155,even,v1/common48,2,4,56,C1,1,2,-1,0
+longest,Linear,SUM,common480301,568,318,even,v1/common48,2,4,70,C1,0,1,-1,0
+longest,Linear,Sisyphus,dup15978,195,97,cyclic,15dec/cyclic,15,8,26,B1,15,9,6,0
+longest,Linear,Sisyphus,q2-271-3,542,271,QC (q2),15dec/fresh,3,4,80,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-83-1,581,249,QC (q7),15dec/fresh,3,4,106,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-73-3,511,219,QC (q7),15dec/fresh,3,3,89,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-293-3,586,293,QC (q2),15dec/fresh,3,3,89,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-276-1,552,276,QC (q2),15dec/fresh,3,4,82,C1,2,0,2,0
+longest,Linear,Sisyphus,q7-81-0,567,243,QC (q7),15dec/fresh,3,3,100,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-77-3,539,231,QC (q7),15dec/fresh,3,3,95,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-83-0,581,249,QC (q7),15dec/fresh,3,3,106,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-281-2,562,281,QC (q2),15dec/fresh,3,3,84,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-280-1,560,280,QC (q2),15dec/fresh,3,4,84,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-288-0,576,288,QC (q2),15dec/fresh,3,3,87,C1,2,0,2,0
+longest,Linear,Sisyphus,q2-281-0,562,281,QC (q2),15dec/fresh,3,4,84,C1,2,0,2,0
+longest,Linear,Sisyphus,q2-271-0,542,271,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-84-1,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+longest,Linear,Sisyphus,q2-276-3,552,276,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-77-2,539,231,QC (q7),15dec/fresh,3,3,77,C1,0,3,-3,0
+longest,Linear,Sisyphus,q7-81-2,567,243,QC (q7),15dec/fresh,3,3,54,C1,0,3,-3,0
+longest,Linear,Sisyphus,q2-276-0,552,276,QC (q2),15dec/fresh,3,3,82,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-281-1,562,281,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-80-3,560,240,QC (q7),15dec/fresh,3,3,100,C1,2,0,2,0
+longest,Linear,Sisyphus,q2-288-2,576,288,QC (q2),15dec/fresh,3,3,87,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-84-2,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+longest,Linear,Sisyphus,q2-276-2,552,276,QC (q2),15dec/fresh,3,3,84,C1,2,0,2,0
+longest,Linear,Sisyphus,q7-80-1,560,240,QC (q7),15dec/fresh,3,4,100,C1,2,0,2,0
+longest,Linear,Sisyphus,q2-288-1,576,288,QC (q2),15dec/fresh,3,4,88,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-280-3,560,280,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-271-2,542,271,QC (q2),15dec/fresh,3,4,78,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-293-2,586,293,QC (q2),15dec/fresh,3,4,90,C1,1,0,1,0
+longest,Linear,Sisyphus,q2-271-1,542,271,QC (q2),15dec/fresh,3,3,79,C1,1,0,1,0
+longest,Linear,Sisyphus,q7-80-2,560,240,QC (q7),15dec/fresh,3,3,60,C1,0,3,-3,0
+longest,Linear,Sisyphus,q7-73-2,511,219,QC (q7),15dec/fresh,3,3,87,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-1024-256-0,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-808-202-0,808,202,regular,15dec/regular,3,4,128,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-4,976,244,regular,15dec/regular,3,4,168,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-848-212-4,848,212,regular,15dec/regular,3,4,136,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-2,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-768-192-1,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-608-152-0,608,152,regular,15dec/regular,3,4,76,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-1024-256-2,1024,256,regular,15dec/regular,3,4,196,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-976-244-3,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-928-232-2,928,232,regular,15dec/regular,3,4,154,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-888-222-3,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-848-212-7,848,212,regular,15dec/regular,3,4,150,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-0,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-608-152-8,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-888-222-4,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-928-232-8,928,232,regular,15dec/regular,3,4,160,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-848-212-3,848,212,regular,15dec/regular,3,4,144,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-1024-256-7,1024,256,regular,15dec/regular,3,4,194,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-608-152-3,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-888-222-0,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-808-202-3,808,202,regular,15dec/regular,3,4,116,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-9,976,244,regular,15dec/regular,3,4,188,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-888-222-7,888,222,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-888-222-9,888,222,regular,15dec/regular,3,4,144,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-1024-256-4,1024,256,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-768-192-3,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-928-232-9,928,232,regular,15dec/regular,3,4,162,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-848-212-5,848,212,regular,15dec/regular,3,4,146,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-808-202-5,808,202,regular,15dec/regular,3,4,120,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-8,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-608-152-2,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-768-192-4,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-888-222-1,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-888-222-8,888,222,regular,15dec/regular,3,4,150,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-808-202-2,808,202,regular,15dec/regular,3,4,136,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-808-202-6,808,202,regular,15dec/regular,3,4,128,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-608-152-1,608,152,regular,15dec/regular,3,4,80,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-768-192-6,768,192,regular,15dec/regular,3,4,104,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-1024-256-9,1024,256,regular,15dec/regular,3,4,190,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-768-192-2,768,192,regular,15dec/regular,3,4,122,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-768-192-8,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-1024-256-6,1024,256,regular,15dec/regular,3,4,184,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-608-152-4,608,152,regular,15dec/regular,3,4,68,C1,3,0,3,0
+longest,Linear,Sisyphus,regular-848-212-1,848,212,regular,15dec/regular,3,4,138,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-888-222-6,888,222,regular,15dec/regular,3,4,154,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-928-232-1,928,232,regular,15dec/regular,3,4,166,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-808-202-8,808,202,regular,15dec/regular,3,4,126,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-608-152-5,608,152,regular,15dec/regular,3,4,74,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-6,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-976-244-5,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-768-192-5,768,192,regular,15dec/regular,3,4,108,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-928-232-7,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-928-232-4,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-1024-256-5,1024,256,regular,15dec/regular,3,4,190,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-848-212-2,848,212,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-976-244-7,976,244,regular,15dec/regular,3,4,184,C1,0,2,-2,0
+longest,Linear,Sisyphus,regular-1024-256-8,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-976-244-1,976,244,regular,15dec/regular,3,4,170,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-928-232-6,928,232,regular,15dec/regular,3,4,148,C1,1,0,1,0
+longest,Linear,Sisyphus,regular-888-222-5,888,222,regular,15dec/regular,3,4,156,C1,0,1,-1,0
+longest,Linear,Sisyphus,regular-608-152-9,608,152,regular,15dec/regular,3,4,70,C1,2,0,2,0
+longest,Linear,Sisyphus,common480602,392,224,qc-dense,15dec/replay;v1/common48,38,3,38,C1,0,1,-1,0
+longest,Linear,Sisyphus,common480601,560,240,qc-dense,15dec/replay;v1/common48,38,3,80,C1,0,26,-26,0
+longest,Linear,Sisyphus,common480500,326,163,circulant,15dec/replay;v1/common48,38,3,40,C1,5,1,4,0
+longest,Linear,Sisyphus,common480503,550,275,circulant,15dec/replay;v1/common48,38,4,82,C1,8,0,8,0
+longest,Linear,Sisyphus,common480603,574,328,qc-dense,15dec/replay;v1/common48,38,3,68,C1,4,0,4,0
+longest,Linear,Sisyphus,common480600,468,312,qc-dense,15dec/replay;v1/common48,38,3,32,C1,1,0,1,0
+longest,Linear,Sisyphus,common480501,560,280,circulant,15dec/replay;v1/common48,38,3,40,C1,2,12,-10,0
+longest,Linear,Sisyphus,common480302,418,263,even,v1/common48,2,4,36,C1,1,0,1,0
+longest,Linear,Sisyphus,common482700,340,136,grid,v1/common48,2,3,49,C1,0,1,-1,0
+longest,Linear,Sisyphus,common481100,460,198,direct-sum,v1/common48,2,3,32,C1,2,0,2,0
+longest,Linear,Sisyphus,common483300,310,107,parity5,v1/common48,2,4,52,C1,1,0,1,0
+longest,Linear,Sisyphus,common484302,440,159,parity4-H8,v1/common48,2,4,42,C1,2,0,2,0
+longest,Linear,Sisyphus,common480403,514,257,self-dual,v1/common48,2,4,76,C1,1,0,1,0
+longest,Linear,Sisyphus,common483902,480,151,ring5,v1/common48,2,3,50,C1,1,0,1,0
+longest,Linear,Sisyphus,common480303,439,158,even,v1/common48,2,4,84,C1,1,0,1,0
+longest,Linear,Sisyphus,common483302,355,179,parity5,v1/common48,2,4,34,C1,2,0,2,0
+longest,Linear,Sisyphus,common483402,294,154,parity6,v1/common48,2,4,28,C1,2,0,2,0
+longest,Linear,Sisyphus,common481900,596,256,field-image,v1/common48,2,3,104,C1,1,0,1,0
+longest,Linear,Sisyphus,common481202,391,246,repeated,v1/common48,2,3,15,C1,0,1,-1,0
+longest,Linear,Sisyphus,common481701,536,98,small-rate,v1/common48,2,3,149,C1,2,0,2,0
+longest,Linear,Sisyphus,common482602,688,301,nested,v1/common48,2,3,54,C1,0,1,-1,0
+longest,Linear,Sisyphus,common481702,513,135,small-rate,v1/common48,2,3,126,C1,1,0,1,0
+longest,Linear,Sisyphus,common484202,417,191,bits-H7,v1/common48,2,3,31,C1,0,2,-2,0
+longest,Linear,Sisyphus,common481800,415,298,large-rate,v1/common48,2,3,24,C1,1,0,1,0
+longest,Linear,Sisyphus,common480402,386,193,self-dual,v1/common48,2,4,50,C1,1,0,1,0
+longest,Linear,Sisyphus,common483400,294,105,parity6,v1/common48,2,4,48,C1,1,0,1,0
+longest,Linear,Sisyphus,common483900,490,105,ring5,v1/common48,2,3,89,C1,1,0,1,0
+longest,Linear,Sisyphus,common484702,621,156,unequal-forms,v1/common48,2,3,30,C1,1,2,-1,0
+longest,Linear,Sisyphus,common483502,497,179,H7,v1/common48,2,3,50,C1,1,0,1,0
+longest,Linear,Sisyphus,common484500,431,104,mixed-shapes,v1/common48,2,3,72,C1,1,0,1,0
+longest,Linear,Sisyphus,common480401,538,269,self-dual,v1/common48,2,4,78,C1,1,0,1,0
+longest,Linear,Sisyphus,common483702,492,155,short6,v1/common48,2,3,48,C1,2,0,2,0
+longest,Linear,Sisyphus,common484402,426,180,mixed-ranks,v1/common48,2,3,34,C1,0,2,-2,0
+longest,Linear,Sisyphus,common483200,320,103,parity4,v1/common48,2,4,52,C1,1,0,1,0
+longest,Linear,Sisyphus,common480300,361,155,even,v1/common48,2,4,56,C1,1,0,1,0
+longest,Linear,Sisyphus,common480102,441,278,bernoulli,v1/common48,2,3,40,C1,2,0,2,0
+longest,Linear,Sisyphus,common484701,858,193,unequal-forms,v1/common48,2,3,54,C1,0,2,-2,0
+longest,Linear,Sisyphus,common484700,671,115,unequal-forms,v1/common48,2,3,69,C1,0,1,-1,0
+longest,Linear,Sisyphus,common484600,688,126,unequal-H7,v1/common48,2,3,71,C1,1,0,1,0
+longest,Linear,Sisyphus,common481302,360,184,mixed-rows,v1/common48,2,4,30,C1,1,0,1,0
+longest,Linear,Sisyphus,common483600,496,107,H8,v1/common48,2,4,92,C1,1,0,1,0
+longest,Linear,Sisyphus,common481802,411,296,large-rate,v1/common48,2,3,23,C1,1,0,1,0
+longest,Linear,Sisyphus,common482902,385,149,concatenated,v1/common48,2,3,34,C1,2,1,1,0
+longest,Linear,Sisyphus,common481402,336,145,swaps,v1/common48,2,3,32,C1,2,1,1,0
+longest,Linear,Sisyphus,area26-1200-400-00,1200,400,dense,area26,2,3,304,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-400-01,1200,400,dense,area26,2,3,302,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-400-02,1200,400,dense,area26,2,3,308,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-480-00,1200,480,dense,area26,2,3,266,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-480-01,1200,480,dense,area26,2,3,271,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-480-02,1200,480,dense,area26,2,3,267,C1,0,1,-1,0
+longest,Linear,Sisyphus,area26-1200-600-00,1200,600,dense,area26,2,3,218,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-600-01,1200,600,dense,area26,2,3,218,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-600-02,1200,600,dense,area26,2,3,217,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-720-00,1200,720,dense,area26,2,3,163,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-720-01,1200,720,dense,area26,2,3,164,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-720-02,1200,720,dense,area26,2,3,165,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-800-00,1200,800,dense,area26,2,3,133,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-800-01,1200,800,dense,area26,2,3,132,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-1200-800-02,1200,800,dense,area26,2,3,127,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-2400-1440-00,2400,1440,dense,area26,2,3,368,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-2400-1440-01,2400,1440,dense,area26,2,3,368,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-200-00,600,200,dense,area26,2,3,135,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-200-01,600,200,dense,area26,2,3,136,C1,2,1,1,0
+longest,Linear,Sisyphus,area26-600-200-02,600,200,dense,area26,2,3,134,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-240-00,600,240,dense,area26,2,3,116,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-240-01,600,240,dense,area26,2,3,117,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-240-02,600,240,dense,area26,2,3,116,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-300-00,600,300,dense,area26,2,3,91,C1,0,1,-1,0
+longest,Linear,Sisyphus,area26-600-300-01,600,300,dense,area26,2,3,91,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-300-02,600,300,dense,area26,2,3,92,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-360-00,600,360,dense,area26,2,3,67,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-360-01,600,360,dense,area26,2,3,68,C1,0,1,-1,0
+longest,Linear,Sisyphus,area26-600-360-02,600,360,dense,area26,2,3,68,C1,1,0,1,0
+longest,Linear,Sisyphus,area26-600-400-00,600,400,dense,area26,2,3,52,C1,2,0,2,0
+longest,Linear,Sisyphus,area26-600-400-01,600,400,dense,area26,2,3,54,C1,2,0,2,0
+longest,Linear,Sisyphus,area26-600-400-02,600,400,dense,area26,2,3,53,C1,0,1,-1,0
+longest,SUM,Sisyphus,dup15978,195,97,cyclic,15dec/cyclic,15,8,26,B1,15,9,6,0
+longest,SUM,Sisyphus,q2-271-3,542,271,QC (q2),15dec/fresh,3,4,80,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-83-1,581,249,QC (q7),15dec/fresh,3,4,106,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-73-3,511,219,QC (q7),15dec/fresh,3,3,89,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-293-3,586,293,QC (q2),15dec/fresh,3,3,89,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-276-1,552,276,QC (q2),15dec/fresh,3,4,82,C1,2,0,2,0
+longest,SUM,Sisyphus,q7-81-0,567,243,QC (q7),15dec/fresh,3,3,100,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-77-3,539,231,QC (q7),15dec/fresh,3,3,95,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-83-0,581,249,QC (q7),15dec/fresh,3,3,106,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-281-2,562,281,QC (q2),15dec/fresh,3,3,84,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-280-1,560,280,QC (q2),15dec/fresh,3,4,84,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-288-0,576,288,QC (q2),15dec/fresh,3,3,87,C1,2,0,2,0
+longest,SUM,Sisyphus,q2-281-0,562,281,QC (q2),15dec/fresh,3,4,84,C1,2,0,2,0
+longest,SUM,Sisyphus,q2-271-0,542,271,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-84-1,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+longest,SUM,Sisyphus,q2-276-3,552,276,QC (q2),15dec/fresh,3,3,81,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-77-2,539,231,QC (q7),15dec/fresh,3,3,77,C1,0,3,-3,0
+longest,SUM,Sisyphus,q7-77-0,539,231,QC (q7),15dec/fresh,3,3,95,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-81-2,567,243,QC (q7),15dec/fresh,3,3,54,C1,0,3,-3,0
+longest,SUM,Sisyphus,q2-276-0,552,276,QC (q2),15dec/fresh,3,3,82,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-281-1,562,281,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-80-3,560,240,QC (q7),15dec/fresh,3,3,100,C1,2,0,2,0
+longest,SUM,Sisyphus,q2-288-2,576,288,QC (q2),15dec/fresh,3,3,87,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-84-2,588,252,QC (q7),15dec/fresh,3,3,84,C1,0,3,-3,0
+longest,SUM,Sisyphus,q2-276-2,552,276,QC (q2),15dec/fresh,3,3,84,C1,2,0,2,0
+longest,SUM,Sisyphus,q7-80-1,560,240,QC (q7),15dec/fresh,3,4,100,C1,3,0,3,0
+longest,SUM,Sisyphus,q2-288-1,576,288,QC (q2),15dec/fresh,3,4,88,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-280-3,560,280,QC (q2),15dec/fresh,3,3,85,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-271-2,542,271,QC (q2),15dec/fresh,3,4,78,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-293-2,586,293,QC (q2),15dec/fresh,3,4,90,C1,1,0,1,0
+longest,SUM,Sisyphus,q2-271-1,542,271,QC (q2),15dec/fresh,3,3,79,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-80-2,560,240,QC (q7),15dec/fresh,3,3,60,C1,0,3,-3,0
+longest,SUM,Sisyphus,q7-83-2,581,249,QC (q7),15dec/fresh,3,3,103,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-73-2,511,219,QC (q7),15dec/fresh,3,3,87,C1,1,0,1,0
+longest,SUM,Sisyphus,q7-84-0,588,252,QC (q7),15dec/fresh,3,4,108,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-1024-256-0,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-808-202-0,808,202,regular,15dec/regular,3,4,128,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-4,976,244,regular,15dec/regular,3,4,168,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-848-212-4,848,212,regular,15dec/regular,3,4,136,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-2,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-768-192-1,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-608-152-0,608,152,regular,15dec/regular,3,4,76,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-1024-256-2,1024,256,regular,15dec/regular,3,4,196,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-976-244-3,976,244,regular,15dec/regular,3,4,180,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-928-232-2,928,232,regular,15dec/regular,3,4,154,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-888-222-3,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-848-212-7,848,212,regular,15dec/regular,3,4,150,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-0,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-808-202-4,808,202,regular,15dec/regular,3,4,126,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-608-152-8,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-888-222-4,888,222,regular,15dec/regular,3,4,158,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-1024-256-1,1024,256,regular,15dec/regular,3,4,188,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-928-232-8,928,232,regular,15dec/regular,3,4,160,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-848-212-3,848,212,regular,15dec/regular,3,4,144,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-1024-256-7,1024,256,regular,15dec/regular,3,4,194,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-608-152-3,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-888-222-0,888,222,regular,15dec/regular,3,4,146,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-808-202-3,808,202,regular,15dec/regular,3,4,116,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-9,976,244,regular,15dec/regular,3,4,188,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-888-222-7,888,222,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-888-222-9,888,222,regular,15dec/regular,3,4,144,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-1024-256-4,1024,256,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-768-192-3,768,192,regular,15dec/regular,3,4,116,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-928-232-9,928,232,regular,15dec/regular,3,4,162,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-848-212-5,848,212,regular,15dec/regular,3,4,146,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-808-202-5,808,202,regular,15dec/regular,3,4,120,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-8,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-608-152-2,608,152,regular,15dec/regular,3,4,78,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-768-192-4,768,192,regular,15dec/regular,3,4,120,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-888-222-8,888,222,regular,15dec/regular,3,4,150,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-808-202-2,808,202,regular,15dec/regular,3,4,136,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-808-202-6,808,202,regular,15dec/regular,3,4,128,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-608-152-1,608,152,regular,15dec/regular,3,4,80,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-768-192-6,768,192,regular,15dec/regular,3,4,104,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-1024-256-9,1024,256,regular,15dec/regular,3,4,190,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-768-192-2,768,192,regular,15dec/regular,3,4,122,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-1024-256-6,1024,256,regular,15dec/regular,3,4,184,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-608-152-4,608,152,regular,15dec/regular,3,4,68,C1,3,0,3,0
+longest,SUM,Sisyphus,regular-848-212-1,848,212,regular,15dec/regular,3,4,138,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-888-222-6,888,222,regular,15dec/regular,3,4,154,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-928-232-1,928,232,regular,15dec/regular,3,4,166,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-928-232-3,928,232,regular,15dec/regular,3,4,164,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-808-202-8,808,202,regular,15dec/regular,3,4,126,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-608-152-5,608,152,regular,15dec/regular,3,4,74,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-6,976,244,regular,15dec/regular,3,4,182,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-976-244-5,976,244,regular,15dec/regular,3,4,176,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-768-192-5,768,192,regular,15dec/regular,3,4,108,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-928-232-7,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-928-232-4,928,232,regular,15dec/regular,3,4,166,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-1024-256-5,1024,256,regular,15dec/regular,3,4,190,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-848-212-2,848,212,regular,15dec/regular,3,4,138,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-976-244-7,976,244,regular,15dec/regular,3,4,184,C1,0,2,-2,0
+longest,SUM,Sisyphus,regular-1024-256-8,1024,256,regular,15dec/regular,3,4,190,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-976-244-1,976,244,regular,15dec/regular,3,4,170,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-928-232-6,928,232,regular,15dec/regular,3,4,148,C1,1,0,1,0
+longest,SUM,Sisyphus,regular-888-222-5,888,222,regular,15dec/regular,3,4,156,C1,0,1,-1,0
+longest,SUM,Sisyphus,regular-608-152-9,608,152,regular,15dec/regular,3,4,70,C1,1,0,1,0
+longest,SUM,Sisyphus,common480602,392,224,qc-dense,15dec/replay;v1/common48,38,3,38,C1,0,1,-1,0
+longest,SUM,Sisyphus,common480601,560,240,qc-dense,15dec/replay;v1/common48,38,3,80,C1,0,26,-26,0
+longest,SUM,Sisyphus,common480500,326,163,circulant,15dec/replay;v1/common48,38,3,40,C1,5,1,4,0
+longest,SUM,Sisyphus,common480503,550,275,circulant,15dec/replay;v1/common48,38,4,82,C1,8,0,8,0
+longest,SUM,Sisyphus,common480603,574,328,qc-dense,15dec/replay;v1/common48,38,3,68,C1,4,0,4,0
+longest,SUM,Sisyphus,common480600,468,312,qc-dense,15dec/replay;v1/common48,38,3,32,C1,1,0,1,0
+longest,SUM,Sisyphus,common480501,560,280,circulant,15dec/replay;v1/common48,38,3,40,C1,2,12,-10,0
+longest,SUM,Sisyphus,common480302,418,263,even,v1/common48,2,4,36,C1,1,0,1,0
+longest,SUM,Sisyphus,common482700,340,136,grid,v1/common48,2,3,49,C1,0,1,-1,0
+longest,SUM,Sisyphus,common481100,460,198,direct-sum,v1/common48,2,3,32,C1,2,0,2,0
+longest,SUM,Sisyphus,common483300,310,107,parity5,v1/common48,2,4,52,C1,1,0,1,0
+longest,SUM,Sisyphus,common484302,440,159,parity4-H8,v1/common48,2,4,42,C1,2,0,2,0
+longest,SUM,Sisyphus,common480403,514,257,self-dual,v1/common48,2,4,76,C1,1,0,1,0
+longest,SUM,Sisyphus,common483902,480,151,ring5,v1/common48,2,3,50,C1,1,0,1,0
+longest,SUM,Sisyphus,common480303,439,158,even,v1/common48,2,4,84,C1,1,0,1,0
+longest,SUM,Sisyphus,common483302,355,179,parity5,v1/common48,2,4,34,C1,2,0,2,0
+longest,SUM,Sisyphus,common483402,294,154,parity6,v1/common48,2,4,28,C1,2,0,2,0
+longest,SUM,Sisyphus,common481900,596,256,field-image,v1/common48,2,3,104,C1,1,0,1,0
+longest,SUM,Sisyphus,common481202,391,246,repeated,v1/common48,2,3,15,C1,0,1,-1,0
+longest,SUM,Sisyphus,common481701,536,98,small-rate,v1/common48,2,3,149,C1,2,0,2,0
+longest,SUM,Sisyphus,common482602,688,301,nested,v1/common48,2,3,54,C1,0,1,-1,0
+longest,SUM,Sisyphus,common481702,513,135,small-rate,v1/common48,2,3,126,C1,1,0,1,0
+longest,SUM,Sisyphus,common481601,616,333,long-dense,v1/common48,2,3,83,C1,1,0,1,0
+longest,SUM,Sisyphus,common484202,417,191,bits-H7,v1/common48,2,3,31,C1,0,2,-2,0
+longest,SUM,Sisyphus,common481800,415,298,large-rate,v1/common48,2,3,24,C1,2,0,2,0
+longest,SUM,Sisyphus,common480402,386,193,self-dual,v1/common48,2,4,50,C1,1,0,1,0
+longest,SUM,Sisyphus,common483400,294,105,parity6,v1/common48,2,4,48,C1,1,0,1,0
+longest,SUM,Sisyphus,common483900,490,105,ring5,v1/common48,2,3,89,C1,1,0,1,0
+longest,SUM,Sisyphus,common483502,497,179,H7,v1/common48,2,3,50,C1,1,0,1,0
+longest,SUM,Sisyphus,common484500,431,104,mixed-shapes,v1/common48,2,3,72,C1,1,0,1,0
+longest,SUM,Sisyphus,common480401,538,269,self-dual,v1/common48,2,4,78,C1,1,0,1,0
+longest,SUM,Sisyphus,common483702,492,155,short6,v1/common48,2,3,48,C1,2,0,2,0
+longest,SUM,Sisyphus,common484402,426,180,mixed-ranks,v1/common48,2,3,34,C1,0,2,-2,0
+longest,SUM,Sisyphus,common483200,320,103,parity4,v1/common48,2,4,52,C1,1,0,1,0
+longest,SUM,Sisyphus,common480300,361,155,even,v1/common48,2,4,56,C1,2,0,2,0
+longest,SUM,Sisyphus,common480102,441,278,bernoulli,v1/common48,2,3,40,C1,2,0,2,0
+longest,SUM,Sisyphus,common484701,858,193,unequal-forms,v1/common48,2,3,54,C1,0,2,-2,0
+longest,SUM,Sisyphus,common484700,671,115,unequal-forms,v1/common48,2,3,69,C1,0,1,-1,0
+longest,SUM,Sisyphus,common484600,688,126,unequal-H7,v1/common48,2,3,71,C1,1,0,1,0
+longest,SUM,Sisyphus,common481302,360,184,mixed-rows,v1/common48,2,4,30,C1,1,0,1,0
+longest,SUM,Sisyphus,common483600,496,107,H8,v1/common48,2,4,92,C1,1,0,1,0
+longest,SUM,Sisyphus,common481802,411,296,large-rate,v1/common48,2,3,23,C1,1,0,1,0
+longest,SUM,Sisyphus,common480301,568,318,even,v1/common48,2,4,70,C1,1,0,1,0
+longest,SUM,Sisyphus,common482902,385,149,concatenated,v1/common48,2,3,34,C1,2,1,1,0
+longest,SUM,Sisyphus,common481402,336,145,swaps,v1/common48,2,3,32,C1,2,1,1,0
+longest,SUM,Sisyphus,area26-1200-400-00,1200,400,dense,area26,2,3,304,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-400-01,1200,400,dense,area26,2,3,302,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-400-02,1200,400,dense,area26,2,3,308,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-480-00,1200,480,dense,area26,2,3,266,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-480-01,1200,480,dense,area26,2,3,271,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-480-02,1200,480,dense,area26,2,3,267,C1,0,1,-1,0
+longest,SUM,Sisyphus,area26-1200-600-00,1200,600,dense,area26,2,3,218,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-600-01,1200,600,dense,area26,2,3,218,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-600-02,1200,600,dense,area26,2,3,217,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-720-00,1200,720,dense,area26,2,3,163,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-720-01,1200,720,dense,area26,2,3,164,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-720-02,1200,720,dense,area26,2,3,165,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-800-00,1200,800,dense,area26,2,3,133,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-800-01,1200,800,dense,area26,2,3,132,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-1200-800-02,1200,800,dense,area26,2,3,127,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-2400-1440-00,2400,1440,dense,area26,2,3,368,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-2400-1440-01,2400,1440,dense,area26,2,3,368,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-200-00,600,200,dense,area26,2,3,135,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-200-01,600,200,dense,area26,2,3,136,C1,2,1,1,0
+longest,SUM,Sisyphus,area26-600-200-02,600,200,dense,area26,2,3,134,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-240-00,600,240,dense,area26,2,3,116,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-240-01,600,240,dense,area26,2,3,117,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-240-02,600,240,dense,area26,2,3,116,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-300-00,600,300,dense,area26,2,3,91,C1,0,1,-1,0
+longest,SUM,Sisyphus,area26-600-300-01,600,300,dense,area26,2,3,91,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-300-02,600,300,dense,area26,2,3,92,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-360-00,600,360,dense,area26,2,3,67,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-360-01,600,360,dense,area26,2,3,68,C1,0,1,-1,0
+longest,SUM,Sisyphus,area26-600-360-02,600,360,dense,area26,2,3,68,C1,1,0,1,0
+longest,SUM,Sisyphus,area26-600-400-00,600,400,dense,area26,2,3,52,C1,2,0,2,0
+longest,SUM,Sisyphus,area26-600-400-01,600,400,dense,area26,2,3,54,C1,2,0,2,0
+longest,SUM,Sisyphus,area26-600-400-02,600,400,dense,area26,2,3,53,C1,0,1,-1,0

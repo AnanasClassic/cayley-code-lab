@@ -1,0 +1,76 @@
+\section{Finite libraries for ordered supports}\label{sec:paths}
+A general statement permits cuts inside a site. Consider a finite collection of target paths. Each path is a nonempty sequence of tokens. A token records some occupied positions, has positive weight, and the sum of token weights on a path is $D$. A path is ordered and has no repeated occupied position. We allow a split just before the first token, after the last, or between two successive tokens. Include the two empty records for free for this section only.
+
+At each occurrence of a token specify a state $e$ including the token identity and weight before it. We require three properties.
+\begin{enumerate}
+\item Every prefix ending there and every suffix starting there, both including the token, can be combined by identifying this token. The result is a target path through that state.
+\item The state is determined by the prefix alone and by the suffix alone. States along an earlier prefix or later suffix are preserved by combination.
+\item On a given side, records are distinct for distinct token sequences. In applications a record can be stored simply by its occupied positions.
+\end{enumerate}
+Write $\mathcal P_e,\mathcal S_e$ for the prefix and suffix classes and $A_e,B_e$ for their respective sizes. Only states with $A_eB_e>0$ matter. A left library is closed if it contains every prefix of each of its records. A right library is closed under suffixes.
+
+\begin{theorem}[Minimum closed volume]\label{th:closed}
+With positive constant prices $\alpha,\beta$ per nonempty record on the two sides, the minimum cost of a closed pair representing all paths is
+\begin{equation}\label{eq:cost}
+                  \sum_e \min\{\alpha A_e,\beta B_e\}.
+\end{equation}
+The attaining construction represents each path at a unique split.
+\end{theorem}
+\begin{proof}
+A missing prefix at $e$ and a missing suffix at $e$ combine into a target path. A split after the token or at any later time forces the missing prefix by closure. Every earlier split forces the missing suffix. Thus one of the classes must be present in full at every state. Different states have disjoint classes on the same side. This proves the lower bound.
+
+Assign $e$ to the left when $\alpha A_e\le\beta B_e$ and to the right otherwise. Store the complete assigned classes. Along a path, $A_e$ is nondecreasing. To see this, append the next token to each prefix using the given suffix. The resulting prefixes at the next state remain distinct. The reverse argument shows that $B_e$ is nonincreasing. The choices along any path therefore consist of left states followed by right states, allowing either segment to be empty. This gives closure and a unique transition if we put a virtual left state at the beginning and a virtual right state at the end. Such a transition is exactly a split where both records are present.
+\end{proof}
+
+Closure is important to the lower bound. For a single target with $D>2$ unit tokens, \eqref{eq:cost} charges $D$ records at unit prices, while two nonempty records suffice without closure. For \emph{coverage} alone any assignment of a complete side at every state suffices. A transition from left to right must still occur at least once. After making the assignment one may discard record layers whose opposite layers are empty.
+
+\begin{corollary}[Size in terms of states]\label{cor:states}
+If there are $s$ states and $N_D$ paths, a pair with unit prices has volume at most $\sqrt{sDN_D}$. When all tokens have unit weight, $\sum_e A_e B_e=DN_D$.
+\end{corollary}
+\begin{proof}
+The product $A_e B_e$ counts paths visiting $e$, and each visits at most $D$ states. Now apply $\min(A_e,B_e)\le\sqrt{A_eB_e}$ and Cauchy--Schwarz.
+\end{proof}
+
+\subsection{Local constraints and overlapping binary checks}
+For a binary check matrix $L$ on $n$ ordered coordinates let $l_j$ denote column $j$. For any cut after $j$ define
+\[
+  W_j=\operatorname{span}(l_1,\ldots,l_j)
+       \cap\operatorname{span}(l_{j+1},\ldots,l_n),\qquad
+  w=\max_{0\le j\le n}\dim W_j .
+\]
+This is the conventional state space of partial check sums in the coordinate trellis of the code. Here we retain only events at occupied positions.
+
+\begin{proposition}[A trellis bound]\label{prop:trellis}
+For all weight-$D$ supports with $Lz=0$, unit tokens at the occupied positions give a closed library of total volume at most
+\[
+                            D\sqrt{n\,2^w N_D}.
+\]
+The optimum closed volume can be computed without enumerating the target layer.
+\end{proposition}
+\begin{proof}
+For position $j$ use its index, the preceding weight $u$, and the sum $s$ of columns selected strictly before $j$. The sum $s$ lies in $W_{j-1}$, since the total is zero and $l_j$ is among the remaining columns. It is determined by either side, using the inclusive suffix sum on the right. Every matching prefix and suffix combine. Hence there are at most $nD2^w$ states and Corollary~\ref{cor:states} applies. To find the counts, propagate by each unselected or selected coordinate, adding its column and its unit cost only in the second case. Retain states in $W_j$ at each cut. A reverse pass supplies suffix counts. This takes $O(n(D+1)2^w)$ updates plus polynomial linear algebra and the bit cost of the counts.
+\end{proof}
+The same calculation is useful with just a subset of the checks in $L$, testing all remaining checks when the lists meet. A narrow trellis for all of $H$ would itself allow direct distance computation. The purpose of splitting off $L$ is to avoid paying the state complexity of the remaining checks during enumeration.
+
+\subsection{Three descriptions of an even group}
+The finite experiment uses a disjoint collection of verified even-parity groups, with any remaining coordinates treated as singleton sites. A singleton has just one possible nonempty token. In each even group we choose independently between the following descriptions of its selected positions in order.
+\begin{enumerate}
+\item The entire nonempty subset is one token.
+\item The first and second selected positions form a token, then the third and fourth, and so on.
+\item Each selected bit is one token. Include in the state the parity of the number of earlier selected positions in this group.
+\end{enumerate}
+In each description include the group index, the token, and the total weight preceding it in the state. Pair boundaries can be read from either end. In the last description the extra parity can be read on the right as the parity of the inclusive remaining count in this group. Joining at the token therefore preserves evenness. All three descriptions satisfy the hypotheses of Theorem~\ref{th:closed}.
+
+\begin{proposition}[Independent choice at each group]\label{prop:mix}
+For a fixed group order the minimum closed cost over these three descriptions independently at each group is the sum over groups of their minimum local contributions in \eqref{eq:cost}.
+\end{proposition}
+\begin{proof}
+The prefix and suffix counts at a token in group $i$ use all preceding and following groups only through the counts of their complete words at each weight. These counts do not depend on the other groups' token descriptions. Thus the sum separates.
+\end{proof}
+
+Write $P_i(t)=1+t$ for singleton sites. For an even group of size $g_i$ use
+\[
+                P_i(t)=\frac{(1+t)^{g_i}+(1-t)^{g_i}}2 .
+\]
+For a prefix using $s$ bits of group $i$ at total weight $j$ and ending there, the number of possible completions toward the left boundary is $[t^{j-s}]\prod_{h<i}P_h(t)$. Sum this over the permitted local masks of the state. Compute the reverse counts in the other direction. The implementation uses bounded group sizes, so these coefficient tables and explicit local masks suffice. The counts also permit skipping any requested number of records and retrieving a support from its enumeration index. This matters when building the same list in multiple batches.
+

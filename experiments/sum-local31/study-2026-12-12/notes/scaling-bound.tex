@@ -1,0 +1,119 @@
+\section{A lower bound on the search cost}
+An initial guess in one round consists of a surjective linear map
+$L\colon V\to\FF_2^K$ and a set $\A$ of $\subexp$ possible outputs.
+The distribution can use the entire inner decomposition. It is
+specified independently of the random outer subspace. Success of
+the round must imply that $Lx\in\A$ for some minimum word $x$.
+This is a necessary condition only. The algorithm is free to do
+rank repair, elimination, filtering and other computations on the
+given matrix subject to this implication. We allow a common
+exceptional event of probability $o(1)$ over the outer code where
+the implication is not required.
+
+For example, after choosing $K$ information positions, the solver
+may exchange $o(B)$ of them by any rule and try an arbitrary
+combination of $o(B)$ rows in the resulting systematic generator.
+In the initial positions, any successful word then has $o(B)$
+ones. All such patterns fit in one set $\A$. The choices made
+after the initial guess can depend on the complete matrix.
+For a preplanned sequence of rounds the different initial maps
+can be dependent on each other, provided the list of maps and
+allowed patterns is chosen independently of $\Cc$.
+
+Define $\mu$ and $b_i$ by
+\begin{equation}\label{eq:allocation}
+ 0<\mu<1,\qquad
+ b_i=\min\left\{\alpha_i,\frac{u_i}{1-2^{-\mu p_i}}\right\},
+ \qquad \sum_i p_i b_i=r .
+\end{equation}
+The left side of the sum constraint is continuous in $\mu$ and
+strictly decreasing once below $m$. At $\mu=1$ it is strictly
+below $r$ since strict concavity gives
+$H_i(v_i)>p_i v_i/(1-1/q_i)$ for $0<v_i<1-1/q_i$.
+This proves existence and uniqueness. In particular
+$u_i<b_i$ and $u_i/b_i<1-1/q_i$.
+
+\begin{theorem}[Measurement converse]\label{th:bound}
+Put
+\begin{equation}\label{eq:exponent}
+ \eopt=\sum_i\left[\alpha_i h(v_i)-b_i h(u_i/b_i)\right].
+\end{equation}
+For each prescribed distribution of initial guesses as above,
+with high probability over the choice of $\Cc$ the probability
+of success in one round is at most $2^{-B(\eopt-o(1))}$.
+Any preplanned sequence of $2^{B(\eopt-\varepsilon)}$ such rounds,
+for fixed $\varepsilon>0$, has success probability tending to zero.
+\end{theorem}
+
+\begin{proof}
+Consider a single affine fiber of a fixed map $L$. Its dimension
+is $M-K$. Write the blocks in any fixed order. Let $t_j$ be the
+increment in dimension of the projection of the fiber onto the
+first $j$ blocks when block $j$ is added. Then
+$0\le t_j\le p_{i(j)}$, where $i(j)$ is the type of this block,
+and $\sum_j t_j=M-K$. Given any extendable prefix, the next state
+is in a translate of a subspace of dimension $t_j$. This follows
+by subtracting two extensions with the same prefix.
+
+Set
+\[
+ z_i=\frac{u_i}{(q_i-1)(b_i-u_i)}\in(0,1),\qquad
+ f_i(t)=\logtwo(1-z_i+2^t z_i).
+\]
+Weight a block by $1$ at zero and by $z_i$ elsewhere. Summing
+over any possible next states multiplies the weight of the prefix
+by at most $1+(2^{t_j}-1)z_{i(j)}$. Iteration bounds the logarithm
+of the partition function of the fiber by $\sum_j f_{i(j)}(t_j)$.
+Strict convexity of $f_i$ and $f_i(0)=0$ give the chord bound
+$f_i(t)\le t\eta_i$, with a strict inequality at each interior
+integer, where
+\[
+ \eta_i=\frac{f_i(p_i)}{p_i}
+       =-\frac{1}{p_i}\logtwo(1-u_i/b_i).
+\]
+By \eqref{eq:allocation}, $\eta_i=\mu$ for $b_i<\alpha_i$ and
+$\eta_i\ge\mu$ for $b_i=\alpha_i$. Thus
+\begin{align*}
+ \sum_j f_{i(j)}(t_j)
+ &\le \mu(M-K)+\sum_i p_iB_i(\eta_i-\mu)\\
+ &= B\sum_i b_i f_i(p_i)+o(B).
+\end{align*}
+Restrict to the neighbourhood in Lemma~\ref{lem:typical}.
+A single vector there has log weight
+$B\sum_i u_i\logtwo z_i+o(B)$. Consequently the log count in any
+fiber is at most
+\[
+ B\sum_i\big[b_i f_i(p_i)-u_i\logtwo z_i\big]+o(B)
+ =B\sum_i b_iH_i(u_i/b_i)+o(B)=B(r-\eopt)+o(B).
+\]
+The bound is uniform over the maps and their translates. A fixed
+nonzero vector is in a uniform $\Cc$ with probability
+$(2^K-1)/(2^M-1)$. A union bound over the allowed outputs, followed
+by averaging over the initial guesses, gives an expected probability
+at most $2^{-B\eopt+o(B)}$ of seeing any such vector in the code.
+Markov's inequality, with a subexponential slack tending to infinity,
+gives the single-round statement. A union bound before conditioning
+on the code gives the assertion for sequences. The exceptional
+events for atypical codes are charged once for the whole sequence.
+\end{proof}
+
+\paragraph{Scope of the quantifiers.}
+The high-probability event can be shared by a fixed finite collection
+of search rules, or even a subexponential collection with uniform
+bounds on the number of admissible guesses. This does not allow an
+unrestricted new rule for each realized subspace. For example, a
+procedure which knew the answer could select an information set
+hitting it once, as in the circuit argument.
+
+\paragraph{Equality conditions.}
+Among whole-block allocations leaving fractions $b'_i$ outside the
+information positions, the unique maximizer of the residual entropy
+$\sum_i b'_i H_i(u_i/b'_i)$ subject to $\sum_i p_i b'_i=r$ and
+$u_i\le b'_i\le\alpha_i$ is \eqref{eq:allocation}.
+Indeed, the derivative of $b H_i(u/b)$ is
+$-\logtwo(1-u/b)$ and its second derivative is strictly negative.
+The common derivative per bit on the free coordinates and the
+one-sided conditions at capacity are precisely those just used in
+the proof. Moreover a linear number of strictly partial blocks
+in the dimension increments costs a positive amount in the exponent,
+by the strict chord inequality and the finite set of types.

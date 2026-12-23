@@ -1,0 +1,105 @@
+\section{An affine image for a positive deficit}\label{sec:image}
+
+The deficit identity has a useful consequence even when its left
+side is positive. We give a version for a verified block shift.
+Write the coordinates as pairs $(a,j)$ with $a\in[\ell]$ and
+$j\in\mathbb Z/z\mathbb Z$, so $n=\ell z$. Assume that
+$\pi(a,j)=(a,j+1)$ preserves $C$. The proof can use $z=1$ for any
+code. The improvement in the number of enumerated patterns uses $z>1$.
+
+\paragraph{Orbit coverage.}
+Choose sets $U_1,\ldots,U_h$ and positive integer thresholds
+$q_1,\ldots,q_h$. In the first search examine, for each $i$, all
+nonzero codewords with $\wt(x|_{U_i})<q_i$. For a distance computation
+this also covers all their translates because weight is invariant.
+Define
+\[
+ b_a=\sum_{i=1}^h |U_i\cap(\{a\}\times\mathbb Z/z\mathbb Z)|,\quad
+ b=\max_a b_a,\quad
+ \delta_a=b-b_a,\quad D=bW-z\sum_{i=1}^h q_i .
+\]
+We require $b>0$. If $D<0$, the search suffices up to weight $W$ by
+Proposition~\ref{prop:deficit} applied to all translates. In particular
+one can use a single projection of size $m$ with at most $\lceil
+m/\ell\rceil$ coordinates in every block, and
+$q=\lfloor W\lceil m/\ell\rceil/z\rfloor+1$. If its indicator is
+in the dual code, round $q$ up to an even integer. The largest
+enumerated even weight is unchanged by that rounding when $q$ was odd.
+
+\paragraph{Weighted affine image.}
+Suppose $D\ge0$. For each $i$ and $j$, include the following bit in
+$R(x)$, charging it unit weight,
+\[
+              r_{ij}(x)=\left(\wt(x|_{\pi^j U_i})-q_i\right)\bmod 2 .
+\]
+A whole block which vanishes identically can be omitted. This occurs
+when $1_{U_i}\in C^\perp$ and $q_i$ is even. For each block $a$
+with $\delta_a>0$, also include the original bits $x_{aj}$ with
+weight $\delta_a$ each. Write $\|R(x)\|_w$ for this weighted Hamming
+weight. The map is affine over $\FF_2$ and commutes with the shift.
+It is computable by elimination on a generator of $C$.
+
+\begin{theorem}[Residual enumeration]\label{th:orbit}
+Every word $x$ of weight at most $W$ whose orbit was missed by the
+first search satisfies
+\[
+ \|R(x)\|_w\le D,\qquad
+ \|R(x)\|_w\equiv D-b(W-\wt(x))\pmod 2 .
+\]
+If $D<b$, then $\wt(x)=W$. In this case only patterns of weight
+congruent to $D\bmod 2$ are needed. The same parity restriction holds
+for even $b$, and for an even code when $W$ is even.
+It suffices to enumerate the zero pattern, if allowed, and all allowed
+nonzero patterns with a one in position zero of their first nonempty
+block. For every enumerated pattern, discard it if inconsistent and
+otherwise inspect all its preimages in $C$. Together with the first
+search this determines the minimum weight if at most $W$, or certifies
+that it exceeds $W$.
+\end{theorem}
+\begin{proof}
+The orbit of an unexamined candidate satisfies
+$e_{ij}=\wt(x|_{\pi^j U_i})-q_i\ge0$ for every $i,j$.
+By~\eqref{eq:deficit} with unit multipliers,
+\[
+ D=b(W-\wt(x))+\sum_a\delta_a\sum_j x_{aj}+\sum_{i,j}e_{ij}.
+\]
+Each $e_{ij}$ is at least $r_{ij}$ and has its parity. This proves
+both assertions and the tests on parity. Any nonzero pattern has
+a shift of the specified form. By equivariance, the corresponding
+translate of $x$ is a preimage, with unchanged weight. If the pattern
+vanishes, the zero-pattern preimages include $x$ itself.
+\end{proof}
+
+\paragraph{Exact operation counts.}
+Let the retained image blocks have positive costs
+$c_1,\ldots,c_s$. Let $T\subseteq\{0,\ldots,D\}$ consist of the allowed
+weights. The number of patterns generated, counting a separate pattern
+for each allowed bit string, is
+\begin{equation}\label{eq:patterns}
+ \mathbf1_{0\in T}+
+ \sum_{i=1}^s\sum_{t\in T}[u^t]\,
+      u^{c_i}(1+u^{c_i})^{z-1}
+      \prod_{j>i}(1+u^{c_j})^z .
+\end{equation}
+This follows by placing the first required one and choosing all
+other ones freely in its own and later blocks. For instance, for one
+block and unit cost, the number of patterns at positive weight $t$ is
+$\binom{z-1}{t-1}=(t/z)\binom zt$. Some patterns may still be
+translates of one another. If the linear part has rank $\rho$, every
+consistent pattern has exactly $2^{k-\rho}$ lifts, including the zero
+codeword when applicable. We solve once in a basis adapted to the
+image, storing both consistency checks and one lifted vector per input
+bit. Enumeration then uses only binary sums and weight evaluations.
+A small $D$ is most useful when $k-\rho$ is also small.
+
+\paragraph{An instance.}
+On one development code of length $120$, dimension $60$ and two
+blocks of length $60$, take $W=16$. The program found an even
+projection with populations $38$ and $36$ and used $q=10$. Thus
+$D=38\cdot16-60\cdot10=8$. Here all shifted excesses have even parity,
+and the only image block consists of the coordinates with load $36$,
+each charged twice. The projection of the code onto that block had
+rank $60$. The remaining search used exactly
+$1+\sum_{r=1}^4\binom{59}{r-1}=34\,281$ patterns with one lift each.
+This illustrates the arithmetic of the certificate. It does not
+estimate the frequency of such cases.

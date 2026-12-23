@@ -1,0 +1,94 @@
+\section{Two flats allowing overlap}\label{sec:union}
+For two independent indices, the same residual vector may be found
+twice. The objective now counts its mass only once.
+For $a\ge0$ write
+\[
+  W_a(f)=\sum_{t=0}^a \binom at f(t),\qquad
+  V_a(w)=\sum_{t=0}^w \binom at.
+\]
+We use binomial coefficients equal to zero outside their range.
+
+\begin{theorem}[Intersecting flats]\label{th:intersection}
+Fix any feasible dimensions $a,b$ of two affine flats and dimension
+$c\ge0$ of their nonempty intersection. For every nonincreasing
+nonnegative radial mass $f$,
+\begin{equation}\label{eq:cross}
+    \max_{A,B}\mu_f(A\cup B)=W_a(f)+W_b(f)-W_c(f).
+\end{equation}
+The same pair of coordinate subspaces attains the maximum for all
+such $f$ simultaneously.
+\end{theorem}
+\begin{proof}
+It suffices to consider the ball of radius $w$, since a nonincreasing
+radial mass is a nonnegative linear combination of indicators of balls.
+For a subset $S$ of the cube let $R_w(S)$ be the dimension over
+$\FF_2$ of the restrictions to $S$ of multilinear polynomials of
+degree at most $w$. The number of points of $S$ in the ball is at
+most $R_w(S)$. Indeed, identify points with their supports. For each
+point in the ball and in $S$, take the monomial indexed by its support.
+The square evaluation matrix on those points is the inclusion matrix
+of their supports. In order of increasing cardinality it is triangular
+with ones on the diagonal.
+
+An affine change of coordinates preserves $R_w$, since substitution of
+affine forms followed by multilinear reduction does not increase degree,
+and the inverse transformation has the same property. Translating a common
+point to zero, extending a basis of the intersection to bases of the
+two directions, and then extending their union to the full space sends
+the pair to coordinate subspaces on index sets $I,J$ of sizes $a,b$
+with $|I\cap J|=c$. On this union, the only nonzero monomials have
+supports contained in $I$ or in $J$. Their number at degrees up to
+$w$ is $V_a(w)+V_b(w)-V_c(w)$. This is an upper bound on the original
+count. In the coordinate example it is also exactly the number of
+points in the ball. This proves~\eqref{eq:cross}.
+\end{proof}
+
+\paragraph{Several compatible tests.}
+The proof gives a more general statement. Identify a set $S$ of
+binary vectors with their supports. If $S$ is closed under taking
+subsets, then $R_w(S)$ is exactly the number of its members of size
+at most $w$. Consequently every invertible affine image of $S$ has
+at most that many points of weight at most $w$. For example, take any
+number of flats such that all their defining equations, with one
+basis of equations per flat, are jointly independent. There is a
+common solution, and a single affine change makes these systems tests
+for zeros on disjoint blocks of individual bits. Their union is
+closed under subsets. Hence these coordinate blocks maximize the
+mass of the union. Under the product measure the optimum for
+codimensions $h_1,\ldots,h_m$ is $1-\prod_i(1-q^{h_i})$.
+
+\clearpage
+\begin{corollary}[Two arbitrary affine flats]\label{th:union}
+For two flats of common codimension $h$, the maximum of $\mu_f(A\cup B)$
+is the larger of~\eqref{eq:disjoint} and
+\[
+               2 W_N(f)-W_{\max(0,r-2h)}(f).
+\]
+In particular, for independent Bernoulli bits the maximum is
+\begin{equation}\label{eq:union}
+       \max\big\{D_{r,h},\,2q^h-q^{\min(2h,r)}\big\}.
+\end{equation}
+The second construction sets two groups of $h$ coordinates to zero,
+with the groups overlapping as little as possible.
+\end{corollary}
+\begin{proof}
+For intersecting flats $c\ge\max(0,2N-r)$ by the dimension formula.
+The function $W_c(f)$ is nondecreasing in $c$ by adjoining a free bit.
+Take coordinate subspaces with the least possible intersection. For
+the product measure, $W_a(f)=q^{r-a}$.
+\end{proof}
+
+\paragraph{Different codimensions.}
+The disjoint construction is equally explicit for different dimensions.
+Assign the even branch codimension $h_e$ and the odd branch $h_o$.
+Use $B_0,V(i)$ computed with $N_e=r-h_e$ for the even contribution
+and $B_1,V(j)$ computed with $N_o=r-h_o$ for the odd contribution.
+The permissible pairs now satisfy
+\[
+ 0\le i\le N_e,\quad 0\le j\le N_o,\qquad
+ 1+\max(i,j)\le\min(i+h_e,j+h_o).
+\]
+These are exactly the conditions for the two choices of pivots in
+the proof of Theorem~\ref{th:disjoint}. Take the larger value over
+the two assignments of dimensions to parities. For intersecting
+flats use Theorem~\ref{th:intersection} with $c=\max(0,N_e+N_o-r)$.

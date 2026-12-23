@@ -1,0 +1,71 @@
+\section{A certificate with one number per local value}
+For fixed positive marginals $P_i$, the maximum $G$ at dimension
+$r$ has a useful dual. Choose $b>0$ and positive $z_i(x)$ satisfying
+\begin{equation}\label{eq:dualconstraint}
+              \sum_{x\in A} z_i(x)\le b^{\dim A}
+              \qquad(A\in\Aa_i).
+\end{equation}
+The same $b$ is used for every inner type.
+
+\begin{proposition}[Entropy certificate]\label{prop:dual}
+For $P_i>0$ and $0<r<m$,
+\begin{equation}\label{eq:dual}
+ \max_{J=r,\ Q_X=P}G(Q)=
+ \min_{b,z}\left\{ r\lgt b-\sum_i\alpha_i
+                  \sum_x P_i(x)\lgt z_i(x) \right\},
+\end{equation}
+where the minimum is subject to \eqref{eq:dualconstraint}.
+A coupling and a certificate match precisely if every set used
+with positive probability has equality in the corresponding
+constraint and its conditional law is $z_i(x)/b^{\dim A}$ on $A$.
+\end{proposition}
+\begin{proof}
+For any conditional law $q$ on $A$, Gibbs' inequality gives
+\[
+ \HH(q)+\sum_x q(x)\lgt z_i(x)
+ \le\lgt\!\sum_{x\in A} z_i(x)\le(\dim A)\lgt b .
+\]
+This proves the upper bound and equality test. For the converse
+let $g(P,j)$ be the maximized conditional entropy at marginals
+$P$ and dimension $j$. It is a finite concave function on the
+product of the probability simplices and $[0,m]$. Every such point
+is feasible by mixing singletons and full spaces at fixed
+marginals. Hence at $(P,r)$ in the relative interior it has a
+supporting affine upper bound with slopes $\mu$ in $j$ and
+$\alpha_i y_i(x)$ in the marginals. The unrestricted maximum of
+\[
+ G(Q)-\mu J(Q)-\sum_i\alpha_i\Exp y_i(X_i)
+\]
+is therefore attained at the optimum of the constrained problem.
+The unrestricted problem separates by type. Its maximum is
+$\sum_i\alpha_i c_i$, where
+\[
+ c_i=\max_{A\in\Aa_i}
+ \left(\lgt\sum_{x\in A}2^{-y_i(x)}-\mu\dim A\right).
+\]
+Set $b=2^\mu$, $z_i(x)=2^{-y_i(x)-c_i}$. These values are feasible
+and give equality in \eqref{eq:dual}.
+\end{proof}
+
+\paragraph{Certificate away from the endpoints.}
+For any feasible $(b,z)$, $a\ge0$ and $s\ge0$, all laws in
+\eqref{eq:time} satisfy
+\begin{equation}\label{eq:frontcert}
+ G(Q)\le r(\lgt b-a)+su+\sum_i\alpha_i
+    a\lgt\sum_x 2^{[-\lgt z_i(x)-sW_i(x)]/a}.
+\end{equation}
+At $a=0$ the last expression for each type is interpreted as the
+maximum of $-\lgt z_i(x)-sW_i(x)$. To see this add the nonnegative
+terms $a(F-r)$ and $s(u-D)$ to the previous bound and optimize over
+each marginal. With a matching primal law this inequality certifies
+the entire point on the trade-off curve.
+
+\paragraph{An optimality test for physical measurements.}
+If a physical certificate in \eqref{eq:dual} is feasible for every
+affine set, the physical optimum already equals the unrestricted
+one. Conversely, if the two optima agree, at least one optimal
+physical certificate has this property, since any optimal
+unrestricted certificate works. A violation for just one
+numerically selected physical certificate does not by itself
+establish strict improvement. The next example gives both primal
+and dual witnesses for both models.

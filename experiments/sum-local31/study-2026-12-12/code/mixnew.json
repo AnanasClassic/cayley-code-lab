@@ -1,0 +1,3650 @@
+[
+  {
+    "id": "mixnew000",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "c4e494e3565d06747d80b3de4d80760b6f016c92903b2c20309b4ddeaf716a12",
+    "rref_sha256": "79372c07148ebc8907f9dfef7436b0f99927d15468bde394a8d85149816ff94a",
+    "source": 831671204,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew001",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 762,
+    "k": 383,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "73921739dc8d8fea0cfda9de4ad722ed6d97fcaac79b4f9b4c0390310994a3d3",
+    "rref_sha256": "854d0f7889d71e9cb4e28bc3c13f98ad0ce2ce61985458c174d27a7ace28bdc2",
+    "source": 831671205,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 33
+  },
+  {
+    "id": "mixnew002",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3681f72fd609b6bd09bbff22d5c6d99b41b8eea93f82152a79dbd55cf4c6b8ba",
+    "rref_sha256": "f00e63db24b38d3017e573b3a78395ff093e82e4cb155ce24c0168035628c210",
+    "source": 831671206,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 121,
+      "3": 520,
+      "2": 121
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew003",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "8a24ff1e93f16a9c5ef5e11877c7766887fdd0e479c6f959d43746cee74bbf82",
+    "rref_sha256": "73fb3a176866944240a1c18f9d0ca593ab28653c96a7551f610a90467025d8e2",
+    "source": 831671207,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "2": 274,
+      "4": 274,
+      "3": 214
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew004",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "4": 144,
+      "6": 93,
+      "8": 144
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0035536427156daea584021211d3e202a27939a43ffc695f80e342922f32affc",
+    "rref_sha256": "19f24dbf14d714aa797885bef4756b170c594a99a4c8e3d951f378b70c1076a7",
+    "source": 831671208,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew005",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "8": 144,
+      "4": 144,
+      "6": 93
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d0d71744c474d9fa14e421667d2c15ff33a97d4085b101b81f52165f6bd15c94",
+    "rref_sha256": "23a51cda42ea0355cb6c3ce6ecd4b245d4b118dfdf3aa7de28207092380172f8",
+    "source": 831671209,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 274,
+      "2": 274,
+      "3": 214
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew006",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "7d061f2e49cd498ae758e393fd84bfdf819c9f5e4fb5d535c90ce9da4e90c133",
+    "rref_sha256": "b9f534842788457d1fe3fbfd9d029e3370bc663734ae40ca21ab33524ee0b5e5",
+    "source": 831671210,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "2": 274,
+      "4": 274,
+      "3": 214
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew007",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "4": 144,
+      "8": 144,
+      "6": 93
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "255a4eefc9addf5853211adf5ef78d792c06c9bb9221c7f08b1fb3a568f2f0ea",
+    "rref_sha256": "36fdf27197ee96a411ce33320df22905beb8a3aeabbf34caa7d289040bc5b047",
+    "source": 831671211,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 214,
+      "2": 274,
+      "4": 274
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew008",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "7e8a88b83bbb753fab759779923d52067b732ebd8c5fbfc3768a4eb1648c2669",
+    "rref_sha256": "4cbb438b8cb82795510daabc75d78ecc44d3cf35fd660fb0bf02c946cc49605e",
+    "source": 831671212,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew009",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 873,
+    "k": 584,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "c7bdb8944f0056cbd9f52b29594febdcfae90ef29ba1c0b503dd374e8df65f30",
+    "rref_sha256": "67da82c6e2b49d187ecf2dc6a0c562937ac34d935b969500a112c329dc7ee356",
+    "source": 831671213,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 95
+  },
+  {
+    "id": "mixnew010",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "05f89ee0d43a63c62a96162d17aad4f2860dd6424e3df33bde141d1039be2eaa",
+    "rref_sha256": "34fcb541e44f276d9021f72e063b6e2e562f7069c86e7366908a01d0184e6858",
+    "source": 831671214,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 597,
+      "2": 138,
+      "4": 138
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew011",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "4e557bc152e803261bdb08ec3df5ca4549455c60800c3206c36ce8ef82e68fda",
+    "rref_sha256": "5856e2362d35de1e483dfc3208062434abcc3cf1e84cb96e64c6d892f9197878",
+    "source": 831671215,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "2": 311,
+      "3": 251,
+      "4": 311
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew012",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "7": 110,
+      "9": 71,
+      "11": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "6284e3235257e2db1c0a2b5b67489bc7aa0f1c25fc8c8808a2c86e0dd62b075e",
+    "rref_sha256": "1a7637536d7a30c8a8bd22382a5f8aaaaaff743a228bf8a1302e3091ff75190c",
+    "source": 831671216,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew013",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 71,
+      "7": 110,
+      "11": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b984c49380406e2af53ce687e10b5b4c0e8fcc81bc862dac11315a402cecb578",
+    "rref_sha256": "81d465c99d65f7f95e07e51c526ac09702cf95cd2555d8cac8cd679438f3cbb0",
+    "source": 831671217,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "2": 314,
+      "3": 245,
+      "4": 314
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew014",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "56752baa1356e945390292cf1b232c5d7f99e044a1c0ef639e58fa164cc2e045",
+    "rref_sha256": "1d31dde06f82261255fd4129a0c45d084fd23a9706eaef273c722001be1d2d8c",
+    "source": 831671218,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "4": 313,
+      "2": 313,
+      "3": 247
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew015",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "11": 110,
+      "7": 110,
+      "9": 71
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "c868ba0ee1c5d08c2b95c757bd5939c90d63270077ff2cae1a1988e8376f2d18",
+    "rref_sha256": "d0432052f834e6d8f2ea4b2d33ab042f7fda74c57e406ff2150c527567c0a231",
+    "source": 831671219,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 247,
+      "4": 313,
+      "2": 313
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew016",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ac5ea2995f7ead7698d7911b8d5d12465a0895c013cd49f3b11ef32d053299d0",
+    "rref_sha256": "45431581230bcba18e70c6f4aaba08be8c191074f2aa5b99285eecf264bf7295",
+    "source": 831671220,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew017",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 642,
+    "k": 217,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "f5c6e8d895cb7374d9f0f152cc14456e95c32cf85bb03cd3713cb7a73f21904d",
+    "rref_sha256": "b52f53e8bd3524e18bba9eb6cad0a72f86f53e1b6dc80af51217a0ce383b692a",
+    "source": 831671221,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 91
+  },
+  {
+    "id": "mixnew018",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "304ac6d5fe17e0660eab16686c586a602248e62aa04c497d0ffe117bf5ccf470",
+    "rref_sha256": "6509d976f067386ce381bd4576305a661c0ab4cbb4b4350117b04d37c41ed79f",
+    "source": 831671222,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "5": 102,
+      "4": 438,
+      "3": 102
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew019",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ee796c1051a5d437fbf28875ae8c9b4e9ad9fc87e9974e571523381e23c8e30b",
+    "rref_sha256": "7cacb9165ad8e4ffc8020bc14c5063e57cec4f70aed201a627dd7c952303d8ba",
+    "source": 831671223,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "3": 231,
+      "4": 180,
+      "5": 231
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew020",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "8": 162,
+      "6": 104,
+      "4": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "653dfe668450b55a910aefdcc0b99d4c91ed910c516a345f7adb2eeb3cc8a0cc",
+    "rref_sha256": "4c0bc8e8d671cdfbfca5d3816c5aa0b39e956e836a2ec406641cbbe7a593c6f1",
+    "source": 831671224,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew021",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 104,
+      "8": 162,
+      "4": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "12a48b970e705d1f15047a31037dff20282a259a1d72f2d9c02a5c0aca67fc33",
+    "rref_sha256": "724dddbfc71f2b87e178f456bb14f5f16b85d5c1776d9acf497edc4c5d47b6bf",
+    "source": 831671225,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "3": 231,
+      "5": 231,
+      "4": 180
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew022",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d5e53aefcbe50e11b8e78760d61ee80a8a0681d1bf58bf4dbf66e70de294e4a6",
+    "rref_sha256": "b6c59d969dc628ce9b789cc0d8f543aa75ec0fb780e9df4eea3a3f108305a224",
+    "source": 831671226,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 180,
+      "6": 229,
+      "2": 229,
+      "3": 2,
+      "5": 2
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew023",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "4": 162,
+      "6": 104,
+      "8": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "9072b722e9173c2c94cb279c4b641953fd62deaf22541e680c851e435cc9ff07",
+    "rref_sha256": "e2daaad0039d98ff050f2ddcffca8d934c2300587b24989b2978594aec21fedc",
+    "source": 831671227,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "2": 227,
+      "4": 180,
+      "3": 4,
+      "6": 227,
+      "5": 4
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew024",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 712,
+    "k": 357,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "faf8aa75bbcec10da5a6dcd716fd1bd90abc5c3dcc85e07776f0bce29bf5c324",
+    "rref_sha256": "6d1677bcea070eff73e56e976877603d91f316caa9fe80febe997b03b17c237a",
+    "source": 831671228,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew025",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 712,
+    "k": 359,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "753b5c7b531806e9127a54b5838a05dfbcdb7cd817e0fabf8f1c200ff847867b",
+    "rref_sha256": "3be926437185e8e2e4cf3302a5338163046c7002a33558afd98987b553906cce",
+    "source": 831671229,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 154
+  },
+  {
+    "id": "mixnew026",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "9e5a67fa76c40418ea17c5ff81a63661082e1f75c9c80934e39a24d4fc98eb86",
+    "rref_sha256": "7e00624fd6ba1ae789a89f9cd3ed7334e0ff4a451dad6d5ff494444e4cfa7767",
+    "source": 831671230,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 486,
+      "3": 113,
+      "5": 113
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew027",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "729384bc5b94bccff5a7b43c71396c655def9ee4dbabcf7816b4b9ffcccf07eb",
+    "rref_sha256": "5fcd01b4e6c0e1f051f156eaef49e65b4ad04dff96b69954b6c1e8427edc7629",
+    "source": 831671231,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "3": 256,
+      "4": 200,
+      "5": 256
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew028",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 712,
+    "k": 357,
+    "rows": {
+      "6": 135,
+      "8": 86,
+      "10": 135
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b9d8b09103a6991e801192907db9e890824fa5c9309533561b75493b4fe9ea8b",
+    "rref_sha256": "28cf2cb4d149d6b030a067317edfeaa0eda482ae8dc28b768eacdf22ab6b5ad9",
+    "source": 831671232,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew029",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "10": 135,
+      "6": 135,
+      "8": 86
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b5cfa2fea221f0fc95412e1c5913f41cae7b322be57cc636b26f50e3913015ff",
+    "rref_sha256": "83accee6ed7491803f9ac041d5bc30db7187b167af41bcff0584571c4687f0a5",
+    "source": 831671233,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "5": 255,
+      "3": 255,
+      "4": 202
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew030",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "9e70ffc1852bb84b4178a7d802ebc32b5f045ce1d7dd1b36452a0de5d39bd213",
+    "rref_sha256": "13edf8cf3b0128521880ae0116351fa51f7d5a0a4e0d502312c79ce770e5fe6a",
+    "source": 831671234,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 200,
+      "6": 244,
+      "2": 244,
+      "5": 12,
+      "3": 12
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew031",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "10": 135,
+      "6": 135,
+      "8": 86
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b51ec30335318702576c7338c3b5cbef328dddacd3bb09f765adb9f40e513dd1",
+    "rref_sha256": "0e0ab148a2e1667401059c7abcffaf5a974b8bd592b251370a96fe5e53e354b0",
+    "source": 831671235,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "2": 248,
+      "4": 200,
+      "6": 248,
+      "5": 8,
+      "3": 8
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew032",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 830,
+    "k": 499,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "44f5f7843b3d8a315f343e2677e4e615740c78f89effc6ae31318144c17850e6",
+    "rref_sha256": "6f92262063b3dc4f0808e78a7d548ac57a76b6a3653809b62183a52276f6c93b",
+    "source": 831671236,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew033",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 830,
+    "k": 501,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "199d70d14d856ce4b4dcfd97d1e9b78d3db204da1186cae497a62361f2042d07",
+    "rref_sha256": "2f3d1507964cf08908d82ceabd6308d6f1d6e35e8fda7839751a95802a05546f",
+    "source": 831671237,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 242
+  },
+  {
+    "id": "mixnew034",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "52b4db8c0d76bcd421a494b659d2ea7d073eed59d26012c2fca5d717ac943b21",
+    "rref_sha256": "812753ed682e11214a8c78087bb388e0535a2556b8cc713e74d5fbb17b058303",
+    "source": 831671238,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 566,
+      "5": 132,
+      "3": 132
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew035",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "61eb020423561bf33424532bc883d18f15471969a71a52876d7a601723718e50",
+    "rref_sha256": "efa9aad662dc52354ea39fb7153729570864225bd080911fb77c3450fab0062c",
+    "source": 831671239,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "5": 297,
+      "3": 297,
+      "4": 236
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew036",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 830,
+    "k": 499,
+    "rows": {
+      "8": 126,
+      "10": 80,
+      "12": 126
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d7858f3c76480fc2e5893739b89d1c04ffe2b9411f18ed3514c78d23ebce6bf4",
+    "rref_sha256": "49794fbf0d62f43f48a464b86818276baf52d9028570e98ca8edf492431ea821",
+    "source": 831671240,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew037",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 80,
+      "8": 126,
+      "12": 126
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "f3012615d5be3b294c3c9c5c1b2f66b1b62a05d26955c0b006d37b2fa8d23ef3",
+    "rref_sha256": "f2cfffc2f59eeeb924ae8b4b5beaa105c4754c50fb8440cd4727e29761996984",
+    "source": 831671241,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 238,
+      "5": 296,
+      "3": 296
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew038",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ac3a222e40bc14ba121e0adbbab9fd2c79bb7df6a226534f4da9cf3ec60dea9d",
+    "rref_sha256": "8e506e687268e955b5a552ed6a649e27cd5976b0aaef4a1ef573e54b4da78a64",
+    "source": 831671242,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "2": 262,
+      "4": 236,
+      "5": 35,
+      "6": 262,
+      "3": 35
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew039",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "12": 126,
+      "8": 126,
+      "10": 80
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "02f5a664753f0b7073ded75a591d2786a72acdc0932f351ddec156082b624c29",
+    "rref_sha256": "965a2533f7541baaa455b344b91175dba5c03a357df4daf9c6b639374c316a0b",
+    "source": 831671243,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "2": 274,
+      "6": 274,
+      "4": 236,
+      "5": 23,
+      "3": 23
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew040",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "a94390026a211b0b027ca6d8140df158826b18440e667553e5745e2a7fc39517",
+    "rref_sha256": "fd4e0a989e5a04bbe2b54269eae288952135e4dad7ab13db7a49fdeb97039f47",
+    "source": 831671244,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew041",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 790,
+    "k": 399,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5f3965a4371799a537cf3eb72322125e9d027e3d50a30b11d8e2bc196c11c98b",
+    "rref_sha256": "194f5829ecce2680eec634fddc0b740d5332471c5c0f304b190e7672a10159a2",
+    "source": 831671245,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 416
+  },
+  {
+    "id": "mixnew042",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "4ca48f159caa926859ccd49bb736221577f9f82be5d811914279b487bc3cfaae",
+    "rref_sha256": "b3218b90eb5b5231aeb39f184271195a48619474575ea45c71bed08cfa1977c6",
+    "source": 831671246,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 540,
+      "6": 125,
+      "4": 125
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew043",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "54f3530ac95fd931b1205b364a6fb89d8fff64c405e94245c074749877eed6b9",
+    "rref_sha256": "2ef05ea7d9418a614c0bca0d3e2747841d88520edcdf96f30efe2dffc8821598",
+    "source": 831671247,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "4": 282,
+      "6": 282,
+      "5": 226
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew044",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "8": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "a5780590c5046b86dde27c964e2ff910bade600abab66a3689ac798a42c90c6a",
+    "rref_sha256": "079c1a0fcf72a0abcd8bb30407d320ef714122f1a3b5c58e27514c6364b0cf66",
+    "source": 831671248,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew045",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 95,
+      "8": 149,
+      "12": 149,
+      "11": 1,
+      "9": 1
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "e0011c3a6a6a4c4797345e53192a3e1906397991d58ba6a03efe5ddd5c42fb4d",
+    "rref_sha256": "c73cc731abafcb41dc9792162f03cb5cb4aee570ddff8f5c99e7b1330af4f1d1",
+    "source": 831671249,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 228,
+      "4": 281,
+      "6": 281
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew046",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5d656be6b04fdb50f1ba14a1f345100ba08ccac0b3e3cfabbe015742727cc503",
+    "rref_sha256": "81ae346013d1d4d16231c8ee463c7b03d0d39ec75f93a0483376aa6250b41a4e",
+    "source": 831671250,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "7": 269,
+      "5": 228,
+      "3": 269,
+      "6": 12,
+      "4": 12
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew047",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "8": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "84040acb738758b602f8dd6ef9c6dde8d063467284302b8f874987ca6efdc29d",
+    "rref_sha256": "c2da7e96f9281b2f45136879987f9acd9aa8333f21cfbe3dfd77655d2b8ff8d3",
+    "source": 831671251,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "7": 257,
+      "6": 22,
+      "5": 232,
+      "3": 257,
+      "4": 22
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew048",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5415ad50e64e952f2f45b5135c2b75f5c4df9cd4338d4cd71e0562190baef12d",
+    "rref_sha256": "e7910e9faf6af6ae80bcc1c152e09afee35be804a4daa6c55a52e65467571c3c",
+    "source": 831671252,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew049",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 762,
+    "k": 383,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b4bc323014d74a0a34040944dcdf46d1bea57f810b0c685d73eacbfdca4821dd",
+    "rref_sha256": "9de85311c499aee483ee4941ffcd8e236a16afaadd729a0b6ca119e712364070",
+    "source": 831671253,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 38
+  },
+  {
+    "id": "mixnew050",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2964e1268785f351ef0b329f338f59e6ea3bbe2618ecfc7c9a0406ac00741125",
+    "rref_sha256": "6ea1c18ccce60cdce72420d10ea7f3ad2450b3066ee71cbc22ff592948ea3807",
+    "source": 831671254,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 520,
+      "4": 121,
+      "2": 121
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew051",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "acd2539398c55be66025be41c335c961da31162f2a6d5ac50a1273620c3acac3",
+    "rref_sha256": "1325f958c49ba12cc53025bad3eba2b494ad3bb96f20bcccccbf16c05fc290da",
+    "source": 831671255,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 274,
+      "3": 214,
+      "2": 274
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew052",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "8": 144,
+      "6": 93,
+      "4": 144
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5842595b8b59b33557d2ded1322cd5830e06b68a1469c9ff6747a0241bc8de18",
+    "rref_sha256": "3db31e28977a45aa5a0d085f7cf793e2fcd3478255428024ec44d0150c09109b",
+    "source": 831671256,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew053",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "8": 144,
+      "4": 144,
+      "6": 93
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b0ea9bf41850b5f01b462e4dcbc13c68096108b8f98cafa80e4b3af9943ef10c",
+    "rref_sha256": "38ade9e88f18608095a3a54854be68485ada2e4c1cea8ff7bd6abd7fea5b5330",
+    "source": 831671257,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 274,
+      "2": 274,
+      "3": 214
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew054",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0eab68e97bbd840296f7c9fde5c483d188be99213c06b26bb199f83cb047325a",
+    "rref_sha256": "f86a94880a118a37ae2ae84437c9e35695d96c9f8aa610fa8ec3db18741895ae",
+    "source": 831671258,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 214,
+      "4": 274,
+      "2": 274
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew055",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "4": 144,
+      "8": 144,
+      "6": 93
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3665b9aef53e4c72c5b6e4e4a7a92ab72736683ea8fd10e78c73554a4d016c6e",
+    "rref_sha256": "2e281a4bc504317216964fa689b4da2e887d7fdcbf67a421b5b6eee007dfe8ad",
+    "source": 831671259,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 216,
+      "4": 273,
+      "2": 273
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew056",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "93a5d0ab2140e1d87d909a26c49a3ff5f65e3d71ac474fb2a96ae559632c045c",
+    "rref_sha256": "9af9f0a4edf9f0b3b02233bbe089dbcbeff9fee2125e006983a70a02b224cc38",
+    "source": 831671260,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew057",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 873,
+    "k": 584,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5963380ad74605706186da004ff7cc602d0bb44ea955047d24ab5cd03c1de791",
+    "rref_sha256": "f64bf7570bc97bef656a61015027e02b55dff07113265d874629aef8c984f344",
+    "source": 831671261,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 111
+  },
+  {
+    "id": "mixnew058",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "24fa1fec2ec4238dc647500be91cac721c94b34509df0a2fdd50d881c0777956",
+    "rref_sha256": "7d90779b82f207540465188fc0ed497d7ea64a318b7bfe7ef171f213e1487d1f",
+    "source": 831671262,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 595,
+      "2": 139,
+      "4": 139
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew059",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "4b4cffe253bea81fca735a6770b62ca96e9776bc5b59720a743b276ce5c13374",
+    "rref_sha256": "385658920d080af1de880b267d8e877aa6f5b95daedb48900f1d4afd5a732d98",
+    "source": 831671263,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 247,
+      "4": 313,
+      "2": 313
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew060",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "7": 110,
+      "11": 110,
+      "9": 71
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d20af9a00dda4eb5dc0bb1cff0dd1cb9be9961827834ea190edd2ee5d415bd23",
+    "rref_sha256": "8e869d5bc7cee622eb18effcae00fe1c9b0143a08960770e74f09fdb78172c14",
+    "source": 831671264,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew061",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "7": 110,
+      "9": 71,
+      "11": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d14d5693b785140eea37bd28fe93a98c852fc78ed3ffb9896c183967e576945b",
+    "rref_sha256": "fc37270320049e4788b760f6e813163e00b6c107cc25f27c0a11279b825f6e51",
+    "source": 831671265,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "4": 313,
+      "2": 313,
+      "3": 247
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew062",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "195afc83c3fc82c86d63729b602da43872b58e317ecd15d26acf70f84f6b502f",
+    "rref_sha256": "6b883f92ae356f3962b0b1cdc2a0591a5b32425397b8559efb6e4134405593a0",
+    "source": 831671266,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 245,
+      "4": 314,
+      "2": 314
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew063",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 71,
+      "7": 110,
+      "11": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "953eca11d28af97ab3d00e2b5da5b847c003c5f5e8db917022ac44681af8d6fc",
+    "rref_sha256": "54eb1f3934e7d4bf7e57f2086adeb408265d1019d41a55c90b5fecd19418ccab",
+    "source": 831671267,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "2": 312,
+      "4": 312,
+      "3": 249
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew064",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "bd0bceab815a1ca581be0b5b29a941106b52cb7392eaddc4b2b44168d38fbca9",
+    "rref_sha256": "4ff71ed5ee954282c7a3e98a9caabc581544a227f7f0bdfc7f037f57b863af5e",
+    "source": 831671268,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew065",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 642,
+    "k": 217,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "4c99c2aa0b9f4566f325959a0dbce64d8e264e57394c7bbc6916071cd1bf0e68",
+    "rref_sha256": "5003599929014da91b409027950706ec6f4f7c27bb367d5a6bf1f2036d17fe2f",
+    "source": 831671269,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 87
+  },
+  {
+    "id": "mixnew066",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "58a56957624c0730cff6f1106fb617524902d7eb41993869efd7098a9d95051e",
+    "rref_sha256": "24887a1dc8308e85082199a31b2df6b8f768b09aa7efbfada8ea7c4f56a0a600",
+    "source": 831671270,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 438,
+      "3": 102,
+      "5": 102
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew067",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "57ac90f795a3dbbc3ac58f224c8606acf8b3cb0f02c36845df4871ed649f8085",
+    "rref_sha256": "3530bde5a971b5e0b41af927bd78a0b3308caf5ee58bcfed37618f0758fbca57",
+    "source": 831671271,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "5": 231,
+      "4": 180,
+      "3": 231
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew068",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "6": 104,
+      "8": 162,
+      "4": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "a93bf6ceea559979a291b62209b12bfe1261e03a9dd42556984a860cb600813b",
+    "rref_sha256": "8532a7440a980f1bd9f326803b17f587513d7609c9b733cb73da52bf32f6036c",
+    "source": 831671272,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew069",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "4": 162,
+      "6": 104,
+      "8": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "35d3feddd5f14191811d6d14eda8f0d2ecfeeeab991b77965397b8e3fe0ce9e7",
+    "rref_sha256": "700f66d09a5fd8eab1ddc09977e833eba90e78e48552f5d25217eed6bc80147c",
+    "source": 831671273,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 180,
+      "3": 231,
+      "5": 231
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew070",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "1373c2098a00fa3f00cb66a53c1b2e3cfbc1f15a6ebac0f70584cf7616232fff",
+    "rref_sha256": "80105e1070c6fe36fdcce77354d418b3eb64698d08fb5782c5253a4a0fbdb221",
+    "source": 831671274,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "6": 229,
+      "2": 229,
+      "4": 180,
+      "5": 2,
+      "3": 2
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew071",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "4": 162,
+      "6": 104,
+      "8": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "253be577257aab8d754ae353f5b42be6166855754599f419e96cf00b30b89385",
+    "rref_sha256": "798642d90fd3d278a00c73909dd2802ee8281a5b431b35419f41dfc1791521b3",
+    "source": 831671275,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "6": 230,
+      "2": 230,
+      "4": 180,
+      "3": 1,
+      "5": 1
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew072",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 712,
+    "k": 357,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b0215a8bd31878a3454b47bb94bb15d8d16af1ee8cc588bbfdfb7c1d992ff743",
+    "rref_sha256": "03ccbfb4277e6ffc0d043dedcfd450c6f95d2249e138c4cbe518b11d89ec96ca",
+    "source": 831671276,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew073",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 712,
+    "k": 359,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "7ab4316ace094db38600fd437d6d374f9163a1e0fb6e8d86f2096cbccbef9d96",
+    "rref_sha256": "fd942a41009d1a30c1ec5bc7e0d3f55ce558602b8089b05c20e6923e4e8d7202",
+    "source": 831671277,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 164
+  },
+  {
+    "id": "mixnew074",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "81771ed74538b379dfb692f5561e6cf36e56b63d1b00dfaf0b62d4a06cbaa070",
+    "rref_sha256": "8b0b444fa9e1733e5cbe45eb5fbc4ac9525f2b5f7a6ee1ddfa1d9eb31325cea7",
+    "source": 831671278,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "5": 113,
+      "3": 113,
+      "4": 486
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew075",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "8b093e09d81c90d9142dbcad0384df91d3392f6f978958afdf4728137c52f015",
+    "rref_sha256": "ad36810116f7ddaa1c4cd1e3c17811f0a04cc0e83ee632d7266f6f6021d156db",
+    "source": 831671279,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 200,
+      "5": 256,
+      "3": 256
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew076",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 712,
+    "k": 357,
+    "rows": {
+      "10": 135,
+      "6": 135,
+      "8": 86
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "4cb975f5bd70febaf78ba6338a13d46589accc0363a90c21395f74dc9750ef57",
+    "rref_sha256": "6366af1821de83df9c0e65a627b14dab319e7467c0d3fac2f9e1c8765d07487e",
+    "source": 831671280,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew077",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 86,
+      "6": 135,
+      "10": 135
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ed762fd8fa26945565379012413ae83b9cc031bed0cf6ae23441cc3beba890f1",
+    "rref_sha256": "3f2e80ea330a527b6662211fee948965420a86db9cc6a4bcfe09436c43ec80d8",
+    "source": 831671281,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "3": 255,
+      "4": 202,
+      "5": 255
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew078",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "17e1179712dee02398a68c1c881dbc2fa29bc77b276d7e8e3d24dbb985b9c746",
+    "rref_sha256": "94e7917c0b06bc284c269272e84fd36a6ddb9d6034cb670a991970c38008bde4",
+    "source": 831671282,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 202,
+      "6": 246,
+      "2": 246,
+      "5": 9,
+      "3": 9
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew079",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "6": 135,
+      "8": 86,
+      "10": 135
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "657b4128f34488f665ccc2f6ecf0da47949ae83c85623bf39582d3da91470b55",
+    "rref_sha256": "bb3c73caadaba9428ab640466d6976541f748a2712c85ecb857eba1c8f1bfc1c",
+    "source": 831671283,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "2": 250,
+      "4": 202,
+      "6": 250,
+      "3": 5,
+      "5": 5
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew080",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 830,
+    "k": 499,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0d364122444902bcaead2fe5e90febc5b110b0059c8257252fe94e80170b0b27",
+    "rref_sha256": "3a6f7cfd0588721f750dc92106589cc2350f6668ca19ae337ccd6fcbba4c1b08",
+    "source": 831671284,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew081",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 830,
+    "k": 501,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "68fdc555dc06c8f8d7cc4f8999b0b0af3b63e3a8a204b39529873c6f25c38595",
+    "rref_sha256": "f5419c204e4e6ca43a635a880720984e037466ff6c0017df8c05300e9bd8f2a8",
+    "source": 831671285,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 235
+  },
+  {
+    "id": "mixnew082",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "08806b4852f4f9ee723f79877d5bf677d6ea4d45bc288bb02cf6ec96641f7f08",
+    "rref_sha256": "be7da081b241d050bcfcc10909623b036a4892a36b376d5c133cf9b443ead137",
+    "source": 831671286,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 572,
+      "3": 129,
+      "5": 129
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew083",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "a61c860ffd65130a0eaf35af311fbeb4191e56edd522018f1a5b452bd00b3f46",
+    "rref_sha256": "0f5bada16f9d0c39be42270b1a853e576210ff157d89ce3b67480ec0f90e64f0",
+    "source": 831671287,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "5": 298,
+      "4": 234,
+      "3": 298
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew084",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 830,
+    "k": 499,
+    "rows": {
+      "12": 126,
+      "8": 126,
+      "10": 80
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "e0cd1719818f51f84eba85cf824d033bed6fe0d69ae5fa9f10dbc58098b79f34",
+    "rref_sha256": "e50267d1e818ca00c6113a378ab5cc1c30e1e35a796e0084cd01d21ae17916b3",
+    "source": 831671288,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew085",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "8": 126,
+      "10": 80,
+      "12": 126
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "087e6f890cf282cabe99caeafc7464bb01dc61140498a88353aecce009b0a2bc",
+    "rref_sha256": "7a608e4f5b288b2cfd1e57911cfcbed50136a70b16c24b3749b15127d1149306",
+    "source": 831671289,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "5": 296,
+      "4": 238,
+      "3": 296
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew086",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b0510e813314c0f9554890f1846fb7ea319d68db30d8338824d04d6c8d18a797",
+    "rref_sha256": "946c8ff9edb5c36d6e5276d3cce5ebd2ba0ea351bc2cc782fbf98de752e9877e",
+    "source": 831671290,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "6": 271,
+      "4": 234,
+      "2": 271,
+      "3": 27,
+      "5": 27
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew087",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "8": 126,
+      "10": 80,
+      "12": 126
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "7e751f20fb20d2712fa14c349ab130719c90878c9176959631c8952b99079961",
+    "rref_sha256": "2f4a982736bcbd467ce84795dd6530edcffffe7a027473145ec3be7b19067128",
+    "source": 831671291,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 238,
+      "6": 271,
+      "2": 271,
+      "3": 25,
+      "5": 25
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew088",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d2b100ba5e2fac1963e16f391ff238c95125fa61ce7cbbcc9c1ade88bff30656",
+    "rref_sha256": "b5a3572f6df1eb32669e05585b446e12a42d054ac9a149e7a8da0031e9692d17",
+    "source": 831671292,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew089",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 790,
+    "k": 399,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "4f266be66c201eb46cd5aec7975d8167f16f3d23f01fc80e0982cd4ab090131c",
+    "rref_sha256": "1385df9d4ec4cd17f246e1bd267072ee621e9fedcba193fdcd236cfeba16f8ba",
+    "source": 831671293,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 393
+  },
+  {
+    "id": "mixnew090",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "355062b5152b1d70c1c6d2fa36d6d7f2b0af7fea7db6151445f9ed3b5ff90bde",
+    "rref_sha256": "407d367bc803ffba05431e1423fd17834d151ad5e2f98d86c986411f61ff5c12",
+    "source": 831671294,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "4": 125,
+      "5": 540,
+      "6": 125
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew091",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "fc5143cd2ec2b13edadd08d2ffdf299de32b54be414c72c5f577ae55fa335245",
+    "rref_sha256": "268f8c1dd89d70d79cba1ee99fd61e78b641dc823369d1feee2e1d43e10feff7",
+    "source": 831671295,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "6": 282,
+      "5": 226,
+      "4": 282
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew092",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "10": 95,
+      "8": 150
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "127b0aede2ac15d40fa4cb5070b7708fc035e917533c15d6ea488f5259c04c2d",
+    "rref_sha256": "e5a1525bf58276dbb6802ef0127c965738e4dd9daa442bf9e69948cf528dd8c4",
+    "source": 831671296,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew093",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "8": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "8ed210b275025c01978ce32b65865c015ccc18405a01aac503f30f191248f116",
+    "rref_sha256": "c26d2c73227d13a5959a3daa5398479c27e6ae0bd66a664df9aaa306a1548eb8",
+    "source": 831671297,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "4": 281,
+      "5": 228,
+      "6": 281
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew094",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "889cf699902d0aca1ddb8a61f283e7eff809b53ad2290640c0e3207d13279067",
+    "rref_sha256": "30f801e063e030e788082cab2db1d4981acfad5caa832deac188bfaa72992179",
+    "source": 831671298,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "7": 257,
+      "5": 234,
+      "3": 257,
+      "4": 21,
+      "6": 21
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew095",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "8": 150,
+      "12": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "1405c4dbfafc070c0d640e1b549a55a28e5a033bfa4976169c182d3f080d83bf",
+    "rref_sha256": "9602a858fb4e988774cee35dbcd9476808a8ec05d2ba5f5e3ec9ee0ae660a874",
+    "source": 831671299,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "4": 30,
+      "5": 226,
+      "3": 252,
+      "7": 252,
+      "6": 30
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew096",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "90177fd5c4db039758ee7b457d34e07044bc212eab9a3a7b1eb35449de19e0ca",
+    "rref_sha256": "06ad5a0a7c35ca100f470ba34fa4d85934317f9439ede4a7ea36ed914c65bc7c",
+    "source": 831671300,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew097",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 762,
+    "k": 383,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "375cf2352dedc491ce1c36c437ecdd34866e014e7213df9a438be9c16ac4cc8b",
+    "rref_sha256": "88f70fd868fc23d9328b0ac62ba26a072c106453e485c7f42399fa0e76ab0c72",
+    "source": 831671301,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 38
+  },
+  {
+    "id": "mixnew098",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2d8b738ae0456e6559283f426de1630e9a62960b3594e1c73a530889c6ba1a5a",
+    "rref_sha256": "e615ecb516bb7e5ed508bdf8e1dfb80e1a470df1efd0c63d55a03868d6afc178",
+    "source": 831671302,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 121,
+      "3": 520,
+      "2": 121
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew099",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5fee2d3094ca2ae3e49db433f9c79b013ff1e352ef7d9b8331215c8c761e56f2",
+    "rref_sha256": "c45a3a163c65ac96225a4a289f5e7cd7bc4f8810f6205a9c006864d1d46e2111",
+    "source": 831671303,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 274,
+      "2": 274,
+      "3": 214
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew100",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "8": 144,
+      "4": 144,
+      "6": 93
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "852d5696d93834934d1cbd56677a814535d2bd685c39b8b7f900d61d5241828b",
+    "rref_sha256": "09948fd464918a2eb91281c638ac8d30b61509f65201171a681dbd7c98b6a868",
+    "source": 831671304,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 762
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew101",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "8": 144,
+      "4": 144,
+      "6": 93
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "fa1834e559c6bf75f7e7abf4e1bc4fcc436619ce005443fe065d5e6a1661a05a",
+    "rref_sha256": "ddca6aedafaae56477bfa89fd7e120497c7f2b7b2b317000787a5644479e02db",
+    "source": 831671305,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "2": 273,
+      "3": 216,
+      "4": 273
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew102",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "6": 381
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "51e7469d2af4390970b3456499a1d6b295d7a1316dcdd8f1f3688f530b2c94cc",
+    "rref_sha256": "8e92ac91372705d64729a562d8c121cf8fff2c23e758fd0e8a963a4917e1bae3",
+    "source": 831671306,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "3": 214,
+      "4": 274,
+      "2": 274
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew103",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 762,
+    "k": 381,
+    "rows": {
+      "8": 144,
+      "6": 93,
+      "4": 144
+    },
+    "density": 0.007874015748031496,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "bf48e295596525dbd0a259e6abc1314cfacc2db2d4f7781a1c8a3d76574ada63",
+    "rref_sha256": "c02c42402358971897c05c9b772f597f7f1c378744b5d0ddd2ef0cb5a3aba2f6",
+    "source": 831671307,
+    "J": 3,
+    "L": 6,
+    "z": 127,
+    "cols": {
+      "4": 274,
+      "3": 214,
+      "2": 274
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew104",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "9dfdc77e625ffe083a521e30716abb3536570ec8fe05b10ffd1de05ca49f8fa4",
+    "rref_sha256": "a7c8586816c6fa7fb1a8ad888e4a8079d60121820bf164096cc729a9a6820ce7",
+    "source": 831671308,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew105",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 873,
+    "k": 584,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "649108201076a4caca2b1944d01c9e05813374bc98a718ebd3391a06d214532a",
+    "rref_sha256": "90626db06556202ada6939f86e29b546ecd517c86a371db8847494205ac1a3db",
+    "source": 831671309,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 107
+  },
+  {
+    "id": "mixnew106",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2de3eb3898e0249fe927f88483d0a550021ea5f3262ee2f031c1332e1daaaf98",
+    "rref_sha256": "31bd8db970bc91bfda5a9b9de15dab327183f15dc98067bbb1340fa8367c4b90",
+    "source": 831671310,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "4": 139,
+      "3": 595,
+      "2": 139
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew107",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ab41b2d9d37f4478fe79b2a4367a04f7632062a6922c8a4ca76ccaad68772e4b",
+    "rref_sha256": "4cf1de49e431847b25b9c863ff5fdfbd603a586cd98e7203d331b522ac4940d5",
+    "source": 831671311,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 245,
+      "4": 314,
+      "2": 314
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew108",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "7": 110,
+      "9": 71,
+      "11": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "f1e6b6d7ddb31b7688cc72e1a54b0114a842e759609382416f123ca3cd8b5f72",
+    "rref_sha256": "fe4ceb2bf2845f5743c4be7030aff93afa43a62d351d54cc9c68bf573e109dcd",
+    "source": 831671312,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 873
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew109",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 71,
+      "11": 110,
+      "7": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "c59a3f2d40597eb5282ef3b4ccd113fbf3c20801c06864ebce3dcb9eff862917",
+    "rref_sha256": "00d5b753655fa1bbd03b7eadb2cab7051626c87e4104f5b74d652c9c6863dc90",
+    "source": 831671313,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "3": 249,
+      "2": 312,
+      "4": 312
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew110",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "9": 291
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3e7c5cc22e4a63ed657a59e8cc68caeedb0558067ab58a153b7d79be3502e326",
+    "rref_sha256": "6228394173064e9d741e04a701d6ac577b8a58d0122de26a61849913cc3aa9cf",
+    "source": 831671314,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "4": 313,
+      "3": 247,
+      "2": 313
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew111",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 873,
+    "k": 582,
+    "rows": {
+      "7": 110,
+      "9": 71,
+      "11": 110
+    },
+    "density": 0.010309278350515464,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "50d05de24dd04bc370fa3390459451bc29bf276e5e2cc76f78e884a1cea8b919",
+    "rref_sha256": "5ebcd4eb0e3761389fb12676d719b5164a848333b7c2c88d1a6d9378673bc12d",
+    "source": 831671315,
+    "J": 3,
+    "L": 9,
+    "z": 97,
+    "cols": {
+      "2": 307,
+      "3": 259,
+      "4": 307
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew112",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "e3a4529a2056674bb4511167c0671387154014f19f8974f5df7a01f78c3009b1",
+    "rref_sha256": "954159363d036510100c0edd92bde7d7d1b4334b32ae99e7326a5b7fe645319b",
+    "source": 831671316,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew113",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 642,
+    "k": 217,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2b6efc1bb132f6fd65e260024dc57ab9a5bec3a5e1336132ae76f2f36de218c8",
+    "rref_sha256": "df6bfbdc5ceeb141780e228ea5454f5a6320fa48505cd8112cf57f855426065b",
+    "source": 831671317,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 61
+  },
+  {
+    "id": "mixnew114",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "7da425e61810e611d99c515245fd5c13f66cc7bc1357198939114cc31de7b800",
+    "rref_sha256": "cc1d2205e772df37db20af1755de1a00b0c10b109b008f6d3a2255068c25561e",
+    "source": 831671318,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "3": 102,
+      "4": 438,
+      "5": 102
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew115",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "938bc750cad4e0dc57024298233fb42803c431d119c8e60c7642bb46056df8e1",
+    "rref_sha256": "5385379345aa1271f12eacbc17ad951407d899355f74df8981b1b1408815b3ac",
+    "source": 831671319,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "3": 231,
+      "4": 180,
+      "5": 231
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew116",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "8": 162,
+      "4": 162,
+      "6": 104
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3873faa9dff28802c01e28bc889433d8301946e05897bf2eadced31a0a3f166b",
+    "rref_sha256": "405c3a63a60c5b7f86198632bf8b85712a7bc606c85509a1c97d5b4def9cf131",
+    "source": 831671320,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 642
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew117",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "4": 162,
+      "8": 162,
+      "6": 104
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "715df464bdd90dd64caa516d6fb5b8020b50fe4a63ff2e616e6e859ee76a94e4",
+    "rref_sha256": "be1bc079202107936de1765aa967414736ce93c65dcfe1354c54858318d6a802",
+    "source": 831671321,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "4": 180,
+      "5": 231,
+      "3": 231
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew118",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 642,
+    "k": 215,
+    "rows": {
+      "6": 428
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "833bc536e8c146800683b9f3673967f856e7408167c78c32b49026de1480af92",
+    "rref_sha256": "cc2c00c8f311209ee76537a1535d93189fa298357d9c68f546fc35c81f032f3f",
+    "source": 831671322,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "2": 231,
+      "6": 231,
+      "4": 180
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew119",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 642,
+    "k": 214,
+    "rows": {
+      "6": 104,
+      "4": 162,
+      "8": 162
+    },
+    "density": 0.009345794392523364,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "42a8aa6a81dc31c66de3ea5f11db97fb0863a085fb93a956f76a6c9dd8394b3c",
+    "rref_sha256": "821d25c9dd064265a22d585b69520194e1d69d5e65f1a1493febb024893da6e6",
+    "source": 831671323,
+    "J": 4,
+    "L": 6,
+    "z": 107,
+    "cols": {
+      "6": 228,
+      "2": 228,
+      "4": 182,
+      "3": 2,
+      "5": 2
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew120",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 712,
+    "k": 357,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "06f402978bef841a83d590df3442ac1af871ac7617766dfaa7275dc934b9e0f0",
+    "rref_sha256": "74e5c0b10d44d9876b336a3b856f000271fb33b0e28ea128e22ae9e036aba3a1",
+    "source": 831671324,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew121",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 712,
+    "k": 359,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "7f4b9b73a3eb79850c4ddd510d6b023c60c026ed142b6e7e770199504faca93e",
+    "rref_sha256": "5bdd3c2a998061d2df3fe79d6f41f0cb4178e49ee283cd4fccabc8555edb2bd7",
+    "source": 831671325,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 137
+  },
+  {
+    "id": "mixnew122",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "9d64a645e83d589e8e7de768813c4116222ffd671e0f8092fce2bee280e11e24",
+    "rref_sha256": "4a6814be1f6688bdfe46b2faf730355444b9f7dd46096a96fc73828651132147",
+    "source": 831671326,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "5": 113,
+      "4": 486,
+      "3": 113
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew123",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "f29814ecbecc1558dac119cd7970b2ac641958afadd40fc2e59aa6d47c491169",
+    "rref_sha256": "c68b08f1abb36b83cc6a446cf56187d297ffe6fe05c9dc46d6e082b80797731d",
+    "source": 831671327,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 202,
+      "5": 255,
+      "3": 255
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew124",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 712,
+    "k": 357,
+    "rows": {
+      "6": 135,
+      "8": 86,
+      "10": 135
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "cc5a4cde2dfda71e21bcd1af211d25de7e4b375c24ec1db4d81fb0426e15e8a7",
+    "rref_sha256": "c8c0d2519039aa4a3ff6a310a09cd53d802ea74c7bcb5d058149cb48d8f95692",
+    "source": 831671328,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 712
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew125",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "10": 135,
+      "6": 135,
+      "8": 86
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "86827287ad76ab62469a96f82cc03c2e8dd732de708b99589abfc5b25abbfeb7",
+    "rref_sha256": "46fb9724c002a2b6dd4e99f185d2d2445d5b2a2641915350aeef86fd62fcba61",
+    "source": 831671329,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 200,
+      "3": 256,
+      "5": 256
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew126",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 356
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2619f8d641d1ea389d7fbedb3524cbee314e948cc9162514d58a9c26e4f98fda",
+    "rref_sha256": "b2fd231f16788d1bc82b1c4a52a575ece531a1672b3d05ef5e8fce2bf0e09a09",
+    "source": 831671330,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "2": 246,
+      "4": 200,
+      "6": 246,
+      "3": 10,
+      "5": 10
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew127",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 712,
+    "k": 356,
+    "rows": {
+      "8": 86,
+      "6": 135,
+      "10": 135
+    },
+    "density": 0.011235955056179775,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0740f1e20a15e08d5041a1534780e06a5176acc7dea46ba2d4875c05953bdffd",
+    "rref_sha256": "2f0fc39853447e06226e658dd9ec80b956c48a17bbb30d3e162e940cf483af11",
+    "source": 831671331,
+    "J": 4,
+    "L": 8,
+    "z": 89,
+    "cols": {
+      "4": 200,
+      "6": 248,
+      "2": 248,
+      "5": 8,
+      "3": 8
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew128",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 830,
+    "k": 499,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3b579a35b991a4fd41017b2f65799509b23bf32dc5e12e6dad4f4728b3378e7c",
+    "rref_sha256": "ae5bf1f2028886a20f99e70ad1dfdc2286655ee58635df5bda4e6d8f8478b875",
+    "source": 831671332,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew129",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 830,
+    "k": 501,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "22923d01126c5390b5a50d170afbf73363bc46001210d1a801814e875ec9166f",
+    "rref_sha256": "9c9bc6100aa246dda14a1661fb221ddb4cab6e2171d40ad3a80897b2905ed14e",
+    "source": 831671333,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 219
+  },
+  {
+    "id": "mixnew130",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "484df81bc424c48bebfba5e607b85a7b19f50d1540926e9b5e83c7675375369d",
+    "rref_sha256": "03af7779bef57e462b38d22b9625abcb1eb9bb9dc7c6703400211b21dea9977f",
+    "source": 831671334,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 570,
+      "3": 130,
+      "5": 130
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew131",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2bb0af5958bcb1e1f151d743b73e2363313e55bfa4b0f42b07ca1eb62c840cc8",
+    "rref_sha256": "0ba1e465e9e487cd3fe32c9468c26922e194981940b3435b4b9afe8abc3a416e",
+    "source": 831671335,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "3": 297,
+      "5": 297,
+      "4": 236
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew132",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 830,
+    "k": 499,
+    "rows": {
+      "12": 126,
+      "8": 126,
+      "10": 80
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "a182c1a4399b13cf2c96cf043a56f4342f604751f0372cb0b08df2d3b1e94380",
+    "rref_sha256": "ff22b9e5522a4cdbd57fbcc3d06a4f14221c80a625c1e6ba88eb8404150ac06d",
+    "source": 831671336,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "4": 830
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew133",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "12": 126,
+      "10": 80,
+      "8": 126
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "df5e0688d8db0be7a93cdd9b33e70b93530d143c54e74dc658af05dc2f36bfed",
+    "rref_sha256": "5755aa0f2fe4220b3ed989b43d9f994a39da8ab662cbcf83c8348bedff312e82",
+    "source": 831671337,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "3": 296,
+      "4": 238,
+      "5": 296
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew134",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "10": 332
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0279125371f60f57fc33b4568c183a0ab448109fdba4598b37523b764090d160",
+    "rref_sha256": "27795ff5de6a0e52be86cf2a055115e26c5867ff81923413dd2b53366297f260",
+    "source": 831671338,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "2": 278,
+      "4": 236,
+      "6": 278,
+      "3": 19,
+      "5": 19
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew135",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 830,
+    "k": 498,
+    "rows": {
+      "12": 126,
+      "8": 126,
+      "10": 80
+    },
+    "density": 0.012048192771084338,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "38e22bf9d997340605784dd1515a6c6d8f1460d4951f586326c89a774222d2c7",
+    "rref_sha256": "7de622ab320279afc2889db62bc0f7b53aa3c0b4f5ec9b28a8192358d592551f",
+    "source": 831671339,
+    "J": 4,
+    "L": 10,
+    "z": 83,
+    "cols": {
+      "6": 267,
+      "2": 267,
+      "4": 240,
+      "3": 28,
+      "5": 28
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew136",
+    "stage": "mixnew",
+    "family": "switched",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5503ea410fd6065eef83dd46b1537f3efaa5930bc7e3008fe467521353ef3d53",
+    "rref_sha256": "86621c0c5402a68470beb3455c926e15b730f7c03c404a145fc4bc88f1785bd8",
+    "source": 831671340,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew137",
+    "stage": "mixnew",
+    "family": "short",
+    "n": 790,
+    "k": 399,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "c43c939ccea5c75c1a223a8529f2d30839563d52ccbed91495c2ec6d572ee3db",
+    "rref_sha256": "792d2f25e9b7945423cdd58299008f6d159f6e9af4ca68261578b00df916d678",
+    "source": 831671341,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 381
+  },
+  {
+    "id": "mixnew138",
+    "stage": "mixnew",
+    "family": "mild",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3a3058b58de3afecea34082d301f1b6c31ef8504377eb3f1e4dae1ba32047661",
+    "rref_sha256": "fbd3ba948b6f05a939184f73a1af41a6ad0b8fc1dc95e44c9f24e36a32af2378",
+    "source": 831671342,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "4": 126,
+      "5": 538,
+      "6": 126
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew139",
+    "stage": "mixnew",
+    "family": "cols",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "6239f818bfecd1a7c2aaf7312ea5d13bf6ac514f69d43bd4d9526d88b452c4c7",
+    "rref_sha256": "a425de5909f89f54917460ba2e991a5bad041ae890833285e3612f5ddf0f30b2",
+    "source": 831671343,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "4": 281,
+      "6": 281,
+      "5": 228
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew140",
+    "stage": "mixnew",
+    "family": "rows",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "8": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ea6e8904dbb26c0e63a0b5fdb52c6dbfbd3c697365c2e257fa2084ed2ba47c75",
+    "rref_sha256": "fd78b9e23df3ff15a748507a9e5108b90aa6164972b4606df63ed0a5f1cc1352",
+    "source": 831671344,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 790
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew141",
+    "stage": "mixnew",
+    "family": "both",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "8": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "68b7043056b73ca1403924ec3d3d859ed9fbaef78ba69489f012f26000485a2a",
+    "rref_sha256": "54a8b31ccc8c18fe964a5922dc67ccc28cca48651758c32519610ec1f1747c7b",
+    "source": 831671345,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 228,
+      "4": 281,
+      "6": 281
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew142",
+    "stage": "mixnew",
+    "family": "tails",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "10": 395
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2a5bf0c7f2aa878481422d9adbc302384e55a753aebc47070458efef9c1bb139",
+    "rref_sha256": "eea4ea451f46e667479e734150e898a5a30234e830814e5179036de36deae925",
+    "source": 831671346,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "3": 269,
+      "7": 269,
+      "5": 228,
+      "4": 12,
+      "6": 12
+    },
+    "four": 0
+  },
+  {
+    "id": "mixnew143",
+    "stage": "mixnew",
+    "family": "strong",
+    "n": 790,
+    "k": 395,
+    "rows": {
+      "12": 150,
+      "8": 150,
+      "10": 95
+    },
+    "density": 0.012658227848101266,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "125ff3f02f6bfcf80ebff032114c246593dccf8e76068822df746ca500fd2568",
+    "rref_sha256": "e3577bfb6bacae85c69f9318955dfdefdb2e186d0188250e83768a8b86dbe39d",
+    "source": 831671347,
+    "J": 5,
+    "L": 10,
+    "z": 79,
+    "cols": {
+      "5": 228,
+      "3": 258,
+      "7": 258,
+      "4": 23,
+      "6": 23
+    },
+    "four": 0
+  }
+]

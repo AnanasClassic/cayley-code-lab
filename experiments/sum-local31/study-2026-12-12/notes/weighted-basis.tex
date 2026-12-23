@@ -1,0 +1,221 @@
+\section{Choosing information coordinates when costs differ}
+\label{sec:weighted}
+
+Let $G$ be any full row rank binary generator matrix. If two columns
+are equal, every codeword has equal bits at those positions. Deleting
+zero columns and keeping one representative per nonzero column value
+gives a linear bijection to a code on $N$ coordinates. Give
+representative $i$ the integer cost $c_i$ equal to its multiplicity.
+The inverse map copies bits back, and the original Hamming weight
+of a support $S$ becomes
+\[
+                        c(S)=\sum_{i\in S} c_i.
+\]
+Equality of columns is invariant under invertible row operations
+on $G$. No grouping information has to accompany the input $H$.
+This reduction applies to the actual code. The distributional
+assumptions below concern the choice of a search policy.
+
+\subsection{An exchange bound for arbitrary sampling profiles}
+
+Write $F\subseteq [N]$ for a set of $k$ information positions, and
+$R_0=[N]\setminus F$ for the remaining $r=N-k$ positions. For the
+moment $F$ can range over any prescribed family $\mathcal B$ of
+matroid bases, such as the column bases of a given generator or all
+$k$-sets. Let $q_{m,j}$ be any nonnegative array. For fixed $m$
+only $\max(0,m-r)\le j\le\min(k,m)$ are needed. Define
+\begin{align}
+ V_q(F,w)&=\sum_{S\subseteq [N],\,c(S)\le w}
+                    q_{|S|,\,|S\cap F|},\label{eq:profile-value}\\
+ \widehat q_{m,j}&=\max_{j\le i\le\min(k,m)} q_{m,i}.
+ \label{eq:profile-envelope}
+\end{align}
+Thus $\widehat q$ is the least majorant nonincreasing in its second
+argument. For an indicator profile, $V_q$ counts supports. More
+generally a support can contribute a probability or an expected
+number of visits. We will associate a specific $q$ with one fresh
+table.
+
+\begin{theorem}[Computable performance ratio]\label{th:weighted}
+Let $F_\star$ be obtained by scanning coordinates by nonincreasing
+cost and retaining each independent extension until reaching rank $k$.
+Then for every $w$,
+\begin{equation}\label{eq:ratio}
+ V_q(F_\star,w)\le\max_{F\in\mathcal B}V_q(F,w)
+              \le V_{\widehat q}(F_\star,w).
+\end{equation}
+In particular the greedy basis is optimal for every profile
+nonincreasing in the number of information positions hit. For any
+other profile and a positive right-hand side the quotient of the
+two outer expressions is a lower bound on the fraction of optimum
+attained. Both expressions can be computed without enumerating
+the other bases.
+\end{theorem}
+\begin{proof}
+First suppose the profile is nonincreasing. Replace an element of
+$F$ by a heavier element outside it. Contributions from supports
+containing both or neither stay unchanged. For each fixed subset
+of the other $N-2$ positions, consider the two supports obtained
+by adding just one of these elements. Either both are affordable,
+neither is, or only the one containing the cheaper element is.
+In the first case the two terms are permuted. In the last case
+the number of information positions hit by the affordable support
+falls by one, so its contribution cannot decrease.
+
+After each prefix of the cost order, the greedy construction has
+retained as many elements as the rank of that prefix. No basis
+contains more from that prefix. The sorted costs of $F_\star$
+therefore dominate those of any other basis position by position.
+Cancel the common elements and exchange the rest in matched order.
+Intermediates need not be bases because \eqref{eq:profile-value}
+is defined on all $k$-sets. This proves the claim for nonincreasing
+profiles. Applying the claim to $\widehat q\ge q$ proves
+\eqref{eq:ratio}.
+
+For computational evaluation form, for $D=F_\star,R_0$ with
+$R_0=[N]\setminus F_\star$, the two products
+\[
+                 \prod_{i\in D}(1+z x^{c_i})
+                 =\sum_{a,t} b_D(a,t)\,z^a x^t .
+\]
+Truncate at $x^w$. If $q_{m,j}=0$ for $j>d$, the product for
+the information side can also be truncated at $z^d$.
+The number of affordable supports with $j$ information and $b$
+remaining positions is
+\[
+              \sum_{t=0}^w b_{F_\star}(j,t)
+                       \sum_{\ell=0}^{w-t} b_{R_0}(b,\ell).
+\]
+Multiply by the corresponding profile entry at $(j+b,j)$
+and sum. The second profile uses the same counts.
+\end{proof}
+
+\paragraph{Why the majorant is useful.}
+For a search that takes one to $d$ information positions, adding
+the missing case $j=0$ gives the majorant immediately. It would
+be incorrect to discard this difference in an exchange argument.
+Indeed, writing $q_{m,j}=1_{1\le j\le d}$, let $a$ be a
+coordinate in $F$, $b$ one outside, with $c_a\le c_b$. Set
+$D=F\setminus\{a\}$. Define $B_i$ as the number of supports $T$
+on the other $N-2$ coordinates with
+\[
+          |T\cap D|=i,\qquad w-c_b<c(T)\le w-c_a .
+\]
+The exact change in value upon exchanging $a$ and $b$ is $B_d-B_0$.
+This follows by applying the proof to the two boundary jumps of $q$.
+There are two opposing effects even before sampling comes into play.
+
+\paragraph{Exponential weighting.}
+The same calculation gives a convenient diagnostic that uses the
+whole weight distribution. Weight each support by $z^{c(S)}$ for
+$0<z<1$, put $y_i=z^{c_i}$, and write $e_d$ for the elementary
+symmetric polynomial of degree $d$. For $1\le j\le d$, summed
+over those $j$, the change in weighted mass is
+\[
+     (y_a-y_b)\big(e_d((y_i)_{i\in D})-1\big)
+                    \prod_{i\notin F\cup\{b\}}(1+y_i).
+\]
+The $-1$ is the missing zero-information case. This formula follows
+by expanding the products on the two sides of the exchange.
+
+\subsection{The profile of a capped pair table}
+
+For an explicit model, choose $F$ first, place $I_k$ on $F$,
+and sample the remaining columns independently and uniformly in
+$\FF_2^k$. Each of the $N$ coordinates is then copied $c_i$ times.
+The matrix is sampled anew in this definition for each choice
+of $F$. It may have accidental further coincidences. This model
+also arises by taking a uniform random binary generator conditioned
+on its $F$-columns being independent, followed by systematic reduction.
+Choosing $F$ adaptively on a single realized code generally has a
+different distribution.
+
+Apply Theorem~\ref{th:one-table} to the representative coordinates.
+Independently permute the information positions and the residual
+positions uniformly before the two lists and filters are formed.
+Here $L+R=k$ and the zero replaces one of the $L$ labels and one
+of the $R$ labels. Ties in retaining records use list positions
+and their addresses, without consulting costs. Let
+\[
+ \begin{split}
+ \alpha_2&=\frac{UV}{\binom{k}{2}},\qquad
+ \alpha_3=\frac{U(N_R-V)+(T-U)V}{\binom{k}{3}},\\
+ \alpha_4&=\frac{(T-U)(N_R-V)}{\binom{k}{4}},\qquad
+                    N_R=\binom R2,\quad V=R-1,
+ \end{split}
+\]
+and $\alpha_j=0$ otherwise. We keep the expected occupancies $T,U$
+of Proposition~\ref{prop:bucket}. Let
+\begin{equation}\label{eq:beta}
+ \gamma_b=\frac{1}{\binom rb}
+   \sum_{\delta\in Z}\sum_{s=0}^{\tau}
+      \binom ps\binom{r-h-p}{b-\wt(\delta)-s},
+ \qquad 0\le b\le r.
+\end{equation}
+This is the fraction of residual supports of size $b$ passing
+both filters.
+
+\begin{proposition}[Weighted table profile]\label{prop:weighted-table}
+The expected number of distinct messages returned at weight at
+most $w$ is $2^{-r}V_q(F,w)$ with
+\[
+                        q_{m,j}=\alpha_j\gamma_{m-j}.
+\]
+In particular Theorem~\ref{th:weighted} gives a computable ratio
+for the choice of information set in this model.
+\end{proposition}
+\begin{proof}
+Before filtering right queries, the expected numbers of available
+information supports of weights $2,3,4$ are the respective numerators
+of $\alpha_j$. By exchangeability of the information permutation,
+each specified support of weight $j$ has probability $\alpha_j$
+of being available. More explicitly, condition on the permutation
+and the entire left table. When a specified support has the required
+record on the left and a nonzero record on the right, the right
+residual is uniform and independent of the left. The residual sum
+is therefore uniform, whatever the retained left address.
+For a specified residual support of size $b$, its probability is
+$2^{-r}$, and averaging over the independent residual permutation
+gives the factor $\gamma_b$. Summing over affordable supports proves
+the formula.
+\end{proof}
+
+A small counterexample shows the need for the bound even in this
+particular model. Take $k=4,r=2$, costs $(3,1,1,1,1,1)$, $w=2$,
+$L=R=2$, $K=1$, $h=1$, both offsets and no signature test.
+The single pair of records chooses two information bits uniformly.
+The information set containing cost three gives expectation $1/8$.
+An all-unit information set gives $1/4$. The majorant upper bound
+is $5/12$. The low information orders matter on this small instance.
+
+\paragraph{Accidental coincidences.}
+The probability that the random residual columns contain a zero,
+a unit column or a repeated column is bounded by
+$\epsilon=(r(k+1)+\binom r2)2^{-k}$. Conditioning on none of
+these events changes a success probability by at most $\epsilon$
+and changes an expected hit count by at most
+$\binom L2\binom R2\epsilon$, by conditioning a bounded variable.
+For this observation assume $N\le 2^k-1$.
+
+\paragraph{A probability guarantee.}
+Let $\mu$ be the expected capped count and $\overline\mu$ the mean
+without the cap, computed by the same formulas with every record
+retained. Before revealing $A$, fix both permutations. Let $M$
+be any upper bound on the uncapped conditional mean, uniformly over
+the two permutations. Then
+\begin{equation}\label{eq:weighted-prob}
+       \Pr(X>0)\ \ge\ \max\{0,\mu-M\overline\mu/2\}.
+\end{equation}
+Indeed, for a fixed choice of permutations any two distinct uncapped
+candidate events are independent, as in the unweighted case.
+The sum of their joint probabilities is at most half the square
+of the conditional mean. Taking the expectation and using the
+uniform upper bound proves \eqref{eq:weighted-prob}.
+A usable $M$ sums the probabilities for \emph{all} information
+messages of weights $2,3,4$, ignoring both lists and filters.
+If all residual costs agree, the filter can be retained in $M$
+because the sum is then independent of the residual permutation.
+Dividing the lower bound by $2^{-r}V_{\widehat q}(F_\star,w)$
+gives a performance ratio for the probability of at least one hit
+among the allowed choices of $F$.
+

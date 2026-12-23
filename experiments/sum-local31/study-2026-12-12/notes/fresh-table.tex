@@ -1,0 +1,209 @@
+\section{A finite model of one table}
+Fix a binary linear code in systematic form $G=[I_k\mid A]$ with $r$
+columns in $A$. For analysis only, sample the entries of $A$ as fair
+independent bits. A nonzero message $u$ gives a codeword of weight
+$\wt(u)+\wt(uA)$. We split the information coordinates into two
+disjoint parts. All vectors on each part are extended by zeros on
+the other. The following quantities are fixed before sampling $A$.
+
+\begin{itemize}
+\item Choose $L$ distinct binary labels on the left coordinates and
+$R$ on the right, with $L,R\ge2$. The records on each side are
+\emph{distinct} sums of two different labels on that side. The
+ordinary choice of unit labels generates records of weight two.
+\item Split the residual $uA$ into an address of $h$ bits, a signature
+of $p$ bits and an unobserved part of $r-h-p$ bits. Set $B=2^h$.
+Each left record is assigned to its address. Store up to $K$ records
+in each bucket, using only left data. Empty slots are ignored.
+\item For each right record, look up its address translated by
+each member of a fixed set $Z\subseteq\FF_2^h$ of $P$ distinct
+offsets. For every returned left record, keep the pair for full
+evaluation if its two signatures differ in at most $\tau$ positions.
+\end{itemize}
+
+Here $h\ge1$, $p\ge0$, $h+p\le r$, $K\ge1$ and $0\le\tau\le p$.
+This model counts successful \emph{distinct} messages of total codeword
+weight at most $w$, using a single fresh table. We denote their count by
+$X$. Every retained left record and right record determine one message
+and no other pair produces it, by disjointness and deduplication.
+The algorithm need not know $w$ in order to run.
+
+\paragraph{Exact expected count.}
+Define
+\[
+ a_j(d)=2^{-r}\sum_{s=0}^{\tau}\binom ps
+       \sum_{i=0}^{w-d-j-s}\binom{r-h-p}{i},
+ \qquad g_d=\sum_{z\in Z}a_{\wt(z)}(d).
+\]
+Here and below an empty sum is zero, and coefficients outside their
+range are zero. Let $M_i$ denote the number of retained left records
+of information weight $i$ and $N_i$ the number of right records of
+weight $i$. Then
+\begin{equation}\label{eq:fresh}
+             \mathbb E X=\sum_{i,j\ge1}\mathbb E M_i\,N_j\,g_{i+j}.
+\end{equation}
+Condition on all left rows of $A$, including the choice of retained
+records. A fixed right record is nonzero and involves only right
+rows, so its residual is still uniform. An address difference of
+exactly $z$ has probability $2^{-h}$. With that difference prescribed,
+the signature and unobserved bits are independent and uniform.
+Counting their ones gives $a_{\wt(z)}(i+j)$ for the joint event.
+The different offsets are disjoint events. Summing proves
+\eqref{eq:fresh} without assuming independence between pairs.
+
+\begin{theorem}[One-table optimum]\label{th:one-table}
+Assume the label sets are affinely independent on their respective
+parts. For every weight bound $w$ simultaneously the following choices
+maximize $\mathbb E X$.
+\begin{enumerate}
+\item On either side use zero and distinct unit vectors as labels.
+\item In a full bucket give priority to records of information weight
+one.
+\item Take $P$ offsets of smallest Hamming weight, with arbitrary ties.
+\end{enumerate}
+The choices remain optimal if affine independence is required only on
+the left. Without any independence assumption on the labels, provided
+there is room for the construction on both sides, the same choices
+achieve at least the following fraction of the optimum:
+\[
+                  1-\frac{\sqrt{1-1/B}}{2\sqrt K}.
+\]
+\end{theorem}
+
+\begin{proof}
+Both $a_j(d)$ and $g_d$ are nonincreasing in the indicated indices.
+Thus exchanging a heavier offset for a lighter one cannot decrease the
+expectation. For fixed records the same argument gives the priority
+rule. If there are $s$ labels, their pair differences span a space of
+dimension at most $s-1$. There are at most $s-1$ distinct unit vectors
+in that space. The choice $\{0,e_1,\ldots,e_{s-1}\}$ gives all
+$\binom s2$ possible records, $s-1$ with weight one and all remaining
+records with weight two. This proves the right-hand choice and proves
+the left-hand choice in the absence of overflow.
+
+To treat overflow, first fix a collection of $u$ distinct left unit
+records. Their addresses are independent and uniform, because distinct
+unit vectors select distinct rows of $A$. The maximum expected number
+retained is
+\begin{equation}\label{eq:unitload}
+             B\,\mathbb E\min\{K,\operatorname{Bin}(u,1/B)\}.
+\end{equation}
+This expression is increasing in $u$ in the weak sense. It is
+maximized at $u=L-1$. Write $U$ for that maximum.
+
+For affine independence, translate all left labels by the first
+label. The differences to it are now linearly independent. Their
+addresses are independent uniform $h$-bit strings. The entire
+collection of pair addresses therefore has the same joint law for
+all affinely independent label sets. More explicitly, it has the law
+of the differences of $L$ independent uniform addresses. Subtracting
+the first address in that experiment does not change any pair
+difference. Let $T$ denote the expected number of occupied slots
+when each bucket is filled up to its cap. All affinely independent
+choices have the same $T$. Our construction attains both $T$ and
+$U$, and every other retained record has weight two. This proves
+optimality. In particular with $V=R-1$, $N=\binom R2$ the optimum is
+\begin{equation}\label{eq:finite}
+ \mu_\star= U V g_2+
+       \big[U(N-V)+(T-U)V\big]g_3+(T-U)(N-V)g_4 .
+\end{equation}
+
+For general labels, the bound on unit records still applies.
+Replacing $T$ in~\eqref{eq:finite} by
+$T_0=\min\{\binom L2,BK\}$ therefore gives an upper bound for
+\emph{every} choice of labels, including ones whose pair differences
+are repeated. Formula~\eqref{eq:finite} can be written as $cT+eU$,
+with $c,e\ge0$. It suffices to lower-bound $T/T_0$.
+
+For the proposed labels all $M=\binom L2$ pair differences are
+distinct and nonzero. Any two are linearly independent over $\FF_2$,
+so their addresses are pairwise independent. The load $D$ of any
+one bucket has mean $\lambda=M/B$ and variance
+$\lambda(1-1/B)$. By Cauchy--Schwarz,
+\[
+ \mathbb E\min\{K,D\}
+ =\tfrac12(K+\lambda-\mathbb E|D-K|)
+ \ge\tfrac12\left(K+\lambda-\sqrt{(\lambda-K)^2+\lambda(1-1/B)}\right).
+\]
+Put $a=\sqrt{1-1/B}$. The square root is at most
+$|\lambda-K|+a\min(\lambda,K)/\sqrt K$, by squaring separately
+for $\lambda\le K$ and $\lambda\ge K$ and using $a\le2\sqrt K$.
+Summing the resulting lower bound over buckets proves the claim.
+\end{proof}
+
+\paragraph{A stronger computable guarantee.}
+The ratio $T/T_0$ in the proof is itself a valid lower bound, often
+substantially sharper. The formula below makes it computable without
+a stochastic occupancy approximation. A Poisson model would miss the
+dependencies between pair sums. For example, the three edge addresses
+of a triangle always sum to zero.
+
+\begin{proposition}[Exact bucket load]\label{prop:bucket}
+With affinely independent left labels, the probability generating
+functions for the loads at zero and at any one nonzero address,
+respectively, are
+\begin{align*}
+ P_0(v)&=\frac{L!}{B^L}[x^L]\left(\sum_{i\ge0}
+       \frac{x^i}{i!}v^{\binom i2}\right)^B,\\
+ P_1(v)&=\frac{L!}{B^L}[x^L]\left(\sum_{i,j\ge0}
+       \frac{x^{i+j}}{i!j!}v^{ij}\right)^{B/2}.
+\end{align*}
+Consequently
+\[
+ T=BK-\sum_{a=0}^{K-1}(K-a)[v^a]\left(P_0(v)+(B-1)P_1(v)\right).
+\]
+\end{proposition}
+\begin{proof}
+Use the representation by $L$ independent uniform addresses.
+At address zero, each group of $i$ equal vertex addresses contributes
+$\binom i2$ edges. For any fixed nonzero offset, the $B$ vertex
+addresses partition into $B/2$ pairs by translation. A pair of
+classes of sizes $i,j$ contributes $ij$ edges. Multinomial counting
+gives both formulas. Subtracting the expected vacant slots from
+capacity yields $T$.
+\end{proof}
+
+With $F=\sum_i f_i x^i/i!$ and $G=F^a=\sum_j G_j x^j/j!$ over the
+polynomials in $v$ modulo $v^K$, one may compute only the coefficients
+of interest. Here $f_0=G_0=1$. The identity $FG'=aF'G$ gives
+\[
+ G_j=\sum_{i=1}^j
+ \left(a\binom{j-1}{i-1}-\binom{j-1}i\right)f_i G_{j-i}.
+\]
+The implementation uses integers until final normalization.
+
+\begin{corollary}[Probability of at least one success]
+Let $\mu_\infty$ be~\eqref{eq:finite} for the same construction
+with infinite bucket capacity. Then
+\[
+ \max\{0,\mu_\star-\tfrac12\mu_\infty^2\}\ \le\
+ \Pr(X_\star>0)\ \le\ \mu_\star .
+\]
+In the setting with affinely independent left labels no admissible
+rule has success probability above $\min(1,\mu_\star)$. In particular
+the proposed rule is asymptotically probability-optimal whenever
+$\mu_\infty^2=o(\mu_\star)$ with $\mu_\star>0$.
+\end{corollary}
+\begin{proof}
+The untruncated success events for distinct messages are pairwise
+independent. Each depends only on that message's residual, and any
+two distinct nonzero messages are linearly independent. Truncation
+only removes events. The sum of pairwise intersection probabilities
+is thus bounded above by $\mu_\infty^2/2$. Apply the first two
+inclusion-exclusion bounds and Theorem~\ref{th:one-table}.
+\end{proof}
+
+\paragraph{When the table itself can guide probing.}
+The fixed-offset assumption matters. Suppose the query record has
+information weight $j$ and its address is $y$. If the table discloses
+the counts $n_{b,i}$ by bucket $b$ and information weight $i$, a
+query can select its own $P$ buckets. Before observing any right
+signature or remaining bits, the conditional expected gain from $b$
+is
+\[
+                      B\sum_i n_{b,i}\,a_{\wt(b+y)}(i+j).
+\]
+Conditioning on the left data and the query address proves the
+formula. Picking the largest $P$ scores is optimal for the conditional
+expectation. The cost of calculating them and the effects of reusing
+old slots are separate questions. Neither is included in the theorem.

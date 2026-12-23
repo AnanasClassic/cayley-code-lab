@@ -1,0 +1,91 @@
+﻿scope,method,source_of_U,denom,not_minimum
+all_cutoffs,Linear,row only,2241,824
+all_cutoffs,Linear,all related rows within scope,2241,896
+all_cutoffs,Linear,all archived rows,2241,896
+all_cutoffs,SUM,row only,2241,809
+all_cutoffs,SUM,all related rows within scope,2241,881
+all_cutoffs,SUM,all archived rows,2241,881
+all_cutoffs,Sisyphus,row only,2241,1049
+all_cutoffs,Sisyphus,all related rows within scope,2241,1061
+all_cutoffs,Sisyphus,all archived rows,2241,1061
+longest,Linear,row only,2121,758
+longest,Linear,all related rows within scope,2121,794
+longest,Linear,all archived rows,2121,794
+longest,SUM,row only,2121,737
+longest,SUM,all related rows within scope,2121,776
+longest,SUM,all archived rows,2121,776
+longest,Sisyphus,row only,2121,943
+longest,Sisyphus,all related rows within scope,2121,945
+longest,Sisyphus,all archived rows,2121,945
+shortest,Linear,row only,2121,758
+shortest,Linear,all related rows within scope,2121,794
+shortest,Linear,all archived rows,2121,830
+shortest,SUM,row only,2121,739
+shortest,SUM,all related rows within scope,2121,778
+shortest,SUM,all archived rows,2121,811
+shortest,Sisyphus,row only,2121,941
+shortest,Sisyphus,all related rows within scope,2121,943
+shortest,Sisyphus,all archived rows,2121,953
+panel:15dec/cyclic,Linear,row only,810,0
+panel:15dec/cyclic,Linear,all related rows within scope,810,0
+panel:15dec/cyclic,Linear,all archived rows,810,0
+panel:15dec/cyclic,SUM,row only,810,0
+panel:15dec/cyclic,SUM,all related rows within scope,810,0
+panel:15dec/cyclic,SUM,all archived rows,810,0
+panel:15dec/cyclic,Sisyphus,row only,810,6
+panel:15dec/cyclic,Sisyphus,all related rows within scope,810,6
+panel:15dec/cyclic,Sisyphus,all archived rows,810,6
+panel:15dec/high,Linear,row only,135,0
+panel:15dec/high,Linear,all related rows within scope,135,0
+panel:15dec/high,Linear,all archived rows,135,0
+panel:15dec/high,SUM,row only,135,0
+panel:15dec/high,SUM,all related rows within scope,135,0
+panel:15dec/high,SUM,all archived rows,135,0
+panel:15dec/high,Sisyphus,row only,135,0
+panel:15dec/high,Sisyphus,all related rows within scope,135,0
+panel:15dec/high,Sisyphus,all archived rows,135,0
+panel:15dec/fresh,Linear,row only,144,97
+panel:15dec/fresh,Linear,all related rows within scope,144,97
+panel:15dec/fresh,Linear,all archived rows,144,97
+panel:15dec/fresh,SUM,row only,144,90
+panel:15dec/fresh,SUM,all related rows within scope,144,90
+panel:15dec/fresh,SUM,all archived rows,144,90
+panel:15dec/fresh,Sisyphus,row only,144,126
+panel:15dec/fresh,Sisyphus,all related rows within scope,144,126
+panel:15dec/fresh,Sisyphus,all archived rows,144,126
+panel:15dec/regular,Linear,row only,240,195
+panel:15dec/regular,Linear,all related rows within scope,240,195
+panel:15dec/regular,Linear,all archived rows,240,195
+panel:15dec/regular,SUM,row only,240,193
+panel:15dec/regular,SUM,all related rows within scope,240,193
+panel:15dec/regular,SUM,all archived rows,240,193
+panel:15dec/regular,Sisyphus,row only,240,187
+panel:15dec/regular,Sisyphus,all related rows within scope,240,187
+panel:15dec/regular,Sisyphus,all archived rows,240,187
+panel:15dec/replay,Linear,row only,288,238
+panel:15dec/replay,Linear,all related rows within scope,288,252
+panel:15dec/replay,Linear,all archived rows,288,270
+panel:15dec/replay,SUM,row only,288,236
+panel:15dec/replay,SUM,all related rows within scope,288,251
+panel:15dec/replay,SUM,all archived rows,288,270
+panel:15dec/replay,Sisyphus,row only,288,250
+panel:15dec/replay,Sisyphus,all related rows within scope,288,250
+panel:15dec/replay,Sisyphus,all archived rows,288,252
+panel:v1/common48,Linear,row only,384,162
+panel:v1/common48,Linear,all related rows within scope,384,162
+panel:v1/common48,Linear,all archived rows,384,166
+panel:v1/common48,SUM,row only,384,148
+panel:v1/common48,SUM,all related rows within scope,384,148
+panel:v1/common48,SUM,all archived rows,384,153
+panel:v1/common48,Sisyphus,row only,384,266
+panel:v1/common48,Sisyphus,all related rows within scope,384,266
+panel:v1/common48,Sisyphus,all archived rows,384,266
+panel:area26,Linear,row only,240,132
+panel:area26,Linear,all related rows within scope,240,168
+panel:area26,Linear,all archived rows,240,168
+panel:area26,SUM,row only,240,142
+panel:area26,SUM,all related rows within scope,240,175
+panel:area26,SUM,all archived rows,240,175
+panel:area26,Sisyphus,row only,240,214
+panel:area26,Sisyphus,all related rows within scope,240,224
+panel:area26,Sisyphus,all archived rows,240,224

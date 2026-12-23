@@ -1,0 +1,54 @@
+\subsection{A separate comparison at equal list budgets}
+A new series uses $p\in\{4,6,8\}$, $B\in\{40,60\}$ and
+$(\sigma,\beta)$ equal to $(.6,0)$, $(.4,.2)$ or $(0,.6)$,
+with 12 inputs per cell. All 216 matrices of lengths 200 to
+576 are included. Each method receives 300,000 records,
+including repeated generations, and tests weights up to
+12. The same row upper bound is available to all methods.
+For each order strategy the two-radius method keeps the
+smaller table between successive thresholds. The ordered
+method builds \eqref{eq:finiteprice} anew for each admissible
+threshold. A third policy picks the smaller projected count
+at each threshold when rebuilding both methods from scratch.
+An exact result requires a witness and a matching lower bound.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Certificates out of 216}
+&\multicolumn{3}{c}{Mean records, thousands}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Lists & Rank & Rev. & Indep. & Rank & Rev. & Indep.\\
+\midrule
+Ordered & 109 & 105 & 93 & 184.3 & 208.4 & 222.4\\
+Two radii & 109 & 88 & 55 & 170.2 & 223.2 & 251.8\\
+Per-threshold choice & 109 & 107 & 96 & 179.1 & 200.7 & 215.7\\
+\bottomrule
+\end{tabular}
+\caption{The order used in the second sweep changes which
+constraints can be imposed before enumeration. Collection of
+an initial upper bound does not consume the record budget.
+Reported times below include this preprocessing.}
+\end{table}
+
+The rank order improved certification against an independent
+second order in each implementation. Holm-adjusted two-sided
+McNemar probabilities were $.000214$, below $10^{-14}$, and
+$.00147$ respectively, with correction over nine comparisons.
+Against reversal, the only significant difference at $.05$
+was for the two-radius method, with 21 gains, zero losses
+and adjusted probability $7.63\cdot10^{-6}$. The three
+list policies were indistinguishable by this test with rank
+ordering. Together the nine variants certified 110 distinct
+inputs. The remaining 106 have intervals in this experiment.
+
+The Python implementations also differed in cost per record.
+Summing elapsed times with rank ordering gave 37.58 seconds
+for ordered lists, 5.70 for two radii and 30.17 for the
+per-threshold policy. These measurements describe a single
+run of each configuration per matrix. The two-radius routine
+has specialized loops at small radii. For these lengths and
+budgets it is the simpler practical choice. The better
+limiting exponent of the closed libraries does not by itself
+imply better finite performance.

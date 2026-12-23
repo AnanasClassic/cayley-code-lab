@@ -1,0 +1,5222 @@
+[
+  {
+    "id": "distance00000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417144,
+    "params": {},
+    "sha": "bb25719f83c799ffdae959569c1d85868fb8af3abe6c009856a09a94dfaf9445",
+    "rref": "f5f2dc386dfcfb987dccfe948d0492553e24c465c83e06ffd5e2a224976441b9"
+  },
+  {
+    "id": "distance00001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417145,
+    "params": {},
+    "sha": "7c96fb4d9950c87223101c593054d9344bf978ab3c3f9e02a9926cc4491f9ef1",
+    "rref": "8ed3d61ff12c526ead026577ae67ca23a14c01235f9f15026e83b9cc884bc8e7"
+  },
+  {
+    "id": "distance00002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417146,
+    "params": {},
+    "sha": "1d5d7eeaf7d496458f8c591d0d548929b317bd18257137a0caa9876e3d740985",
+    "rref": "75f0ab14acf43c53f5d85b4a4a6d80dbfbfb48fc420e47e453caf26b25246cb0"
+  },
+  {
+    "id": "distance00003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417147,
+    "params": {},
+    "sha": "c8d60a6d04f5f0c75541ec218587c38259934b344a3472bddd7cd94da07641ec",
+    "rref": "15e73a4f4462cd255477ddc872e44716e126d225809746b5f76c775d952b7117"
+  },
+  {
+    "id": "distance00004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417148,
+    "params": {},
+    "sha": "e6e1130c56fd089309d9e49b69cbfd88cc99d136f6ed653e77c93f3a68efbf9e",
+    "rref": "2468d775bf7fb59255e53289a7e8286cea377d413e716c92a4b2ec45a864528b"
+  },
+  {
+    "id": "distance00005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417149,
+    "params": {},
+    "sha": "a780029a3ae3f33f2f6910aff074ca685221a3df7602dc74220a688128954dcb",
+    "rref": "6e50ef777236340f12343f2e7668636d12f5a86d022b8cee43e5d65d67405e81"
+  },
+  {
+    "id": "distance00006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417150,
+    "params": {},
+    "sha": "1ec58326922ca83265a46dfc57030621821845ebc309e2114f88d1613656bbb6",
+    "rref": "6c1c18a0aad71604709d594ba02bd006134fb5bcb31e78a8038f344ecac6816b"
+  },
+  {
+    "id": "distance00007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417151,
+    "params": {},
+    "sha": "81352ca66696886ecba127bc7a388e533c27c7ec6d9fe07f8b31663f23fc32b7",
+    "rref": "60bfbb6773d072f966d94e67820581a7d98e278bed484bd517fae50a065081b3"
+  },
+  {
+    "id": "distance00008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417152,
+    "params": {},
+    "sha": "fbb48cc6823e1e1298eeee3823f3c3eafa6c051527c5955f3248fb022c1258ab",
+    "rref": "7b95be925d489425153152a60d4999dd542e379e76711691739848f05abb4b15"
+  },
+  {
+    "id": "distance00009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417153,
+    "params": {},
+    "sha": "d860b81c3cbb3e63c2644cde6893b461d99b0d267e073e9a28437e9aa437e372",
+    "rref": "62d9be211acf160ad9c23178c8ee8517e531605f39b3c79be91fdcbada43c145"
+  },
+  {
+    "id": "distance00010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417154,
+    "params": {},
+    "sha": "23248763d5a189eb6e8d5d23f4080e3add16211c4be8b938bb709f0dd056cf78",
+    "rref": "1e41130ef894fd8d36a6e0e31dec312e1740208a4b77bdf32813e74cbdc5df4b"
+  },
+  {
+    "id": "distance00011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417155,
+    "params": {},
+    "sha": "7c3e410ecb6f45675287c03f3b31fd39280886cc8886f4d414d7255759f0a389",
+    "rref": "2b2c8c39d26b08667dcdf16ca33e58f2bca91a2ff1b0beeff1afdbeaeff7976d"
+  },
+  {
+    "id": "distance00012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417156,
+    "params": {},
+    "sha": "800edba12c82af13a84791cb137d80d579f097c27f541639c8702b8ce463a9ae",
+    "rref": "bc2776a18d5630a4e2a393f8a1c2195950f48c3215654cf986db66b39072d355"
+  },
+  {
+    "id": "distance00013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417157,
+    "params": {},
+    "sha": "6f62d05737221da4162e96da2368a79fc5e4d338f9ce93c0fa19a7805b5c4cb9",
+    "rref": "9d7cc512d8c4ff81af7cb1aeb3ce63a0398130bd7a9ddc6e482aaf5a11c81e89"
+  },
+  {
+    "id": "distance00014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417158,
+    "params": {},
+    "sha": "caafe4223811c0ea8d66a8f96c6fd568cab08053ff4a776c0f5ad2c2c000d538",
+    "rref": "64731f72ba55ba56625794a41304d304166d2deed7dadedc2327b395abc740db"
+  },
+  {
+    "id": "distance00015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417159,
+    "params": {},
+    "sha": "3a1096e58895132740fce949ce1260acc6409c630a2ecd3a03962e03612954fa",
+    "rref": "1112baa7060f76a5cba7576783804749f005481dbf277e4570223b3ab0807c18"
+  },
+  {
+    "id": "distance00016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417160,
+    "params": {},
+    "sha": "8c9f697e1620bf04555631db1c8f48b9af24b125ffca2e2ca90c123a082bd208",
+    "rref": "29ecfbb5b8722b2336b2beb1a40df14846b14aa415a1de5db4e031caccd84634"
+  },
+  {
+    "id": "distance00017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417161,
+    "params": {},
+    "sha": "96172ba69aa4f8fae032aabc1d3a951ee764f2163c7e312af17e8d19d6ad1426",
+    "rref": "7e99ffac728f30a18024040fc9fdcabb0742d2d7b68d4e4adc331d95a40cf4b7"
+  },
+  {
+    "id": "distance00018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417162,
+    "params": {},
+    "sha": "cd33eea2b1c4934f7c7a3e3cae105909cfdfec93b577e88580112c9dd883e373",
+    "rref": "7408a2e368a5e9c4ce8d0880af7ce7d3b6d62b76fe2534f4defb3e035d5b7e4a"
+  },
+  {
+    "id": "distance00019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417163,
+    "params": {},
+    "sha": "5fbd775b61185620d03e2bc7713120fb457b536b4a8d9515dd9e1c1fcb9d94fe",
+    "rref": "1fac5839c10807ae0f55bcdb3a9e6a7c146d30f886ddcb8226964c6835894902"
+  },
+  {
+    "id": "distance00020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417164,
+    "params": {},
+    "sha": "f08770500f0968e323b887fea602b971561ad0ee8964fb5b2b345d5ecf552fe4",
+    "rref": "fa9d7614316a98348f939821a8f2a35fa949cb8746774f652832afb70736cc4c"
+  },
+  {
+    "id": "distance00021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417165,
+    "params": {},
+    "sha": "67026375919d0497f932dac33989972d9fc831ed73530d852de87a708dee770d",
+    "rref": "c395a60f9bad93e1b2bfad601c438780645e9e904c8fd6dd57595b9121179f78"
+  },
+  {
+    "id": "distance00022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417166,
+    "params": {},
+    "sha": "3ae9d2f63c3ab7d179dccd312dbbc3eb7d4eae7bc9a09a9bc7cb0e544ba4ae97",
+    "rref": "d8f189b9e838d2c516c92f83acf565d83a2c0ca46ead2c585bd20fe39f8c9265"
+  },
+  {
+    "id": "distance00023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417167,
+    "params": {},
+    "sha": "ea37dd6e367d1558bb2ae31e83e597f68fd3e24fa7009dddde3df15b551ccbb5",
+    "rref": "f776f29c7980ef5dd2de94f9c09418e42b3a89f1ac4801b4e351728e859a959d"
+  },
+  {
+    "id": "distance00024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417168,
+    "params": {},
+    "sha": "9aabb3ea6f45bb9bab5f7554034652e95d840c2f4b08f69e6a6fc9d7e3613e04",
+    "rref": "982e0062d9ae8b6b065079057952727d4ed86226d957715bc8a49234d07776e9"
+  },
+  {
+    "id": "distance00025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417169,
+    "params": {},
+    "sha": "df90d480087f5dfc0323d6be2c0584f719ae75d33d4d7b75a154c2b866e5fd45",
+    "rref": "59a7c1d878a2ce3368f8c5af6262b56e224214dcf08b5d27468b7029de7050eb"
+  },
+  {
+    "id": "distance00026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417170,
+    "params": {},
+    "sha": "768e2d87c800509ca094554279ac417370ff8b9bed86b85c80c59d53c202cd46",
+    "rref": "a4b6e7b8d604f0af5096f3d433bcb7a9f4108089cd7439ede5455e26a09cd273"
+  },
+  {
+    "id": "distance00027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417171,
+    "params": {},
+    "sha": "cb9549efbc06d68ea01b993280c019dc6c6a9abb1f7ca2001b1375c6c61f0fa6",
+    "rref": "57d91f0e530106bb9295551d292229da4f6f867bab4cdd8f64d26d9658b6a798"
+  },
+  {
+    "id": "distance00028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417172,
+    "params": {},
+    "sha": "b04982715edd923676318b80b5729d386a26eceb8bd1404194e000001e30f7b1",
+    "rref": "4d6fb5f78266484866649eac84a308c1fa0a046399d2b8379c1d3e6778a30baa"
+  },
+  {
+    "id": "distance00029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "dense",
+    "seed": 603417173,
+    "params": {},
+    "sha": "14f7b25be909b4916d0630b7c795d06e68ee51bf2d7705d8ddbed5095f7bd8b1",
+    "rref": "20a96c0f5f49f32802c36c502fc5a1072195065d2e120eecbbfbf8c842d885be"
+  },
+  {
+    "id": "distance01000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418144,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "fbb45c587056a786fab0eaf453daf57e502250af6621555208ba1c719e22a269",
+    "rref": "5c96728756e3da7a3615dd1503f3e1c7cd4a8013bdd7344cfc09c40e21ebe754"
+  },
+  {
+    "id": "distance01001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418145,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "af89bbc19c7bf8b637b7fe8b8241ca017367b9b73a5fa784d09a8e6786d99fca",
+    "rref": "88f994ca0c92b61a8aeefea7a2e7156a06febe6103b87bc70d2614fde4fa611d"
+  },
+  {
+    "id": "distance01002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418146,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "b13ee389b8e48ce39e1f80a45068c7f39abdcd2c8530afca6f36a38d136b4a3c",
+    "rref": "c0fe9c197d99f97ad7602f443bb3aff9c777feb99f8dadba370b911aecd7ca1b"
+  },
+  {
+    "id": "distance01003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418147,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "19efc56e4a2203244dff64b2c629c75c833eda91d08bd166dc4b968a13520a6c",
+    "rref": "1a2f9aa51fd1e64fc533fd004391190ebb3fc87acb665820d8289190379b4c35"
+  },
+  {
+    "id": "distance01004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418148,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "736046c9056bd1b1a123be81d006a441931b12cc1543b54082794020d6627909",
+    "rref": "f98854506613197c528de909ea56c9d06f2911c89a3d1bb158940910c1b2ca59"
+  },
+  {
+    "id": "distance01005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418149,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "841a33cef2ae11cdc09dd097930294aec4ae02cbfef5817564cf9c3d79cc98f3",
+    "rref": "521957fff061e804b3259f0561db73ae29df27d6005571b58a9d1a61fd81f7a9"
+  },
+  {
+    "id": "distance01006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418150,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "173386babc4690960a402d60a05d333b1c075dcca526841ad3e84a9ea4e2b004",
+    "rref": "a1469f9b73dc971811336f1fd1a714c2fa4c8335dee8a8aa8536961b9ec2d4bd"
+  },
+  {
+    "id": "distance01007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418151,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "4f93aa8a09b3e304291cb4cd9fbd0f74fd491ac2f251e4786923d91fb1eacd2e",
+    "rref": "aea4b4a0f2ed5af9da221b16281c927a37c3996993eb15cb7fce3bae0b525ba9"
+  },
+  {
+    "id": "distance01008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418152,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "4b9f2873b8f388d26e3e224ef11a2d55805e415d2eeeaac7ed50356742590484",
+    "rref": "a430d95064d40b6047dccb3016f0a25052a34640f615a7df1ba0f718d30f8b46"
+  },
+  {
+    "id": "distance01009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418153,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "8baf3d1c815f5bd8a3dc7dae691d8575db4c6eadfacb491165a4de97b2efb46f",
+    "rref": "71b99856a4b660cb9483c1f77b3b1afe911bd361f4ddae5ca01ff71e184e87e6"
+  },
+  {
+    "id": "distance01010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418154,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "05691730665ff14b19099bc81e2e116fc19d881fce8dacbdf7d392ccb3c3f065",
+    "rref": "be1b2b982ab9fb9aaa5617b3672a08d2d6ffade6600fee887c3826e085514777"
+  },
+  {
+    "id": "distance01011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418155,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "4ab9a463d4d621e6899b6a46f5a8a32cb1064931c09a20643ac2387b9a874705",
+    "rref": "935b6141d7aea56bd880525fb8aecb527473969f0c8b77cffd47101da0d6c7b5"
+  },
+  {
+    "id": "distance01012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418156,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "2ccf7e5a4cf194b9821a821aa1262d4d084860fce834e00158c9b0cb0b59c627",
+    "rref": "6e406400509c40677e54d902cbdafe3177cff45231d1970adc3e68a5a33478e4"
+  },
+  {
+    "id": "distance01013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418157,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "9230bd116b56e1516234247809e4066abc478a775a048bb41fcd5cc4fb982962",
+    "rref": "f85ce2c0277682ff1f07d9a03db36854f59a943808e7654c54ef11187b2c4b7e"
+  },
+  {
+    "id": "distance01014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418158,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e69069a9966cb9dbb5ad6e162e424ae86f4aded76d632435c6f4591df12ec131",
+    "rref": "640e352e3b15faaf865a39a1901f3354311d336e9d0f6297d5e917eedb134390"
+  },
+  {
+    "id": "distance01015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418159,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "f327250e1a1eed7fe3b7cb9a0bc5f269ed958927132601294f69b9d1912d2384",
+    "rref": "c5a7cbff62a1bada42cb9fb8650514d461247623417abfafa0e73f8aacc8dd1f"
+  },
+  {
+    "id": "distance01016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418160,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "2b0630585bf9f9204c8fdb83e7a4613cd53116cd45d689fd530610f1524ae150",
+    "rref": "82baf4d4254a9f7a5d097570a267800a4f4fe78742e975bbd8aab61c00f46650"
+  },
+  {
+    "id": "distance01017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418161,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "261224eb5dacdd48401eb2cab9850a3acbc2668df92d2080833cad7ca3e9b0ec",
+    "rref": "9e8dd66a8f9a985d014507b7c90fe92937b5c20f05ca00651dbb2f54336becfd"
+  },
+  {
+    "id": "distance01018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418162,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e0c37a000a3e8700c9354df90a8763f6e1628a63b7497a78c60c90a92aec457e",
+    "rref": "aae2e231af371fe550f4e1f70ec87e0dccbc343e5e7b121d408ea16e67a25b90"
+  },
+  {
+    "id": "distance01019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418163,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "5d4e3ed334fe612d99ab47d3d21dfb14625c71021a18ff3aef9aa5317e9fb80d",
+    "rref": "e8f8f352bae86572e51f27b723a8d1ded7968191ba8740006b9932f75844bfb2"
+  },
+  {
+    "id": "distance01020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418164,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e1d9696c2ac9b9ab223280aaab9259cb53ec5834aa37941ced992fec9ed4d8dd",
+    "rref": "7e2d2ae3985f49c6b49adc93576c341820f2a961d7dd20e518daf86ba5d14d96"
+  },
+  {
+    "id": "distance01021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418165,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "b0d4c97e7faa03b51f7f508addf2b2b277b92f9dc8afcbd69068a969b5fbfd28",
+    "rref": "e946a18751356c4a388f9a6034b7cbf41ab82d44181c315424dad2264df4f43a"
+  },
+  {
+    "id": "distance01022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418166,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "b44f1691a91611c7a0382786edfadeedd02dc09ada88c7cecaf198751b0a9404",
+    "rref": "fd02b6e487586ab0f7b00ee2036cb8eb6abc2d735374c185b3dda7bf87f154f0"
+  },
+  {
+    "id": "distance01023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418167,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "adf0e6d8d25ac7fb5b1456b59c9857e7acf75647a2d13b6b866a6c7186d9c8c2",
+    "rref": "e924fa2c2d4e569e1e8fe1d0a9727cf8594d215199d1eeb7c570cc6cac74d7fd"
+  },
+  {
+    "id": "distance01024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418168,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "53c13d337e178d3989951a4624583efe849c1dd1be62422737ac40bf4c0de61b",
+    "rref": "3ed12fe27d5ec5cc864fda01bc5124beedcaa9a71d57afd2507cb126be09dbdf"
+  },
+  {
+    "id": "distance01025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418169,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "026c80cdbed8ae7105e2e01faeeceb32785b3d2e1a72532459abf1e5f8a06c00",
+    "rref": "f4694558aad027d6737a9162d311f910fd7c86b0bf0e7bbeeefacaebcfbff0bf"
+  },
+  {
+    "id": "distance01026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418170,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "0d351e2a1db620c5595c8a5b3f00385e1be875b3aa5c8529580a6aba1db07d37",
+    "rref": "9a7b123e6174ba66885d29c0a0990d5bc4bb38348d94c3c8338e1311a39cc078"
+  },
+  {
+    "id": "distance01027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418171,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "d993f566b219845519cb2d4ccb56d694906ee2315a0b496624a7eaa8d5c1c268",
+    "rref": "0c9c8d1ee239dbbb80787680421e93a2aa11a3647c7f36865939be642f63afa3"
+  },
+  {
+    "id": "distance01028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418172,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "524fb2c446b5a8852acae6006d2e76b3ba97a9e08c47b76d6ee5d13d4cf92a1b",
+    "rref": "1dfd5aa001e4191be6de0e478d30696270374501b4b1a2c944e34b3cb86ae07c"
+  },
+  {
+    "id": "distance01029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 603418173,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "889febbd2ed2a197bbfae96e32f99a4ee617317ae68ca0da7fb808767015e084",
+    "rref": "15f93892ea1c206cb52aa102d4ca636d42e3291373acd8ea56f5a0d9dccb0ff2"
+  },
+  {
+    "id": "distance02000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419144,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "c92db09c53163ce2f95648fe5681481a7a58583a442cf5e7fbd9503f82d3f7d0",
+    "rref": "c2226127cb4a2f59acb49eb317fa4bfb6c8c20389f5543523cdbfb29439b831e"
+  },
+  {
+    "id": "distance02001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419145,
+    "params": {
+      "inserted": 11
+    },
+    "sha": "4806b4ba2f82027edf4beea77b21e2edbf793d85c95716f030e217b0d821bd66",
+    "rref": "1026ae61b57a5d909ae27f0088dcf83f159fd08948543624815fcb605cee2cc1"
+  },
+  {
+    "id": "distance02002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419146,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "b92453a7095d4fe49670d00765bf79c6e7312ed288bb73435e51c2d4a2802e4f",
+    "rref": "b1ecd6f4cd5d00b3a4f0068b58ca4b26d4bce79862b372af79fd08ff1a67c1cb"
+  },
+  {
+    "id": "distance02003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419147,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "3ada5d8bb4057dead35303c2d5ce428124a9e86fd562f0d28fca31baf98add6f",
+    "rref": "f1252a1336ad0c5b1b41dab792331e756062d4ca61a808c333738f5e9e874299"
+  },
+  {
+    "id": "distance02004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419148,
+    "params": {
+      "inserted": 5
+    },
+    "sha": "63097a24788d5bfd8438c5f6d4ba27b39d920783d2afadd919fa34a117fd4468",
+    "rref": "86becb24e9bf8543c95be7cc8db46c8dfcef187ae41321bfd196a4db5b7e91de"
+  },
+  {
+    "id": "distance02005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419149,
+    "params": {
+      "inserted": 3
+    },
+    "sha": "6ddebf025eb4c505ae14e82e267c8afeb5ba1dc9ba800e3b7b7fda7574b4ab41",
+    "rref": "03829406e0c1ac8b96050968b64e71fc46f8cabcb7981d2bc5be028b495abbf8"
+  },
+  {
+    "id": "distance02006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419150,
+    "params": {
+      "inserted": 10
+    },
+    "sha": "f488ce218e071ccaa718f1418b2943aac196cadc57c94461bfc6c7fccc14062d",
+    "rref": "d2b2363a2ec0f78ebc75dbbdfcce11811df00fb7385eb4bc5d3217124564aa81"
+  },
+  {
+    "id": "distance02007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419151,
+    "params": {
+      "inserted": 8
+    },
+    "sha": "d32d12829997d5871eff8f5cd0991505ce6a9fc5558a077ae8309828a6bbd4b2",
+    "rref": "46d61b79e5083d03ea27a296fc715006a38806d4e1f48475637904ffd7cd1cd2"
+  },
+  {
+    "id": "distance02008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419152,
+    "params": {
+      "inserted": 6
+    },
+    "sha": "f50b1eae34097b476bb59b9c9c9b79aaa441da6989ec0ab4cddf275a21bfc696",
+    "rref": "d90a5bb6d0e25ba7319054a29b0787f00a1c7dfd06d7f289af7b70781c3d8102"
+  },
+  {
+    "id": "distance02009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419153,
+    "params": {
+      "inserted": 3
+    },
+    "sha": "cef0f961f073824ada62a6f42677601bbbef11f9998014d42ff5399b1d9879b0",
+    "rref": "cd640297ed7e65930fc28fe05cdfeb7144e85978e2015397347d7411b90caa7c"
+  },
+  {
+    "id": "distance02010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419154,
+    "params": {
+      "inserted": 14
+    },
+    "sha": "aeb7d1dca8b4f943e43482d63fcd408a3a68fdc2ec310fc595e14fa3659633c5",
+    "rref": "b2e3399fc9c68fb51326f8cda15a2df8d024408c93ef83b3f0591e9e8cd27c8e"
+  },
+  {
+    "id": "distance02011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419155,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "5e6377a5e39ccfc6b011b00a1370915c4567c14bb7851d6f3ad3b3160384eca0",
+    "rref": "901acef6041dcb716bc127efb11a9b75ed2e68b17162980adc6e5aa4d3dc5b2f"
+  },
+  {
+    "id": "distance02012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419156,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "c57d454dc311a49488da1cd80b41122a61e134bb431bb861b23ca58c9ebd411d",
+    "rref": "d559e4054dff40655dbd23989b88d9232cbc5b389d1e4f7b8cb1c8d874c89c27"
+  },
+  {
+    "id": "distance02013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419157,
+    "params": {
+      "inserted": 4
+    },
+    "sha": "491ead853e1580d192332a2d18e811896a6af182f2c00642f8c7bdad021f63db",
+    "rref": "87d3d541471114a389ebfb090aef0554c5de24e5c8a3e2614c2a9d6838357e05"
+  },
+  {
+    "id": "distance02014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419158,
+    "params": {
+      "inserted": 16
+    },
+    "sha": "b59a172b3769798c87ea876b7113f6fa1f161fe53e5df13179af4a529ee1621d",
+    "rref": "082433396cfc379a3085d825645d8f64f40a0637f1f2268d033342e64f6e68d1"
+  },
+  {
+    "id": "distance02015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419159,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "cfaf23520fcacb5f12b2a646a9ba754735173cd31ab2b1d82a06f1c53e060441",
+    "rref": "b813abbd502eab62d628cc6af275ef73299c4a1fdb2215d47488cf18932b3c55"
+  },
+  {
+    "id": "distance02016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419160,
+    "params": {
+      "inserted": 11
+    },
+    "sha": "17f3621584a9c218d783b179e406f8567bef30c8b8f53dde9e4dd0f77aee7fa6",
+    "rref": "34e1006f25a8256139cefb11a67652585a32670953fad1701473d056723a2ac0"
+  },
+  {
+    "id": "distance02017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419161,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "41034cc36b5854f0cb6050118cda57924b4457352114b90d1538fc2f0c8344cd",
+    "rref": "b1267946aa1bf47d8797f3a752cdc57b3bd6963e0b4e6f373929388e71b6503c"
+  },
+  {
+    "id": "distance02018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419162,
+    "params": {
+      "inserted": 17
+    },
+    "sha": "662d5627bf96031bb168e6d20ce8c55bca04dac6b2a7cf7b96a9d7335753a266",
+    "rref": "18b2b996f9fca816ad1f09215163d8c9629144ecd824a332710157784de8eb41"
+  },
+  {
+    "id": "distance02019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419163,
+    "params": {
+      "inserted": 15
+    },
+    "sha": "d221067de800fd15c054c5d15c9d6e56ba11e6aef5f74dba371a6846144953f3",
+    "rref": "5bb3b9f7c11b05cad69c7685283744b3ce40019257f1cdd610ac175275478c5e"
+  },
+  {
+    "id": "distance02020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419164,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "bdb29ac969518c2ef638acdfb5027f47c7d3093121b713a77f8e944d6400577b",
+    "rref": "ec6e79f104eb2d5ec3249f237984c28a9e6976ec29a83240f39db5f540d1b317"
+  },
+  {
+    "id": "distance02021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419165,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "a2f92152b23ce95df02ad3ecfbf9892d083fece5a371277ab2025dd963c699ba",
+    "rref": "9de02cb72cd2d4b4cce230ea8f5711fca69b76de8e414e7074618db1a30bc15e"
+  },
+  {
+    "id": "distance02022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419166,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "dcc178265f11ec8eb7a72c109977d429a26e87b89d3528dfb9978dbe897328fa",
+    "rref": "bb67cbdf7817aa886e0b578a7d0f1746dd42d58a89cf0187fd51d2c1dc42dc5d"
+  },
+  {
+    "id": "distance02023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419167,
+    "params": {
+      "inserted": 5
+    },
+    "sha": "076993c02fcd2415ad8bbe46fc8beab42acd8b17e65ab2ba55da279131be1cfe",
+    "rref": "c8eee191d81ecad8052ceb130c49dc53f125374f678e228cb1afd6d856a517c6"
+  },
+  {
+    "id": "distance02024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419168,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "9b7b1536ea07009d4e3d5e374569c40ed758f30775e4a20224ebdcdf1f072457",
+    "rref": "e3ee178c311aa73347117159e0e964b907b328f86350105a625b6ce3a0648758"
+  },
+  {
+    "id": "distance02025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419169,
+    "params": {
+      "inserted": 11
+    },
+    "sha": "8e6f3aae3fdcc30966eedf632c73e37c00d3018ea433666a754ecbd9960ddef1",
+    "rref": "1792b066bee3ec5891a20a43dc99ec9fc0bb1f2b01f9720c51c0282bb84e34ce"
+  },
+  {
+    "id": "distance02026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419170,
+    "params": {
+      "inserted": 8
+    },
+    "sha": "a4ddcef151966a5f75bcd0e02b2d930d1d6087055d58d62cfe1aabe9040f8608",
+    "rref": "de60cab8ddd9a62676c9c2fc4848fc69942d9d64932b74da27364ecf3a837c9e"
+  },
+  {
+    "id": "distance02027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419171,
+    "params": {
+      "inserted": 5
+    },
+    "sha": "e130820957a2a77c83f4399246ac8e0e8750f80fa37444b1c075fe3e98fd2087",
+    "rref": "dc8efd75faa77d7a9364333682dcef16089a60ff774a43a96ba611d34cc930e6"
+  },
+  {
+    "id": "distance02028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419172,
+    "params": {
+      "inserted": 19
+    },
+    "sha": "8b720102e1ad9e757ff9e29153e011e0fdfde14d66b2c534cbc8ee054280794f",
+    "rref": "e2b9de1d967db38bb5491b11fe06bff164acdc2461677ac6de76ae6db6a731cb"
+  },
+  {
+    "id": "distance02029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "planted",
+    "seed": 603419173,
+    "params": {
+      "inserted": 17
+    },
+    "sha": "4837ea47eef12bf1666c9bcf604c5d8a227f9042768d9f0a5f625f6b4a81d44c",
+    "rref": "81b06736b1c7c81f5a2f8fee67a3e98078b56c62a8a836612ae041464dc1c2a9"
+  },
+  {
+    "id": "distance03000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "even",
+    "seed": 603420144,
+    "params": {},
+    "sha": "28ca33ebdbe8469d30ec5bbac74c72607df5b336871058dc4505447910694407",
+    "rref": "7f665c4b03d95cd01ecb653802915b1639b05a407ad3e588a9676d502124abb1"
+  },
+  {
+    "id": "distance03001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "even",
+    "seed": 603420145,
+    "params": {},
+    "sha": "573c67b660fdca2c677567a07d14456be06d4d1cf7a0731797a145b892fa6493",
+    "rref": "ef3ca543b51681ba4f381d2553c4ec716f8695901bf5bca67984088a9c6202c6"
+  },
+  {
+    "id": "distance03002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "even",
+    "seed": 603420146,
+    "params": {},
+    "sha": "3bdb0695838fd9f9e1ec35f0d8815a9d0259ab45f5e3c4ba990e95fcfe242c68",
+    "rref": "5f9e9e32a2dbc06b6882320bd7225f975749bd60a7c2dfa2cb1872f43c109f79"
+  },
+  {
+    "id": "distance03003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "even",
+    "seed": 603420147,
+    "params": {},
+    "sha": "501d72e7bbb7e9d61d257383b23e63b1622bf63cc56c6f623e5af3021e9fd013",
+    "rref": "d3d5a0d3e35d96fe262395f1dc0e2f7314e691ec1d2b553df5334ebaa27b97b1"
+  },
+  {
+    "id": "distance03004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "even",
+    "seed": 603420148,
+    "params": {},
+    "sha": "7f038026df1307e26e0bcbd032d6d661a5aee6913eca4b97557f0046b05e6c27",
+    "rref": "eae53d17cfae207b233119dd4b4f4f2cd1640108147e1593f8f7627d2efe6fee"
+  },
+  {
+    "id": "distance03005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "even",
+    "seed": 603420149,
+    "params": {},
+    "sha": "70b2ef2c6d0fd9fa8f76203eb15541fea4db7ed5a453e7e2c456b99ca68605ec",
+    "rref": "294c51871373d63fa72fe70df7b3704a39694feeb4fe994e1779e78ecc15e982"
+  },
+  {
+    "id": "distance03006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "even",
+    "seed": 603420150,
+    "params": {},
+    "sha": "ec5a014e32a6a594d237a1b425cd5ba34d7960884c906984d8e7354c57ca5c3b",
+    "rref": "3c3125cfed94faca810045c6bb2c6c76da2a209e5bd239a7262a192f1d31c46c"
+  },
+  {
+    "id": "distance03007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "even",
+    "seed": 603420151,
+    "params": {},
+    "sha": "fc95b4fbd21522973d32be6973f88dc50216ed21e8dce8655bfe769f712d7ae7",
+    "rref": "9ceb9283a94ee4a0ff46f8ddb0537165646a725b1b6a0ceac8dae46fabca468c"
+  },
+  {
+    "id": "distance03008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "even",
+    "seed": 603420152,
+    "params": {},
+    "sha": "755d02307bc80e811f92a202814aa51fa4efdc5c4d749cdab034bd9715e19adc",
+    "rref": "1677e664f6082e42b9db949c64a3c542cd4e922dafefb12fa1c15b0c2b9a664a"
+  },
+  {
+    "id": "distance03009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "even",
+    "seed": 603420153,
+    "params": {},
+    "sha": "ae8e64212796306093170f00976472573d49a49c54ebcbe2a52abc11981843f3",
+    "rref": "1c4cabc7617ab00728415eb2bbafe1566da72c251c6cf1a2b81eb5e19f86a849"
+  },
+  {
+    "id": "distance03010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "even",
+    "seed": 603420154,
+    "params": {},
+    "sha": "d67b5b90a3708da0ee4c977f7db0ad6ffa9c17149324231359cb3cd822277fe9",
+    "rref": "3f2057dee7fe0168a84724b27e5685c0143ee54381ca998f6c29aca9e0838bce"
+  },
+  {
+    "id": "distance03011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "even",
+    "seed": 603420155,
+    "params": {},
+    "sha": "0e0c5cd7b9459d0adca739be568a16af71fa756e3d862e085ace13ac084279bd",
+    "rref": "9d5a5571f597107fb35cb5d64192716cec16e2e4c892dc0f0d3bf064693a4493"
+  },
+  {
+    "id": "distance03012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "even",
+    "seed": 603420156,
+    "params": {},
+    "sha": "209db8906a79d5d6851664dacc766885d4e13496b7d6c75632448b1faa2140a1",
+    "rref": "df813ea0130f12b5840b3361c7e1fa561f72df464d631e8001920dc1e21c3391"
+  },
+  {
+    "id": "distance03013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "even",
+    "seed": 603420157,
+    "params": {},
+    "sha": "b84b938eda93a360672e20d4720fe98baaff2e10b34aab11e05c06b8f7af42b9",
+    "rref": "d3a6e935b3eb06338eb04f1f437cb88b1532d1a93495921d1abad9aaccfbc7ff"
+  },
+  {
+    "id": "distance03014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "even",
+    "seed": 603420158,
+    "params": {},
+    "sha": "181838fe86c4e83ca1ea5bcbd92439b8b145616af81c93a5c4d18dd052bd403e",
+    "rref": "959338e4d269f21e200f36d387bffb1f2e6ded2db3f723a19d25d054e5c2298c"
+  },
+  {
+    "id": "distance03015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "even",
+    "seed": 603420159,
+    "params": {},
+    "sha": "9484e25b8da87bcb8eeb141e9dde80595e9156963c225b2a44be2482543b3a39",
+    "rref": "9cc622c9039b14b42135d25067a208b94550e9b056edb9b9462dd12f4f85e662"
+  },
+  {
+    "id": "distance03016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "even",
+    "seed": 603420160,
+    "params": {},
+    "sha": "62d10f13b2d78cb575a40841e0fa865e9dd5f89abec6f1267b7d1bb0d827ea3a",
+    "rref": "56d25b9afbba5b3599a9aaba9276b6c671a0643a87bbfd4aeacb57af043a4462"
+  },
+  {
+    "id": "distance03017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "even",
+    "seed": 603420161,
+    "params": {},
+    "sha": "74092f93213818093df759dfbf533c3b5888ddacf1b6cb3bf6a9481db27bede7",
+    "rref": "bf2de232c075449250834d63724df608244967bbbb2b9bc92161fe632bad20ba"
+  },
+  {
+    "id": "distance03018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "even",
+    "seed": 603420162,
+    "params": {},
+    "sha": "6598aa55ee13a6822df3641327f5ee110e6ef9ca2e5ec68990bc8fa77d74190e",
+    "rref": "0ad8b8aa3280d2cd32b7489b13af38ee4f6b252cc4e3471a4683ecf5f57dde34"
+  },
+  {
+    "id": "distance03019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "even",
+    "seed": 603420163,
+    "params": {},
+    "sha": "8ab51e29b325e059985f1d535b739730f259ee9ef1d4f119203ce27179764c8b",
+    "rref": "fdcd7c42853b8ddb3464cbe4169a53251b0297a42dd09e579b16e54ea52a905f"
+  },
+  {
+    "id": "distance03020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "even",
+    "seed": 603420164,
+    "params": {},
+    "sha": "4b54f3c85b6ac60a8fc7c65f65fa7537931307d20ac55165b543c3f5c7df9ea3",
+    "rref": "f57ebbc4b260393e05796081671d20a01c85e82f0c903dd9724bdd6509f4f7a4"
+  },
+  {
+    "id": "distance03021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "even",
+    "seed": 603420165,
+    "params": {},
+    "sha": "f3cc016f289a7eb3f2627b80e29ffeac0ff2ec508fd53e317a5f49c4179528d7",
+    "rref": "fc766244d2b0f8c3de274bab73000fe9e1e5d785be54f7d4f3ea03fde95b932b"
+  },
+  {
+    "id": "distance03022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "even",
+    "seed": 603420166,
+    "params": {},
+    "sha": "0bf8605c2fba067517a7cdb891ef96d55914e498a84b093124dc3204673e76c3",
+    "rref": "81de9927b0f78cd48073a08d6085fed44ac53aaa4717c0e1ace9ce68a1c52267"
+  },
+  {
+    "id": "distance03023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "even",
+    "seed": 603420167,
+    "params": {},
+    "sha": "6a252ff21197c6ac122c7fe953fef8efbd727015025fc5c8af99bca20499b77d",
+    "rref": "9d0ae4ebf387d52354632e24d30ce2abb609f463d6ad40222567c061b03fea70"
+  },
+  {
+    "id": "distance03024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "even",
+    "seed": 603420168,
+    "params": {},
+    "sha": "45881a1cb40d02b922e0a60f6a53a8f5dff80065b079328be965384c2c32facf",
+    "rref": "9a1ea60da839d31894be87c75d1a9635464586a5593789317b6ea67b2b2c3636"
+  },
+  {
+    "id": "distance03025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "even",
+    "seed": 603420169,
+    "params": {},
+    "sha": "ede745fb1bf25e024bfbd22aa238a5cc061733aa6cf994d82df2a16b7ea234d4",
+    "rref": "d4586e03636b59261a2233a07858e4da2dd93915bc81687f523df1dc2de0e0e9"
+  },
+  {
+    "id": "distance03026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "even",
+    "seed": 603420170,
+    "params": {},
+    "sha": "087e4c6dba746589d4e5db32f6d684a34c6621a8fddbe667d82075ee0b1ff053",
+    "rref": "77e1494c8cca9360df814b099902292c9e60d7027c0b3f9a54815ea0d18873b9"
+  },
+  {
+    "id": "distance03027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "even",
+    "seed": 603420171,
+    "params": {},
+    "sha": "cb8962aaf5d85133a65b49af60cafa1618c5f24661b8eaf57bea1f8cc3066eb9",
+    "rref": "4cebccfe2176eacb60dcfb0ba7cf7c0ba0783bf2f7ff5f6e173cb784ed7721ff"
+  },
+  {
+    "id": "distance03028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "even",
+    "seed": 603420172,
+    "params": {},
+    "sha": "b6b9f1e7e32a51b1d91de46adf2a02ceb5d64e60760666ec440b4404f06efc75",
+    "rref": "f17051649f6166992af64dd5e3afd14f71388c6b9f3d4f2a1b6284fb37236aea"
+  },
+  {
+    "id": "distance03029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "even",
+    "seed": 603420173,
+    "params": {},
+    "sha": "05e4071e5077613667a6ba63a07c19955e80fada96fe2d705e8b42ad7a82b89b",
+    "rref": "f384bf223e71d7a6bd697a68bb5d73e4091c8b347bf386e2b91da2bfcfcaccf2"
+  },
+  {
+    "id": "distance04000",
+    "n": 84,
+    "k": 42,
+    "r": 42,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421144,
+    "params": {},
+    "sha": "6e72a528de2370b33e525fee18e5a76eddd75d25d660863bb6c628f139255dd2",
+    "rref": "3c151ec82052518fea8beafa892166501029d26b8f334d37c9b3736a7ad72ccc"
+  },
+  {
+    "id": "distance04001",
+    "n": 86,
+    "k": 43,
+    "r": 43,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421145,
+    "params": {},
+    "sha": "48131e311d6a27d148fa1acb23281bca5fe280e1f82386fd0a6bbf61e4b426ed",
+    "rref": "298227e73b50fe5db80ef45a72a941ea73cb83515fb0d7941410c6894749d542"
+  },
+  {
+    "id": "distance04002",
+    "n": 88,
+    "k": 44,
+    "r": 44,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421146,
+    "params": {},
+    "sha": "b7559cc60f16dff0d5022bcbef4b58f1f7948e70f6822afdd1f0d57b0bdecc11",
+    "rref": "2e6681bb9a2c61638070007bb856cfc41afbf03852d699362d1e9f2a0e8dd15c"
+  },
+  {
+    "id": "distance04003",
+    "n": 84,
+    "k": 42,
+    "r": 42,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421147,
+    "params": {},
+    "sha": "2ca678f49f7de329e2df7ae0788e4ee6eadb5a39a134864b2d11d16d85fe72d5",
+    "rref": "6b3abca7bc3b166ab6c9ab7461553133beb6b6d51f7730dd694367df186c2a87"
+  },
+  {
+    "id": "distance04004",
+    "n": 86,
+    "k": 43,
+    "r": 43,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421148,
+    "params": {},
+    "sha": "e5e9ad6cc4b22f5d82363b287b519d6c11219b615997154d78c22daa8c3c0c60",
+    "rref": "595f388c7cb1f909ee380225bd86fd966c51263ceb29e1309c0912234312408c"
+  },
+  {
+    "id": "distance04005",
+    "n": 88,
+    "k": 44,
+    "r": 44,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421149,
+    "params": {},
+    "sha": "045f8c2d83c7cc70d171f2511c190a9d848fa7ef0b9430b7558a28e7d7f378ed",
+    "rref": "edd3efbb2a45a52b503c38161d8df4ce9a0883fb7813a4d1ea49856077713af5"
+  },
+  {
+    "id": "distance04006",
+    "n": 94,
+    "k": 47,
+    "r": 47,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421150,
+    "params": {},
+    "sha": "5e446cf5ac0d7b6be80f9a29cf7c63365fbace4b69f3ae40a9458ccae38b2093",
+    "rref": "c30ccf552f210e290005c30982f571de799ec587f548877386f08120d7010b4f"
+  },
+  {
+    "id": "distance04007",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421151,
+    "params": {},
+    "sha": "c57be4af57346acb765bf933b6ed149afdba0b5c1efba12a4c483fdbb17f16d6",
+    "rref": "e1685199195e49b5c5537ec5d6195662bfcedece826ef1385abc9bb25d75e9ac"
+  },
+  {
+    "id": "distance04008",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421152,
+    "params": {},
+    "sha": "af529d3306d8c8e22a51ab86db4424e03defbe415e1fde4f159b090da73f7e43",
+    "rref": "bc7bf71367a0f5f335d7088a96f4e163be15d78f962771aa82a8988736ebbf71"
+  },
+  {
+    "id": "distance04009",
+    "n": 94,
+    "k": 47,
+    "r": 47,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421153,
+    "params": {},
+    "sha": "e28f6797beec6f7da9f5549a96965c7d870bef289bd8ded4c1e4f9ad08032bfc",
+    "rref": "eefb31ecaeab88a3c224897597f667459605afc9199ba0af5a9b6ae73e941999"
+  },
+  {
+    "id": "distance04010",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421154,
+    "params": {},
+    "sha": "7038a6edb2d7b2f971e5ca1004843032ae5a484a4ab600afcdb0baf889efe462",
+    "rref": "d7199181646a49a5098d11b582ca0f720091c06e47ec6df9174a87e40b12f18d"
+  },
+  {
+    "id": "distance04011",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421155,
+    "params": {},
+    "sha": "0d11474210a470800a1b5582cfc6cca6cecb0c8e9153076a7aa678c35b9c7382",
+    "rref": "2f2bfbaf6944719c5a5dd7bafc0fe158749d11d1a1f6fa33e9d7ee5c41444c9d"
+  },
+  {
+    "id": "distance04012",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421156,
+    "params": {},
+    "sha": "fe69df46fcfaed644eb2d117efcee5dd111e2e342a1f07b20d472865f3d0a04a",
+    "rref": "cfd6b09f4cbb2c46bf26d72db35355f7b3a89fe4ca32c0cca13d2fde31a6dada"
+  },
+  {
+    "id": "distance04013",
+    "n": 106,
+    "k": 53,
+    "r": 53,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421157,
+    "params": {},
+    "sha": "0b702f04b001b814dc154f8b0f6f40be5b0248a88162dbb9719e8eadce855ed2",
+    "rref": "bd9045e64536be09f97b330f096b09afdde73b80f4f22a51063e3c6b075dffc0"
+  },
+  {
+    "id": "distance04014",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421158,
+    "params": {},
+    "sha": "ead5e1054df5f52e6fd5f148c5923a492b6ebf8c56eb557152409d3e8c309eb5",
+    "rref": "c108f760d26b9dd64b1c5995661b9593debd8916f0dd0e81c84466caa2f23278"
+  },
+  {
+    "id": "distance04015",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421159,
+    "params": {},
+    "sha": "395735517274b9bbfc96bbe289ff818584905d8fc4c4371410b7e44fde807dd4",
+    "rref": "4be8504b4e6f1a58cec66c352a195e37afbdcae85e3565b785dad99e1bf7282b"
+  },
+  {
+    "id": "distance04016",
+    "n": 106,
+    "k": 53,
+    "r": 53,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421160,
+    "params": {},
+    "sha": "898e243982b9b57221f25957e87871d38a4ffbdf4acc4643141411b5f0cde621",
+    "rref": "0a4e8838f9a674dccdbeffaf8c8e1402a599213734a71dd0c391f5152c13fcda"
+  },
+  {
+    "id": "distance04017",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421161,
+    "params": {},
+    "sha": "60f7451c4fa58860cc2176c89f4ddab53b04df6d3b166fa1ffe3e557eb1e2480",
+    "rref": "b4e2003c057b200b6e67e5362d2e637f1eb8c41756fcd6721eb8c9dc8cdd55b5"
+  },
+  {
+    "id": "distance04018",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421162,
+    "params": {},
+    "sha": "1b127deae8a964d7630aed905f00d5389859cac972b32fca2cc4cd0a0a0ed174",
+    "rref": "e65611f6036e600f58193b7a9f40f22d08b78bf8f3409db3089c9a090befec9b"
+  },
+  {
+    "id": "distance04019",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421163,
+    "params": {},
+    "sha": "bbe54d115da1fb00bb84dc18e383a73787fd27f7fe8a9aeb59bc494dc53db180",
+    "rref": "3be389f7b17c08ae626e5bbcb7b01912df68eaf127cf3b7f32acbf9752cb6ac4"
+  },
+  {
+    "id": "distance04020",
+    "n": 118,
+    "k": 59,
+    "r": 59,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421164,
+    "params": {},
+    "sha": "e4768e8a887406b94ce31784f0757bafcafcb296a64946ccc365d959480038ac",
+    "rref": "70ac077655c894b9ee15fb6266aa96182a9d065cb6e0be18193781fcf5dde038"
+  },
+  {
+    "id": "distance04021",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421165,
+    "params": {},
+    "sha": "7aeda6f3c2e2458418df8eaf53c18928643a4028a8259f5657d6664d9b7fe415",
+    "rref": "c47592e55584bfd3284fca0e0b2104d704b45d686a5c533c823f066acc9b8645"
+  },
+  {
+    "id": "distance04022",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421166,
+    "params": {},
+    "sha": "24e2ebb0a3f22e6c251ecf175914ebc301955aa39edb201f4e746e51fafdaee0",
+    "rref": "1ac637f7e4ba085abc1ca1c6cf412768e1409cc80abdc8a84af78f505090ff0c"
+  },
+  {
+    "id": "distance04023",
+    "n": 118,
+    "k": 59,
+    "r": 59,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421167,
+    "params": {},
+    "sha": "78f04d3e8ad65188ad95d2b437f47074e9339aeb201adcaecdbba48ebc1bbb0d",
+    "rref": "c1d4ea66e351174510bc4f379be18f3bdf1645a76dd13aba6f96dd4eb95edc63"
+  },
+  {
+    "id": "distance04024",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421168,
+    "params": {},
+    "sha": "806c56b7e739085fe14ab894cbcdcbbf46ccf37de11ff4de419243a014581f8e",
+    "rref": "ca704e16ce41c92778153d1c8c522e3dd7680207661a933a365661b23861e7c1"
+  },
+  {
+    "id": "distance04025",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421169,
+    "params": {},
+    "sha": "9d360eb6f22e5e023aede35b20acec647e4d1c441506656855191c97b2019ced",
+    "rref": "989bd8cd4506123411a693178f1374f0ece214f92b372de2f39e459ae783815a"
+  },
+  {
+    "id": "distance04026",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421170,
+    "params": {},
+    "sha": "f69986f714f603b33c8a6d9a9a4e6f499cf6054d93e2bf6c04ff1f7d6b16f69e",
+    "rref": "fc63d7ba7edeb745576cb8ea8c4258c85f870cd86b78a2f31c01b53414bf483e"
+  },
+  {
+    "id": "distance04027",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421171,
+    "params": {},
+    "sha": "af1bc1582f345e746f09d0e0a0f49f6b0d331b839b347c2d7314e2c4facfda37",
+    "rref": "63e23197f48877582ca53ff6f68569c29ef11cd91b1870b1432e3b5f679c597f"
+  },
+  {
+    "id": "distance04028",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421172,
+    "params": {},
+    "sha": "b964a0fdb7b0557b11eb1ac3cb3057e6afcc08b24935326016dd297819e4fe59",
+    "rref": "8f344caa85723cb6a88607a58b4ebff779331d92ece99a9b1663f7b2a9712a28"
+  },
+  {
+    "id": "distance04029",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 603421173,
+    "params": {},
+    "sha": "3d19b94ab41fe565ee9ab932e8100b1570b984252ea516537b76174a8160a267",
+    "rref": "ed98b9d1a4ee9993455c87451f6f2887dd5520e85e002d0ce7140f0fb2a04b07"
+  },
+  {
+    "id": "distance05000",
+    "n": 84,
+    "k": 42,
+    "r": 42,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422144,
+    "params": {},
+    "sha": "10a4f5552dc2596e2a22b65366ba96b632b8cf3220e8379af59270f4bdcaa182",
+    "rref": "7b9c6e8ae6c8edb95a810c0046f025ffe944b6c96e31041b804815ce65994cf1"
+  },
+  {
+    "id": "distance05001",
+    "n": 86,
+    "k": 43,
+    "r": 43,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422145,
+    "params": {},
+    "sha": "31aef37f0a1e5374fb82141ebdc1ba6c1e7c73aadc801fd978ca05d3211dfefd",
+    "rref": "0752773a833e887926b973075b881e05b38487c0a9e2027133cf6a34c58f6e01"
+  },
+  {
+    "id": "distance05002",
+    "n": 88,
+    "k": 44,
+    "r": 44,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422146,
+    "params": {},
+    "sha": "443384694416d14b25bfca9ddbc7519200aca20b726df1aaebc993b301548e01",
+    "rref": "b96594d42e3980ce103427146dee57d53a9c685c1d56a72d7edc98080d237c9d"
+  },
+  {
+    "id": "distance05003",
+    "n": 84,
+    "k": 42,
+    "r": 42,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422147,
+    "params": {},
+    "sha": "19882671a1de9ed8c552c7c5c21366aa065a1498770017bcdb618e653e7fae1a",
+    "rref": "307c3fd630c65b75819ac26fbc31e7286c2a0b00e926cafccb4ab00925af9e5e"
+  },
+  {
+    "id": "distance05004",
+    "n": 86,
+    "k": 43,
+    "r": 43,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422148,
+    "params": {},
+    "sha": "8a6b841270235153690d360c8926d9f0342ecc9f9703aee1120ed22eab865884",
+    "rref": "0433a43aeb3a0c61819370656d4b37437f51c1c097298a3bb559f602b0f43500"
+  },
+  {
+    "id": "distance05005",
+    "n": 88,
+    "k": 44,
+    "r": 44,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422149,
+    "params": {},
+    "sha": "8c164182a3e6401f5bd36c280975897662ebb16ef91ce2c9a6e4a4297e94bbb6",
+    "rref": "6a9ac1db7aa202121bed154b41046fe730a37c97b8e3265d55d595a24fabe55e"
+  },
+  {
+    "id": "distance05006",
+    "n": 94,
+    "k": 47,
+    "r": 47,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422150,
+    "params": {},
+    "sha": "5ea00e10b62bd55d8b7be1d77256d808fceaba847fbe24a0fbf71161d6adb6fe",
+    "rref": "19fbf0210d3ff26909e1c0de53684495da86dcfbf56052b29e7fe2210c2f08d0"
+  },
+  {
+    "id": "distance05007",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422151,
+    "params": {},
+    "sha": "f6769294df6d5c081433224835b64a99c83fa5c24be2bc99e90b0f37ed5948d8",
+    "rref": "c06544045f434eaa15e97144406ca80f9ae0e16009359b1f82282c7a6b02ddea"
+  },
+  {
+    "id": "distance05008",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422152,
+    "params": {},
+    "sha": "552addc90fcaeef343b3123959f3f8ed0aa7cdeb3d602cc4714510ef53858474",
+    "rref": "242d4867ce8c98e04ae2861cda4b0a4c48b1a3ca94d8acb487c816bf2c88f01e"
+  },
+  {
+    "id": "distance05009",
+    "n": 94,
+    "k": 47,
+    "r": 47,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422153,
+    "params": {},
+    "sha": "6a5c52acdf50fc69b64608676f720e93ae5ed415a820d76d830453cf60ac36e8",
+    "rref": "a9333a012d921e979d9d44181d206dc3abace8421a4d5088745fb9f3269ffa16"
+  },
+  {
+    "id": "distance05010",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422154,
+    "params": {},
+    "sha": "e461f2326f406c127b8093fdf600c54f7fa5053a32353ce806a4d10bb86a2e1a",
+    "rref": "83cc87b31903d5794c664974d3e3a732a5ff0c41a5f903b368e3371a0a4598ea"
+  },
+  {
+    "id": "distance05011",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422155,
+    "params": {},
+    "sha": "0831498ba7afd89d80fcee57799e4e86a0edd0ed62026c2eed4a806906cbfce4",
+    "rref": "5b5d1cb3057fbe5420a806a977a742fa922110fea8735418167349619833b26e"
+  },
+  {
+    "id": "distance05012",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422156,
+    "params": {},
+    "sha": "b2c1d7be376f8a35bff57590747116188ded2c3e99cf4b3213ee1c6e1313293c",
+    "rref": "b9fc0b75dd065aad79afbdca539cbfdccfda57ba76f32d2f59e2412cc768616e"
+  },
+  {
+    "id": "distance05013",
+    "n": 106,
+    "k": 53,
+    "r": 53,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422157,
+    "params": {},
+    "sha": "8363a714befd9b0a933ec3d73ccf96d334501729c9cede503ce88da78524e9a2",
+    "rref": "d27308ec474bb311934c5c73ea7fbbcb2dbe4b2c50cb0a6ef485f515076d679e"
+  },
+  {
+    "id": "distance05014",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422158,
+    "params": {},
+    "sha": "ba0fb7630d86c01e1d429d0ad8ef1541f72e84b32599249c0a071571d678d45d",
+    "rref": "38859111bc53c6efba31059eafe7c663344409ed2581ea62fee24d468aea812c"
+  },
+  {
+    "id": "distance05015",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422159,
+    "params": {},
+    "sha": "740627e16763a5c4aa70ada1bd28b67d410f661e805bd9a39648df587bcda972",
+    "rref": "31ff0188705f1b315bad778d9d1d52240b97534189452b9a0f659269a5eb4fef"
+  },
+  {
+    "id": "distance05016",
+    "n": 106,
+    "k": 53,
+    "r": 53,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422160,
+    "params": {},
+    "sha": "9ab912dc5187b989ef29eaab6a7ca1efd1c592f6799f497b9758b1f639628504",
+    "rref": "e01d5a9755f8b34c5a637b656cf7edbafc742b1ba29c29982de7f83c9d50554a"
+  },
+  {
+    "id": "distance05017",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422161,
+    "params": {},
+    "sha": "8ab21b1a77519d7e05d652eebaeb1a282d60f1f533720c447556ec9d877eeee5",
+    "rref": "d348147ce89337c76b5808d962bd486fce94c4ac800de623de1ec993e433d7e2"
+  },
+  {
+    "id": "distance05018",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422162,
+    "params": {},
+    "sha": "3a9dd25cbc949b20b0c36ef964ca364678246d0bc87ade8a1f4863f849d4ab5e",
+    "rref": "aec04a7c1bc4f4030b386826388da9fc7f69d0918e0afffcba543d9a284e3069"
+  },
+  {
+    "id": "distance05019",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422163,
+    "params": {},
+    "sha": "b4699f5218f298dc220d42449a5e6afd61897f38f997f4dd8c021e7b17965897",
+    "rref": "69d618cca6bf282ddf077ea0fdb93899be5c183e7845ae0d2574f29777ae744f"
+  },
+  {
+    "id": "distance05020",
+    "n": 118,
+    "k": 59,
+    "r": 59,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422164,
+    "params": {},
+    "sha": "baff167f94779182632b727df8daa526513112d8a005f68f1d9b5d89885c668d",
+    "rref": "b0fcf86dfe3ed40469e0ee4d8ac7854980e7f98c60701406c84e06fef212a7cf"
+  },
+  {
+    "id": "distance05021",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422165,
+    "params": {},
+    "sha": "5ef6e11206ff20bbf98d768adf5d24c591173a0b4aea845fbed1c0e55a92bdbf",
+    "rref": "c722de5e03568fbef0ea75975fac5add04f421c6c6492f2369703454a3aea9ed"
+  },
+  {
+    "id": "distance05022",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422166,
+    "params": {},
+    "sha": "b77d9d67665c2e04a8853adce0b1c1719d553c178bad51e92825d5fd8e808158",
+    "rref": "1759ef36bce24f10c5bb8f18444205cdb8d6241cbe3b4817396ab67b1dc46422"
+  },
+  {
+    "id": "distance05023",
+    "n": 118,
+    "k": 59,
+    "r": 59,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422167,
+    "params": {},
+    "sha": "9518f62bc706f652a2cf300a204462cee639a99ae9c472ac50ee209bd75ab8d2",
+    "rref": "d9281935488187990e7594f55219b66f781318bf54d77842ee3ade2d2e6f003a"
+  },
+  {
+    "id": "distance05024",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422168,
+    "params": {},
+    "sha": "f28031df66ba012b0d05b25eb847b10630b6764f8c70654ef232ca2c24aad066",
+    "rref": "2b729920a28259402e2c0e3df32e81867a831015b2d7ebc2a5e64598e7969a4a"
+  },
+  {
+    "id": "distance05025",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422169,
+    "params": {},
+    "sha": "5eb27ccbbf7705f2cb69d3daabaf50b0b8010b3e918e9a6d9fdfed920f32a336",
+    "rref": "c2f4480948a3d34e055265a693f6083677b0890e668f47edf12320999515be96"
+  },
+  {
+    "id": "distance05026",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422170,
+    "params": {},
+    "sha": "a374bcb26573608206304465741011e20180cb3e9f6b4ae7a1aabf8e518e25a9",
+    "rref": "16c5948972694a952b7ecd24040c9d4af0ed4d3ee8f38d770e15f133ba61a1ff"
+  },
+  {
+    "id": "distance05027",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422171,
+    "params": {},
+    "sha": "d6bba496b7327cd0800404ce44788afb0fea335b29c379a4d3b4d9ea17f19ee2",
+    "rref": "c09ec23b6565556c1b4e5bf59bce54753722f806f5d44cee921fd351bc55481a"
+  },
+  {
+    "id": "distance05028",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422172,
+    "params": {},
+    "sha": "1a92c69ae7fdd5c66601b11ba6c4cd627d8181824d23e4e3fb9aaa6b4639b662",
+    "rref": "259d66688909e36d0358e8b6e1801bb6e183c4c79d1f38f3b55652a6117f1ac3"
+  },
+  {
+    "id": "distance05029",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circulant",
+    "seed": 603422173,
+    "params": {},
+    "sha": "1c0c5e46cd7495fe6a124597b0de7f8c29774e4beb0bfb6a22d89c6acf76eb4e",
+    "rref": "6b91c10e204e5da020bbeb9a1e9ef5fa33c259eed25f82accb1d717d947f89aa"
+  },
+  {
+    "id": "distance06000",
+    "n": 85,
+    "k": 51,
+    "r": 34,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423144,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 17
+    },
+    "sha": "73baf19af7a3b10c8fcd34d6a073a1a546ed647525a5b413d941d2efeeee2f74",
+    "rref": "81f9640f4be2744baa366bf9ef3d5a379bcc453c202b2a086215bcd9cc4ee8ac"
+  },
+  {
+    "id": "distance06001",
+    "n": 85,
+    "k": 34,
+    "r": 51,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423145,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 17
+    },
+    "sha": "3829456496071a4b316e353ac393614b5ebd910acaf5c060786a6ab9f21e25b0",
+    "rref": "6c11550a0b7d2cbedd309d48cce996a8ead18e254ec13f8faeb9ffa1bfd5b10e"
+  },
+  {
+    "id": "distance06002",
+    "n": 90,
+    "k": 60,
+    "r": 30,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423146,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 15
+    },
+    "sha": "afd1c1cc6543498a93f5fb438f9bad90b567be49d454afed582a7a61cef14442",
+    "rref": "40be2786875561918183a3faa78e74fa55f0b9b9620a75d6fdc867f8a7a8c5a4"
+  },
+  {
+    "id": "distance06003",
+    "n": 84,
+    "k": 48,
+    "r": 36,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423147,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 12
+    },
+    "sha": "2fae828f5332301cc17ed498cf2c9c8aedf2340340887b5456b7a9530a91bcbb",
+    "rref": "4f721c78d0c60d2882ac7425af8d6e030c4a3e1f11004f67a5237c76db4ef009"
+  },
+  {
+    "id": "distance06004",
+    "n": 84,
+    "k": 36,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423148,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 12
+    },
+    "sha": "7b080a4de9061ac0e43507e9695b74e325cf34d782701c8ab03592386d3aea8f",
+    "rref": "33310086ce23270754d5809323f45c959a5a1722c80d59da32bd539084bea5c0"
+  },
+  {
+    "id": "distance06005",
+    "n": 90,
+    "k": 45,
+    "r": 45,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423149,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 15
+    },
+    "sha": "0260430463f831c5413b8a47682cb0d6032f39d0891a8fb18d6e4e64d984cca6",
+    "rref": "5728bab9474ab0636937128f35e87539dc153fb50b4fd96caf91893d5467b7a0"
+  },
+  {
+    "id": "distance06006",
+    "n": 95,
+    "k": 57,
+    "r": 38,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423150,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 19
+    },
+    "sha": "d86d6113c0ce15d0155c950a7dfee44cd9f402a924b23adfd4288f0443cebbfd",
+    "rref": "d1f40133213a2c6b9d5172da34e0e05b9937500228f624fe6ca052fb6447e962"
+  },
+  {
+    "id": "distance06007",
+    "n": 95,
+    "k": 38,
+    "r": 57,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423151,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 19
+    },
+    "sha": "efda961c32bb557e50de5c541c480c916720c648a305468add153fb9d4852c49",
+    "rref": "51e07c6fc98beb4ec28f11906b9aa74b70d4a328ab69de44f4dda0cd12afc850"
+  },
+  {
+    "id": "distance06008",
+    "n": 96,
+    "k": 64,
+    "r": 32,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423152,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "8c67df2c553f95ba12706d686eab7fc490fa2c77e45a251e3006a6f8ccb1ccd8",
+    "rref": "e1d963c024cb1a9d4aa586dbb3efdf799873009ba19b49180680b68f7caaa215"
+  },
+  {
+    "id": "distance06009",
+    "n": 91,
+    "k": 52,
+    "r": 39,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423153,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 13
+    },
+    "sha": "82e8a48e86e15ad12254ad80c52757eb472cb4a81fa32cfdc1cd9b151e6f0d4c",
+    "rref": "5051cd6feaf9af44282df34cc396d755fc8c73aee101d8c0b1c63ba124532cc3"
+  },
+  {
+    "id": "distance06010",
+    "n": 98,
+    "k": 42,
+    "r": 56,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423154,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 14
+    },
+    "sha": "7157070e296dd8e84c960f33d9893acc6438340e1e447d47fe21e824fac06dc4",
+    "rref": "9393b85301d009e78d6f2dab0c246e5fc2f2572864d96bf5a98e3c43ac277e65"
+  },
+  {
+    "id": "distance06011",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423155,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "de486356becd9d09ef2f2bf09873c7f816ba35640e2281bc2d93c1df6a902e9e",
+    "rref": "4a478da735ebfe5087da19a108266b5ae50b725e57361a97de532202fc703ae3"
+  },
+  {
+    "id": "distance06012",
+    "n": 105,
+    "k": 63,
+    "r": 42,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423156,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 21
+    },
+    "sha": "5739e0e27903948334e963963ede74d1fccacaafa8ba2daa4a5584c595a02ab0",
+    "rref": "3e0d65456c1edb23c2dfd245ed624654c683320f97615c2df7f06ed8610eb94e"
+  },
+  {
+    "id": "distance06013",
+    "n": 105,
+    "k": 42,
+    "r": 63,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423157,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 21
+    },
+    "sha": "58baacbdff5e68f1a6ba6bc6d137dca7015ade811a9dae237f255a98600e2caf",
+    "rref": "cb0bae5b491d485179ff06f4cfa2a234de49333bd7d92001127c5ea5aef0b737"
+  },
+  {
+    "id": "distance06014",
+    "n": 108,
+    "k": 72,
+    "r": 36,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423158,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "4188378621417066cf79555a55ebe55951c83fc97fef884a664847eba6c64950",
+    "rref": "f9228743e63cc67232bb21a03c21c9306adcccc415308e07ec04d24acf89e334"
+  },
+  {
+    "id": "distance06015",
+    "n": 105,
+    "k": 60,
+    "r": 45,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423159,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "1e18ac6771b78b0603174656f0bbb3e75dab02508a4a1490aacf7c656331bcc5",
+    "rref": "a1a88731b978f0b34fe278b3cf7deff881613a372324748a7add6af4ac358060"
+  },
+  {
+    "id": "distance06016",
+    "n": 105,
+    "k": 45,
+    "r": 60,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423160,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "72ae3e5b136990e571921e94107d1c8617af028ba6606adcee5664b1f396551c",
+    "rref": "ec8b90444874b2d47a6a35c001e7bb4077ddff44a0d2ec78e8bcfc2f8a09769a"
+  },
+  {
+    "id": "distance06017",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423161,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "8c7684a6275443cf9ed6c3b462d55211b22d91637e5689d02ad85b03d5e46da0",
+    "rref": "7763752abf79ee7bb83c226d5fe1f1f746382a71b57a8d5ef5c46efddd2da544"
+  },
+  {
+    "id": "distance06018",
+    "n": 115,
+    "k": 69,
+    "r": 46,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423162,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 23
+    },
+    "sha": "96880117de0ec0e5a38748d71de300051fbfc985b028b95983b85c44657956ee",
+    "rref": "3a06bc8cd336955020e86b2a055cc41110265e592aa888b97157e081823f72c7"
+  },
+  {
+    "id": "distance06019",
+    "n": 115,
+    "k": 46,
+    "r": 69,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423163,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 23
+    },
+    "sha": "6120a70a6e60565f00b149ac698e384ab09b80782e2a85d1d4a4baca377852f5",
+    "rref": "b37c259082e445b6a0637fc4c57a26e1a5a80934c304d50d11724874ca08ddce"
+  },
+  {
+    "id": "distance06020",
+    "n": 120,
+    "k": 80,
+    "r": 40,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423164,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "adcd053021ae7911b9eaf989ad554c915456e23797101f54b57296603c14f49c",
+    "rref": "68d27109d9ed0ff1fd6115c2e6fd8e1220f4b7ea7bbdead1c3762fdb2353af70"
+  },
+  {
+    "id": "distance06021",
+    "n": 112,
+    "k": 64,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423165,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "1f899c490d0bf58c965c1f8f55e63d4d48894fec5405c30ee8fc83d2e9873409",
+    "rref": "1582336b12da1574b78199b7c33a98031ff19a08593fb40975b65dfe1bb04fb2"
+  },
+  {
+    "id": "distance06022",
+    "n": 119,
+    "k": 51,
+    "r": 68,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423166,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "f4b1bb074ddadbbc1ab28e15e505e8dcc8e0c556fcbf6518c5fa5b19b0766e3d",
+    "rref": "13fb91289233d9e4d1871d4e94de0958c33fe6ce57dfaac550e2309b76b9da5d"
+  },
+  {
+    "id": "distance06023",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423167,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "4338657bafe8b78a3319d610bf4dfac3f85e6145870b616814327ed8c92bd925",
+    "rref": "65e42effa81d5e848e58ba5c46cd65bc950dfc4c211beb89e0d642a7e72511bb"
+  },
+  {
+    "id": "distance06024",
+    "n": 125,
+    "k": 75,
+    "r": 50,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423168,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "88475951ba808e8a7262ae2da28c6914c66ac207d8ac38e26f433fcf103696da",
+    "rref": "d0de445f922ebfa6dee710fe33a7f107080e75423fba1b2fc91073042ff6285c"
+  },
+  {
+    "id": "distance06025",
+    "n": 125,
+    "k": 50,
+    "r": 75,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423169,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "74c6055b544cbc9fa82bdbf9321a98c629b36fe9922efe45c7bc5b4ac5500122",
+    "rref": "4cfb11c539e848c7ba4257b3d37198edde405cdf12b31ba545380c453f8c1d12"
+  },
+  {
+    "id": "distance06026",
+    "n": 126,
+    "k": 84,
+    "r": 42,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423170,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "15ffbf9021243c523c98b00e538a49cb97866277a1abe58a72f1dc6cb4124706",
+    "rref": "ba6dbb912bf84eebdf4d896f9ccc7104fc2cb5120cc0c706f3c6d76e1992cde1"
+  },
+  {
+    "id": "distance06027",
+    "n": 126,
+    "k": 72,
+    "r": 54,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423171,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "581ae674d2750d0f6d76388a718c4c631f5c786e3955577c930f59bab0a2e6e8",
+    "rref": "4e407d7904f0628b2d38c2b83861100b2cec6cb4f5392c23c5b1fd9f916da12a"
+  },
+  {
+    "id": "distance06028",
+    "n": 126,
+    "k": 54,
+    "r": 72,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423172,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "5579afa315c6ddb9fbf6c2dd3f560854c304c07c95384bce9f475ecd6cbd0258",
+    "rref": "1373fa53b1a6f103f237f5acd1db1190e7a3d2aaa531a91419c3e5ed62266a85"
+  },
+  {
+    "id": "distance06029",
+    "n": 126,
+    "k": 63,
+    "r": 63,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 603423173,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "617dd24a327a93e642e17b56f207dec3051800a61f51d2b77b2f1bb7c7f0458b",
+    "rref": "a5952c310974502002a5013948ef9669ac1a64480d12d06dcdc6ff3f1ece80ef"
+  },
+  {
+    "id": "distance07000",
+    "n": 84,
+    "k": 44,
+    "r": 40,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424144,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 14
+    },
+    "sha": "d492e49954ba99d6ab4acb81808532a60adacac605599b4f03a133504a5996af",
+    "rref": "008fbe3c530ed3ef059aaf1a92b511b2b15d3eddac2f67f5d156ab9eacae5c19"
+  },
+  {
+    "id": "distance07001",
+    "n": 88,
+    "k": 47,
+    "r": 41,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424145,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 11
+    },
+    "sha": "15a40f3a17f6e06a566691a54b49b64c1f89abb29e6ca23e1da8aa5853a781dc",
+    "rref": "a215df4b989fc93bce88ea350d997bbc4f57365ead7e33931c9a7d5b894f2ac9"
+  },
+  {
+    "id": "distance07002",
+    "n": 88,
+    "k": 57,
+    "r": 31,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424146,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 11
+    },
+    "sha": "aba4367ad9dfb44638693c3ad21c64aad40eb6b269b04a92aa5a8e8c999471f4",
+    "rref": "9616a20b6e4812b9d6a7b283ee2c1db6ebe4f44094645991009091917bdb8451"
+  },
+  {
+    "id": "distance07003",
+    "n": 84,
+    "k": 39,
+    "r": 45,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424147,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 12
+    },
+    "sha": "f8a82b8307d99ff661fb6ee27c6f860ac9c11b433660c6b4ad2c41b09e11c4e5",
+    "rref": "52b850a88e36ad7c2ae2f0a3fa854b44361832a892bde7cfdbd727eeadd610c4"
+  },
+  {
+    "id": "distance07004",
+    "n": 90,
+    "k": 44,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424148,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 10
+    },
+    "sha": "30527247fe259cf84c6e3ce754a238b6bab61b070148160cd73a074dc4ad5d1e",
+    "rref": "d0c7ebdfdfa6812a9ade565be05c7ca2b53f4e7a3936f6c05e20ab5917c6cea5"
+  },
+  {
+    "id": "distance07005",
+    "n": 90,
+    "k": 49,
+    "r": 41,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424149,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 9
+    },
+    "sha": "04498c524de7a196f72c9c4a9b02377bd140152c8de990d55bdbcb5370bebbd7",
+    "rref": "eea03736c02c15df67d2faa5141db7eaf30c1090edb5805d91bfe5315ea687b2"
+  },
+  {
+    "id": "distance07006",
+    "n": 96,
+    "k": 50,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424150,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 16
+    },
+    "sha": "75bf12bf4d02dda6e95cb47b510a34b687c2de224f17f965717719fcda34eff9",
+    "rref": "f9bc5243986263af4101ca3689d7d3aa7dd17009d3a2aa338bbd89083fee5e16"
+  },
+  {
+    "id": "distance07007",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424151,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "927aaeb61f9a8efb61db5e4271bcc0cf94666ef55a3b7c82ea3c11ea9e2daf96",
+    "rref": "54fa5efe0183e76a1b84d597cd89099d5576523eba3582a3e3974666c49eed33"
+  },
+  {
+    "id": "distance07008",
+    "n": 96,
+    "k": 62,
+    "r": 34,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424152,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "60e9d8f86d8d2c4cffde28842a94174a55d9aacc3f91218b221b26bce4ee4746",
+    "rref": "e4122009fddb0c89210df3c7d0c5af9fc6e2e8f8de664025d8bc865b791fb11f"
+  },
+  {
+    "id": "distance07009",
+    "n": 91,
+    "k": 42,
+    "r": 49,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424153,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 13
+    },
+    "sha": "72cb1b60239bdf8315e18b75683d1e1f85fdbd1352df841beafe82626fac9c8e",
+    "rref": "591b06d934250c73826c98d43a3322bab91549dc68e8b937ebcd55eb029bc81b"
+  },
+  {
+    "id": "distance07010",
+    "n": 99,
+    "k": 48,
+    "r": 51,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424154,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 11
+    },
+    "sha": "2781d8aac4418d2d257028a16051214e789c9363c6a35cb0fc3876b78befb068",
+    "rref": "2418c5444d0331c1c25fe39f24d5855312a1883a4fc8bf554096c0c901d2ce4f"
+  },
+  {
+    "id": "distance07011",
+    "n": 100,
+    "k": 54,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424155,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 10
+    },
+    "sha": "9c0543a0542792014b2df8ca56d4ee5b90637837ad963eea5db4813c4cb69c56",
+    "rref": "b4ea36db56af11b9f374a8f73c01d447c209b6752e65c9b65a030846a41bdc00"
+  },
+  {
+    "id": "distance07012",
+    "n": 102,
+    "k": 53,
+    "r": 49,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424156,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 17
+    },
+    "sha": "01c70e24d41035c851950a6db0cd5a53fd3aed147cc35fa0e18f86c0754fafb4",
+    "rref": "b2f93a8ba1d42efea0c375167d3690eee6040d9527d1b5ee3b90efee0e538df3"
+  },
+  {
+    "id": "distance07013",
+    "n": 104,
+    "k": 55,
+    "r": 49,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424157,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "ee27f1bcac549fcc1aa98cd07f5152f8b3ec3c9d41ebce9818eaa29b31c5c024",
+    "rref": "52bf91141b2f4eaff1876ac0e217ebcee4f3fea5d209c548d8c2707f5a602172"
+  },
+  {
+    "id": "distance07014",
+    "n": 112,
+    "k": 72,
+    "r": 40,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424158,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "d8d439a53fdf6b5ead5ea4a70ffc1d43d15d2068b379ce1db985513fbc1af501",
+    "rref": "4c1a54d59211a57489ecde51bd5cb81005676d3a185f1667905fb7acbaa4df87"
+  },
+  {
+    "id": "distance07015",
+    "n": 105,
+    "k": 48,
+    "r": 57,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424159,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 15
+    },
+    "sha": "ffc3f9f223da17d0ee07069b33946b24139e64addd5abba77e3ead4164e86ea9",
+    "rref": "55651bdd5fb171bbe9d2d93badffcf88d63d8f5a94db3cdc203d2fa76b3ff306"
+  },
+  {
+    "id": "distance07016",
+    "n": 108,
+    "k": 52,
+    "r": 56,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424160,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 12
+    },
+    "sha": "c4915e761dd0c191416c85a1766f964f34298051d94500e8de15097f1bf0c390",
+    "rref": "87ece40ffdfafe999ab474d0e52b349e3e24a0c2ac282a3f62ae6494c539938d"
+  },
+  {
+    "id": "distance07017",
+    "n": 110,
+    "k": 59,
+    "r": 51,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424161,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 11
+    },
+    "sha": "5385a51d778fd0fe4ecfdfbacd6818da37c72d12ee30e0bc53c9bd2cc59ac73c",
+    "rref": "517e3c59718b950be6f5569e844f5ddfcf385a5a446a6314919045bb9e36f9f9"
+  },
+  {
+    "id": "distance07018",
+    "n": 114,
+    "k": 59,
+    "r": 55,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424162,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "c6b2a4b0e35696e0464acd405a7bc4c6ca7fdbe234a3debe8b03cc8d079d65e8",
+    "rref": "308d29fec6feb05a720950896fa8f49081c553a7a10ee7b2ef9094777571f2c3"
+  },
+  {
+    "id": "distance07019",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424163,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "ca9e146719222da008549a7bbe8314840242b46e81da9420057e391efb2e0c7e",
+    "rref": "e2e05828ce9978b9ada0464e0c4c64acda7262e6518f91b8b6a2fdcbd6f3c3a4"
+  },
+  {
+    "id": "distance07020",
+    "n": 120,
+    "k": 77,
+    "r": 43,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424164,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 15
+    },
+    "sha": "e51acac836bfce8b92c9efb27346ff7d97d13cf96769775dfab05bd5f902781c",
+    "rref": "acd6e2f774a7ad43f266095a28999e3e874ba13eb768210ad22ed996a406c6ee"
+  },
+  {
+    "id": "distance07021",
+    "n": 112,
+    "k": 51,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424165,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "848a7286dc45e9da21b1a1c3125dbefc147476f3541c80d6f8ec1c51988212a9",
+    "rref": "01df17f852d0048b163e4225015df3ae3411dbd267831bfa3763db2ff5e5b5d6"
+  },
+  {
+    "id": "distance07022",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424166,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "aff780f770fb8c36145b50c98eddd3346bc5390c430436db223bc4d91f9f6f45",
+    "rref": "14fd125aca24ea2a6ba2e95a0a9e62af81b05c19dccae0381a7d109eb4f5f0b9"
+  },
+  {
+    "id": "distance07023",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424167,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "bfa3bf9e890e0f360339dfe09c996821e3edcc28ff3b088c9acd1c9f83c80e12",
+    "rref": "d5447767458dae89b69df78c39ec56b307c136c4f0cbea60d3bdbce07312b7e0"
+  },
+  {
+    "id": "distance07024",
+    "n": 126,
+    "k": 65,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424168,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "981404f8541221172f2a48250dc7a711fa5f204daf5a3f7ae85ba0e19b391d8c",
+    "rref": "fd106d23296cdc457935d67ad65a8b107401b00776d4d2e2bdd3357622bbb708"
+  },
+  {
+    "id": "distance07025",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424169,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "74f4ecfde1610d528a874bd804680e9d6a1f6d1b40845dd6a99c724aa09eb0b9",
+    "rref": "14b6a3f9a1e3189745f3c989f1ac94333baee427480b0ad4bc7c9e9c6f2f3c81"
+  },
+  {
+    "id": "distance07026",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424170,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "caa78d1b20d60b8ef037430d3bbff411cd148a560eed32fa598cec157dff1fcf",
+    "rref": "29b185b7f09c4d18c425c82bee530149a91cdc62fb270b6243f0b53e8133f4c4"
+  },
+  {
+    "id": "distance07027",
+    "n": 126,
+    "k": 57,
+    "r": 69,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424171,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 18
+    },
+    "sha": "8a29fe29fce275872bf6f3483e589d4888c555b306647bcd5953cfaad2e387e0",
+    "rref": "5167b59dfebf0a2a5908af7696b817cdc5d6c7592bd08d2627773467658bec6b"
+  },
+  {
+    "id": "distance07028",
+    "n": 126,
+    "k": 60,
+    "r": 66,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424172,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 14
+    },
+    "sha": "f364d4740e0093a3f82f13a37a71250c8cded736531c6336ca5d262b4ea98f68",
+    "rref": "b32896129ee48edebae8be42534ef1e8ad87ce87a9fe3bc7fb4d924ede184edd"
+  },
+  {
+    "id": "distance07029",
+    "n": 130,
+    "k": 69,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 603424173,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 13
+    },
+    "sha": "bf03f92b1dfc2a87d1dfed15de4342ae045634c4efc0043ec9dfa5c4e165890c",
+    "rref": "3f0e8b30e339786c006d761b086321763c92340db7fca7e693a81ee230ba9fa4"
+  },
+  {
+    "id": "distance08000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425144,
+    "params": {},
+    "sha": "facbee423f0bf90d987578d8986179d7e4950e89891485bcd3ea65e631a846ee",
+    "rref": "5d720e8ddd4ae362a491470d6f78e940a9382a47c9417cc52bc2c4e44529b0dd"
+  },
+  {
+    "id": "distance08001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425145,
+    "params": {},
+    "sha": "72fb2ed4ce5116ac54a8555cc60b644a2fecb9030acc680559143a9031e373ca",
+    "rref": "91dcac90b90bb08c3fa638bf1e735faa88da9fba081dfb05d7552e44664d6895"
+  },
+  {
+    "id": "distance08002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425146,
+    "params": {},
+    "sha": "2469011f2136d3ae2ef586ddc953a5c2c2b15bebf39b3e3118317217f02427d0",
+    "rref": "d8398aeb65f530ecfb6607f261852a5d98a85e44a57f808e58ddd92018a822c1"
+  },
+  {
+    "id": "distance08003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425147,
+    "params": {},
+    "sha": "97f2b9f4beacb357b7461dfe1fc9985480fd96e0563a11fff4d80cd2690ab84b",
+    "rref": "8fca728d9736aa88bf2355e0771d616aa7582a6d089f0042ba1e0998591e6c8c"
+  },
+  {
+    "id": "distance08004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425148,
+    "params": {},
+    "sha": "4612287701f99d3177359d9f033a785e0cc19f38c0d99540465ff11b22d18931",
+    "rref": "97016c1344ee602c7d2a7b641bc50037721f9f7a89c720cb624cd242e068716e"
+  },
+  {
+    "id": "distance08005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425149,
+    "params": {},
+    "sha": "c1052544081771d1435054b7ac063c01c222bb9376d466853a220f719c1f0eee",
+    "rref": "b447df6db69153cd2f8110d8282b2ab63ebd0a8e58600b190e6a7a4e3dd46d53"
+  },
+  {
+    "id": "distance08006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425150,
+    "params": {},
+    "sha": "c6e18ec88837f7eaee4b74659982a6df08b21ce4efc2c77d7b8e4aac91b76814",
+    "rref": "78c3ddaead466fc1b3b4596a54af1075485810890dcabc695bc9f6af8c61d593"
+  },
+  {
+    "id": "distance08007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425151,
+    "params": {},
+    "sha": "dffc1040a6b2ab90524656b51a298f0634ff879f97df440d80141829145867db",
+    "rref": "a55ee09cff8c882a6db6b70baf519ca784634fa8b3f74a43eb43cfae073d6f0f"
+  },
+  {
+    "id": "distance08008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425152,
+    "params": {},
+    "sha": "a2f2b8a036ee447201860cb78b9e71a859460de869e4aac19884037ca3d24b44",
+    "rref": "1dfa61e221fbcea45d6ce02b62623b6714574d90e5b23cc277ce9586b94ef5d0"
+  },
+  {
+    "id": "distance08009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425153,
+    "params": {},
+    "sha": "53c7263f827be7ec9fd2eb499b2b1342642254047c4b90383fe2315ade7fefb0",
+    "rref": "15bf15cff5fbc9f121ee2eb366bf65021194fe77d7596c284ce182774ee2cfed"
+  },
+  {
+    "id": "distance08010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425154,
+    "params": {},
+    "sha": "af2cebb4efd949d7737f641fd9b7d1d8f37adc54014a8a3640540be1a225aa59",
+    "rref": "e4a70a49aa85d9f43a03371cf22101fb306a8d1fdddcdef0d863a14d8134f21e"
+  },
+  {
+    "id": "distance08011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425155,
+    "params": {},
+    "sha": "3eec2f1722538f9757777f3129620aa1e7c6a79b629222466324adf6ac0faed2",
+    "rref": "256445c8b1968e0f4247d554b055e44620dc44c21fed6ab43cf00b6c25ff4b33"
+  },
+  {
+    "id": "distance08012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425156,
+    "params": {},
+    "sha": "ad2a8f61d557b0c63eeea41b148b7a1b78d6518230d6b1b831e938a4b92cc23f",
+    "rref": "bf5f8586e8ab6735e56b8f697dab277c305d2e1e8367e3e4d97421269ef6e794"
+  },
+  {
+    "id": "distance08013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425157,
+    "params": {},
+    "sha": "b3324ec522ab6807deb8050c12608017129c2335f2c888320e9c25c6e5d52304",
+    "rref": "4bed7e240a389dedfd6c23fee2deb68a97111745d31ca8b742cb99612126b01b"
+  },
+  {
+    "id": "distance08014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425158,
+    "params": {},
+    "sha": "ec17fc6e4c44ff69941323e50581ccaec3363feddcd4c5409df203af018a669e",
+    "rref": "e644c2090dced2172c1d87bc87b27d104abdcd1a82b8cd5e31dad65ba01c2b4b"
+  },
+  {
+    "id": "distance08015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425159,
+    "params": {},
+    "sha": "b843657f67a6402166d9048abb8f3b490c5b8edd7a5e86339f290881ea723378",
+    "rref": "65108192658eb8f97670a21f202e7a8fa797e49412d46469ff87bbeb51817fa0"
+  },
+  {
+    "id": "distance08016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425160,
+    "params": {},
+    "sha": "7bf553dee12d728ed55a6a8a3e403c2f533ab1122c47eb0f84b0dd531870ffa6",
+    "rref": "af8f67e5d9226e43cbb5814b898320bfdb4e54aa9823e380bb87928c9e4ec51b"
+  },
+  {
+    "id": "distance08017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425161,
+    "params": {},
+    "sha": "45ef458aa0f6a849e4be348d51d9e922b71fc2ef81004da1ac14be5f3271ec97",
+    "rref": "d9705ea30cfae7fe181c3583971154e07c5ec0c6041b0db95631db641697487b"
+  },
+  {
+    "id": "distance08018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425162,
+    "params": {},
+    "sha": "dd1e22ed7ac3f8db034dce8d26d3b22fcf9c249857c7e32f370ef9119979355b",
+    "rref": "ef8c10382044b70bb54f79fe3b591fb8a6ad2875f8618ef38096b3befaa04370"
+  },
+  {
+    "id": "distance08019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425163,
+    "params": {},
+    "sha": "8fd08a97e631e9f4331f604917d0a1ae8b5a364b32ac4cde0289774a0501b21e",
+    "rref": "0c4f8b4ddc416913f2e3f7926705f5010fc6b560764545e9d015174a1a60f20e"
+  },
+  {
+    "id": "distance08020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425164,
+    "params": {},
+    "sha": "2f0c907b92fda8e1686412a2ec018281ca794df8e15104188dfeee41c95d93e1",
+    "rref": "b280b221f2a268a017b8e476f1181ac86cc8288b937594cf48fd19a50a5e8885"
+  },
+  {
+    "id": "distance08021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425165,
+    "params": {},
+    "sha": "90d9e7eaaedd9acacdc1ddde629ddff78b05a6df674a33589090cae8d01ccef8",
+    "rref": "1cd29e36a4e9c9b6cf3970a3838045767a13a3e57ae0965d2ecc35e13243d541"
+  },
+  {
+    "id": "distance08022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425166,
+    "params": {},
+    "sha": "00d83e4e84151387e6546595e0dfb567e41ebe7c6a315d427bd64d08fd30f27c",
+    "rref": "3b46cadf36057d9526e8278109aeaa507defb266079885c121104ff866916575"
+  },
+  {
+    "id": "distance08023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425167,
+    "params": {},
+    "sha": "d806531eea93f16e83321a8205a8ac8b4f3df7567a74f02f9e4a984417d5f6c6",
+    "rref": "2c919aad2e7e56a1d97f2c57ae314ee4af241e413901e831edecb58b0b408fb0"
+  },
+  {
+    "id": "distance08024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425168,
+    "params": {},
+    "sha": "c86ee202c6cd96beabfadf9dfdead03f03f12c1a85c5cda6098ca893f4160216",
+    "rref": "3561a1c34ce14fccecb3f526d7bbc39ae9f878c38a4dbed6cac1fc0768f811a6"
+  },
+  {
+    "id": "distance08025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425169,
+    "params": {},
+    "sha": "5c3a21242b88010f25e807b456cb1a8b0d806286a8f8b7a556e11c70131c5ed4",
+    "rref": "ae84799e454ebc5212d531ddf1370967591f4fed82084e545b8765abab52e0e8"
+  },
+  {
+    "id": "distance08026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425170,
+    "params": {},
+    "sha": "e946cdf4111db5d42be3ee422bb62d0be787a5af33401258ea21b4056a2144be",
+    "rref": "8c07c9aa1d2a635f3ffe2138dd77f631b173b959d62ad2a0d8393a91f59098fe"
+  },
+  {
+    "id": "distance08027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425171,
+    "params": {},
+    "sha": "5ef0bee8e6aab6401f0cd8639960313f14c6ecf0d1ec8ac6a373a1c0255e43df",
+    "rref": "3a80d9148ad423f6d4741e384f4347e34b20cc51b83078b7f5a77d03dddf5be5"
+  },
+  {
+    "id": "distance08028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425172,
+    "params": {},
+    "sha": "67819bcacce8c6a015a57fa5a4badb22c4770cd56b83cb430502bd91f83075e6",
+    "rref": "6fbb2b00a4cd7dddd700f3e8afc48618c4aaedc4572e5606aaf5a293bf9a85ee"
+  },
+  {
+    "id": "distance08029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "irregular",
+    "seed": 603425173,
+    "params": {},
+    "sha": "0867568d32678671172abc96d76622de44787ddf6823da240a72d715c2f0e7fc",
+    "rref": "fa3bbaddc34d9286a08d31330bedca49d36fc8320684c99fd6b8c10aa16a87d9"
+  },
+  {
+    "id": "distance09000",
+    "n": 86,
+    "k": 30,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426144,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "e571660cf37c60952eca64db02ee624de5f90cb25996f44a32c181b37c2a5b1e",
+    "rref": "eefa87e574d38fff82e1a959c5446e934dfbb4c16e49c7693331df0565b4f0c2"
+  },
+  {
+    "id": "distance09001",
+    "n": 105,
+    "k": 49,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426145,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "a38abbcbfa4f966ec4c7830981a80b250dd3784d9471e2977636fea51492c4aa",
+    "rref": "396dc8e5b6852f1eb9c1ca659c9324d8d463748853d8022ea84c8c67517dfe02"
+  },
+  {
+    "id": "distance09002",
+    "n": 87,
+    "k": 45,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426146,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "fde4dcaa63a258dab3b9ffa38de6872a52acd00aeba5b3b47527b9d7ebb3acf0",
+    "rref": "ab3ed93881c58a2c14cd733bfa53531f2854ae12983fea150beab36fc5a59032"
+  },
+  {
+    "id": "distance09003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426147,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "51a70b90d66f426c19d34143c027b769e959dea545234de9c5e76621c1284e73",
+    "rref": "5c244e4496ad2d59de17836d447151620bdef171539504410fa969b24e54730d"
+  },
+  {
+    "id": "distance09004",
+    "n": 88,
+    "k": 53,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426148,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "e89213457ab54eb4139146d463d469e86f823f85cc7dce2c987e8640d623fb80",
+    "rref": "8d3b9e04f1f6ceda1d64335339bf0e6adb32df425a01613a5945b913b506034a"
+  },
+  {
+    "id": "distance09005",
+    "n": 107,
+    "k": 72,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426149,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "f0d103cd139fbb45a0a7f6d36b38a778478ddfd39323cfdfa08cdfa52c155fa9",
+    "rref": "a2a22d23f09f15c8484a141345c1ba13259c3dcf51feece2d8ec37ce665d56a3"
+  },
+  {
+    "id": "distance09006",
+    "n": 89,
+    "k": 40,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426150,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "44fe3993acec442ea75c613e8d7006e88c8d7fe9b404354a22865717834b53ed",
+    "rref": "eea7405f23206c343c0a9a5e093445a66298a6f95ca661fa6879b99452fcf34a"
+  },
+  {
+    "id": "distance09007",
+    "n": 108,
+    "k": 59,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426151,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "f0b382d9d449031c36386d2c77f1a1551d5e1d1e18aa1e72642d2b1d17cb5ed2",
+    "rref": "28ae3f1d750852d19852586dc3c6e7d2487b7a8006a2d436b76e9f521c8731a7"
+  },
+  {
+    "id": "distance09008",
+    "n": 90,
+    "k": 55,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426152,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "54205c6290c37c031ae8a41747be03ecca3b0e3e2c7a722b4637ff2a967d9261",
+    "rref": "35b3085c7dccefbaad29da2a81e380312eaad5822e3103f3639cf03408f12680"
+  },
+  {
+    "id": "distance09009",
+    "n": 109,
+    "k": 74,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426153,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "6db448d3f2fd65537707749e8d1f52d8126b24a069401ad423788c58034843e1",
+    "rref": "b4a0791d27ec0a900895e97c59579eef61c81208b3d2e1b0fbc8c2426a423c74"
+  },
+  {
+    "id": "distance09010",
+    "n": 91,
+    "k": 35,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426154,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "87c7e803e36c532250fa6fbb3b9771c4f1a83c89680686a44155afd3b9650882",
+    "rref": "fa697e929994426cc949b33300c610525d9699b4d1398e7a6a62babe5d4a0f47"
+  },
+  {
+    "id": "distance09011",
+    "n": 110,
+    "k": 54,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426155,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "d703f7bf762303a7a395306b2185ceba9790e2b277d0c7245e0e97fb9d072866",
+    "rref": "80085d210babe2b04f0bacd3f40556722918e31cc6d981dafeabdf4b8f9a46c9"
+  },
+  {
+    "id": "distance09012",
+    "n": 92,
+    "k": 57,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426156,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "bce0e60595e66ade805c38b1d812659663bb55eb8754d190e2e8682d44a9ca61",
+    "rref": "1c1b9e5e44b98271962577f41ee3e4d86aeb7ce3efa595b752d448c325e2cc16"
+  },
+  {
+    "id": "distance09013",
+    "n": 111,
+    "k": 76,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426157,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "a1390b5e8c57cd8ed13c21dfc173f94539b88b91219ec83364b2b597051c23fc",
+    "rref": "b3ed0d2ebb6c064bb3486fcc534c04bf7dce4377ffc757cba28fba56b60961ed"
+  },
+  {
+    "id": "distance09014",
+    "n": 93,
+    "k": 37,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426158,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "3e50d2f3896b12c5ac22722791d6ea42d6940e56296fa94896da3e0d4829b17d",
+    "rref": "da3d4ad2553b9fdc2c066a622d5a2fbb6fc59e70289037474ed4831e78689eb1"
+  },
+  {
+    "id": "distance09015",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426159,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "8d7ee7ad5b2cd48c524800bf5bbe90244c150efda75a67bf55ff66b728eb1460",
+    "rref": "780c4787bc8e73e3fc89f70d62c41b7aa1efba0cd7edfeed6078ab8284341df0"
+  },
+  {
+    "id": "distance09016",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426160,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "1765e8b79c9d1549c2ca5d12f16cd54d7421d7e08ac2ce37f675dfb2137eeed8",
+    "rref": "c9b31f7e3db31ba9a6f9d0f37c9a51c5e483d59b49aff2b8e0efc9926193d8be"
+  },
+  {
+    "id": "distance09017",
+    "n": 113,
+    "k": 64,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426161,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "11074fc157f246b78a5737aaffd6f260c14506956e713655f48e608d07f45dbb",
+    "rref": "a092b00d6019511f6c1205394e4156fd2a20cd68be6444636cb0c2ffd2ae89ff"
+  },
+  {
+    "id": "distance09018",
+    "n": 95,
+    "k": 39,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426162,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "af436c15b681e8beb5c79797b8c8ab4a313ccedfa35141baf72d553a256b98c3",
+    "rref": "64256bf2e56f092e01cd2795a6ccbeb0287a6a43540efc539dad0b2bcf061822"
+  },
+  {
+    "id": "distance09019",
+    "n": 114,
+    "k": 51,
+    "r": 63,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426163,
+    "params": {
+      "bch_t": 10,
+      "m": 7
+    },
+    "sha": "3ebe4cb34ce67635ddb5b9122d979106d038138864df7990f6162911bf223703",
+    "rref": "ff5fcebcd046077ce27ea357373d853759d4d28783d641ff6f4378a9629ba982"
+  },
+  {
+    "id": "distance09020",
+    "n": 96,
+    "k": 47,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426164,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "36b7b45166825d8f541aebbdc8bc28e58eee96b096ce6ca00841947eb721847b",
+    "rref": "c378cde093a2fa969c849ce3791c50a7108271150473921895d9a36a1957c7ff"
+  },
+  {
+    "id": "distance09021",
+    "n": 115,
+    "k": 66,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426165,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "5767fa7b46e1d514bc9f544ec6bb187014363474dc96e48cae577cb8ed08f7f9",
+    "rref": "2b1511e7727edd04402b3780a39f4939fc63c7906e1155aaea85b6cb98a0dce9"
+  },
+  {
+    "id": "distance09022",
+    "n": 97,
+    "k": 62,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426166,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "2f428c1b9501824f0060b5e022c1d3ef302d73083f779078d6bd65ab472cdb9c",
+    "rref": "371eac12b0c3aa1f6bde0898c8495c5df2f243dc5e991e553629e24b145ed5d1"
+  },
+  {
+    "id": "distance09023",
+    "n": 116,
+    "k": 81,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426167,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "132bb22c4a958f7d95d4a0f6418298a47b58b502220044c35373733789c48c1a",
+    "rref": "adb263e3f13bbc57c082fd4efe2938aa5d68d4344de21f7bef5924193a42bf7d"
+  },
+  {
+    "id": "distance09024",
+    "n": 98,
+    "k": 49,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426168,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "ccda83a144df018ec3d27146d27c5bfc1b4d7bc7c5e039ba8ffe3806d2400da2",
+    "rref": "88db95e70fe654d343024c0ee16465637968fe501e367680e9dffe14899e3292"
+  },
+  {
+    "id": "distance09025",
+    "n": 117,
+    "k": 61,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426169,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "3c0dd7945bbf055ab5b939d45ed173477db9775706855650d5d36bc5c0ac837e",
+    "rref": "bc0ffdf42cfd7dc6d750ab65793a45a46e3ca7be5034dbb672e5929c6bc0c7ec"
+  },
+  {
+    "id": "distance09026",
+    "n": 99,
+    "k": 57,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426170,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "7412ec422b53e9a38925199575d2b2011c389b857b02e41f510b0568244382d3",
+    "rref": "3a9ef6a0abb7f008694aae334a13166eb43ee820a4f165a87c12351d3e2de5c8"
+  },
+  {
+    "id": "distance09027",
+    "n": 118,
+    "k": 83,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426171,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "7e652ffdad6911e7be05184caab20cfbcde2a8e101181e13c7babe6452a7d37b",
+    "rref": "08d15fdbe47afe5a083119f69cfa2c9efca73225756205f3fc273f4412d3f76a"
+  },
+  {
+    "id": "distance09028",
+    "n": 100,
+    "k": 44,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426172,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "db14084ba4d4973635ab9b49cb4379190621736f27e2d19c4fbe5e3518297d1f",
+    "rref": "01573824af27bc772fd2d1ab2911995221899ddfab9362aa16e01c41dd325237"
+  },
+  {
+    "id": "distance09029",
+    "n": 119,
+    "k": 56,
+    "r": 63,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 603426173,
+    "params": {
+      "bch_t": 10,
+      "m": 7
+    },
+    "sha": "c2a30099c4dbee4cfa8681d8f9fea31c655eed588e27c20605c2f356b92cfaa0",
+    "rref": "908e3ac72b7cfe6dc5b1829c941598eac3b219fb821ab78e5858f9fde5f582dc"
+  },
+  {
+    "id": "distance10000",
+    "n": 85,
+    "k": 29,
+    "r": 56,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427144,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "b1b3af7d40df008911db31d2aee0c529b3e26d2b0cc169f5463a79fdaeb35ac9",
+    "rref": "08eb8e04a8514565d150ac43c0f0ffb4ae1a4673e8d82a3faed2b7b906d090da"
+  },
+  {
+    "id": "distance10001",
+    "n": 102,
+    "k": 64,
+    "r": 38,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427145,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "80ec33d4dd6248fdebd325647cec258c5919a71e0b815f6b84a3a6839b3bdc85",
+    "rref": "ca4fbf37dd072844bfd5526e5b02e6fb622305a24fcbd83724012a79fdd53ea6"
+  },
+  {
+    "id": "distance10002",
+    "n": 119,
+    "k": 64,
+    "r": 55,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427146,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "5dc80450691ad2f4be3f539a1b242780e305ad06fc4354ddabf845f310d10aff",
+    "rref": "e0ded1a8409b14e919468e6a0eafe9293e3260e0df75bf59c965bf8248de7275"
+  },
+  {
+    "id": "distance10003",
+    "n": 99,
+    "k": 29,
+    "r": 70,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427147,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "7e04ddc6a8c121981aeb8cf568afc42836f75688eea8a0e8db0ecc248856d737",
+    "rref": "58c600b54c2f5069a2f548d1b40d9df996a597099820ab038bc4bc3692d65a30"
+  },
+  {
+    "id": "distance10004",
+    "n": 116,
+    "k": 64,
+    "r": 52,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427148,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "59f502b4cdf52897fb319f3beb2e47316cb8ea76dc46dc246e59dcc326f4e069",
+    "rref": "35f96be7d0271c60ef47056ae882266db0f3358f1c5d87979ae548480b30540b"
+  },
+  {
+    "id": "distance10005",
+    "n": 96,
+    "k": 64,
+    "r": 32,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427149,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "495f65cb406a9a2f8fdbb1e138842307be45fe4304a516c61c4dc5bf1f56af2a",
+    "rref": "c9f0cbec0cb7e8e7475876c0c09deed22bd02f9a113c86e28b8acbb60df886f9"
+  },
+  {
+    "id": "distance10006",
+    "n": 113,
+    "k": 29,
+    "r": 84,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427150,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "d111ffe9bc88f4a0a386a2e0e3d4cca3faaf732a82ebef28f3fd12b95e9c4334",
+    "rref": "733be98ef9577e75a5838d221d8fbe604cd5c6cc7d72a91270fb70eabe417bc7"
+  },
+  {
+    "id": "distance10007",
+    "n": 93,
+    "k": 64,
+    "r": 29,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427151,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "a374960e7271b1600b9cbbff1382993de73a6b0d1b44110a85d82862a0789c11",
+    "rref": "cdd6a14faab4585618c774c3b85328bd0ec1403b68d119abff08cb1ac80bc501"
+  },
+  {
+    "id": "distance10008",
+    "n": 110,
+    "k": 64,
+    "r": 46,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427152,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "f9a4e53b15b2d0f544f7b1603045dd55a06542fe628a2183b587507a73208ef6",
+    "rref": "991a5374cb7420efb40716b2c0a1532ab72eb3d3c9052227ff9d4141fb94ff19"
+  },
+  {
+    "id": "distance10009",
+    "n": 90,
+    "k": 29,
+    "r": 61,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427153,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "bd19e81c60c6575c1ba026cab3666ee7f13e0314de6b4bdf92b8865aa0f9f218",
+    "rref": "7b94643f64ed21e07f7f604b44114b9be67f1de5ba70740d9d656406c8fab588"
+  },
+  {
+    "id": "distance10010",
+    "n": 107,
+    "k": 64,
+    "r": 43,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427154,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "559a467b6dec7105ece28219871929169370464db68af2b70848c00ae94cd7b6",
+    "rref": "40f079bc81af82b01521063da5bae6e97a977a304d108605b19dc9497b607b17"
+  },
+  {
+    "id": "distance10011",
+    "n": 87,
+    "k": 64,
+    "r": 23,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427155,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "7598f171847403479e1f8855f32c439d9fec12900cd4f20e2d878a130361c414",
+    "rref": "5139b59843ae5b947d1e538438bd4ddfbe938e0ea0e10eb2d4b0fba96bb2ff64"
+  },
+  {
+    "id": "distance10012",
+    "n": 104,
+    "k": 29,
+    "r": 75,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427156,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "8d22c194dc33b50473646efada3b9232ad4a4733d60dc275bbbb5fa307dfcf14",
+    "rref": "c6cff15648b3599b78d7b81acc1908dad323136edec2c18bf3fee4870b261635"
+  },
+  {
+    "id": "distance10013",
+    "n": 121,
+    "k": 64,
+    "r": 57,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427157,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "8ea72d997c12a8f9fa3e9ea985365475faed61610d4cb88cdde9153dc1cfd459",
+    "rref": "c7f9448e8c5b87760944ae628c2a0be63fd6992866eedd34374265b150fd6724"
+  },
+  {
+    "id": "distance10014",
+    "n": 101,
+    "k": 64,
+    "r": 37,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427158,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "ef85fe9ad56f965ca38974215b8bc22ef11b1bb512d31e9f34304136c993342a",
+    "rref": "ff71b501c7d1c8627a5aa57fa6885d56eb6dadc18087a8ed385c65114a43dec6"
+  },
+  {
+    "id": "distance10015",
+    "n": 118,
+    "k": 29,
+    "r": 89,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427159,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "51a2bbf17e9d17fb4689734cd4f26d1a0de45a04c7759b0bf2726c6b29e65173",
+    "rref": "884c8546f010d2f31003126db5b02681a6c2799119c5c97aaef44224a403b0c4"
+  },
+  {
+    "id": "distance10016",
+    "n": 98,
+    "k": 64,
+    "r": 34,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427160,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "9a8fb3cf6f39160e7a7f03fc1458b4f46e7066006a65bd70889f223e9000f813",
+    "rref": "df7d269b8f981894ed40db9821ffd29bb5d275df9c93af03f2522d12ab001e24"
+  },
+  {
+    "id": "distance10017",
+    "n": 115,
+    "k": 64,
+    "r": 51,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427161,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "0137302d0b6a650e6ddb395deb918d9b4209a1c3b8b96e82a9bed39509445243",
+    "rref": "768fbfdfecf6cb9e1b67f5581b69966cbcc92240dcdad16c25def0610d5c5b12"
+  },
+  {
+    "id": "distance10018",
+    "n": 95,
+    "k": 29,
+    "r": 66,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427162,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "9f669b543da56cd2c5c9df304b21743d42c792546805ea7bc8d2435b766c919d",
+    "rref": "bcab0fe2d1a6686ea7083483d654b09dc9b276cb227e70d6975bccb96fa66b05"
+  },
+  {
+    "id": "distance10019",
+    "n": 112,
+    "k": 64,
+    "r": 48,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427163,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "511e255633e9b618f8917fed2bccea8b786b0266907209740ab7e23083e34734",
+    "rref": "6b24198dec026587d7455985a288124813908b58828f4ed8a5eb8ccbce3f6616"
+  },
+  {
+    "id": "distance10020",
+    "n": 92,
+    "k": 64,
+    "r": 28,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427164,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "1465d6b6798a98afb6163b54693c03ceb8233b5c0985e2de0886a447a2570432",
+    "rref": "d38fdc2ba33a77f3a8bbc2f15099966af2dbca70e555721cd9d41c9da891991d"
+  },
+  {
+    "id": "distance10021",
+    "n": 109,
+    "k": 29,
+    "r": 80,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427165,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "bee324edb36a3faf063a07371f0544d82602db9d34ffbec3c0568de98993ad89",
+    "rref": "61a35ef39967ab1257b8186fd50665fd871538a4a2364e0d7aeac69ca1ffd658"
+  },
+  {
+    "id": "distance10022",
+    "n": 89,
+    "k": 64,
+    "r": 25,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427166,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "9f7d219ab0e0dcd5dd5c22dea668377dde0c5c80e64c2949d7c51e496cde7e17",
+    "rref": "44f1b415f64241769de0e69dc788c8f57ddac674a6ce9e535aceb0ba564138fa"
+  },
+  {
+    "id": "distance10023",
+    "n": 106,
+    "k": 64,
+    "r": 42,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427167,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "3424ced729aa4f7f946f3a801518910bedf35090a95a6a7350671e44a4b1aecc",
+    "rref": "a09d28ae31df494cf07eb3e520591264d1b6efa1e072dd383a3b094e4b04835d"
+  },
+  {
+    "id": "distance10024",
+    "n": 86,
+    "k": 29,
+    "r": 57,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427168,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "d7eb0d3d104c9c6e5a82380e8551e899a2ef0c3553d349d6f582612229403121",
+    "rref": "40953d9f527169e21c3253e4bf1e3a0f896331bf6df98acb5e3f0f477482c7ce"
+  },
+  {
+    "id": "distance10025",
+    "n": 103,
+    "k": 64,
+    "r": 39,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427169,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "85e0608d0fd5096fbaded4fec16361305a045cd5f63a5dfe63c0f7bdd2721ad0",
+    "rref": "4624066d6b9601b7de52172d337d9dd9dddfba22450a31e3fdde40bb92ef1010"
+  },
+  {
+    "id": "distance10026",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427170,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "62ea2848e070cf999670ef60b3286008179d061865c07fda94a5a503f2e0398a",
+    "rref": "417da8dd35b804b504ea9df9633b8a939befb7a5021a0078f6e0c8bad5aa6af5"
+  },
+  {
+    "id": "distance10027",
+    "n": 100,
+    "k": 29,
+    "r": 71,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427171,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "0f737f1a3a68fde9dc1b180a9e2649b36df144d8f401a8bd8790fe9d12239d81",
+    "rref": "f55c899288eef14714278379704955319dfcbf5d471787e3b22dda579539f29d"
+  },
+  {
+    "id": "distance10028",
+    "n": 117,
+    "k": 64,
+    "r": 53,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427172,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "d3ea50355451289fc42f7449d06826513f3285644644b95bf8edddac7cc6c934",
+    "rref": "f78a176c3997e3f3a42b19ff2fa2b5e71460ecfd12e59f57198b38963218004c"
+  },
+  {
+    "id": "distance10029",
+    "n": 97,
+    "k": 64,
+    "r": 33,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 603427173,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "e46acdb30afac8b5e40d078ba65941b734216a3fa5cc9d2fbe74544765d08eff",
+    "rref": "77a17fa8f597c5ab45e17229c0b5bb6411d34925267489d25c6c5e52f41db8ae"
+  },
+  {
+    "id": "distance11000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428144,
+    "params": {},
+    "sha": "f9dbc02ee2ca2230f116ffaebf0185d6cf005f4b836488486cdc182e726d622d",
+    "rref": "f9e050bedbc1d0812a08a914e3f7f2be96abd988f64364638bff885c4ea6c377"
+  },
+  {
+    "id": "distance11001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428145,
+    "params": {},
+    "sha": "332279da6a2b00acae91fe3673386ef2805c076a834db9bb99c1672c9a78195e",
+    "rref": "34dfaa6bb741c027681ce84dcdc4694f505266c51fb5e818dbb457968caeb14a"
+  },
+  {
+    "id": "distance11002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428146,
+    "params": {},
+    "sha": "a534810ebd51a18416418cfb776344d0a3c835e50207f41afa4738ff9e8c1b0a",
+    "rref": "79f9951f3c7378477068bc214744a89223f90eac591e635271ab81c7f34c7fea"
+  },
+  {
+    "id": "distance11003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428147,
+    "params": {},
+    "sha": "2718c1d1c186c11a272b2fd0a0ef9c660c8422bbf9c1d43c36da66c7128958c7",
+    "rref": "0b1dc50e5262c92ec15500c3815671fd8d48a13d4c2e111ff322fb020aa09b18"
+  },
+  {
+    "id": "distance11004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428148,
+    "params": {},
+    "sha": "821ce8f445c167d9d8dc815affdfb14e3225ee4798c7533a28ec6d696815d3b8",
+    "rref": "673d9179564f43698d64844cdc22f03682f2d6af95cd528ce119f44e20400708"
+  },
+  {
+    "id": "distance11005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428149,
+    "params": {},
+    "sha": "0ca93dcb0acfb05521495a4c5ab4793f8484f8ae5620955a763117eb364024af",
+    "rref": "52141f313aa9113a0f3cbeeabf6faa72cdd74c1501b0aa24256002bf1801eba3"
+  },
+  {
+    "id": "distance11006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428150,
+    "params": {},
+    "sha": "13d307dc63b91cf95faf3826fd562c836f2bd4052e39bf43bd6559f595086376",
+    "rref": "d6c179fab392095f42925cb3333a89996d38e54b0478e472523d71aedc3a2193"
+  },
+  {
+    "id": "distance11007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428151,
+    "params": {},
+    "sha": "7dacca1512133ce21cde1f9b85cf11a4c9ef72359c2ab755e8593f1fb122a41a",
+    "rref": "1e9da8ff77a70e63c24865db63c97660a897765a8ffc7c36bd4eb380e61ef034"
+  },
+  {
+    "id": "distance11008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428152,
+    "params": {},
+    "sha": "90dd66c17577e63cb9c11433734c5da559c25e57155a9e7c5ac02faa1a76f3e2",
+    "rref": "a407d2c9f6893fced9b9d20569de42ce45451bf36c169325c5c55566d796f025"
+  },
+  {
+    "id": "distance11009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428153,
+    "params": {},
+    "sha": "fcd6176da34a3523206dcad486a9f7074c3ff95e9b2854c41d0ff90a6678991b",
+    "rref": "f69d44b88e4b98347eb560b36c7b2dff555d3fdf4a8b2862e52e80482f708fb8"
+  },
+  {
+    "id": "distance11010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428154,
+    "params": {},
+    "sha": "df35b1151cb0588db133b8509b5f2baa04bf9a769e2bf914b906799b79963f0c",
+    "rref": "7534beb1572e923cb228112552b0886a6661c7c47f9d5196914ddffd8e7a997f"
+  },
+  {
+    "id": "distance11011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428155,
+    "params": {},
+    "sha": "809f97ee18b351b5eeb952c1ca8c7d6157903918fbe05f1bbeec4d6e30f8ed9d",
+    "rref": "528e6e633a3a06e6be28a1ae3384ba8a086dcc8f62e45387248ed91dc8f21c0c"
+  },
+  {
+    "id": "distance11012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428156,
+    "params": {},
+    "sha": "4b91ca20e78b4f127387891425c7c27d7c9154172502f8d2b1fc1e19deb7a392",
+    "rref": "3dcd48be41d9f1ec084dce2eff076704ef22ca56aee24341fb2b74ad9b57a5b2"
+  },
+  {
+    "id": "distance11013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428157,
+    "params": {},
+    "sha": "447e82f5aa3e4fccda339964aa58735dbed108bdc8a050903f7d9e858757519d",
+    "rref": "be870bea7a532a6c527d9389597822d4ef2bae1ef2702b13d69f4d31523dfc3d"
+  },
+  {
+    "id": "distance11014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428158,
+    "params": {},
+    "sha": "70642de2edb0b9e6c15340ef22cbd1940dbb83b1ae6302d8b6a06ca872d6d0b9",
+    "rref": "f84de9db282509ba89e7bf8c415f71c948203aad2b5735d861f48d28f6544250"
+  },
+  {
+    "id": "distance11015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428159,
+    "params": {},
+    "sha": "48665ca79f0edac177245361f262b587accd100d4f9ed406a96c41bd01c8b163",
+    "rref": "a57aae618f1d240e6f76bbc463d4b33c31f526910c98876b544af3d446fe1757"
+  },
+  {
+    "id": "distance11016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428160,
+    "params": {},
+    "sha": "2c1cb8c6473f50096c742edb6da77590e39028489fa242ed7a5feb4a95a96229",
+    "rref": "2b1ac54f1e448825341262d990f711c47bf2a7e11240672eeed5077b43dbfffa"
+  },
+  {
+    "id": "distance11017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428161,
+    "params": {},
+    "sha": "4c85590f4f2f510140383180c38619abe97a767fd4308a0a74fe7c8d2c99260b",
+    "rref": "88c25a977ce4ec00b32529c03693b8e58795dea5b607219ddd37d32fa57a9ed3"
+  },
+  {
+    "id": "distance11018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428162,
+    "params": {},
+    "sha": "1da7a1a0a84c7b71608228e324e0c6194737ab5b6e09c87e1a62c8f3bd8473d9",
+    "rref": "8ae55931ced7a266ed0d4e8a6126f2506c5938439168293f3edbf18b72702225"
+  },
+  {
+    "id": "distance11019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428163,
+    "params": {},
+    "sha": "17bb00d50c0455a94f2e47d3976e1051be199b03ea8224921e087d0d2d340b8d",
+    "rref": "48f02cf0eeab6e693f4ee336cba4b35e390d56171f623ba37840f620a5ecdff2"
+  },
+  {
+    "id": "distance11020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428164,
+    "params": {},
+    "sha": "59ee41ed59f616886d374314b398495bf4bdca5bb29e02f1556bce54a82bf0f4",
+    "rref": "22949d87b0437714f470ffe55a205c10f99971efd94aa1474407c5b59fec9d2c"
+  },
+  {
+    "id": "distance11021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428165,
+    "params": {},
+    "sha": "d8a2d1d4446687ecf51c776b3d0bafc536ad252c0bb21635c90d0619ffb37858",
+    "rref": "b9466afd9d0f959b15ccc1bcd09d495cf71c8f91f4e58e78b25ef74f2070e971"
+  },
+  {
+    "id": "distance11022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428166,
+    "params": {},
+    "sha": "46e90cff152a587826446a1a87f24a1a48656c5f011ccdcc7049860452971a12",
+    "rref": "f3b731cbde86a1fff9ed73c3d2626b40866225cc027b98551832d8ef49f2af98"
+  },
+  {
+    "id": "distance11023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428167,
+    "params": {},
+    "sha": "255d8ccbc355c434227f694054fcdb00c440a7b697760834441066081e0c6edf",
+    "rref": "ceaa4e5f2c0200f5aacdf1ffe4a3a8d6d48ae30c30fb5816a45325a99a1cf877"
+  },
+  {
+    "id": "distance11024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428168,
+    "params": {},
+    "sha": "c852daa6a81b73a402da180ea3afcc05600360ebe6b7fadb3ab9cb5170d52d64",
+    "rref": "dce8c049986029f0a72f96858a7ab1435e1c5549f3e3426bb3a80c953950118b"
+  },
+  {
+    "id": "distance11025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428169,
+    "params": {},
+    "sha": "d6af124506458626d12ca1b8810925aef71fc8e94fd307e40c84afeb8f2a32f4",
+    "rref": "64a152095bfc09d26b335f425233f62f48aa450348773c2052f342c1f883ea2a"
+  },
+  {
+    "id": "distance11026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428170,
+    "params": {},
+    "sha": "c718be859b8f960b672976154064d26097374d105691dc79014f3ae4087046b4",
+    "rref": "22482280d08bbd3a09939e32028f99176de4db2e035ebbcd69a23be5cdbb070c"
+  },
+  {
+    "id": "distance11027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428171,
+    "params": {},
+    "sha": "729bf2da6ee65f2cdaabd970655ac95fe536498d0fb75599952adc80dbd89200",
+    "rref": "cab6609ad743274e40a60cbf60911dfffae4c5eb0fb5f56ddc0214fd90dfb5bc"
+  },
+  {
+    "id": "distance11028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428172,
+    "params": {},
+    "sha": "4c972cf82035ce8bf36f5d605247ac38c04f55f461960362a57ef3d40a3b86f2",
+    "rref": "dce864c36f704cf24a0f5c2680436d9a66827002992e12a464bf9a15fa88ac88"
+  },
+  {
+    "id": "distance11029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 603428173,
+    "params": {},
+    "sha": "d7e6061ec203a60eed69c9dcde28782e69c8090097d4b0bc685e182bc90c7f73",
+    "rref": "cf1215827d435c133725e607d5906d25f178c2433d80036a2db9f94cdc0e3174"
+  },
+  {
+    "id": "distance12000",
+    "n": 84,
+    "k": 30,
+    "r": 54,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429144,
+    "params": {},
+    "sha": "9e1fad102a3945259b147cd71a313fc382b46e1f4dd4a9b0abb0b9feca0028b4",
+    "rref": "91d8d2eb89510937b5dc5894efa028e36190d54cbcb0b00f4d667b13a34ce11b"
+  },
+  {
+    "id": "distance12001",
+    "n": 86,
+    "k": 35,
+    "r": 51,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429145,
+    "params": {},
+    "sha": "e96e791a0390173943003c4cc50b4b805003ec35664b1fcdd46178df4959e799",
+    "rref": "cd46520405ca787ecc3e82afebe52d7c00e105cb04dd00cec20b9be438c712cd"
+  },
+  {
+    "id": "distance12002",
+    "n": 88,
+    "k": 42,
+    "r": 46,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429146,
+    "params": {},
+    "sha": "699f181ba56466248a20bab942ad4f2020964dabfacff05d7b95da385691df9b",
+    "rref": "6bd03c09d5137906bc26eeb67798c167bbab71191fbc3db995ef2a2c10cb20bb"
+  },
+  {
+    "id": "distance12003",
+    "n": 84,
+    "k": 45,
+    "r": 39,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429147,
+    "params": {},
+    "sha": "b4265e2f0b70ff181b17760146cd4201092fba8dc801ad65781d5dadf4ce7233",
+    "rref": "ee61538fb4d3bbd3e783d2766ef643381b5476fdbe0c3ecfc673f1bacd386f2c"
+  },
+  {
+    "id": "distance12004",
+    "n": 86,
+    "k": 52,
+    "r": 34,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429148,
+    "params": {},
+    "sha": "87e05da7210dea04f7ec9546de6049130b49c2a29ab440c26b7ae198f6184186",
+    "rref": "b343fae943623925d17504294ba1b249d2c4b6ede0cf1191c9dc76c12a822a93"
+  },
+  {
+    "id": "distance12005",
+    "n": 88,
+    "k": 61,
+    "r": 27,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429149,
+    "params": {},
+    "sha": "ca13c763602257ac1cb122edf8e0a73a86e989f6d6e52c5d1ef9300f53d8d6ba",
+    "rref": "e4eedcd141e44a3760c4ca5b444809dadae20e30c7095b8bfa9b7a5581680edc"
+  },
+  {
+    "id": "distance12006",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429150,
+    "params": {},
+    "sha": "e580a69453b3239a43cc37cb38b83889e0b0011e9d41a3c6721706e2be7b4ad7",
+    "rref": "2060e9cbc352d788a84f10d3a3aa929413910d05c592a2dca1e86c5cfe1b9ac2"
+  },
+  {
+    "id": "distance12007",
+    "n": 96,
+    "k": 52,
+    "r": 44,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429151,
+    "params": {},
+    "sha": "1f33385a170023d9100991c056d37bc20e3c0b36c231bc7acde86f6f64cbb991",
+    "rref": "9676e3772b577b18b8301e7df01ba93cd6eda198d61cfbc3cf661aa7711cdd7d"
+  },
+  {
+    "id": "distance12008",
+    "n": 98,
+    "k": 59,
+    "r": 39,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429152,
+    "params": {},
+    "sha": "995e6ab386868712c790a2d4fa655389ec52db361db3d1dcd0a079e8c3f46555",
+    "rref": "d5902adee1c759c5e9a68a7a6fd6fbc1dcf2750e9a06b68765f0fff4ea331ca2"
+  },
+  {
+    "id": "distance12009",
+    "n": 94,
+    "k": 65,
+    "r": 29,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429153,
+    "params": {},
+    "sha": "b560e901bc1a6e9d8e517e463af526a7155bbcca627359fc9398eeb642278e9c",
+    "rref": "73617e6623e850fea6b870106260fb4297d3b86f2c817cbea3d88bbb09721f6b"
+  },
+  {
+    "id": "distance12010",
+    "n": 96,
+    "k": 35,
+    "r": 61,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429154,
+    "params": {},
+    "sha": "73de824ef8dc3ed4ee985eea4362fe924bbac87314967878f1b17ac6f96f6797",
+    "rref": "c96ade12e12761c56c74bb2395357df17b1cf09719028759416753aa369782a4"
+  },
+  {
+    "id": "distance12011",
+    "n": 98,
+    "k": 40,
+    "r": 58,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429155,
+    "params": {},
+    "sha": "18dfca9d826f2ac686bff1ab2fc37bb8436f323b777ce8bca11ea8e061b2e0dc",
+    "rref": "f678811323e3a8839393e2e650cad6a1be3ba95eefa90dbeff61d7a8964c433f"
+  },
+  {
+    "id": "distance12012",
+    "n": 104,
+    "k": 62,
+    "r": 42,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429156,
+    "params": {},
+    "sha": "a61d0fffaea217d7dc748eb429d1f0a2e1d4e1261e217eae7454a03daf4ad49a",
+    "rref": "aa763dfbe9f55910e63b8c177d2836cb4f46ecf0112e7f573250e45d4caef460"
+  },
+  {
+    "id": "distance12013",
+    "n": 106,
+    "k": 73,
+    "r": 33,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429157,
+    "params": {},
+    "sha": "c790246bcf7b5312bf1110e112978f726f39b9fdd0b4b677591b478bb04ac746",
+    "rref": "5d4dd81c7d497dcb8bdf35300ff5487f3168a9342119c40f1a6c7e3eb15e429e"
+  },
+  {
+    "id": "distance12014",
+    "n": 108,
+    "k": 39,
+    "r": 69,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429158,
+    "params": {},
+    "sha": "dc5e9fd449aa9ac84fc5d84f99c0c92949df06da8079ddc6e8f260ede3764728",
+    "rref": "ad0e89f525ebe9d31bc2aa7049961e7f25cc9b3559595d9cc03f0be4571c1623"
+  },
+  {
+    "id": "distance12015",
+    "n": 104,
+    "k": 43,
+    "r": 61,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429159,
+    "params": {},
+    "sha": "1f2835ae0e4c170236712bcb401bb2332bc0741b1c3668763596527d279448c0",
+    "rref": "e3ba76a181ad5fca86dfb1aa59227a7a585347dfd6af64fc8c623939cc5fa361"
+  },
+  {
+    "id": "distance12016",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429160,
+    "params": {},
+    "sha": "3dd53fa7c93b946118c9865b5eb1938ddd072d41eb9652b9c684ac3319dce57d",
+    "rref": "11befc7d4a210b4f8365ad2027838cc3b0daafd140392ad54ee603862ead7378"
+  },
+  {
+    "id": "distance12017",
+    "n": 108,
+    "k": 58,
+    "r": 50,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429161,
+    "params": {},
+    "sha": "28e02948ee55e6effd3133420059dcb1b6543588aa30025d1d2a21e821a6463d",
+    "rref": "2c2a7deedf53c98062123741bcacd3ba92a72055f6bbf8179e4511bc23175280"
+  },
+  {
+    "id": "distance12018",
+    "n": 114,
+    "k": 41,
+    "r": 73,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429162,
+    "params": {},
+    "sha": "657e6a78d9fea8e11e99ffe307957d3306fda44fba08d5f7a0542508c61f7752",
+    "rref": "ebd0e7d5a2c04e0e68ad2ce7e2006eebb3099b88fd5c525e02a55ef5a1435f8f"
+  },
+  {
+    "id": "distance12019",
+    "n": 116,
+    "k": 48,
+    "r": 68,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429163,
+    "params": {},
+    "sha": "7ee632c49f1cf12c7d53cec21601040a5435839faaac19a425a345b7686c3392",
+    "rref": "a248a0d2906bc7c7aa059f1a12f33127aa65b82204e0d183ce609dea66b30328"
+  },
+  {
+    "id": "distance12020",
+    "n": 118,
+    "k": 56,
+    "r": 62,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429164,
+    "params": {},
+    "sha": "b705018fa4935bc77aebcce39fed9dacb30713a2ba152e0e6e3e1f0d87d559fd",
+    "rref": "209458bd5a0132d8d22417a47ef9838aa0939b488c59566393a1e959a666f178"
+  },
+  {
+    "id": "distance12021",
+    "n": 114,
+    "k": 62,
+    "r": 52,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429165,
+    "params": {},
+    "sha": "c9af74137de18fca50b2b50c83028ce087922116f77ce68ef6b1cfbb02ddb9f5",
+    "rref": "6e646d15d6fe72b4f92b45ce5741c27791343c114853bf1646eb877eaaa6752c"
+  },
+  {
+    "id": "distance12022",
+    "n": 116,
+    "k": 70,
+    "r": 46,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429166,
+    "params": {},
+    "sha": "8627e6ebfedf6552fc9fdf4a662b34aaee8db0175b4b1b2b793d05c7dbc0c735",
+    "rref": "04f23d66898c13fa0172ece0a3d5e3516405f92174d03b057523b9d186b87713"
+  },
+  {
+    "id": "distance12023",
+    "n": 118,
+    "k": 81,
+    "r": 37,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429167,
+    "params": {},
+    "sha": "6ab6654554207100a4bbf91fb1a0cbed2517801489f24f2adcfb51dfde628aed",
+    "rref": "7af9edc1f3966435a1e21ee4d7dad0f7d1c0da58854e48eb3ef8f5e4715df9d2"
+  },
+  {
+    "id": "distance12024",
+    "n": 124,
+    "k": 59,
+    "r": 65,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429168,
+    "params": {},
+    "sha": "53cac0d07928c29432442d58648d6e1e1a756080270388d3cb103e68008ff546",
+    "rref": "f1fa918093f38e76c41f77715293d9b577b52235c42ef3701aff4f191687dfe4"
+  },
+  {
+    "id": "distance12025",
+    "n": 126,
+    "k": 68,
+    "r": 58,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429169,
+    "params": {},
+    "sha": "60334094a26a35884804374d08cdd2d1ae1066e8adbfe7f5d844093f50f04ef5",
+    "rref": "50af14a6c63efb6bc6e4546093312f624bd13348875b290a531d6ad8b8757952"
+  },
+  {
+    "id": "distance12026",
+    "n": 128,
+    "k": 77,
+    "r": 51,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429170,
+    "params": {},
+    "sha": "77553db5d3eab65dfc071029ebcb94e8887921462561bfa720301259ee77ea99",
+    "rref": "0bee2862f5b77443dee089b2ed6004f38c0f475ba33af44eae307b835922f26b"
+  },
+  {
+    "id": "distance12027",
+    "n": 124,
+    "k": 86,
+    "r": 38,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429171,
+    "params": {},
+    "sha": "dd3ca6b27986e270958c90186003ff123f044d4688bbcb02e1074893af9a820b",
+    "rref": "1c4bf4fb1dfc159ea25349b4d89f16fdb1f7f8e59580fc6f2c5ae565a07e036f"
+  },
+  {
+    "id": "distance12028",
+    "n": 126,
+    "k": 45,
+    "r": 81,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429172,
+    "params": {},
+    "sha": "59b82d7ba89b81c2a3b494c600eff48cbc019bb522f532ce15f0b3ef1528acea",
+    "rref": "98757d6e88f44d4342dec17bf73c0be8c7ad486a3a009d973b4c80f6021b3d3d"
+  },
+  {
+    "id": "distance12029",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "repeated",
+    "seed": 603429173,
+    "params": {},
+    "sha": "497936988989c018cb5c3d709d09d73dd590d0541a89040cdddaea1e22aff545",
+    "rref": "0d39b8a8adff6ee8bdc5d6ee9de305f8b7541b143167822dd44649a73a0ce386"
+  }
+]

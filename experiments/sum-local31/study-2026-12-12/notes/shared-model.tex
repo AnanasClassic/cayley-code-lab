@@ -1,0 +1,55 @@
+\section{Complete classes and the counting bound}
+Let $G$ be a fixed nontrivial finite abelian group, with identity $0$.
+Let $w:G\to\{0,\ldots,M\}$ be an integer cost attaining $M$, with unique zero at $0$. Divide the costs by their greatest common divisor, so that the span is one. Write
+\[
+  W(x)=\sum_{j=1}^B w(x_j),\qquad
+  \cA_B=\{x\in G^B:W(x)\le dB\},\qquad
+  0<d<\frac{1}{|G|}\sum_{a\in G}w(a).
+\]
+Fix a set of allowed triples $(x,y,z)$ of symbols with $x=y+z$.
+All $(x,x,0)$ and $(x,0,x)$ must be allowed. The two main examples are unrestricted addition and disjoint splitting of the physical support of a binary vector. In the latter case the alphabet itself may consist of binary words.
+
+Partition the sites into $m$ nonempty parts, called colors, with sizes $\mathbf n=(n_1,\ldots,n_m)$. The \emph{profile} of a word is the vector of its $m$ total costs. A library $\Lcal$ is any union of complete profile classes.
+For each target $x\in\cA_B$ there must be $y,z\in\Lcal$ with $(x_j,y_j,z_j)$ allowed at every site. Repetition and zero are permitted. Let $V(\mathbf n)$ be the minimum library size. One library suffices to study the order of growth even if two different libraries are allowed, since their union can serve on both sides. A refinement can reproduce every library for the coarser partition.
+
+\paragraph{Examples.}
+For bits and Hamming weight the condition on a library is invariance under all permutations within colors. For an even-parity group of $\ell\ge2$ bits take $G$ to be the subspace of even vectors and $w(a)=\wt(a)/2$. The profile counts pairs per color, without distinguishing pairs inside a single group from pairs in different groups. This is stronger than invariance under exchange of whole groups. For any fixed binary inner code one can use its physical weight divided by the span. The allowed triples need not permit nontrivial disjoint splitting within such a code.
+
+\paragraph{Entropy.}
+All unqualified logarithms in rates are base two, and $\ln$ denotes the natural logarithm. Define
+\begin{equation}
+ Z(z)=\sum_{a\in G}z^{w(a)},\qquad
+ f(u)=\max_{P:\,\E_P w=u}\HH(P),\qquad F=f(d).
+ \label{eq:entropy}
+\end{equation}
+For $0<u<M$ the maximizer $P_u(a)=z_u^{w(a)}/Z(z_u)$ is unique, where the mean fixes $z_u>0$. Indeed the derivative of the mean with respect to $\ln z$ is the strictly positive variance. The maximum follows from nonnegativity of relative entropy. At an endpoint take the uniform law on the corresponding symbols. Set
+\[
+ z=z_d<1,\quad L=\lgm Z(z)>0,\quad\lambda=-\lgm z>0,\quad
+ F=L+\lambda d,\quad A=\lgm Z(\sqrt z).
+\]
+Then $f$ is continuous, strictly concave, and smooth in the interior with $f'(d)=\lambda$. A vector of length $n$ and cost $k$ has information $Ln+\lambda k$ under the product law $P_d^{\otimes n}$. This immediately gives $|\cA_B|\le 2^{BF}$. Rounding down the counts $B P_d(a)$ for $a\ne0$ and assigning the remainder to zero gives a type in the ball of cardinality $2^{BF-O(\log B)}$ by the multinomial estimate. Since $|\Lcal|^2\ge|\cA_B|$, the reference rate is $F/2$.
+
+\begin{theorem}[Number of colors]\label{th:parts}
+Fix $G,w,d$ as above. Constants may depend on them. Put $R(\mathbf n)=\lgm V(\mathbf n)-BF/2$ and $\rho=1-L/(2A)\in(0,1)$.
+\begin{enumerate}
+\item Every partition satisfies
+\[
+ R(\mathbf n)\ge c B\,4^{-m}-C m\log(1+B/m).
+\]
+For each $m\le B$ some partition satisfies
+\[
+ R(\mathbf n)\le \tfrac12(2A-L) B\rho^{m-1}+m+O(1).
+\]
+\item If $n_i\in\{b,b+1\}$ with $b=\floor{B/m}$, then
+\[
+ c b-Cm\log(b+1)\le R(\mathbf n)\le C b+\log(2m).
+\]
+Moreover $R(\mathbf n)\le C\log(B+1)$ whenever $m\ge C_0\sqrt{B/\log(B+1)}$.
+\end{enumerate}
+All upper bounds hold with splits by whole colors, assigning all symbols in a color to a single side. All lower bounds hold for unrestricted sums.
+\end{theorem}
+
+Consequently polynomial overhead relative to $\sqrt{|\cA_B|}$ requires $\Omega(\log B)$ colors even with free sizes, and $O(\log B)$ suffice. With equal sizes up to rounding the corresponding threshold has order $\sqrt{B/\log B}$. Indeed, if $R=O(\log B)$, the second lower bound forces $B=O(m^2\log(B+1))$. For fixed $m$ the limiting excess in rate per site has order $1/m$ for equal part sizes and $\exp[-\Theta(m)]$ for optimized sizes as $m$ increases. We do not identify the sharp constants in these thresholds.
+
+\paragraph{Neighbors in the literature.}
+For the full Boolean cube, disjoint generators have a substantial literature. Ellis and Sudakov \cite{ellis} prove extremal results for generating \emph{all} subsets, including the two-generator case for sufficiently large ground sets. At density below one half a fixed partition into two halves can put too much weight on one side. Families that split every target are studied, for instance, in \cite{bis,sets}. Here the charged objects are the generated \emph{records}, the placement of colors stays fixed, and the number of assignments can depend on the class of profiles to be covered. Our lower bound uses the sign-flipping argument associated with Bang's plank lemma, as in Ball \cite{ball}. We include the argument. Ordinary bipartition methods for codes and exact methods based on generator matrices \cite{bip,bz} have different input and cost models.

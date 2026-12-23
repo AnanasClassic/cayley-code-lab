@@ -1,0 +1,116 @@
+\section{An entropy inequality for disjoint sets}\label{sec:general}
+
+The following inequality removes the order restriction from the
+asymptotic lower bound. It gives a quantitative result also when the
+two lists represent only part of a layer. Write $\HH$ for entropy in
+nats, $I$ for mutual information and $\KL$ for relative entropy.
+
+\begin{theorem}[Disjoint records of fixed total size]\label{th:info}
+Fix $0<\epsilon<1/2$. Let $X,Y$ be random disjoint subsets of $[m]$.
+Assume $|X|,|Y|\ge\epsilon m$ almost surely and $|X|+|Y|=t$
+almost surely for some integer $t$. Put $Z=X\sqcup Y$ and $d=t/m$.
+Then
+\begin{equation}\label{eq:entropy}
+ \boxed{\quad mh(d)-\HH(Z)+I(X;Y)\ \ge\ \log m-C_\epsilon .\quad}
+\end{equation}
+No independence, uniformity or unique representation is assumed.
+\end{theorem}
+
+Two examples illustrate the scale of the bound. If $m$ is divisible
+by four and $X,Y$ are independent uniform subsets of size $m/4$ on
+complementary halves, then $I(X;Y)=0$ and
+$mh(1/2)-\HH(Z)=\log m+O(1)$. If instead $Z$ is uniform of size $m/2$
+and the two records are its intersections with the two halves, the
+entropy deficit is $\frac12\log m+O(1)$ and the common count supplies
+the other $\frac12\log m+O(1)$ nats. In the second example one can
+condition on both sizes being at least $m/8$ to meet the hypotheses,
+changing the entropies by $o(1)$.
+
+\paragraph{Idea of the proof.}
+From each record separately we try to predict one common part of the
+ground set containing most of $X$ and little of $Y$. If the predictions
+agree well, the count of selected elements in the predicted part is
+almost known. The fixed total count then gives two simultaneous
+concentration conditions. Resampling is used so that we only charge
+information shared by the two sides. To construct accurate predictions
+we reveal noisy bits and measure the information left at successive
+levels of disclosure. An estimate for randomly restricted coordinates
+prevents the fixed total itself from obscuring the predictions.
+
+\subsection{Variables and conventions}
+Identify sets with indicator vectors, so $Z_i=X_i+Y_i$ as integers.
+All variables have finite range. All logarithms are natural. The
+letters $C,c$ denote positive constants depending only on $\epsilon$
+which may change from line to line. We may take $m$ sufficiently large.
+Write
+\[
+ J=|X|=t-|Y|,\qquad I_0=I(X;Y),\qquad \Delta=mh(d)-\HH(Z).
+\]
+The product law $\Pi$ of $m$ independent Bernoulli bits of parameter
+$d$ satisfies $\KL({\rm Law}(Z)\Vert\Pi)=\Delta$, since $Z$ has fixed
+weight. For $d=1$ the assertion as stated would fail for deterministic
+complementary records. We will require $d\le1-\epsilon$ in the theorem.
+Assume
+\begin{equation}\label{eq:smallinfo}
+ \Delta+I_0\le\log m,
+\end{equation}
+as otherwise there is nothing to prove. We use the finite-alphabet
+chain rule, data processing, and Pinsker's inequality in the convention
+$\KL(P\Vert Q)\ge2\|P-Q\|_{\rm TV}^2$.
+
+\subsection{A concentration bound and a restriction bound}\label{sec:quota}
+Let $W$ be any auxiliary variable giving $J$ and a set $T=T(W)$.
+Define
+\[
+ E(Z,W)=\bigl||Z\cap T|-J\bigr|,\qquad L=1+\mathbb E E(Z,W).
+\]
+The set $T$ can depend arbitrarily on the auxiliary variable.
+We will use the elementary change-of-measure bound
+\[
+ \KL(\mu\Vert\nu)\ge\mathbb E_\mu f-\log\mathbb E_\nu e^f ,
+\]
+which follows by taking divergence from the law proportional to
+$e^f\nu$. One can allow $f=-\infty$ outside the support of $\mu$
+by truncation.
+
+\begin{lemma}\label{lem:quota}
+For any such $W$,
+\begin{equation}\label{eq:quota}
+ \Delta+I(Z;W)\ge\log m-\log L-C .
+\end{equation}
+If $I(Z;W)\le I_0$, and $R$ includes each coordinate independently
+with probability $8/9$, independently of $(Z,W)$, then
+\begin{equation}\label{eq:restrict}
+ \mathbb E_{W,R}\KL\bigl({\rm Law}(Z_R\mid W,R)\Vert\Pi_R\bigr)
+ \le C+\log L .
+\end{equation}
+\end{lemma}
+\begin{proof}
+We give a single argument for $R=\varnothing$ and for the random
+restriction. In both cases
+\[
+ \mathbb E_W\KL\bigl({\rm Law}(Z\mid W)\Vert\Pi\bigr)=\Delta+I(Z;W).
+\]
+Split this divergence at $R$ by the chain rule. To lower-bound its
+second term, retain the joint law of $(W,R,Z_R)$ and replace just
+the remaining coordinates by independent Bernoulli bits from $\Pi$.
+If $|T|<\epsilon m/2$ or $m-|T|<\epsilon m/2$, then
+$E(Z,W)\ge\epsilon m/2$ under the original law. Hence the probability
+of this imbalance is at most $CL/m$. With probability at least
+$1-CL/m$, both $T$ and its complement have at least $\epsilon m/36$
+coordinates outside $R$, by this observation and a binomial tail bound.
+
+Given $(W,R,Z_R)$ on the latter event, the two missing counts inside
+and outside $T$ under the replacement law are independent binomials
+with point masses at most $C/\sqrt m$, by Stirling's bounds and
+$\epsilon\le d\le1-\epsilon$. Thus the probability of $|Z|=t$
+and $|Z\cap T|=j$ is at most $C/m$ for each $j$. Summing the tails
+$\sum_{j\in\mathbb Z} e^{-|j-J|/L}\le CL$ and allowing the exceptional
+event gives replacement expectation at most $CL/m$ for
+$\mathbf1_{\{|Z|=t\}}e^{-E/L}$. Use the logarithm of this expression
+as the test $f$. It has expectation at least $-1$ under the original
+law, so the divergence paid on the remaining coordinates is at least
+$\log m-\log L-C$. For $R=\varnothing$ this proves~\eqref{eq:quota}.
+For the random restriction, subtract from the full divergence and
+use~\eqref{eq:smallinfo} to get~\eqref{eq:restrict}.
+\end{proof}

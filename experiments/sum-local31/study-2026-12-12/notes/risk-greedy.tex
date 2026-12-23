@@ -1,0 +1,121 @@
+\appendix
+\section{An alternative lower bound for greedy information sets}
+\label{sec:greedy}
+For contrast consider a uniformly permuted list of the columns
+of a generator matrix $G$ of dimension $k$. Greedily take the
+first $k$ independent columns in this order to form an
+information set $I$. If we enumerate all sums of at most $a$
+systematic generator rows, a word $x$ is seen precisely when
+$|\operatorname{supp}(x)\cap I|\le a$. The set $I$ is generally
+not a uniform $k$-subset. The following comparison applies
+to a fixed code. It relates the order-one search to the random
+contraction viewpoint on minimum cocircuits~\cite{cong}.
+
+Let $d=d(C)$ and let $x$ be a fixed word of weight $d$.
+For $1\le h\le k$ let $L_h$ be any integer lower bound on
+the support size of every $h$-dimensional subcode, with $L_h\ge d$.
+This is a lower bound on the $h$th generalized Hamming weight.
+After $i$ independent columns have been selected, the codewords
+vanishing on them form a subcode of dimension $h=k-i$. Its
+support is exactly the indices of columns outside the linear
+span of those selected. Indeed, a column outside this span
+can be separated from it by a linear functional. All earlier
+rejected columns are in the span. Conditional on the revealed
+order the next accepted column is uniform among the remaining
+eligible indices.
+
+\begin{proposition}[A dominating birth process]
+Start at $Z_0=0$. At stage $i$, with $h=k-i$, increase $Z_i$ by
+one with probability $(d-Z_i)/L_h$ and leave it unchanged
+otherwise. The number of selected marks from $\operatorname{supp}(x)$
+can be coupled to be at most $Z_i$ for all $i$. In particular
+\[
+        \Prob\{|I\cap\operatorname{supp}(x)|\le a\}
+                         \ge\Prob(Z_k\le a).
+\]
+\end{proposition}
+\begin{proof}
+After $j$ marks have been selected at most $d-j$ remain eligible.
+Whenever the counts agree, use one uniform draw to couple the
+next transition, with the smaller probability assigned to the
+actual number of marks. When the counts differ the smaller
+count can increase by at most one. After deciding on a mark,
+select uniformly within the appropriate eligible class. This
+gives the claimed order and the correct marginal process.
+\end{proof}
+
+Let $Y_i=d-Z_i$. The following identity gives all its factorial
+moments and can also be used to check a distribution recursion:
+\[
+    \Exp\binom{Y_t}{j}
+       =\binom dj\prod_{h=k-t+1}^{k}\left(1-\frac{j}{L_h}\right).
+\]
+Indeed, given $Y_i=y$, the decrease in the binomial coefficient
+has expectation $y\binom{y-1}{j-1}/L_h$ for $j>0$, equal
+to $j\binom yj/L_h$. The $j=0$ identity is immediate.
+
+\begin{proposition}[Real zeros]
+The probability generating function of $Y_t$ has only real
+nonpositive zeros. Hence each $Y_t$ has the distribution of a
+sum of independent Bernoulli variables, allowing parameters zero
+or one.
+\end{proposition}
+\begin{proof}
+Starting with $f(z)=z^d$, each step applies
+\[
+                   f\longmapsto f+(1-z)f'/L_h .
+\]
+First take a polynomial with distinct negative roots, positive
+leading coefficient and degree $l\le d$. At the roots the new
+signs alternate, giving one zero between each consecutive pair.
+If $L_h>l$, the leading coefficient retains its sign, giving
+one additional zero to the left of the smallest root. When
+$L_h=l>0$ the degree drops to $l-1$ and the interlacing zeros
+suffice. Constants are unchanged. Approximation by distinct
+negative roots gives the same conclusion for multiple roots
+and zeros at the origin. Normalize each linear factor at $z=1$
+to obtain the Bernoulli representation.
+\end{proof}
+
+\paragraph{Available support bounds.}
+The binary Griesmer bound gives
+$L_h\ge\sum_{j=0}^{h-1}\lceil d/2^j\rceil$ as a permissible
+lower bound~\cite{rav}. We also use the Hamming bound on the
+subcode after deleting its identically zero coordinates. If $d$
+is even, puncture one more coordinate, preserving dimension and
+reducing the minimum by at most one. With $e=\Ind_{\{d\ {\rm even}\}}$
+the least feasible length $N$ must satisfy
+\[
+ \sum_{j=0}^{\lfloor(d-1)/2\rfloor}\binom{N-e}{j}
+                        \le 2^{N-e-h}.
+\]
+Enforce strict growth with dimension by replacing a bound at
+$h$ with the maximum of it and the preceding bound plus one.
+An $h$-subcode can be shortened at a nonzero coordinate to
+obtain dimension $h-1$ with strictly smaller support.
+
+For a code-dependent bound, take any collection of independent
+column sets of sizes $b_i$ with each coordinate used at most
+$c$ times. At most $k-h$ members of each set lie in a space of
+dimension $k-h$. Counting the remaining indices, a further
+valid choice is
+\[
+                 \left\lceil\frac{\sum_i(b_i-k+h)_+}{c}\right\rceil .
+\]
+All bounds may be combined by taking a maximum. To handle
+unknown $d$, take the minimum of the success lower bounds for
+all feasible $d$ through the weight of interest, or maintain
+the nonincreasing envelope over these values in
+Theorem~\ref{th:min}. This argument requires a fresh permutation
+and exhaustive testing through the chosen order.
+
+\paragraph{Limitations.}
+For $(n,k,d,a)=(400,200,7,4)$ the dimension-only lower bound
+using Griesmer, spheres and strict growth is $0.003427$.
+The probability for an unrestricted $200$-subset in
+\eqref{eq:hyp} is $0.775509$. The events have different
+enumeration costs. A low guarantee for greedy pivots does not
+imply that their actual success probability is low. The reference
+checks include every nonzero binary subspace through length six
+and all of its minimum words. Additional integer tests verify
+the factorial moments in 1\,100 cases.

@@ -1,0 +1,115 @@
+\section{A simplex component and two additional positions}\label{sec:simplex}
+Take $p\ge7$, $m=2^{p-2}$ and $t=1$. The encoder on $(y,b)$
+with $y\in\F^{p-1}$, $b\in\F$ reads every nonzero linear form
+of $y$ once, followed by $b$ and $b+y_1$. The first $2m-1$
+positions are a binary simplex code. The resulting $N=2m+1$
+distinct nonzero columns form a connected matroid. They have
+weight and enumerator
+\begin{align}
+  W(y,b)&=m\bbone_{\{y\ne0\}}+b+(b\mathbin{\oplus}y_1),\label{eq:cost}\\
+  1+Z_+(z)&=1+z^2+z^m\big((m-1)+2mz+(m-1)z^2\big).\label{eq:spectrum}
+\end{align}
+A residual space of dimension one has support at least two.
+One of dimension $j\ge2$ contains an input with $y\ne0$ so
+its support is at least $m\ge2j$. Measuring a basis of the
+$y$-forms in every block therefore gives the optimal
+subexponential value $\DS=1$.
+
+\begin{proposition}\label{prop:cap}
+The unrestricted distance and the best whole-block value satisfy
+\begin{equation}\label{eq:capbound}
+ D_*<1< \frac{m}{p}\big(1-h(1/p)-1/p\big)\le\DW.
+\end{equation}
+For $0<z<1$ write $\nu_z(u)\propto z^{W(u)}$ on $V$ and
+$\nu_z^+$ for the analogous law on nonzero symbols. Then
+\[
+  D_*=D(\nu_x),\qquad \DW=fD(\nu_y^+),\qquad
+  H(\nu_x)=1,\quad h(f)+fH(\nu_y^+)=1.
+\]
+Both roots are unique. In \eqref{eq:curve} the whole-block
+value first reaches $\DW$ at $\tau=h(f)$.
+\end{proposition}
+\begin{proof}
+The Gibbs law $\nu_x$ with entropy one minimizes $D$ uniquely
+under $H\ge1$ by nonnegativity of relative entropy. Its entropy
+increases strictly from zero to $p$, since differentiation in
+$\ln x$ gives $-(\ln x)\operatorname{Var}_{\nu_x}W/\ln 2$.
+The law uniform on $(0,0),(0,1)$ has entropy one and cost one.
+It differs from the full-support optimizer, proving $D_*<1$.
+
+For a feasible whole law put $q=P(u\ne0)\le f$ and
+$a=P(y\ne0)$. Distinguish zero, the single nonzero symbol
+with $y=0$, and the remaining $2^p-2$ possibilities. Then
+\[
+ 1\le H(P)\le h(q)+q+a\lgm(2^p-2)\le h(f)+f+pa.
+\]
+The cost is at least $ma$. The strict inequality in the middle
+of \eqref{eq:capbound} holds at $p=7$ and the expression
+increases with $p$.
+
+The optimizer under the extra support constraint must have
+$q=f$. Otherwise mixing it slightly with $\nu_x$ retains
+feasibility and strictly lowers cost. Conditional on $u\ne0$,
+the entropy must now be at least $(1-h(f))/f$. The smallest
+positive weight occurs only once, and the target entropy lies
+strictly between zero and $\lgm(2^p-1)$, the latter by
+$H(P_{\U})>1$. The same relative entropy argument gives
+the unique conditional law $\nu_y^+$. In \eqref{eq:curve},
+the corresponding free law has $fH(R)=1-h(f)$, proving the
+last assertion.
+\end{proof}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$p$&$N$& $P_{\nu_x}(u\ne0)$ & $D_*$ & $\DS$ & $\DW$ & $fN/2$ \\
+\midrule
+7&65&.3566117&.8383217&1&1.5500427&4.6428571\\
+8&129&.4118297&.9035378&1&2.9357185&8.0625000\\
+9&257&.4479916&.9440723&1&5.7221741&14.2777777\\
+10&513&.4701085&.9682021&1&11.2270971&25.6500000\\
+\bottomrule
+\end{tabular}
+\caption{Lower endpoints of enclosures of width at most $10^{-7}$
+for the simplex construction. The optimal single-sweep result is
+strictly larger than the true distance limit.}
+\end{table}
+
+\paragraph{Linear changes.}
+The next bounds include a linear number of changes after each
+whole basis. For a candidate written as a sum of $s$ rows after
+$e$ exchanges, set $e+s\le(q-f)B$. The cost cannot be reduced
+to one in the limit even with these larger budgets. For instance
+with $p=10$ the allowance is $0.30B$ changes. Here $B$ counts
+blocks, and the fraction of the $K$ information positions is
+$0.30/9$.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$p$ & $q$ & $q-f$ & $z$ & Lower bound from \eqref{eq:tilt} \\
+\midrule
+7 & .20 & $2/35$ & .803 & 1.157623\\
+8 & .30 & $7/40$ & .865 & 1.111277\\
+9 & .39 & $251/900$ & .913 & 1.027213\\
+10 & .40 & $3/10$ & .952 & 1.179723\\
+\bottomrule
+\end{tabular}
+\caption{The lower bound holds simultaneously for all admissible
+whole plans, including choices that depend on the code.}
+\end{table}
+
+\paragraph{Checking the numbers.}
+The archive contains \texttt{capcert.py} for the roots and
+\texttt{hubcert.py} for \eqref{eq:tilt}. All displayed bounds use
+rational endpoints. A floating-point approximation only supplies
+trial intervals for the monotone roots. To enclose a logarithm
+we remove powers of two to reduce its argument to $[1,2]$ and
+sum the series for twice the inverse hyperbolic tangent of
+$(x-1)/(x+1)$, including a geometric remainder bound and
+rounding outwards. For the larger encoders, evaluation of
+\eqref{eq:hub} is by exact rational arithmetic before taking
+logarithms. Small enumerators were also checked by directly
+evaluating 35\,088 binary messages.

@@ -1,0 +1,151 @@
+\section{An exact price for transversal windows}\label{sec:trans}
+Here the $n=qm$ coordinates are partitioned into $m$ colours with $q$
+coordinates of each colour. Every allowed window is a transversal,
+taking one coordinate of each colour in any order. Suppose a schedule
+queries a family $A_i$ of patterns at each window $i$. In this
+section it suffices that $A_i$ is closed under turning ones to zeros.
+Charge $\sum_i |A_i|$, counting a repeated pattern in different
+windows separately. Define
+\[
+             F(v)=\sum_{j=0}^{v-1}\binom mj\qquad (0\le v\le m+1).
+\]
+\begin{theorem}[Transversal price]\label{win:trans}
+Let $W<n$ and write $W+1=qv+b$ with $0\le b<q$.
+The charge of every covering schedule is at least
+\begin{equation}\label{win:price}
+      \min\bigl\{2^m,\ (q-b)F(v)+bF(v+1)\bigr\}.
+\end{equation}
+Equality is attainable whenever $q$ allowed windows form a partition.
+For $W=n$ the price is $2^m$ as soon as a window is available.
+\end{theorem}
+
+\begin{proof}
+A full query family costs $2^m$ and suffices. Exclude that case.
+Order the $m$ colours by a common uniform random permutation.
+At window $i$, let $r_i$ be the first $j$ for which the subset
+of its first $j$ colours is unqueried. This lies in $[0,m]$.
+Every superset of that pattern also misses the query family.
+For a fixed colour order, select the first $t$ colours globally,
+then insert at each window its first $r_i$ colours. The resulting
+support misses all windows and has size at most
+\begin{equation}\label{win:hinge}
+        qt+\sum_i(r_i-t)_+\ \ge\ W+1
+                                \qquad(0\le t\le m).
+\end{equation}
+The minimum of the left side over integer $t$ equals the sum of
+the largest $q$ values $r_i$, padding by zeros if needed. To see
+this, take $t$ equal to the $q$th largest value and note that
+the sum of the $q$ largest values is a lower bound for each $t$.
+
+For those $q$ entries, lower any surplus until their sum is $W+1$.
+This cannot increase the sum of $F$. Suppose the largest and
+smallest values $s,u$ differ by at least two. Write $x=s-1$, $y=u$.
+If $x+y\le m$, replacing them by $s-1,u+1$ changes the cost by
+$\binom my-\binom mx\le0$ and strictly decreases the sum of squares.
+If $x+y>m$, then $u>0$ and we may instead use $s+1,u-1$. The change
+$\binom m{x+1}-\binom m{y-1}$ is nonpositive by symmetry and
+unimodality. Repeat this second move on the same pair until one
+value reaches $m+1$. The sum $x+y$ is unchanged and $u$ cannot
+vanish before that happens. We reach either a balanced profile
+or cost at least $2^m$ after moves which never increased cost.
+Thus the original sum of $F$ over \emph{all} windows is at least
+\eqref{win:price} for every order.
+
+Since the first $j$ colours are a uniform $j$-set,
+\[
+ \mathbb E F(r_i)=\sum_{j=0}^m\binom mj\Pr(r_i>j)=|A_i|.
+\]
+Summing proves the lower bound. On a partition, query weights
+below $v+1$ in $b$ windows and below $v$ elsewhere. A missed word
+would have weight at least $W+1$. These queries are also prefix
+ideals. If $W=n$ the all-one word requires a full window.
+\end{proof}
+
+All intervals of length $m$ on a circle of length $qm$ are
+transversals for the colouring by position modulo $m$. Therefore
+overlaps, an arbitrary number of starts and arbitrary local
+downward-closed tests cannot improve on the best disjoint schedule
+in this model. No linearity assumption enters this conclusion.
+
+\section{Periodic lifting and a lower bound without divisibility}
+Assume again the prefix order and a common width $m$, with no
+divisibility assumptions. Missing sets are increasing under the
+prefix order. The following fact uses precisely that stronger
+notion of monotonicity.
+\begin{lemma}[Periodic lifting]\label{win:lift}
+Repeat a covering schedule $R$ times around a circle of length $Rn$.
+It covers all supports of size at most $RW$ there.
+\end{lemma}
+\begin{proof}
+A missed support can be enlarged to weight $RW$ while remaining
+missed. Extend its cumulative sums by $S_{i+Rn}=S_i+RW$. Define
+\[
+ Z_i=\max_{0\le j<R}\{S_{i+jn}-jW\}.
+\]
+Then $Z_{i+n}=Z_i+W$, and the increments of $Z$ are binary since
+each of the competing paths has increments zero or one.
+At a given $i$, take a maximizing $j$. For every $h\ge0$,
+\[
+         Z_{i+h}-Z_i \ \ge\ S_{i+h+jn}-S_{i+jn}.
+\]
+The word from $Z$ misses at $i$ because the chosen copy missed
+at $i+jn$. This holds at every origin of the original circle,
+contradicting coverage.
+\end{proof}
+
+\begin{theorem}[Hinge bound]\label{win:lb}
+Put $g=\gcd(n,m)$ and $z=(mW+g)/n$. If $W<n$ and no window is
+fully queried, the charge is at least
+\begin{equation}\label{win:lb1}
+                    (n/m)\,C(z)
+\end{equation}
+for any nondecreasing convex piecewise linear function $C$ on $[0,m]$
+having knots at integers, $C(0)=0$ and $C(j)\le F(j)$ at each
+integer. The greatest convex minorant of the sampled values of $F$
+is an admissible choice.
+\end{theorem}
+\begin{proof}
+Lift to length $\operatorname{lcm}(m,n)$ with $R=m/g$ copies and
+$q=n/g$ occurrences of each colour. Use a single random order
+of the colours there. Each individual copy sees a uniform order,
+even though copies are dependent. Write $r_i$ for the random
+threshold at an original window with a uniform order. Averaging
+\eqref{win:hinge} for the lifted cover and dividing by $R$ gives
+\[
+ \sum_i\mathbb E(r_i-t)_+
+     \ge \bigl(W+1/R-(n/m)t\bigr)_+
+     = (n/m)(z-t)_+ ,\qquad 0\le t\le m.
+\]
+Every such $C$ is a nonnegative linear combination of these hinges,
+including $t=0$, with coefficients equal to successive increases
+of slope. Combine the inequalities and use
+$\mathbb E F(r_i)=|A_i|$. The convex minorant starts at zero
+with nonnegative slope, since all sampled values are nonnegative.
+\end{proof}
+
+\paragraph{Varying lengths.}
+If widths $\ell\le m$ are allowed, price each local pattern by
+$2^{m-\ell}$. Extend each queried pattern by all suffixes out
+to length $m$ and merge at each origin. This preserves prefix
+monotonicity and can only reduce the price. All common-width lower
+bounds follow, taking the minimum with $2^m$ to allow a full
+window. When length $m$ is available everywhere the optimal
+prices in the two models coincide.
+
+\begin{corollary}\label{win:asylow}
+Uniformly for $\delta\le\lambda=W/n\le1/2-\delta$, the price is
+\[
+  \Omega_\delta\!\left(\min\left\{2^m,\,
+                (n/m)\binom m{\lfloor\lambda m\rfloor}\right\}\right).
+\]
+\end{corollary}
+\begin{proof}
+A full window pays the first term. Otherwise take
+$t=\lfloor\lambda m\rfloor-1$. For sufficiently large $m$,
+$C(x)=\binom mt(x-t)_+$ is admissible. Up to the middle this
+follows by increasing binomial coefficients. Above the middle,
+$F(j)\ge2^{m-1}$ while $m\binom mt=o_\delta(2^m)$ by the
+binomial entropy bound. Now $z-t\ge1$ and the adjacent coefficients
+are comparable. For bounded $m$ the minimum in the statement
+is bounded in terms of $\delta$ and the charge is at least one.
+\end{proof}

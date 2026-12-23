@@ -1,0 +1,160 @@
+\section{Experiments from parity checks}\label{sec:data}
+All experiments start from $H$ and verify supports against its
+original rows. Columns are permuted and the rows undergo
+invertible changes. No hidden groups are given to the search.
+This is a test of three families of probabilistic constructions.
+It is not a representative sample of all binary linear codes.
+
+\subsection{Random connected local codes}
+In the first series use $(p,N)$ equal to $(6,11)$, $(8,24)$,
+$(10,48)$ or $(12,60)$ and $B\in\{32,60\}$. Draw distinct
+nonzero columns in each group uniformly, requiring full rank
+and connectivity. Add $L\in\{2,p,2p\}$ random global positions,
+with $s=0$. Four matrices per cell give 96 in total, with
+lengths from 354 to 3624. We checked the required spread at
+$P=18$ after solving. All cases passed. The dynamic program
+of Section~\ref{sec:states} used the same limits of 400,000
+pair transitions and 300,000 stored states for each method.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Basis orders & Full recovery & Certified & Local options & Transitions\\
+\midrule
+First only & 9 & 81 & 5,762,178 & 7,028,242\\
+Two independent & 66 & 96 & 6,000,968 & 4,179\\
+Second by rank & 96 & 96 & 6,001,344 & 2,854\\
+\bottomrule
+\end{tabular}
+\caption{Counts summed over the 96 inputs. Local options count
+nonzero assignments before merging equal boundary values.
+Pair transitions exclude initialization by single groups.}
+\end{table}
+Full recovery improved in 30 cases and worsened in none
+against a second independent order. With exact two-sided
+McNemar tests and Holm correction for recovery and certificates,
+the adjusted values are $3.73\cdot10^{-9}$ and $1$. The gain
+in recovery yielded no additional certificates. Even the total
+times of the Python implementations were similar, 6.29 versus
+6.22 seconds on the measurement machine. These descriptive
+timings do not establish a speed advantage.
+
+\subsection{Single-parity-check codes}
+For each $p\in\{3,4,6\}$ and $B\in\{40,80,160\}$ use
+$(\sigma,\beta)$ equal to $(0,.25)$, $(.25,0)$ and $(.20,.20)$.
+There are 24 independent inputs per cell and 648 in total.
+Set $P=8$ throughout. All methods use the same first order,
+and singleton completion uses a separate common permutation.
+Only the number of cyclic shifts uses the generating parameter
+$p$. We checked each recovered circuit against the withheld
+groups and computed the width independently both by matrix
+rank and by \eqref{eq:finite}. These checks passed. The
+experiments test the finite conclusions on the actual inputs,
+without assuming that the sufficient spread bound holds at
+these sizes.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Independent orders & 1 & 2 & 3 & 4 & 5 & 6\\
+\midrule
+Full recovery out of 648 & 0 & 27 & 277 & 511 & 599 & 630\\
+Mean groups missed & 21.017 & 4.841 & 1.140 & .278 & .083 & .028\\
+\bottomrule
+\end{tabular}
+\caption{One set of nested order sequences. Reversal in the
+second pass gave 149 complete recoveries and a mean of
+2.389 missed groups. The adaptive pair and cyclic shifts
+with $t_*$ orders each recovered all 648.}
+\end{table}
+
+The first-page distance results concern the 144 inputs with
+$\sigma=0$, $\beta=.25$ and $B\le80$. Transition and state
+limits equal those in the first series. Against the independent
+pair, rank ordering gained 16 certificates and lost none.
+Against reversal, the respective counts were eight and zero.
+Exact two-sided McNemar tests with Holm correction for these
+two comparisons give $6.10\cdot10^{-5}$ and $.0078125$.
+A separate implementation using the two radii at the end of
+Section~\ref{sec:vol} certified all 144 distances, using
+317,385 generated records in total, with at most 1,891
+stored at a time in the matching table. The counts at weights
+2 to 6 were 24, 46, 35, 38 and 1. These exact values were used
+to score a hit even where the dynamic program did not prove
+optimality. Transition counts and list records have different
+costs. The tests do not compare the two solvers in seconds.
+
+\input{pass-finite}
+
+\subsection{Checks and reproducibility}
+The package contains the lists of seeds, data generators,
+per-instance supports, lower bounds and reproducible analysis.
+The only dependency for the experiments is the Python standard
+library. Small random checks compared 2,800 runs of the
+dynamic program with exhaustive solutions, including runs
+interrupted at a resource limit. A further 500 homogeneous
+hidden constructions, 100 heterogeneous examples and a
+deliberate violation of the separation condition tested
+recovery and certification. The two-radius routine was checked
+on 624 small runs and 4,632 listed masks. For the finite formula
+we verified 81,851 targets from 2,200 random weighted
+alphabet systems, including asymmetric prices. We independently
+enumerated all choices of left cost classes in each local lower
+bound. A separate test of the actual record generator covered
+74,193 targets, and 2,520 solves on 420 small binary matrices
+were checked by exhaustive enumeration.
+
+\paragraph{Software conventions.}
+The core two-sweep rule takes the union of short circuits.
+The general-purpose driver may subsequently keep only the
+largest components if their ranks sum to $K$ and they span
+the full space. This optional interpretation of smaller
+components as global columns is used for repeated global
+positions. The unequal-rank statement of Theorem~\ref{th:two}
+concerns the union before this postprocessing. All local
+groups used for verification are handled as measurements on the
+given matrix. For the list method the sum of generator columns
+within each chosen parity check is verified to be zero.
+
+\section{Context and limitations}
+The use of a generator representation and fundamental
+circuits is standard in matroid theory \cite{oxley}. The
+decomposition of binary linear codes and algorithms based
+on matroid width have an extensive background
+\cite{kashyap,branch}. Our width \eqref{eq:width} counts
+equations and residual rank for one direct construction.
+It is not an optimum over decompositions. Matching two
+lists for distance verification, including the exponent
+$h(\delta)/2$ on the ordinary binary layer, is classical
+\cite{dumer}. The exponent with no recovered checks in
+Theorem~\ref{th:volume} specializes to this value with
+$\delta$ measured per physical position.
+
+The questions studied here are how quickly short fundamental
+circuits expose the hidden groups, how dependence between
+orders changes this threshold, and which penalties remain
+when the subsequent verification is optimized in specified
+models. A method that solves for additional local checks from
+the residual equations, or selects subsequent orders by using
+more information, can bypass the fixed-order bounds. In
+particular, allowing the indicated extra cyclic shifts erases
+the exponential gap attributed to two preassigned orders.
+A universal search exponent, an improvement over the best
+general distance algorithms and priority over all prior
+literature are open questions outside these comparisons.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{oxley} J. Oxley. \emph{Matroid Theory}. Second edition,
+Oxford University Press, 2011. \href{https://www.math.ens.psl.eu/~benoist/refs/Oxley.pdf}{Text}.
+\bibitem{kashyap} N. Kashyap. A decomposition theory for binary
+linear codes. \arx{cs/0611028}.
+\bibitem{branch} M. Choi, T. Korhonen and S. Oum. Branch-width of
+represented matroids in matrix multiplication time. \arx{2605.14428}.
+\bibitem{dumer} I. Dumer, A. A. Kovalev and L. P. Pryadko.
+Distance verification for classical and quantum LDPC codes,
+Sec.~III.B--C. \arx{1611.07164}.
+\end{thebibliography}
+\endgroup

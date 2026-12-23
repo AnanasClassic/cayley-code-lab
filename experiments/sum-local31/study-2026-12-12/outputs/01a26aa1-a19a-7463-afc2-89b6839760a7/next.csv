@@ -1,0 +1,23 @@
+code_id,family,n,k,scope,profile,input,input_sha256,target,article
+RA-3-7D,Radial codes,126,14,d,css,examples/catalogue/paper/RA-3-7D.json,1160dbb74cfe3f4acb0c6c248c11110b5b44396ec8ee9d9ebc97e108a61d3126,8,https://arxiv.org/abs/2406.14445
+RA-4-7N,Radial codes,224,18,d,css,examples/catalogue/paper/RA-4-7N.json,592beff349e12b4cea69247009452cbd2838652c489922402e5bd045d3cf6d33,14,https://arxiv.org/abs/2406.14445
+RA-3-13D,Radial codes,234,8,d,css,examples/catalogue/paper/RA-3-13D.json,593d39d92711d472829a1674121eedab633af614ec0b3e88326724bd9189072f,12,https://arxiv.org/abs/2406.14445
+RA-3-13N,Radial codes,234,8,d,css,examples/catalogue/paper/RA-3-13N.json,7c9f6021a6df4935e807a03bfea6af7d96ec3d230cb3d0c7d0e3e230c48079e6,14,https://arxiv.org/abs/2406.14445
+RA-3-17D,Radial codes,306,8,d,css,examples/catalogue/paper/RA-3-17D.json,26fbee8ca8d6866a3428783d7b23bf1bd94e0d22c8f1b0bb5da65e2fd673199f,14,https://arxiv.org/abs/2406.14445
+RA-4-13N,Radial codes,416,18,d,css,examples/catalogue/paper/RA-4-13N.json,19a1749830fb43f4dafdd07455f43faca34f4864138f1dba32cf59ced1915ed8,18,https://arxiv.org/abs/2406.14445
+RA-4-17N,Radial codes,544,18,d,css,examples/catalogue/paper/RA-4-17N.json,ea54168260dd7b249f947c9b8ee41b55d7bc25c7c60c58224f8d697657be43c4,22,https://arxiv.org/abs/2406.14445
+RA-4-23N,Radial codes,736,18,d,css,examples/catalogue/paper/RA-4-23N.json,d7cf2a6781993578e5d27a973fdfee552e7d6d3012bfb9e4823d02d982cdaee8,26,https://arxiv.org/abs/2406.14445
+PP-170,PP,170,8,d,css,examples/catalogue/paper/PP-170.json,fbdf3d473cdf7480f7a24a48524b9b2e98157cd1e13a208e0a8e3baf7d4c04fd,20,https://arxiv.org/abs/2609.30069
+PP-248,PP,248,66,d,css,examples/catalogue/paper/PP-248.json,c888368ae84a5f342ccf844813e67a014ebef54bd0dc14d4bc1fd102b4ee740b,12,https://arxiv.org/abs/2609.30069
+PP-372,PP,372,130,d,css,examples/catalogue/paper/PP-372.json,0b474e491f1bb8d4ac427783bb697c30474515663810fbb931b1528c162c688a,18,https://arxiv.org/abs/2609.30069
+PP-584,PP,584,150,d,css,examples/catalogue/paper/PP-584.json,825904e613542f72b99ef01b6a3e526a05e2d8712aa343a0a13d3f7c6b08a64a,18,https://arxiv.org/abs/2609.30069
+PP-1112,PP,1112,282,d,css,examples/catalogue/paper/PP-1112.json,9f10dbb84dd4a38fa9a32687f82787cdd14669e2370a6d77ed6b5293ce32d558,20,https://arxiv.org/abs/2609.30069
+PP-1784,PP,1784,450,d,css,examples/catalogue/paper/PP-1784.json,47a082ae371babe8d3e1de075cc4179e1e1a4db9e827110857215423f9719168,24,https://arxiv.org/abs/2609.30069
+TT588-k9,TT,588,9,d,css,examples/catalogue/paper/TT588-k9.json,8ced04ae6730db933e6378aa7b866d8a7ec0673548aab4ba416e439819481ade,14,https://arxiv.org/abs/2508.08191
+TT648-k6,TT,648,6,d,css,examples/catalogue/paper/TT648-k6.json,b42195f3effd5d0161d0a76abb86f33becfd2ab3b61958c7307fe088fcbaadaa,16,https://arxiv.org/abs/2508.08191
+TT648-k12,TT,648,12,d,css,examples/catalogue/paper/TT648-k12.json,9231ec96ba03119b6f0db79d4baa32afb9b877f819432449e6c4c96f9bba4146,14,https://arxiv.org/abs/2508.08191
+TT735-k18,TT,735,18,d,css,examples/catalogue/paper/TT735-k18.json,232624767da94ecf8b9fbe398d43e045f93f6a250848bd42e791b1204a754bbe,14,https://arxiv.org/abs/2508.08191
+TT840-k9,TT,840,9,d,css,examples/catalogue/paper/TT840-k9.json,3f03d3d3e6932cd169ac33c33c86296a31deb26630bfa1ee1313932d8530aced,16,https://arxiv.org/abs/2508.08191
+TT1029-k18,TT,1029,18,d,css,examples/catalogue/paper/TT1029-k18.json,0f76363755f8c1b7046413bcd805f489fba7746a2a41e7d9808da8f310cef2c4,16,https://arxiv.org/abs/2508.08191
+TT180-k12,TT,180,12,d_X,css,examples/catalogue/paper/TT180-k12.json,b39f09a1274521ade474d752a1bc2c0e2d59f8ebcaec5ffcb3c0f7a980f71855,20,https://arxiv.org/abs/2508.08191
+TT432-k12,TT,432,12,d_X,css,examples/catalogue/paper/TT432-k12.json,a84b5f013060f3c1e6c210bd889de96e981908fa65840e87f148e79092da7545,36,https://arxiv.org/abs/2508.08191

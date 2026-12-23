@@ -1,0 +1,75 @@
+\section{Minimum traffic for nested neighbourhoods}\label{sec:ferrers}
+
+Suppose the left records are the rows of a bipartite graph and the right records are its columns. An edge specifies a pair that must be tested. A \emph{pass} stores a set on one side of size at most $C\ge1$ and streams a set from the opposite side. Together these two sets test a rectangle, at cost the sum of their sizes. Every pass pays for both sets, including records used earlier. Rectangles may intersect, may contain pairs outside the graph, and may alternate which side is stored. We seek the least total cost covering every edge. Thus we count appearances of records rather than comparisons within a pass. Persistent storage across passes would give a different model.
+
+A graph is Ferrers if its row neighbourhoods are nested. Delete isolates and sort both sides by nonincreasing degree. Write the degrees as $d_1,\ldots,d_m$ and $e_1,\ldots,e_n$. Then $ij$ is an edge if and only if $j\le d_i$, or equivalently $i\le e_j$. Put $d_{m+1}=0$. For $r=uC+a$ and $s=vC+b$ with $0\le a,b<C$, define
+\begin{equation}\label{eq:cross}
+ F_C(r,s)=Cuv+ub+va+\min(a,b),\qquad f_C(d)=\left\lfloor\frac{d-1}{C}\right\rfloor .
+\end{equation}
+One interpretation of $F_C$ is the number of ordered pairs in $[r]\times[s]$ with equal residues modulo $C$.
+
+\begin{theorem}[Exact cost of rectangular passes]\label{th:cost}
+For a nonempty Ferrers graph the minimum traffic is
+\begin{equation}\label{eq:peel}
+ m+n+\min_{\substack{0\le r\le m\\s=d_{r+1}}}
+ \left\{\sum_{i>r} f_C(d_i)+\sum_{j>s}f_C(e_j)+F_C(r,s)\right\}.
+\end{equation}
+If $t$ is the total number of stored occurrences beyond the first one per stored vertex, every schedule costs at least \eqref{eq:peel} plus $\lceil t/2\rceil$. In particular no minimum schedule stores a vertex twice. A minimum schedule can always use consecutive batches of maximum available size in degree order, with at most one change of the stored side.
+\end{theorem}
+
+\paragraph{Example.}
+Take $C=2$ and the six row lengths $(6,6,2,2,2,2)$. Storing rows only, the optimum costs $6+6+2+2=16$ appearances, and so does storing columns only. Store the first two rows and read all six columns, then store the first two columns and read the four remaining rows. This costs $8+6=14$. Formula~\eqref{eq:peel} gives the same answer at $(r,s)=(2,2)$, proving optimality even if rectangles overlap.
+
+\subsection{Construction}
+For each boundary point in \eqref{eq:peel} the first $r$ rows and first $s$ columns form a complete rectangle, called the core. There is no edge with both endpoints outside it. Here the term \emph{outside} means a vertex beyond the indicated initial segment of its side.
+
+Divide each of the two initial segments into consecutive batches of $C$, with a possible shorter last batch. Process all batches in nonincreasing order of size, respecting the order on each side. Store the batch, stream every remaining neighbour, then remove the batch. Isolates may be dropped. Every outside vertex of degree $d$ is streamed $\lceil d/C\rceil$ times because its neighbours form an initial segment. Each pair of opposite core batches costs the size of the smaller batch in streams. Their sum is $F_C(r,s)$. Including one storage per core vertex proves the upper bound. Dropping any idle records can only help.
+
+One may fill each short batch up to capacity from the next vertices on that side that still have neighbours. Their remaining neighbours form subsets of the current streamed set. This costs one additional stored appearance per added vertex and avoids at least one later appearance of that vertex. There is no need to change earlier passes. After processing the current batch, shorten the later schedule by deleting the added vertices and newly isolated ones. Thus the upper bound is attained using full batches until the last pass. We prove the assertion about the number of changes below.
+
+\subsection{A lower bound by edge colouring}
+Take \emph{any} schedule. Call a vertex active if it occurs on the stored side at least once. Let the first inactive row be $r+1$, putting $r=m$ if there is none. For $s=d_{r+1}$ all of the first $s$ columns must be active since no edge joins two inactive vertices. In particular every core vertex is active. Each inactive vertex of degree $d$ costs at least $\lceil d/C\rceil$ streamed appearances, irrespective of how its neighbours are batched.
+
+It remains to charge the streams of active vertices. For each side separately, construct an ordered list of stored occurrences. First list one occurrence of every active vertex in degree order, breaking ties in the original order of the diagram. Append all remaining occurrences arbitrarily. Cut the list into consecutive blocks of $C$, allowing a short last block. Independently of these blocks each occurrence also belongs to an actual storage batch of the schedule.
+
+\begin{lemma}[Simultaneous colours]\label{lem:colours}
+One can colour the occurrences by $C$ colours such that each block and each storage batch contains no repeated colour.
+\end{lemma}
+\begin{proof}
+Form the bipartite multigraph of blocks and storage batches, with one edge per occurrence. Its maximum degree is at most $C$. Apply K\H{o}nig's edge colouring theorem. For completeness, pad both parts to equal sizes and add edges between deficient vertices until the graph is $C$-regular. Every set in one part has at least as many neighbours as vertices by counting incident edges. Hall's theorem gives a perfect matching. Remove it and repeat to obtain the colours.
+\end{proof}
+
+Permute colours on the column side so the two partial blocks of lengths $a,b$ at the ends of the core segments use nested sets of colours. These segments come first in the two ordered lists. Then identify all colours that occur on the same vertex, taking the equivalence relation generated by these identifications on both sides. Every active vertex now has a class. A class $K$ of $h_K$ colours occurs at most $h_K$ times in any storage batch. If there are $t$ extra stored occurrences,
+\begin{equation}\label{eq:mergers}
+                       \sum_K(h_K-1)\le t.
+\end{equation}
+
+Give every edge between active vertices of the same class $K$ weight $1/h_K$, and all other edges weight zero. Each stream of an active vertex can cover at most one unit of weight since its stored batch has at most $h_K$ occurrences of the class. Thus the total weight is a lower bound on the number of active streams.
+
+An active outside vertex of degree $d$ has neighbours in the first $d$ positions of the opposite list, all in the core. Each full block there supplies weight one, so these edges yield at least $\lfloor d/C\rfloor\ge f_C(d)$. There is no double counting between outside vertices. In the core, all pairs of full blocks and all pairs with just one full block contribute in total $Cuv+ub+va$. Suppose $a\le b$, interchanging the sides if necessary. Let $a_K,b_K$ count the colours in $K$ from the two partial blocks. We have $a_K\le b_K$. The loss in the remaining term of $F_C$ due to merging colours is
+\[
+  \sum_K\left(a_K-\frac{a_Kb_K}{h_K}\right)
+   \le \sum_K\frac{\lfloor h_K^2/4\rfloor}{h_K}
+   \le \frac12\sum_K(h_K-1)\le \frac t2 .
+\]
+For the middle inequality the summand vanishes at $h_K=1$ and is at most $h_K/4$ otherwise. Adding the inactive streams, the first stored appearance of each active vertex and its $t$ extra appearances proves the lower bound with the claimed penalty, by integrality. The argument allows a different partition of neighbours in every pass.
+
+\subsection{Compressed evaluation and one change of side}\label{sec:compressed}
+We give a second way to evaluate the optimum. Besides explaining how to handle compressed diagrams, it proves the last assertion of Theorem~\ref{th:cost}.
+
+Consider deleting $i$ complete row batches and $j$ complete column batches of size $C$ from the high degree end. Use zero-based batch indices and write $D_i=d_{iC+1}$, $E_j=e_{jC+1}$ where defined. A remaining edge exists exactly when $D_i>jC$, equivalently $E_j>iC$. In such a state the remaining numbers of nonisolated rows and columns are $E_j-iC$ and $D_i-jC$. The cost already paid plus one appearance of every remaining nonisolated vertex equals
+\begin{equation}\label{eq:peeling}
+     m+n+\sum_{p=1}^i D_p+\sum_{q=1}^j E_q-ijC.
+\end{equation}
+This holds at the origin. A row deletion leading to another nonempty state increases the quantity by $D_{i+1}-jC$ since it streams all $D_i-jC$ columns and removes $D_i-D_{i+1}$ of them as isolates. The column calculation is transposed. Thus the quantity depends only on the two indices.
+
+When either side has at most $C$ remaining vertices, the last two sets fit in a single pass in the required orientation. The total is then \eqref{eq:peeling}. Every nonempty state reachable by full deletions is reachable in either order of the two kinds of deletions, since it and all smaller pairs of indices have remaining edges. Choose the order ending with the side to be stored in the last pass. This proves the one-change assertion, including the case of zero deletions of one kind.
+
+For the last pass storing columns the only terminal index at fixed $i$ is $j=\lfloor(D_i-1)/C\rfloor$. On a run of equal $D_i$ the cost strictly increases by $D_i-jC$ per step. It suffices to inspect the first index of each run, and repeat with sides reversed. Store each run's start, value and partial sum. With $L$ runs on the two sides together the minimum takes $O(L\log(2+L))$ arithmetic operations and $O(L)$ words by binary search. Neither individual records nor individual passes need be expanded in this calculation.
+
+\begin{corollary}[Disjoint components]\label{cor:components}
+For a disjoint union of Ferrers graphs, the sum of their separate optimum costs is globally optimal under the pass model, even allowing a single pass to mix components.
+\end{corollary}
+\begin{proof}
+Project each pass onto the two vertex sets of every component. Each projection is a feasible pass or may be omitted. The sum of projected costs is no greater than the original cost because the components have disjoint vertices. Conversely concatenate the separate schedules.
+\end{proof}

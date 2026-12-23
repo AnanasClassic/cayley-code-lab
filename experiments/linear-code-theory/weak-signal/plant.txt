@@ -1,0 +1,10 @@
+size-bias identity matrices 210 lambda 6/5
+n=12 d 1 t 0 sets 924 pre/post rank 462 178
+n=12 d 2 t 1 sets 924 pre/post rank 504 282
+n w trials planted_is_min unique_min natural_min_eq_w
+16 2 128 120 82 49
+16 3 128 69 9 67
+24 3 128 121 80 51
+24 4 128 80 7 59
+28 3 128 127 103 22
+28 4 128 100 25 75

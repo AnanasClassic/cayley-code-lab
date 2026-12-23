@@ -1,0 +1,672 @@
+﻿row,id,n,k,options,odd,h,sq,projection,first
+1,dup20077-base,255,54,1,0,28,,,Gram
+2,dup13408-mix,195,70,0,0,,,,no cyclic factors
+3,dup33455-base,255,58,1,0,32,238,,square
+4,dup13959-mix,195,74,1,0,60,,,Gram
+5,dup20077-mix,255,54,1,0,28,,,Gram
+6,dup20074-base,255,54,1,0,36,254,,square
+7,dup13385-mix,195,70,0,0,,,,no cyclic factors
+8,dup15698-perm,195,95,0,1,,,,no cyclic factors
+9,dup13959-base,195,74,1,0,60,,,Gram
+10,dup13959-perm,195,74,1,0,60,,,Gram
+11,dup12912-perm,195,67,0,,,,,no cyclic factors
+12,dup10244-mix,195,43,0,,,,,no cyclic factors
+13,dup15981-mix,195,97,0,,,,,no cyclic factors
+14,dup15698-base,195,95,0,1,,,,no cyclic factors
+15,dup11644-base,195,64,1,0,36,,,Gram
+16,dup20077-perm,255,54,1,0,28,,,Gram
+17,dup14450-base,195,76,0,,,,,no cyclic factors
+18,dup23068-perm,255,56,3,0,32,246,,no triple
+19,dup15792-base,195,96,3,0,24,,,Gram
+20,dup33505-perm,255,58,1,0,52,,,Gram
+21,dup12928-base,195,67,0,,,,,no cyclic factors
+22,dup11356-base,195,62,0,,,,,no cyclic factors
+23,dup10237-base,195,43,0,,,,,no cyclic factors
+24,dup28967-mix,255,57,1,1,56,,,Gram
+25,dup28967-perm,255,57,1,1,56,,,Gram
+26,dup13673-mix,195,72,2,0,36,,,Gram
+27,dup15706-perm,195,95,0,1,,,,no cyclic factors
+28,dup13369-perm,195,69,0,1,,,,no cyclic factors
+29,dup11359-perm,195,62,0,,,,,no cyclic factors
+30,dup11660-mix,195,64,1,0,52,,,Gram
+31,dup13809-base,195,73,0,,,,,no cyclic factors
+32,dup15706-base,195,95,0,1,,,,no cyclic factors
+33,dup27729-perm,255,56,3,0,56,,,Gram
+34,dup12912-base,195,67,0,,,,,no cyclic factors
+35,dup10244-perm,195,43,0,,,,,no cyclic factors
+36,dup15780-mix,195,96,3,0,24,,,Gram
+37,dup10322-perm,195,46,0,,,,,no cyclic factors
+38,dup13369-base,195,69,0,1,,,,no cyclic factors
+39,dup13392-perm,195,70,0,0,,,,no cyclic factors
+40,dup12912-mix,195,67,0,,,,,no cyclic factors
+41,dup13403-base,195,70,0,0,,,,no cyclic factors
+42,dup13673-perm,195,72,2,0,36,,,Gram
+43,dup13809-mix,195,73,0,,,,,no cyclic factors
+44,dup13375-base,195,69,0,1,,,,no cyclic factors
+45,dup13673-base,195,72,2,0,36,,,Gram
+46,dup12410-mix,195,66,0,0,,,,no cyclic factors
+47,dup33505-base,255,58,1,0,52,,,Gram
+48,dup13637-perm,195,72,2,0,36,,,Gram
+49,dup13669-perm,195,72,2,0,36,,,Gram
+50,dup13525-base,195,71,0,,,,,no cyclic factors
+51,dup13669-base,195,72,2,0,36,,,Gram
+52,dup15981-perm,195,97,0,,,,,no cyclic factors
+53,dup14450-perm,195,76,0,,,,,no cyclic factors
+54,dup15792-mix,195,96,3,0,24,,,Gram
+55,dup29316-perm,255,57,1,1,32,,,Gram
+56,dup16283-mix,195,98,1,0,36,,,Gram
+57,dup13408-perm,195,70,0,0,,,,no cyclic factors
+58,dup10320-perm,195,46,0,,,,,no cyclic factors
+59,dup27702-perm,255,56,3,0,48,254,,square
+60,dup13525-perm,195,71,0,,,,,no cyclic factors
+61,dup12418-mix,195,66,0,0,,,,no cyclic factors
+62,dup12258-mix,195,65,0,1,,,,no cyclic factors
+63,dup11356-perm,195,62,0,,,,,no cyclic factors
+64,dup13385-base,195,70,0,0,,,,no cyclic factors
+65,dup15698-mix,195,95,0,1,,,,no cyclic factors
+66,dup28967-base,255,57,1,1,56,,,Gram
+67,dup13919-perm,195,74,1,0,24,,,Gram
+68,dup13392-mix,195,70,0,0,,,,no cyclic factors
+69,dup13809-perm,195,73,0,,,,,no cyclic factors
+70,dup27716-mix,255,56,3,0,56,,,Gram
+71,dup10237-mix,195,43,0,,,,,no cyclic factors
+72,dup11359-base,195,62,0,,,,,no cyclic factors
+73,dup13919-mix,195,74,1,0,24,,,Gram
+74,dup13385-perm,195,70,0,0,,,,no cyclic factors
+75,dup16288-mix,195,98,1,0,48,,,Gram
+76,dup13536-perm,195,71,0,,,,,no cyclic factors
+77,dup13403-perm,195,70,0,0,,,,no cyclic factors
+78,dup22956-perm,255,56,3,0,56,,,Gram
+79,dup15792-perm,195,96,3,0,24,,,Gram
+80,dup27702-base,255,56,3,0,48,254,,square
+81,dup10322-mix,195,46,0,,,,,no cyclic factors
+82,dup29316-base,255,57,1,1,32,,,Gram
+83,dup12928-mix,195,67,0,,,,,no cyclic factors
+84,dup12928-perm,195,67,0,,,,,no cyclic factors
+85,dup13525-mix,195,71,0,,,,,no cyclic factors
+86,dup12418-perm,195,66,0,0,,,,no cyclic factors
+87,dup13819-mix,195,73,0,,,,,no cyclic factors
+88,dup10244-base,195,43,0,,,,,no cyclic factors
+89,dup23068-mix,255,56,3,0,32,246,,no triple
+90,dup13951-mix,195,74,1,0,24,,,Gram
+91,dup15780-base,195,96,3,0,24,,,Gram
+92,dup13392-base,195,70,0,0,,,,no cyclic factors
+93,dup12208-mix,195,65,0,1,,,,no cyclic factors
+94,dup27691-mix,255,56,3,0,48,254,,square
+95,dup15978-base,195,97,0,,,,,no cyclic factors
+96,dup16283-base,195,98,1,0,36,,,Gram
+97,dup27702-mix,255,56,3,0,48,254,,square
+98,dup27729-base,255,56,3,0,56,,,Gram
+99,dup11359-mix,195,62,0,,,,,no cyclic factors
+100,dup11356-mix,195,62,0,,,,,no cyclic factors
+101,dup12208-base,195,65,0,1,,,,no cyclic factors
+102,dup11660-perm,195,64,1,0,52,,,Gram
+103,dup13639-base,195,72,2,0,12,,,Gram
+104,dup16288-base,195,98,1,0,48,,,Gram
+105,dup23068-base,255,56,3,0,32,246,,no triple
+106,dup14382-mix,195,76,0,,,,,no cyclic factors
+107,dup15706-mix,195,95,0,1,,,,no cyclic factors
+108,dup11660-base,195,64,1,0,52,,,Gram
+109,dup12258-perm,195,65,0,1,,,,no cyclic factors
+110,dup27691-base,255,56,3,0,48,254,,square
+111,dup12208-perm,195,65,0,1,,,,no cyclic factors
+112,dup13914-mix,195,74,1,0,48,,,Gram
+113,dup16288-perm,195,98,1,0,48,,,Gram
+114,dup16283-perm,195,98,1,0,36,,,Gram
+115,dup27729-mix,255,56,3,0,56,,,Gram
+116,dup13669-mix,195,72,2,0,36,,,Gram
+117,dup13819-base,195,73,0,,,,,no cyclic factors
+118,dup12258-base,195,65,0,1,,,,no cyclic factors
+119,dup13914-perm,195,74,1,0,48,,,Gram
+120,dup13819-perm,195,73,0,,,,,no cyclic factors
+121,dup33505-mix,255,58,1,0,52,,,Gram
+122,dup13639-mix,195,72,2,0,12,,,Gram
+123,dup13639-perm,195,72,2,0,12,,,Gram
+124,dup14450-mix,195,76,0,,,,,no cyclic factors
+125,dup13369-mix,195,69,0,1,,,,no cyclic factors
+126,dup10322-base,195,46,0,,,,,no cyclic factors
+127,dup20074-perm,255,54,1,0,36,254,,square
+128,dup15780-perm,195,96,3,0,24,,,Gram
+129,dup13408-base,195,70,0,0,,,,no cyclic factors
+130,dup13637-mix,195,72,2,0,36,,,Gram
+131,dup22956-mix,255,56,3,0,56,,,Gram
+132,dup13536-mix,195,71,0,,,,,no cyclic factors
+133,dup10320-base,195,46,0,,,,,no cyclic factors
+134,dup15978-perm,195,97,0,,,,,no cyclic factors
+135,dup13919-base,195,74,1,0,24,,,Gram
+136,dup20074-mix,255,54,1,0,36,254,,square
+137,dup15978-mix,195,97,0,,,,,no cyclic factors
+138,dup12418-base,195,66,0,0,,,,no cyclic factors
+139,dup13914-base,195,74,1,0,48,,,Gram
+140,dup27716-base,255,56,3,0,56,,,Gram
+141,dup12410-perm,195,66,0,0,,,,no cyclic factors
+142,dup27716-perm,255,56,3,0,56,,,Gram
+143,dup22956-base,255,56,3,0,56,,,Gram
+144,dup12410-base,195,66,0,0,,,,no cyclic factors
+145,dup13403-mix,195,70,0,0,,,,no cyclic factors
+146,dup13637-base,195,72,2,0,36,,,Gram
+147,dup13951-perm,195,74,1,0,24,,,Gram
+148,dup33455-mix,255,58,1,0,32,238,,square
+149,dup14382-base,195,76,0,,,,,no cyclic factors
+150,dup10320-mix,195,46,0,,,,,no cyclic factors
+151,dup13375-mix,195,69,0,1,,,,no cyclic factors
+152,dup33455-perm,255,58,1,0,32,238,,square
+153,dup13951-base,195,74,1,0,24,,,Gram
+154,dup11644-mix,195,64,1,0,36,,,Gram
+155,dup13536-base,195,71,0,,,,,no cyclic factors
+156,dup29316-mix,255,57,1,1,32,,,Gram
+157,dup15981-base,195,97,0,,,,,no cyclic factors
+158,dup27691-perm,255,56,3,0,48,254,,square
+159,dup11644-perm,195,64,1,0,36,,,Gram
+160,dup10237-perm,195,43,0,,,,,no cyclic factors
+161,dup13375-perm,195,69,0,1,,,,no cyclic factors
+162,dup14382-perm,195,76,0,,,,,no cyclic factors
+163,dup37256-base,255,138,1,0,60,,,Gram
+164,dup37247-base,255,130,1,0,84,,,Gram
+165,dup37254-base,255,138,1,0,12,,,Gram
+166,dup37259-base,255,141,0,1,,,,no cyclic factors
+167,dup37239-base,255,106,1,0,92,,,Gram
+168,dup37250-base,255,138,1,0,28,,,Gram
+169,dup37249-base,255,134,0,,,,,no cyclic factors
+170,dup37265-base,255,146,1,0,20,,,Gram
+171,dup37246-base,255,123,0,1,,,,no cyclic factors
+172,dup37268-base,255,147,0,1,,,,no cyclic factors
+173,dup37232-base,255,98,1,0,68,,,Gram
+174,dup37230-base,255,98,1,0,92,,,Gram
+175,dup37248-base,255,131,0,,,,,no cyclic factors
+176,dup37252-base,255,138,1,0,92,,,Gram
+177,dup37231-base,255,98,1,0,84,,,Gram
+178,dup37262-base,255,146,1,0,100,,,Gram
+179,dup37261-base,255,145,0,1,,,,no cyclic factors
+180,dup37240-base,255,106,1,0,76,,,Gram
+181,dup37257-base,255,139,0,,,,,no cyclic factors
+182,dup37234-base,255,98,1,0,68,,,Gram
+183,dup37269-base,255,154,1,0,44,,,Gram
+184,dup37270-base,255,154,1,0,76,,,Gram
+185,dup37238-base,255,106,1,0,60,,,Gram
+186,dup37264-base,255,146,1,0,52,,,Gram
+187,dup37244-base,255,122,1,0,76,,,Gram
+188,dup37241-base,255,107,0,,,,,no cyclic factors
+189,dup37255-base,255,138,1,0,76,,,Gram
+190,dup37267-base,255,146,1,0,68,,,Gram
+191,dup37263-base,255,146,1,0,84,,,Gram
+192,dup37272-base,255,154,1,0,92,,,Gram
+193,dup37260-base,255,144,2,0,100,,,Gram
+194,dup37253-base,255,138,1,0,92,,,Gram
+195,dup37274-base,255,155,0,1,,,,no cyclic factors
+196,dup37235-base,255,99,1,1,92,,,Gram
+197,dup37233-base,255,98,1,0,52,,,Gram
+198,dup37266-base,255,146,1,0,36,,,Gram
+199,dup37242-base,255,114,1,0,84,,,Gram
+200,dup37258-base,255,140,1,0,100,,,Gram
+201,dup37243-base,255,115,0,1,,,,no cyclic factors
+202,dup37245-base,255,122,1,0,92,,,Gram
+203,dup37271-base,255,154,1,0,28,,,Gram
+204,dup37237-base,255,101,0,,,,,no cyclic factors
+205,dup37273-base,255,154,1,0,60,,,Gram
+206,dup37236-base,255,100,1,0,100,,,Gram
+207,dup37251-base,255,138,1,0,44,,,Gram
+208,q2-271-3-base,542,271,0,0,,,,no cyclic factors
+209,q7-83-1-base,581,249,0,0,,,,no cyclic factors
+210,q7-73-3-base,511,219,0,1,,,,no cyclic factors
+211,q2-293-3-base,586,293,0,1,,,,no cyclic factors
+212,q2-276-1-base,552,276,5,0,4,,,Gram
+213,q7-83-3-base,581,249,0,1,,,,no cyclic factors
+214,q7-81-0-base,567,243,0,1,,,,no cyclic factors
+215,q7-77-3-base,539,231,0,1,,,,no cyclic factors
+216,q7-83-0-base,581,249,0,1,,,,no cyclic factors
+217,q2-281-2-base,562,281,0,1,,,,no cyclic factors
+218,q7-81-1-base,567,243,0,1,,,,no cyclic factors
+219,q2-280-1-base,560,280,10,0,8,,,Gram
+220,q2-280-0-base,560,280,10,0,4,,,Gram
+221,q2-288-0-base,576,288,14,1,2,,,Gram
+222,q2-281-0-base,562,281,0,0,,,,no cyclic factors
+223,q2-271-0-base,542,271,0,1,,,,no cyclic factors
+224,q7-84-1-base,588,252,16,1,2,,,Gram
+225,q7-80-0-base,560,240,23,1,2,,,Gram
+226,q2-276-3-base,552,276,5,1,,,,parity
+227,q7-77-2-base,539,231,0,1,,,,no cyclic factors
+228,q7-77-0-base,539,231,0,1,,,,no cyclic factors
+229,q7-73-1-base,511,219,0,1,,,,no cyclic factors
+230,q2-281-3-base,562,281,0,1,,,,no cyclic factors
+231,q7-81-2-base,567,243,0,1,,,,no cyclic factors
+232,q7-81-3-base,567,243,0,1,,,,no cyclic factors
+233,q2-276-0-base,552,276,5,1,,,,parity
+234,q2-293-1-base,586,293,0,1,,,,no cyclic factors
+235,q2-281-1-base,562,281,0,1,,,,no cyclic factors
+236,q2-280-2-base,560,280,10,1,,,,parity
+237,q7-80-3-base,560,240,23,1,0,,,Gram
+238,q2-288-2-base,576,288,14,1,12,,,Gram
+239,q7-84-2-base,588,252,16,1,2,,,Gram
+240,q7-73-0-base,511,219,0,1,,,,no cyclic factors
+241,q2-276-2-base,552,276,5,1,,,,parity
+242,q2-293-0-base,586,293,0,1,,,,no cyclic factors
+243,q7-80-1-base,560,240,23,0,2,,,Gram
+244,q2-288-1-base,576,288,14,0,16,,,Gram
+245,q2-280-3-base,560,280,10,1,,,,parity
+246,q2-288-3-base,576,288,14,1,0,,,Gram
+247,q2-271-2-base,542,271,0,0,,,,no cyclic factors
+248,q2-293-2-base,586,293,0,0,,,,no cyclic factors
+249,q2-271-1-base,542,271,0,1,,,,no cyclic factors
+250,q7-80-2-base,560,240,23,1,6,,,Gram
+251,q7-83-2-base,581,249,0,1,,,,no cyclic factors
+252,q7-77-1-base,539,231,0,1,,,,no cyclic factors
+253,q7-73-2-base,511,219,0,1,,,,no cyclic factors
+254,q7-84-3-base,588,252,16,1,0,,,Gram
+255,q7-84-0-base,588,252,16,0,6,,,Gram
+256,regular-1024-256-0,1024,256,5,0,2,,,Gram
+257,regular-848-212-6,848,212,3,0,2,,,Gram
+258,regular-808-202-0,808,202,2,0,4,,,Gram
+259,regular-976-244-4,976,244,3,0,2,,,Gram
+260,regular-808-202-7,808,202,2,0,4,,,Gram
+261,regular-928-232-0,928,232,4,0,2,,,Gram
+262,regular-848-212-4,848,212,3,0,2,,,Gram
+263,regular-976-244-2,976,244,3,0,2,,,Gram
+264,regular-608-152-6,608,152,4,0,2,,,Gram
+265,regular-768-192-1,768,192,20,0,2,,,Gram
+266,regular-608-152-0,608,152,4,0,2,,,Gram
+267,regular-1024-256-2,1024,256,5,0,2,,,Gram
+268,regular-976-244-3,976,244,3,0,4,,,Gram
+269,regular-848-212-8,848,212,3,0,2,,,Gram
+270,regular-928-232-2,928,232,4,0,4,,,Gram
+271,regular-808-202-9,808,202,2,0,2,,,Gram
+272,regular-928-232-5,928,232,4,0,2,,,Gram
+273,regular-888-222-3,888,222,10,0,2,,,Gram
+274,regular-848-212-7,848,212,3,0,2,,,Gram
+275,regular-768-192-0,768,192,20,0,2,,,Gram
+276,regular-976-244-0,976,244,3,0,2,,,Gram
+277,regular-808-202-4,808,202,2,0,4,,,Gram
+278,regular-608-152-8,608,152,4,0,2,,,Gram
+279,regular-888-222-4,888,222,10,0,2,,,Gram
+280,regular-1024-256-1,1024,256,5,0,2,,,Gram
+281,regular-768-192-7,768,192,20,0,2,,,Gram
+282,regular-928-232-8,928,232,4,0,2,,,Gram
+283,regular-848-212-3,848,212,3,0,2,,,Gram
+284,regular-1024-256-7,1024,256,5,0,2,,,Gram
+285,regular-608-152-3,608,152,4,0,2,,,Gram
+286,regular-848-212-9,848,212,3,0,2,,,Gram
+287,regular-768-192-9,768,192,20,0,2,,,Gram
+288,regular-888-222-0,888,222,10,0,4,,,Gram
+289,regular-808-202-3,808,202,2,0,2,,,Gram
+290,regular-976-244-9,976,244,3,0,2,,,Gram
+291,regular-888-222-7,888,222,10,0,2,,,Gram
+292,regular-888-222-9,888,222,10,0,2,,,Gram
+293,regular-1024-256-4,1024,256,5,0,2,,,Gram
+294,regular-768-192-3,768,192,20,0,2,,,Gram
+295,regular-928-232-9,928,232,4,0,2,,,Gram
+296,regular-848-212-5,848,212,3,0,2,,,Gram
+297,regular-808-202-5,808,202,2,0,4,,,Gram
+298,regular-976-244-8,976,244,3,0,2,,,Gram
+299,regular-608-152-2,608,152,4,0,2,,,Gram
+300,regular-768-192-4,768,192,20,0,4,,,Gram
+301,regular-888-222-1,888,222,10,0,2,,,Gram
+302,regular-888-222-8,888,222,10,0,2,,,Gram
+303,regular-808-202-2,808,202,2,0,2,,,Gram
+304,regular-808-202-6,808,202,2,0,2,,,Gram
+305,regular-608-152-1,608,152,4,0,4,,,Gram
+306,regular-768-192-6,768,192,20,0,2,,,Gram
+307,regular-1024-256-9,1024,256,5,0,2,,,Gram
+308,regular-768-192-2,768,192,20,0,4,,,Gram
+309,regular-608-152-7,608,152,4,0,2,,,Gram
+310,regular-768-192-8,768,192,20,0,2,,,Gram
+311,regular-1024-256-6,1024,256,5,0,2,,,Gram
+312,regular-608-152-4,608,152,4,0,2,,,Gram
+313,regular-848-212-1,848,212,3,0,2,,,Gram
+314,regular-848-212-0,848,212,3,0,2,,,Gram
+315,regular-888-222-6,888,222,10,0,2,,,Gram
+316,regular-928-232-1,928,232,4,0,2,,,Gram
+317,regular-928-232-3,928,232,4,0,2,,,Gram
+318,regular-808-202-8,808,202,2,0,2,,,Gram
+319,regular-608-152-5,608,152,4,0,2,,,Gram
+320,regular-976-244-6,976,244,3,0,4,,,Gram
+321,regular-976-244-5,976,244,3,0,2,,,Gram
+322,regular-768-192-5,768,192,20,0,2,,,Gram
+323,regular-928-232-7,928,232,4,0,2,,,Gram
+324,regular-808-202-1,808,202,2,0,2,,,Gram
+325,regular-928-232-4,928,232,4,0,2,,,Gram
+326,regular-1024-256-5,1024,256,5,0,2,,,Gram
+327,regular-848-212-2,848,212,3,0,4,,,Gram
+328,regular-976-244-7,976,244,3,0,2,,,Gram
+329,regular-1024-256-3,1024,256,5,0,2,,,Gram
+330,regular-1024-256-8,1024,256,5,0,4,,,Gram
+331,regular-888-222-2,888,222,10,0,2,,,Gram
+332,regular-976-244-1,976,244,3,0,2,,,Gram
+333,regular-928-232-6,928,232,4,0,4,,,Gram
+334,regular-888-222-5,888,222,10,0,2,,,Gram
+335,regular-608-152-9,608,152,4,0,2,,,Gram
+336,common480602-perm,392,224,0,1,,,,no cyclic factors
+337,common480601-mix,560,240,23,1,4,,,Gram
+338,common480500-base,326,163,0,1,,,,no cyclic factors
+339,common480502-perm,466,233,0,0,,,,no cyclic factors
+340,common480502-mix,466,233,0,0,,,,no cyclic factors
+341,common480602-mix,392,224,0,1,,,,no cyclic factors
+342,common480503-perm,550,275,0,0,,,,no cyclic factors
+343,common480603-mix,574,328,0,1,,,,no cyclic factors
+344,common480601-perm,560,240,23,1,4,,,Gram
+345,common480502-base,466,233,0,0,,,,no cyclic factors
+346,common480603-perm,574,328,0,1,,,,no cyclic factors
+347,common480600-perm,468,312,4,1,,,,parity
+348,common480503-base,550,275,0,0,,,,no cyclic factors
+349,common480600-mix,468,312,4,1,,,,parity
+350,common480602-base,392,224,0,1,,,,no cyclic factors
+351,common480501-perm,560,280,10,1,,,,parity
+352,common480501-mix,560,280,10,1,,,,parity
+353,common480601-base,560,240,23,1,4,,,Gram
+354,common480503-mix,550,275,0,0,,,,no cyclic factors
+355,common480500-mix,326,163,0,1,,,,no cyclic factors
+356,common480603-base,574,328,0,1,,,,no cyclic factors
+357,common480501-base,560,280,10,1,,,,parity
+358,common480500-perm,326,163,0,1,,,,no cyclic factors
+359,common480600-base,468,312,4,1,,,,parity
+360,common484200,418,131,0,,,,,no cyclic factors
+361,common482002,420,140,20,1,1,,,Gram
+362,common482203,531,199,0,,,,,no cyclic factors
+363,common482800,323,120,0,,,,,no cyclic factors
+364,common480302,418,263,0,,,,,no cyclic factors
+365,common482303,280,86,2,0,6,,,Gram
+366,common482502,503,275,0,,,,,no cyclic factors
+367,common484602,596,160,0,1,,,,no cyclic factors
+368,common482703,678,212,0,1,,,,no cyclic factors
+369,common482702,569,275,0,,,,,no cyclic factors
+370,common482401,566,282,1,1,,,,parity
+371,common481703,638,125,0,,,,,no cyclic factors
+372,common484100,812,100,0,1,,,,no cyclic factors
+373,common481500,320,202,0,0,,,,no cyclic factors
+374,common483203,472,127,0,,,,,no cyclic factors
+375,common482403,613,197,0,,,,,no cyclic factors
+376,common484502,532,188,2,1,,,,parity
+377,common482901,504,151,2,1,79,,,Gram
+378,common484300,484,119,0,,,,,no cyclic factors
+379,common484403,584,141,1,1,,,,parity
+380,common483603,760,137,1,0,137,665,,square
+381,common481902,460,288,0,1,,,,no cyclic factors
+382,common480802,452,285,0,,,,,no cyclic factors
+383,common482700,340,136,5,1,,,,parity
+384,common481103,569,205,0,,,,,no cyclic factors
+385,common481100,460,198,7,1,,,,parity
+386,common482102,460,185,1,1,,,,parity
+387,common483801,650,218,0,1,,,,no cyclic factors
+388,common481801,512,372,3,1,,,,parity
+389,common480702,460,234,0,0,,,,no cyclic factors
+390,common481001,507,256,0,,,,,no cyclic factors
+391,common481401,512,320,0,0,,,,no cyclic factors
+392,common483403,492,148,0,0,,,,no cyclic factors
+393,common482200,506,261,0,,,,,no cyclic factors
+394,common482601,688,312,2,1,,,,parity
+395,common483002,598,299,0,1,,,,no cyclic factors
+396,common483300,310,107,0,,,,,no cyclic factors
+397,common482300,576,218,3,0,8,,,Gram
+398,common484302,440,159,1,0,95,,,Gram
+399,common480403,514,257,0,0,,,,no cyclic factors
+400,common480701,568,287,0,,,,,no cyclic factors
+401,common481303,504,219,3,0,1,,,Gram
+402,common482302,564,190,3,0,6,,,Gram
+403,common481002,435,256,0,,,,,no cyclic factors
+404,common483902,480,151,2,1,,,,parity
+405,common484002,540,189,12,1,,,,parity
+406,common484703,879,127,0,,,,,no cyclic factors
+407,common481201,430,241,0,,,,,no cyclic factors
+408,common483301,475,213,0,,,,,no cyclic factors
+409,common480303,439,158,0,,,,,no cyclic factors
+410,common480703,504,255,7,0,3,,,Gram
+411,common480501,560,280,10,1,,,,parity
+412,common484400,411,118,0,,,,,no cyclic factors
+413,common484303,596,123,0,,,,,no cyclic factors
+414,common483302,355,179,0,,,,,no cyclic factors
+415,common483402,294,154,2,0,2,,,Gram
+416,common481200,331,142,0,,,,,no cyclic factors
+417,common480801,432,242,3,1,,,,parity
+418,common481602,836,485,0,,,,,no cyclic factors
+419,common481900,596,256,0,1,,,,no cyclic factors
+420,common483201,500,210,4,0,0,,,Gram
+421,common482402,424,216,0,1,,,,no cyclic factors
+422,common482500,359,149,0,,,,,no cyclic factors
+423,common484201,463,189,0,,,,,no cyclic factors
+424,common481501,511,222,1,0,0,,"(73, (254, 0), (244, 0))",projection
+425,common482301,360,122,3,0,8,,,Gram
+426,common480800,464,200,1,1,,,,parity
+427,common482503,603,202,0,,,,,no cyclic factors
+428,common480603,574,328,0,1,,,,no cyclic factors
+429,common481202,391,246,0,,,,,no cyclic factors
+430,common483500,455,112,2,1,,,,parity
+431,common481000,392,256,0,1,,,,no cyclic factors
+432,common484603,909,139,0,,,,,no cyclic factors
+433,common483803,685,148,0,,,,,no cyclic factors
+434,common483503,644,132,15,1,,,,parity
+435,common481503,585,264,4,0,4,,,Gram
+436,common484101,924,148,11,1,82,,,Gram
+437,common482001,414,138,4,1,,,,parity
+438,common480601,560,240,23,1,4,,,Gram
+439,common480101,543,304,0,,,,,no cyclic factors
+440,common482600,487,190,0,,,,,no cyclic factors
+441,common481701,536,98,0,1,,,,no cyclic factors
+442,common483100,456,153,1,0,1,,,Gram
+443,common480203,515,185,0,1,,,,no cyclic factors
+444,common484003,612,122,5,1,2,,,Gram
+445,common484203,473,124,0,,,,,no cyclic factors
+446,common483003,508,254,0,0,,,,no cyclic factors
+447,common480503,550,275,0,0,,,,no cyclic factors
+448,common482000,717,239,0,1,,,,no cyclic factors
+449,common482602,688,301,2,1,,,,parity
+450,common482501,580,305,0,1,,,,no cyclic factors
+451,common484001,657,204,1,1,,,,parity
+452,common481702,513,135,1,1,1,,,Gram
+453,common481603,809,332,0,,,,,no cyclic factors
+454,common480200,351,151,0,,,,,no cyclic factors
+455,common481601,616,333,1,1,,,,parity
+456,common480001,488,273,0,,,,,no cyclic factors
+457,common482201,781,371,0,,,,,no cyclic factors
+458,common482202,585,308,1,1,,,,parity
+459,common480901,462,264,4,1,,,,parity
+460,common484503,724,147,0,,,,,no cyclic factors
+461,common480000,373,160,0,,,,,no cyclic factors
+462,common484202,417,191,0,,,,,no cyclic factors
+463,common481003,565,386,0,,,,,no cyclic factors
+464,common481800,415,298,0,,,,,no cyclic factors
+465,common482903,574,217,0,1,,,,no cyclic factors
+466,common483703,786,141,0,1,,,,no cyclic factors
+467,common481400,360,225,5,0,3,,,Gram
+468,common480402,386,193,0,0,,,,no cyclic factors
+469,common483400,294,105,4,0,1,,,Gram
+470,common484501,589,185,0,,,,,no cyclic factors
+471,common481600,674,290,0,1,,,,no cyclic factors
+472,common480500,326,163,0,1,,,,no cyclic factors
+473,common480700,380,194,0,0,,,,no cyclic factors
+474,common482802,437,154,0,,,,,no cyclic factors
+475,common484102,826,149,0,,,,,no cyclic factors
+476,common482900,630,238,10,1,148,,,Gram
+477,common483900,490,105,4,1,,,,parity
+478,common483802,490,185,1,1,,,,parity
+479,common484103,924,95,6,1,29,,,Gram
+480,common483101,768,385,6,0,1,,,Gram
+481,common482801,342,121,0,,,,,no cyclic factors
+482,common482103,650,261,2,1,,,,parity
+483,common484702,621,156,2,1,,,,parity
+484,common480602,392,224,0,1,,,,no cyclic factors
+485,common481301,584,367,0,,,,,no cyclic factors
+486,common483502,497,179,0,,,,,no cyclic factors
+487,common482003,372,124,4,1,,,,parity
+488,common484500,431,104,0,,,,,no cyclic factors
+489,common482803,484,180,0,1,,,,no cyclic factors
+490,common484301,664,213,0,,,,,no cyclic factors
+491,common480201,577,323,0,,,,,no cyclic factors
+492,common481403,480,241,0,,,,,no cyclic factors
+493,common483903,680,122,5,1,,,,parity
+494,common483701,678,190,0,1,,,,no cyclic factors
+495,common480600,468,312,4,1,,,,parity
+496,common481102,417,263,0,,,,,no cyclic factors
+497,common480003,581,209,0,,,,,no cyclic factors
+498,common480400,316,158,0,0,,,,no cyclic factors
+499,common483800,500,129,1,1,,,,parity
+500,common480401,538,269,0,0,,,,no cyclic factors
+501,common483601,792,222,10,0,222,693,,no triple
+502,common480502,466,233,0,0,,,,no cyclic factors
+503,common481700,440,105,8,1,,,,parity
+504,common483702,492,155,0,,,,,no cyclic factors
+505,common484402,426,180,1,1,,,,parity
+506,common481300,440,224,1,0,4,,,Gram
+507,common483200,320,103,1,0,1,,,Gram
+508,common481203,524,189,0,,,,,no cyclic factors
+509,common480002,354,223,0,,,,,no cyclic factors
+510,common480300,361,155,0,,,,,no cyclic factors
+511,common484000,513,123,0,1,,,,no cyclic factors
+512,common482603,613,181,0,,,,,no cyclic factors
+513,common481903,488,176,0,1,,,,no cyclic factors
+514,common482400,391,159,0,,,,,no cyclic factors
+515,common483102,498,167,1,0,1,,,Gram
+516,common482100,531,236,1,0,0,,"(1, (262, 0), (286, 0))",projection
+517,common483700,522,112,7,1,,,,parity
+518,common480903,571,236,0,,,,,no cyclic factors
+519,common483901,670,188,0,1,,,,no cyclic factors
+520,common480202,433,273,0,,,,,no cyclic factors
+521,common480102,441,278,1,1,,,,parity
+522,common483202,324,153,4,0,1,,,Gram
+523,common484401,503,189,0,,,,,no cyclic factors
+524,common483000,658,329,0,1,,,,no cyclic factors
+525,common483303,430,124,0,0,,,,no cyclic factors
+526,common481803,628,419,0,,,,,no cyclic factors
+527,common483401,414,193,1,0,1,,,Gram
+528,common483001,536,268,0,0,,,,no cyclic factors
+529,common483602,552,174,4,0,174,483,,square
+530,common484701,858,193,2,1,,,,parity
+531,common480900,379,172,0,,,,,no cyclic factors
+532,common481901,576,324,9,1,2,,,Gram
+533,common484700,671,115,0,,,,,no cyclic factors
+534,common480103,578,208,1,1,,,,parity
+535,common480902,399,255,0,1,,,,no cyclic factors
+536,common481101,586,328,0,1,,,,no cyclic factors
+537,common484600,688,126,6,1,,,,parity
+538,common480803,506,182,0,1,,,,no cyclic factors
+539,common484601,924,220,25,1,4,,,Gram
+540,common480100,444,191,0,,,,,no cyclic factors
+541,common483501,616,197,1,1,,,,parity
+542,common481302,360,184,7,0,2,,,Gram
+543,common483600,496,107,2,0,107,434,,square
+544,common483103,672,337,0,,,,,no cyclic factors
+545,common481802,411,296,0,,,,,no cyclic factors
+546,common481502,492,248,2,0,4,,,Gram
+547,common480301,568,318,1,0,0,,,Gram
+548,common482902,385,149,0,,,,,no cyclic factors
+549,common482701,555,267,0,1,,,,no cyclic factors
+550,common482101,616,281,1,1,,,,parity
+551,common481402,336,145,3,1,,,,parity
+552,area26-1200-400-00,1200,400,28,1,1,,,Gram
+553,area26-1200-400-00,1200,400,28,1,1,,,Gram
+554,area26-1200-400-01,1200,400,28,1,1,,,Gram
+555,area26-1200-400-01,1200,400,28,1,1,,,Gram
+556,area26-1200-400-02,1200,400,28,1,2,,,Gram
+557,area26-1200-400-02,1200,400,28,1,2,,,Gram
+558,area26-1200-480-00,1200,480,39,1,2,,,Gram
+559,area26-1200-480-00,1200,480,39,1,2,,,Gram
+560,area26-1200-480-01,1200,480,39,1,1,,,Gram
+561,area26-1200-480-01,1200,480,39,1,1,,,Gram
+562,area26-1200-480-02,1200,480,39,1,2,,,Gram
+563,area26-1200-480-02,1200,480,39,1,2,,,Gram
+564,area26-1200-600-00,1200,600,26,1,0,,,Gram
+565,area26-1200-600-00,1200,600,26,1,0,,,Gram
+566,area26-1200-600-01,1200,600,26,1,1,,,Gram
+567,area26-1200-600-01,1200,600,26,1,1,,,Gram
+568,area26-1200-600-02,1200,600,26,1,2,,,Gram
+569,area26-1200-600-02,1200,600,26,1,2,,,Gram
+570,area26-1200-720-00,1200,720,27,1,1,,,Gram
+571,area26-1200-720-00,1200,720,27,1,1,,,Gram
+572,area26-1200-720-01,1200,720,27,1,1,,,Gram
+573,area26-1200-720-01,1200,720,27,1,1,,,Gram
+574,area26-1200-720-02,1200,720,27,1,1,,,Gram
+575,area26-1200-720-02,1200,720,27,1,1,,,Gram
+576,area26-1200-800-00,1200,800,8,1,1,,,Gram
+577,area26-1200-800-00,1200,800,8,1,1,,,Gram
+578,area26-1200-800-01,1200,800,8,1,2,,,Gram
+579,area26-1200-800-01,1200,800,8,1,2,,,Gram
+580,area26-1200-800-02,1200,800,8,1,0,,,Gram
+581,area26-1200-800-02,1200,800,8,1,0,,,Gram
+582,area26-2400-1200-00,2400,1200,39,1,1,,,Gram
+583,area26-2400-1200-00,2400,1200,39,1,1,,,Gram
+584,area26-2400-1200-01,2400,1200,39,1,1,,,Gram
+585,area26-2400-1200-01,2400,1200,39,1,1,,,Gram
+586,area26-2400-1200-02,2400,1200,39,1,1,,,Gram
+587,area26-2400-1200-02,2400,1200,39,1,1,,,Gram
+588,area26-2400-1440-00,2400,1440,37,1,1,,,Gram
+589,area26-2400-1440-00,2400,1440,37,1,1,,,Gram
+590,area26-2400-1440-01,2400,1440,37,1,0,,,Gram
+591,area26-2400-1440-01,2400,1440,37,1,0,,,Gram
+592,area26-2400-1440-02,2400,1440,37,1,0,,,Gram
+593,area26-2400-1440-02,2400,1440,37,1,0,,,Gram
+594,area26-2400-1600-00,2400,1600,11,1,2,,,Gram
+595,area26-2400-1600-00,2400,1600,11,1,2,,,Gram
+596,area26-2400-1600-01,2400,1600,11,1,1,,,Gram
+597,area26-2400-1600-01,2400,1600,11,1,1,,,Gram
+598,area26-2400-1600-02,2400,1600,11,1,1,,,Gram
+599,area26-2400-1600-02,2400,1600,11,1,1,,,Gram
+600,area26-2400-800-00,2400,800,38,1,0,,,Gram
+601,area26-2400-800-00,2400,800,38,1,0,,,Gram
+602,area26-2400-800-01,2400,800,38,1,1,,,Gram
+603,area26-2400-800-01,2400,800,38,1,1,,,Gram
+604,area26-2400-800-02,2400,800,38,1,0,,,Gram
+605,area26-2400-800-02,2400,800,38,1,0,,,Gram
+606,area26-2400-960-00,2400,960,53,1,1,,,Gram
+607,area26-2400-960-00,2400,960,53,1,1,,,Gram
+608,area26-2400-960-01,2400,960,53,1,1,,,Gram
+609,area26-2400-960-01,2400,960,53,1,1,,,Gram
+610,area26-2400-960-02,2400,960,53,1,0,,,Gram
+611,area26-2400-960-02,2400,960,53,1,0,,,Gram
+612,area26-4080-1360-00,4080,1360,44,1,1,,,Gram
+613,area26-4080-1360-00,4080,1360,44,1,1,,,Gram
+614,area26-4080-1360-01,4080,1360,44,1,1,,,Gram
+615,area26-4080-1360-01,4080,1360,44,1,1,,,Gram
+616,area26-4080-1360-02,4080,1360,44,1,1,,,Gram
+617,area26-4080-1360-02,4080,1360,44,1,1,,,Gram
+618,area26-4080-1632-00,4080,1632,46,1,1,,,Gram
+619,area26-4080-1632-00,4080,1632,46,1,1,,,Gram
+620,area26-4080-1632-01,4080,1632,46,1,1,,,Gram
+621,area26-4080-1632-01,4080,1632,46,1,1,,,Gram
+622,area26-4080-1632-02,4080,1632,46,1,1,,,Gram
+623,area26-4080-1632-02,4080,1632,46,1,1,,,Gram
+624,area26-4080-2040-00,4080,2040,37,1,0,,,Gram
+625,area26-4080-2040-00,4080,2040,37,1,0,,,Gram
+626,area26-4080-2040-01,4080,2040,37,1,3,,,Gram
+627,area26-4080-2040-01,4080,2040,37,1,3,,,Gram
+628,area26-4080-2040-02,4080,2040,37,1,0,,,Gram
+629,area26-4080-2040-02,4080,2040,37,1,0,,,Gram
+630,area26-4080-2448-00,4080,2448,28,1,1,,,Gram
+631,area26-4080-2448-00,4080,2448,28,1,1,,,Gram
+632,area26-4080-2448-01,4080,2448,28,1,0,,,Gram
+633,area26-4080-2448-01,4080,2448,28,1,0,,,Gram
+634,area26-4080-2448-02,4080,2448,28,1,0,,,Gram
+635,area26-4080-2448-02,4080,2448,28,1,0,,,Gram
+636,area26-4080-2720-00,4080,2720,15,1,0,,,Gram
+637,area26-4080-2720-00,4080,2720,15,1,0,,,Gram
+638,area26-4080-2720-01,4080,2720,15,1,0,,,Gram
+639,area26-4080-2720-01,4080,2720,15,1,0,,,Gram
+640,area26-4080-2720-02,4080,2720,15,1,0,,,Gram
+641,area26-4080-2720-02,4080,2720,15,1,0,,,Gram
+642,area26-600-200-00,600,200,19,1,,,,parity
+643,area26-600-200-00,600,200,19,1,,,,parity
+644,area26-600-200-01,600,200,19,1,,,,parity
+645,area26-600-200-01,600,200,19,1,,,,parity
+646,area26-600-200-02,600,200,19,1,,,,parity
+647,area26-600-200-02,600,200,19,1,,,,parity
+648,area26-600-240-00,600,240,27,1,1,,,Gram
+649,area26-600-240-00,600,240,27,1,1,,,Gram
+650,area26-600-240-01,600,240,27,1,1,,,Gram
+651,area26-600-240-01,600,240,27,1,1,,,Gram
+652,area26-600-240-02,600,240,27,1,1,,,Gram
+653,area26-600-240-02,600,240,27,1,1,,,Gram
+654,area26-600-300-00,600,300,14,1,1,,,Gram
+655,area26-600-300-00,600,300,14,1,1,,,Gram
+656,area26-600-300-01,600,300,14,1,1,,,Gram
+657,area26-600-300-01,600,300,14,1,1,,,Gram
+658,area26-600-300-02,600,300,14,1,1,,,Gram
+659,area26-600-300-02,600,300,14,1,1,,,Gram
+660,area26-600-360-00,600,360,17,1,,,,parity
+661,area26-600-360-00,600,360,17,1,,,,parity
+662,area26-600-360-01,600,360,17,1,,,,parity
+663,area26-600-360-01,600,360,17,1,,,,parity
+664,area26-600-360-02,600,360,17,1,,,,parity
+665,area26-600-360-02,600,360,17,1,,,,parity
+666,area26-600-400-00,600,400,6,1,,,,parity
+667,area26-600-400-00,600,400,6,1,,,,parity
+668,area26-600-400-01,600,400,6,1,,,,parity
+669,area26-600-400-01,600,400,6,1,,,,parity
+670,area26-600-400-02,600,400,6,1,,,,parity
+671,area26-600-400-02,600,400,6,1,,,,parity

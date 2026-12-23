@@ -1,0 +1,74 @@
+﻿scenario,definition,unique_n,pairs_n_only,exact_nk,exact_panel_nk,rows_at_nk,new_nk_over_direct,n_denom,pair_denom,panel_pair_denom,row_denom
+C_direct,direct,0,0,0,0,0,0,161,275,285,671
+C_tensor,tensor,116,221,1,1,1,1,161,275,285,671
+C_tensor_direct,tensor or direct,116,221,1,1,1,1,161,275,285,671
+C_sum,sum,27,75,12,12,82,12,161,275,285,671
+C_sum_direct,sum or direct,27,75,12,12,82,12,161,275,285,671
+C_plotkin,plotkin,4,4,0,0,0,0,161,275,285,671
+C_plotkin_direct,plotkin or direct,4,4,0,0,0,0,161,275,285,671
+C_four,direct or tensor or sum or Plotkin,125,231,13,13,83,13,161,275,285,671
+D102_direct,direct,2,45,45,45,207,0,161,275,285,671
+D102_tensor,tensor,15,45,4,4,26,1,161,275,285,671
+D102_tensor_direct,tensor or direct,16,63,46,46,208,1,161,275,285,671
+CD102_direct,direct,2,45,45,45,207,0,161,275,285,671
+CD102_tensor,tensor,119,225,22,24,95,10,161,275,285,671
+CD102_tensor_direct,tensor or direct,119,225,55,57,242,10,161,275,285,671
+CD102_sum,sum,73,143,110,114,278,66,161,275,285,671
+CD102_sum_direct,sum or direct,73,143,111,115,285,66,161,275,285,671
+CD102_plotkin,plotkin,15,19,1,1,1,1,161,275,285,671
+CD102_plotkin_direct,plotkin or direct,17,64,46,46,208,1,161,275,285,671
+CD102_four,direct or tensor or sum or Plotkin,140,248,118,124,317,73,161,275,285,671
+D20_direct,direct,2,45,45,45,207,0,161,275,285,671
+D20_tensor,tensor,139,249,124,129,413,103,161,275,285,671
+D20_tensor_direct,tensor or direct,139,249,148,153,508,103,161,275,285,671
+CD20_direct,direct,2,45,45,45,207,0,161,275,285,671
+CD20_tensor,tensor,139,249,130,135,440,104,161,275,285,671
+CD20_tensor_direct,tensor or direct,139,249,149,154,509,104,161,275,285,671
+CD20_sum,sum,81,154,152,156,329,107,161,275,285,671
+CD20_sum_direct,sum or direct,81,154,152,156,329,107,161,275,285,671
+CD20_plotkin,plotkin,46,70,52,56,64,52,161,275,285,671
+CD20_plotkin_direct,plotkin or direct,48,115,97,101,271,52,161,275,285,671
+CD20_four,direct or tensor or sum or Plotkin,149,260,214,222,586,169,161,275,285,671
+C_A_direct,direct,0,0,0,0,0,0,161,275,285,671
+C_A_tensor,tensor,73,127,0,0,0,0,161,275,285,671
+C_A_tensor_direct,tensor or direct,73,127,0,0,0,0,161,275,285,671
+D102_small_direct,direct,2,45,0,0,0,0,161,275,285,671
+D102_small_tensor,tensor,11,40,2,2,24,2,161,275,285,671
+D102_small_tensor_direct,tensor or direct,12,58,2,2,24,2,161,275,285,671
+S_direct,direct,2,45,0,0,0,0,161,275,285,671
+S_tensor,tensor,138,248,98,103,349,98,161,275,285,671
+S_tensor_direct,tensor or direct,138,248,98,103,349,98,161,275,285,671
+S_sum,sum,80,153,150,154,327,150,161,275,285,671
+S_sum_direct,sum or direct,80,153,150,154,327,150,161,275,285,671
+S_plotkin,plotkin,45,69,45,49,57,45,161,275,285,671
+S_plotkin_direct,plotkin or direct,47,114,45,49,57,45,161,275,285,671
+S_four,direct or tensor or sum or Plotkin,149,260,205,213,577,205,161,275,285,671
+CS_direct,direct,2,45,0,0,0,0,161,275,285,671
+CS_tensor,tensor,138,248,102,107,369,102,161,275,285,671
+CS_tensor_direct,tensor or direct,138,248,102,107,369,102,161,275,285,671
+SL_direct,direct,2,45,17,17,39,0,161,275,285,671
+SL_tensor,tensor,138,248,98,103,349,95,161,275,285,671
+SL_tensor_direct,tensor or direct,138,248,112,117,375,95,161,275,285,671
+CSL_direct,direct,2,45,17,17,39,0,161,275,285,671
+CSL_tensor,tensor,138,248,102,107,369,98,161,275,285,671
+CSL_tensor_direct,tensor or direct,138,248,115,120,394,98,161,275,285,671
+CSL_sum,sum,80,153,150,154,327,133,161,275,285,671
+CSL_sum_direct,sum or direct,80,153,150,154,327,133,161,275,285,671
+CSL_plotkin,plotkin,45,69,45,49,57,45,161,275,285,671
+CSL_plotkin_direct,plotkin or direct,47,114,62,66,96,45,161,275,285,671
+CSL_four,direct or tensor or sum or Plotkin,149,260,205,213,577,188,161,275,285,671
+CSLX_direct,direct,2,45,17,17,39,0,161,275,285,671
+CSLX_tensor,tensor,138,248,119,124,416,113,161,275,285,671
+CSLX_tensor_direct,tensor or direct,138,248,130,135,435,113,161,275,285,671
+CSLX_sum,sum,80,153,150,154,327,133,161,275,285,671
+CSLX_sum_direct,sum or direct,80,153,150,154,327,133,161,275,285,671
+CSLX_plotkin,plotkin,45,69,45,49,57,45,161,275,285,671
+CSLX_plotkin_direct,plotkin or direct,47,114,62,66,96,45,161,275,285,671
+CSLX_four,direct or tensor or sum or Plotkin,149,260,211,219,583,194,161,275,285,671
+limit_arithmetic,two factors: arithmetic,146,257,226,236,602,,161,275,285,671
+limit_proper,two factors: proper,146,257,197,203,538,,161,275,285,671
+limit_both_k2_proper,two factors: both_k2_proper,146,257,177,183,513,,161,275,285,671
+limit_necessary_d3,two factors: necessary_d3,146,257,129,133,389,,161,275,285,671
+controls,"BCH subcodes, no code transfer",161,275,275,285,671,,161,275,285,671
+orig_has_A,"at least one original with A at nk; rows_at_nk counts ALL rows, not instances with proof",17,49,34,34,56,,161,275,285,671
+orig_has_AB,"at least one original with A or B at nk; rows_at_nk counts ALL rows, not instances with proof",18,67,62,62,224,,161,275,285,671

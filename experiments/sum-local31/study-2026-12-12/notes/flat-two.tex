@@ -1,0 +1,91 @@
+\section{Two disjoint affine subspaces}\label{sec:two}
+An affine flat is the nonempty set of solutions of a system of
+linear equations. Throughout this section each flat in $\FF_2^r$ has
+codimension $h$, where $1\le h\le r$. Write $N=r-h$.
+For any nonincreasing $f:\{0,\dots,r\}\to[0,\infty)$ define
+\[
+  \mu_f(E)=\sum_{x\in E} f(\wt(x)),\qquad
+  B_i=\sum_{y\in\FF_2^N} f(\wt(y)+i)\quad(i=0,1).
+\]
+For $0\le j\le N$ write
+\[
+ V(j)=\sum_{\substack{y\in\FF_2^N\\y_1+\cdots+y_j=1\bmod 2}}
+        \big(f(\wt(y))-f(\wt(y)+1)\big).
+\]
+In particular $V(0)=0$.
+
+\begin{theorem}[Two disjoint flats]\label{th:disjoint}
+The maximum of $\mu_f(A\cup B)$ over disjoint affine flats of
+codimension $h$ is
+\begin{equation}\label{eq:disjoint}
+    B_0+B_1+\max_{\substack{0\le i,j\le N\\|i-j|\le h-1}}
+                 \big(V(j)-V(i)\big).
+\end{equation}
+It is attained by a single parity test followed on each branch
+by $h-1$ tests of individual bits, requiring them all to vanish.
+\end{theorem}
+\begin{proof}
+Write the flats as $a+U,b+W$. Disjointness says $a+b\notin U+W$.
+Thus a linear functional annihilating both directions separates
+the flats. Denote its support by $D$, of size $d$. Take $A$ to
+satisfy even parity on $D$ and $B$ odd parity on $D$.
+
+Parametrize each flat separately by $N$ free coordinates. This is
+possible by solving for $h$ pivot coordinates with Gaussian elimination.
+At least one pivot lies in $D$, since otherwise a nonzero parity on
+the free bits would be constant. Let $i$ and $j$ count the free
+coordinates in $D$ for $A$ and $B$. Each lies between $d-h$ and
+$d-1$, so $|i-j|\le h-1$.
+For an assignment $y$ of the free bits, at least one pivot is one
+whenever the parity of the free bits in $D$ disagrees with that of
+the flat. Monotonicity of $f$ bounds the contribution from $A$ by
+$B_0-V(i)$ and that from $B$ by $B_1+V(j)$.
+
+Conversely, fix any admissible $i,j$ and put $d=1+\max(i,j)$.
+Pick $D$ of size $d$. On the even branch choose $h$ pivots with
+$d-i$ inside $D$. There is room, as $1\le d-i\le h$ and
+$h-d+i\le r-d$. Fix one of the pivots in $D$ by the parity test,
+setting all other pivots to zero. Do the same on the odd branch
+using $j$ instead. For each assignment this uses the least possible
+pivot weight. It realizes both bounds and proves the equality.
+\end{proof}
+
+\paragraph{Counting a Hamming ball.}
+For $f(t)=\mathbf1_{\{t\le w\}}$ and $0\le w\le N$,
+\[
+ V(j)=\frac{\binom Nw-K_w(j)}{2},\qquad
+ K_w(j)=[z^w](1-z)^j(1+z)^{N-j}.
+\]
+Indeed $\binom Nw$ counts all free vectors of weight $w$ and the
+coefficient counts the even ones minus the odd ones. For $w>N$ the
+two flats can both lie entirely in the ball, since the construction
+uses at most one nonzero pivot. To evaluate the maximum in
+\eqref{eq:disjoint}, maintain the largest and smallest $V$ in a
+sliding window of width $h$. This takes linear time in $N+1$ after
+the $V$ have been computed.
+
+\paragraph{Independent errors.}
+Take $f(t)=p^t q^{r-t}$ with $0\le p\le1/2$, $q=1-p$ and
+$\rho=q-p$. Then $B_0=q^h$, $B_1=pq^{h-1}$, and
+$V(j)=q^{h-1}\rho(1-\rho^j)/2$. The increments of $V$ are
+nonnegative and nonincreasing, so the maximum occurs at
+$i=0$ and $j=\min(h-1,N)$. The disjoint optimum is
+\begin{equation}\label{eq:D}
+  D_{r,h}=q^h+\tfrac12q^{h-1}(1-\rho^d),
+         \qquad d=\min(h,N+1).
+\end{equation}
+One flat sets $h$ bits to zero. The other requires odd parity on
+$d$ of those bits and fixes $h-1$ bits outside the parity support
+to zero. By Theorem~\ref{th:flag} the parallel optimum, where the
+same $h$ forms define both flats, is $q^{h-1}$. The ratio of the two
+optima is $1+(\rho-\rho^d)/2$.
+
+\input{flat-joint}
+\paragraph{Example.}
+At $p=1/5$, $r\ge20$ and $h=10$, the parallel, disjoint and
+unrestricted optima are respectively $0.1342$, $0.1741$ and
+$0.2032$ (rounded). At $h=2$ and $r\ge4$, they are $0.8000$,
+$0.8960$ and $0.8960$. The pair of coordinate subspaces then gives
+$0.8704$. These differences concern one random draw. They do not
+take account of indexing time, memory, or the possibility of fewer
+trials when two indices are maintained.

@@ -1,0 +1,5 @@
+delta and E0 certified
+t = 2 lower bound > .14309820
+t = 3 lower bound > .12773635
+z in 1083802440649/1000000000000 108380244064903/100000000000000 sigma in (0.109406938116, 0.109406938120)
+omega, J, eta, b*, list size, all entropy gaps, memory bound, pair mask OK
