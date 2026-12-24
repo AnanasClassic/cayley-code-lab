@@ -1,0 +1,101 @@
+\section{How many supports can a given volume cover?}\label{sec:trade}
+
+Let $F(m,t,v)$ be the maximum number of \emph{distinct} $t$-sets
+representable as the disjoint union of one member of each of two
+families of total size at most $v$. The families may have members
+of different sizes. Put $d=t/m$ and $B=\exp\{mh(d)/2\}$.
+
+\begin{theorem}[Volume versus coverage]\label{th:frontier}
+Uniformly for $\epsilon\le d\le1-\epsilon$, $2\le t\le m$ and
+integers $v\ge2$,
+\begin{equation}\label{eq:frontier}
+ F(m,t,v)=
+ \Theta_\epsilon\left(\min\left\{v^2,\ \frac{v B}{\sqrt m},\
+                                      \frac{B^2}{\sqrt m}\right\}\right).
+\end{equation}
+The lower bound is attainable with nonempty ordered records.
+In particular, representing any fixed positive fraction of the layer
+requires $\Omega_\epsilon(B)$ records, with the constant also depending
+on the fraction. All supports can be represented by $O_\epsilon(B)$
+ordered records.
+\end{theorem}
+
+\begin{proof}
+The quadratic bound counts pairs. The third bound follows from
+$\binom mt=\Theta_\epsilon(B^2/\sqrt m)$.
+For the middle term choose $\gamma>0$ with $2\gamma<\epsilon$
+and $h(\gamma)<h(\epsilon)/2$. Pairs in which one member has size
+less than $\gamma m$ represent at most
+$v\exp\{mh(\gamma)\}=O_\epsilon(vB/\sqrt m)$ supports.
+For the rest, choose $Z$ uniformly on the distinct supports covered
+by pairs with both sizes at least $\gamma m$, and choose one such
+pair deterministically for each $Z$. If their number of distinct
+supports is $M>0$, then
+\[
+ \HH(Z)=\log M,\qquad I(X;Y)
+   =\HH(X)+\HH(Y)-\HH(Z)\le\log(|\mathcal A||\mathcal B|)-\log M .
+\]
+Theorem~\ref{th:info} with parameter $\gamma$ gives
+\[
+ M\le C_\epsilon\frac{B}{\sqrt m}\sqrt{|\mathcal A||\mathcal B|}.
+\]
+This proves the upper bound.
+
+For a matching construction take $j$ ranging over integers with
+$|j-t/2|\le\sqrt m$, at a sufficiently large constant spacing to be
+specified. Put $\lambda=-\log(1-d)$ and take $x_j$ to be the nearest
+integer to
+\[
+ m/2-\frac{h'(d)}{\lambda}(j-t/2).
+\]
+Use all $j$-subsets of $[x_j]$ ending at $x_j$ on the left and all
+$(t-j)$-subsets of $\{x_j+1,\ldots,m\}$ on the right.
+For large $m$ these are nonempty and each list has size
+$\Theta_\epsilon(B/\sqrt m)$. Indeed
+$x_j h(j/x_j)=mh(d)/2+O_\epsilon(1)$ by Taylor expansion,
+since $\lambda(x_j-m/2)+h'(d)(j-t/2)=O_\epsilon(1)$.
+The complementary expression has the same estimate. Stirling's
+bounds and $\binom{x_j-1}{j-1}=(j/x_j)\binom{x_j}{j}$ give the claim.
+All pairs of these two lists are valid and yield distinct supports.
+
+Before rounding, $x_j-j$ decreases with slope $\log(d)/\lambda$,
+negative and bounded away from zero on the specified range.
+Take the spacing large enough that the rounded gaps strictly decrease.
+Different selected ranks then cover disjoint collections of supports
+because the gaps of a fixed support are nondecreasing. Lists at
+different selected ranks are themselves disjoint on each side.
+There are $\Theta_\epsilon(\sqrt m)$ ranks. At each one retain
+$\lfloor c_\epsilon B/\sqrt m\rfloor$ records on each side for a
+sufficiently small constant. Below the cost of one such pair of lists
+use one rank with the available volume split approximately in half.
+Otherwise take as many whole pairs of lists as fit, up to the number
+of ranks. This gives all three regimes in~\eqref{eq:frontier}.
+Bounded $m$ can be absorbed in the constants. The assertion about
+covering the entire layer follows from the ordered upper bound.
+\end{proof}
+
+\begin{corollary}[Several disjoint pieces]\label{cor:multi}
+Fix $r\ge2$. If each $t$-set is a disjoint union of $r$ records,
+one from each of $r$ given families, their total size is at least
+$c_{\epsilon,r}\exp\{mh(d)/r\}$ in the same density range.
+\end{corollary}
+\begin{proof}
+Suppose the sum is below $\exp\{mh(d)/r\}$. Group the first family
+against the family of all disjoint unions from the remaining $r-1$.
+The two sizes are at most $\exp\{mh(d)/r\}$ and
+$\exp\{(r-1)mh(d)/r\}$. Choose $\gamma$ with
+$h(\gamma)<h(\epsilon)/r$ and $2\gamma<\epsilon$. As in the proof
+above, pairs with either side smaller than $\gamma m$ cover an
+exponentially small fraction of the layer. The product bound on the
+remaining supports gives a lower bound $c_{\epsilon,r}\exp\{mh(d)\}$
+on the product of the original $r$ family sizes. Apply the
+arithmetic--geometric mean inequality.
+\end{proof}
+
+\paragraph{Scope.}
+The bound concerns representations of fixed-weight supports by
+two disjoint records. Even if a candidate can be represented in
+many ways, it is counted once in $F$. The argument does not apply
+to representations with cancellations, to words permitted to touch
+both sides, to a list generated specifically for the solutions of
+a given system, or to arithmetic time in a general computational model.

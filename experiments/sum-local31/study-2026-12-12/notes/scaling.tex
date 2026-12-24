@@ -1,0 +1,93 @@
+\input{style}
+\renewcommand{\docname}{How to allocate information positions}
+\renewcommand{\docsection}{Search exponents}
+\hypersetup{pdftitle={How to allocate information positions in binary minimum-weight search}}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\GV}{\delta}
+\newcommand{\rc}{c_\infty}
+\newcommand{\eopt}{E_*}
+\newcommand{\egreedy}{E_{\rm ord}}
+\newcommand{\law}{\mathcal L}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Cc}{\mathcal C}
+\newcommand{\xx}{\mathbf{x}}
+\newcommand{\uu}{\mathbf{u}}
+\newcommand{\bb}{\mathbf{b}}
+\newcommand{\subexp}{2^{o(B)}}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\rr}{\mathcal R}
+\newcommand{\eb}{\mathbf e}
+\newcommand{\logtwo}{\log_2}
+\newcommand{\tod}{\stackrel{\mathrm{p}}{\longrightarrow}}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace BINARY LINEAR CODES}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+How to allocate information positions\\in binary minimum-weight search}
+{A converse for linear measurements, an attaining rule and the cost of random column order}
+
+\noindent\textbf{Abstract.}
+Consider a uniformly random binary subspace of a direct sum of small
+simplex codes, with a choice of inner dimensions and multiplicities.
+The input is a parity-check matrix, without the decomposition.
+For searches that choose their initial measurements independently
+of the outer subspace and try subexponentially many predicted
+patterns, we determine the optimal exponent of the probability of
+hitting a true minimum word. The converse allows arbitrary linear
+measurements across blocks. A simple rule attains the exponent with
+ordinary coordinate information sets and one sweep of the generator
+rows. It allocates a quota to each block type and takes whole blocks
+up to rounding. A convex program gives the best relative weight
+at any exponential budget in this model. Its subexponential
+endpoint explains why sorting by multiplicity can outperform
+the exact-distance quota at short budgets. A uniformly shuffled
+order of the physical bits has
+a strictly worse exponent whenever the inner blocks have a nontrivial
+dimension or their multiplicities differ. We calculate that exponent
+by an exponential race with a local rank process. On an unstructured
+random binary code the fixed-order advantage disappears. We also
+derive a sharper estimate there for permutation-based elimination
+and compare with an exponential-list search.
+
+\paragraph{Interpretation.}
+Our cost unit is a restart. In the attaining algorithms its cost is
+polynomial in the length. The results describe a typical code held
+fixed during the search and the effort to \emph{hit} a minimum word.
+A separate certificate would be needed to prove that a returned word
+has minimum weight. We make no optimality claim over algorithms that
+learn their initial measurements from the global subspace, or over
+searches with exponentially long lists.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Inner structure & $K/n$ & $d/n$ & Quotas & Permutation & Gap \\
+\midrule
+Single bits & .5000 & .11003 & .119865 & .119865 & .000000\\
+Half of the bits doubled & .3333 & .09859 & .066557 & .074887 & .008330\\
+Half of the bits tripled & .2500 & .08409 & .038421 & .051015 & .012594\\
+Disjoint $[3,2,2]$ triples & .3333 & .12619 & .073822 & .085113 & .011291\\
+Disjoint $[7,3,4]$ blocks & .2143 & .14116 & .043796 & .057810 & .014014\\
+Equal counts of bits and triples & .3750 & .11660 & .077586 & .090868 & .013282\\
+\bottomrule
+\end{tabular}
+\caption{Asymptotic predictions at outer rate $1/2$. Entries in the last
+three columns are base-two exponents per \emph{physical} coordinate,
+so the smaller value wins within a row. The second row also gives
+$.099836$ and $.112331$ per distinct bit. The fourth row has no
+repeated generator columns.}
+\end{table}
+\input{scaling-law}
+\input{scaling-bound}
+\input{scaling-attain}
+\input{scaling-frontier}
+\input{scaling-order}
+\input{scaling-dense}
+\input{scaling-list}
+\input{scaling-check}
+\input{scaling-refs}
+\end{document}

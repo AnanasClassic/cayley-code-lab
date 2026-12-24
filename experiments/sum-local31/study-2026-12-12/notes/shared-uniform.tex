@@ -1,0 +1,127 @@
+\section{Equal colors at polynomial overhead}\label{sec:equal}
+We prove the remaining upper bound of Theorem~\ref{th:parts}. The main issue is a worst-case target with a large information imbalance. We shall use two different arguments. Most cost profiles admit many near-perfect divisions into two sets of colors. For the other profiles, each side of a suitable partition contains evidence of atypical behavior. The probability factor in \eqref{eq:pay} can then absorb the imbalance.
+
+Fix $m\ge C_0\sqrt{B/\log(B+1)}$ and $n_i\in\{b,b+1\}$.
+If $b\le \log(B+1)$ the single-cut bound suffices. We work for larger $b$ as $B\to\infty$, so that
+\begin{equation}
+ b/m\le\log(B+1)/C_0^2,\qquad
+ \sqrt b/m\longrightarrow0,\qquad m/\ln B\longrightarrow\infty .
+ \label{eq:size}
+\end{equation}
+Pair off colors of the same size, leaving at most two colors aside. There are $J=m/2+O(1)$ pairs. Let $a_j$ be the first cost minus the second in pair $j$. The signed difference in information is exactly $\lambda a_j$.
+
+\subsection{Typical arrays of differences}
+Fix a large constant $D$ and then a small constant $\eta>0$. Retain the indices $T=\{j:|a_j|\le D\sqrt b\}$. Define
+\[
+ V_T=\sum_{j\in T}a_j^2,\qquad R_T(t)=\sum_{j\in T}\sin^2(ta_j).
+\]
+Call an array \emph{regular} if
+\begin{equation}
+ V_T\ge\eta b m,\qquad
+ R_T(t)\ge\eta m\quad\text{for all }\ 
+ \frac{1}{4 D\sqrt b}\le t\le\frac{\pi}{2}.
+ \label{eq:typ}
+\end{equation}
+For a subset of pairs use exactly the same thresholds involving the original $m$. If the whole array fails, every subset fails, since the contributions to both statistics are nonnegative.
+
+\begin{lemma}[Exponential tail]\label{lem:tail}
+For suitable fixed $D,\eta,\gamma>0$, any fixed subset of at least $m/8$ complete pairs fails \eqref{eq:typ} with probability at most $C\sqrt b\,\exp(-\gamma m)$ when the symbols on this subset are independent with law $P_d$.
+\end{lemma}
+\begin{proof}
+Let $\phi(u)=\E\exp(iu w(X))$ for $X\sim P_d$. The cost variance is positive, every symbol has positive probability and the span is one. Taylor expansion near zero and compactness away from it give
+$|\phi(2t)|\le \exp(-c t^2)$ for $|t|\le\pi/2$.
+For a pair of size $n=b$ or $b+1$ per color,
+\[
+ \E\sin^2(t a_j)=\tfrac12\big(1-|\phi(2t)|^{2n}\big).
+\]
+On the specified interval this is at least $c'/D^2$ for $D\ge1$. The difference of the two independent sums of bounded variables has tail
+$\Prob(|a_j|>u\sqrt b)\le 2\exp(-c''u^2)$
+by Hoeffding's inequality. Thus truncating at $D\sqrt b$ reduces the expectation by at most $2\exp(-c''D^2)$. Likewise $\E a_j^2=2n\operatorname{Var}(w(X))$, and the discarded second moment divided by $b$ tends uniformly to zero as $D$ increases, by integration of the tail.
+
+Choose $D$ and then $\eta$ so the expected truncated sums on the tested subset exceed four times the thresholds. For fixed $t$, concentration for sums of independent bounded variables, using $a_j^2/b\le D^2$ on the retained indices, gives exponential tails in $m$ even at twice the thresholds. The truncated trigonometric sum has derivative of absolute value at most $mD\sqrt b$. A mesh of spacing at most $\eta/(2D\sqrt b)$, including the endpoints, transfers the estimate to the interval. This proves the claim.
+\end{proof}
+
+\begin{lemma}[Signing a regular array]\label{lem:tilt}
+Fix $C>0$. For a regular array and independent uniform signs $\sigma_j$, every integer $u$ with
+$|u|\le C b$ and $u\equiv\sum_{j\in T}a_j\pmod2$ satisfies
+\[
+ \Prob\left(\sum_{j\in T}\sigma_j a_j=u\right)
+ \ \ge\ c V_T^{-1/2}\exp(-C' b^2/V_T).
+\]
+The bound holds uniformly for sufficiently large $B$ under \eqref{eq:size}.
+\end{lemma}
+\begin{proof}
+Put $S=\sum_{j\in T}\sigma_j a_j$, $V=V_T$ and $K(\theta)=\ln\E\exp(\theta S)=\sum_{j\in T}\ln\cosh(\theta a_j)$. Under the exponentially tilted measure the signs are still independent and the mean and variance of $S$ are $K'(\theta)$ and $K''(\theta)$.
+For $|\theta|\le 2Cb/V$ we have $\max|\theta a_j|=O(\sqrt b/m)=o(1)$ and
+\[
+ K''(\theta)=\sum_{j\in T} a_j^2\operatorname{sech}^2(\theta a_j)=(1+o(1))V .
+\]
+Thus some such $\theta$ gives mean $u$ by the intermediate value theorem. The tilted sign probabilities are bounded away from zero and one.
+
+For $Q(t)=\E_\theta\exp(it(S-u))$ the modulus of each factor squared is
+$1-\operatorname{sech}^2(\theta a_j)\sin^2(t a_j)$, so
+$|Q(t)|\le\exp(-cR_T(t))$. On $|t|\le1/(4D\sqrt b)$ this is at most $\exp(-c' Vt^2)$ by the small-angle bound, and on the rest of $[-\pi/2,\pi/2]$ it is at most $\exp(-c\eta m)$. At fixed $v$,
+\[
+ Q(v/\sqrt V)\longrightarrow \exp(-v^2/2).
+\]
+Indeed the total absolute third-moment remainder for the centered factors is bounded by a constant depending on $v$ times
+$\sum |a_j|^3/V^{3/2}\le D\sqrt{b/V}=O(m^{-1/2})$.
+The variance ratio tends to one. All estimates are uniform over admissible arrays and $u$.
+
+By parity $Q$ is $\pi$-periodic. Inversion gives $\Prob_\theta(S=u)=\pi^{-1}\int_{-\pi/2}^{\pi/2} Q(t)\,dt$.
+After scaling, the small interval grows to the real line. The Gaussian bound and the exponentially small outer integral give
+$\Prob_\theta(S=u)=(\sqrt{2/\pi}+o(1))/\sqrt V$.
+Undo the tilt by multiplying by $\exp(K(\theta)-\theta u)\ge\exp(-2C^2 b^2/V)$.
+\end{proof}
+
+\paragraph{A common set of assignments.}
+Independently choose one color of each pair for the left side, with the other on the right. Put the at most two leftovers on the left. On the excluded indices $j\notin T$ the signed sum has absolute value at most $\max |a_j|=O(b)$ with probability at least $1/(J+1)$. To see this, start with any sign pattern and reverse its signs successively until its negative is reached. Some partial reversal comes within the largest step divided by two of zero. Each fixed partial reversal preserves the uniform law. Use the union bound, interpreting the empty sum as zero.
+
+Condition on such a choice. The remaining information difference needed on $T$, divided by $\lambda$, has magnitude $O(b)$, including the leftovers. Take the nearest integer of the required parity. Lemma~\ref{lem:tilt} gives an information imbalance at most $\lambda$ with probability at least $B^{-C_2}$, by $V_T\ge\eta bm$, $V_T=O(B)$ and \eqref{eq:size}, including the probability for excluded indices. There are at most $(M(b+1)+1)^m$ possible profiles. Polynomially many independent assignments therefore suffice by the union bound to cover all regular profiles simultaneously. Fix any successful family. Include both restrictions for each assignment with information at most $BF/2+\lambda/2$ on the chosen side. By \eqref{eq:pay} this uses at most $2^{BF/2}\operatorname{poly}(B)$ records.
+
+\subsection{Exceptional arrays}
+It remains to cover every profile failing \eqref{eq:typ}. The following argument makes rareness visible on both sides. A global bound on the number of exceptional targets would by itself be insufficient for this purpose.
+
+Group the $J$ complete pairs in order into $N=\floor{J/(2K)}$ packets of $2K$ pairs, each split into two halves of $K$ pairs. Here $K$ is a fixed large integer. Put all leftover colors and unused pairs aside as a single remainder. Write $d_j$ for the information of the first half minus that of the second, for packet $j$. Packet and remainder information are each at most $C_K b$ for some constant $C_K$. For large $B$, taking one half per packet places at least $m/8$ complete pairs on each side.
+
+\paragraph{Case 1.}
+Fix a small $\eps>0$. Call a difference small if $|d_j|\le\eps m$. Suppose
+\begin{equation}
+ \eps m\ge C_K b\quad\text{or}\quad
+ \sum_{j:\,|d_j|\le\eps m}|d_j|\ge C_K b .
+ \label{eq:small}
+\end{equation}
+Put the remainder on one side and sign the large differences greedily to reduce the absolute residual. It stays at most $C_K b$. Next do the same with the small differences. While the residual exceeds $\eps m$ it decreases by the magnitude of the next difference, and once below that threshold it stays there. Thus the final imbalance is at most $\eps m$.
+
+Use all $2^N$ choices taking one half from each packet. On each side include only records with information $\le BF/2+\eps m/2$ that fail \eqref{eq:typ} on the complete pairs of the selected halves. Failure is inherited from the whole array. For each fixed assignment the selected pairs have the law in Lemma~\ref{lem:tail} under the product measure on that side. By \eqref{eq:pay} the total number of records is bounded by
+\[
+ 2^{BF/2}\,2^{1+N+\eps m/2}\, C\sqrt b\,\exp(-\gamma m).
+\]
+Choose $K$ large enough and then $\eps$ small enough to make this at most $2^{BF/2}\operatorname{poly}(B)$.
+
+\paragraph{Case 2.}
+If \eqref{eq:small} fails, then $m<C_K b/\eps$, so $\log(B+1)=O(\log b)$ with an absolute asymptotic constant. We use \emph{whole} packets now. Cut in the fixed order nearest half the information, treating the remainder as an extra packet at the end. The imbalance is at most $C_K b$. Both sides have information at least $(LB-C_K b)/2$. Since a packet or the remainder contributes at most $C_K b$, both sides contain at least $\delta_0 N$ complete packets for a fixed $\delta_0>0$ depending only on the already chosen constants.
+
+Take $0<\delta<\delta_0/3$. All except at most $\delta N$ packets satisfy
+\begin{equation}
+  |d_j|>\eps m\quad\text{or}\quad
+  |d_j|\le C_K b/(\delta N).
+  \label{eq:extreme}
+\end{equation}
+Indeed, more exceptions would make the sum of small magnitudes at least $C_K b$. By \eqref{eq:size} the upper threshold in the second event is $O_K(\log b)$, with $\eps,\delta$ now fixed. Each side contains at least $\delta_0 N/2$ packets satisfying \eqref{eq:extreme}.
+
+Under the product law on a fixed side the packets are independent. In each packet $d_j$ is a bounded offset plus $\lambda$ times a signed sum of independent costs on at least $4Kb$ sites. The offset is bounded because each half consists of $2K$ colors of size $b$ or $b+1$. The same observation bounds $|\E d_j|$ by a constant. Hoeffding's inequality bounds the first event by $2\exp(-c_K m^2/b)$. For the second, the maximum atom of the signed sum is at most
+\[
+ \frac1{2\pi}\int_{-\pi}^{\pi}|\phi(t)|^{4Kb}\,dt=O_K(b^{-1/2}),
+\]
+by the characteristic-function bound in Lemma~\ref{lem:tail}. Thus the probability of \eqref{eq:extreme} for one packet is at most
+$2\exp(-c_K m^2/b)+O_K(\log b/\sqrt b)\le b^{-1/3}$
+for large $B$, since $m\ge c b/\log b$ here.
+
+For each prefix or suffix cut, restrict the record on either side to the information bound $BF/2+C_K b/2$ and require at least $\delta_0 N/2$ packets satisfying \eqref{eq:extreme} in that side. A union bound over subsets of packets gives probability at most
+$2^N b^{-\delta_0 N/6}\le\exp(-c_K' m\ln b)$.
+There are $O(N+1)$ cuts. Finally,
+$m\ln b\ge c C_0^2 b$ by \eqref{eq:size} and $m=O_K(b)$. Taking $C_0$ sufficiently large, \eqref{eq:pay} again gives $2^{BF/2}\operatorname{poly}(B)$ records. This completes the proof of Theorem~\ref{th:parts}.
+
+\paragraph{Constructivity at the threshold.}
+The assignment family for regular profiles was obtained by existence. At $m=\Theta(\sqrt{B/\log B})$, deterministic construction with subexponential preprocessing also follows. Enumerate the profiles and the $2^J$ signs, using the number of successful signs as the test for the first family. Greedily cover all profiles with a fraction at least $B^{-C_2}$ of successful assignments. Each step covers at least this fraction of the remaining profiles by averaging. This uses polynomially many steps and $2^{o(B)}$ total preprocessing operations. All remaining profiles are exceptional. To avoid numerical equality tests, use a slightly enlarged constant tolerance for the regular cover and round the information inequalities outward with $O(1)$ slack. For the probability discount in Case 1 one can replace the continuum test by a mesh with doubled thresholds as in Lemma~\ref{lem:tail}. Alternatively, at this scale enumerate all remaining profiles, compute a valid split as in the two cases, and deduplicate the resulting profile classes before generation. The proof bounds their total size. These existence and preprocessing guarantees do not assert efficient construction for every larger $m$.

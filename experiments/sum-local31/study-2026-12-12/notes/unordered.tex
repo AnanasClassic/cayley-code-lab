@@ -1,0 +1,141 @@
+\section{A lower bound for unordered unions}\label{sec:unordered}
+We now discard the ordering restriction. The two records may interlace
+in an arbitrary way, but must be disjoint. An elementary count would
+give only $2\sqrt{\binom{m}{t}}$. The next argument uses that every
+support of one \emph{fixed} cardinality is covered. Write $\HH$ for
+entropy in nats, $I$ for mutual information and $\KL$ for relative
+entropy. We use the finite-alphabet chain rule and nonnegativity of
+relative entropy throughout.
+
+\begin{theorem}[Unordered disjoint representation]\label{th:unordered}
+Fix $0<\epsilon<1/2$ and $\epsilon\le t/m\le1-\epsilon$.
+Suppose $\mathcal L,\mathcal R\subseteq 2^{[m]}$ have the property
+that every $t$-subset is a disjoint union of one member of each.
+For some constant $c_\epsilon>0$,
+\[
+ |\mathcal L|+|\mathcal R|\ \ge\
+ c_\epsilon\,\frac{\exp\{m h(t/m)/2\}}{1+\log m}.
+\]
+\end{theorem}
+
+\paragraph{Two predictions of a partition.}
+Let $Z$ be uniform on the $t$-subsets, and choose one representation
+$Z=X\sqcup Y$ deterministically for every $Z$. Identify sets with their
+indicator vectors. Put $d=t/m$, $\Delta=mh(d)-\HH(Z)$ and $I_0=I(X;Y)$.
+Uniform Stirling bounds give $\Delta=\frac12\log m+O_\epsilon(1)$.
+At coordinate $i$ condition on $F_i=(X_{<i},Y_{<i})$ and write
+\[
+ a_i=\Pr(X_i=1\mid X_{<i}),\quad
+ b_i=\Pr(Y_i=1\mid Y_{<i}),\quad
+ u_i=\Pr(X_i=1\mid F_i),\quad
+ v_i=\Pr(Y_i=1\mid F_i),\qquad s_i=u_i+v_i.
+\]
+Let $K_i$ be the divergence of the conditional pair law given $F_i$
+from the product of Bernoulli laws of parameters $a_i,b_i$.
+Let $D_i=\KL(\mathrm{Ber}(s_i)\Vert\mathrm{Ber}(d))$. Both are
+random variables measurable with respect to $F_i$. Write
+$B_i=s_i h(u_i/s_i)$, with $B_i=0$ when $s_i=0$.
+The chain rule gives
+\begin{equation}\label{eq:KL}
+ \sum_i\mathbb E K_i=I_0,\qquad
+ \sum_i\mathbb E D_i=\Delta+\sum_i\mathbb E B_i .
+\end{equation}
+For the second identity, the conditional entropy of $(X_i,Y_i)$
+equals $h(s_i)+B_i$, while $\HH(X,Y)=\HH(Z)$ by determinism.
+
+\begin{lemma}\label{lem:unpredictable}
+If $I_0=O(\log m)$, there are maps $P(X),Q(Y)\subseteq[m]$ with
+\[
+ \mathbb E\left[|P(X)\triangle Q(Y)|+
+ |X\setminus P(X)|+ |Y\cap P(X)|\right]
+ =O_\epsilon((1+\log m)^2).
+\]
+\end{lemma}
+\begin{proof}
+For a probability law supported on an event $A$, its divergence
+from a reference assigning $A$ probability $p$ is at least $-\log p$.
+Apply this to the forbidden joint outcome $(1,1)$. Using first the
+reference product and then the product of the actual conditional
+marginals, which minimizes divergence among product laws, gives
+$K_i\ge a_i b_i$ and $K_i\ge u_i v_i$.
+
+Choose $\eta>0$ depending only on $\epsilon$ so small that
+$s\log 2\le\frac12\KL(\mathrm{Ber}(s)\Vert\mathrm{Ber}(d))$ whenever
+$s<\eta$, uniformly over $d\in[\epsilon,1-\epsilon]$. Take
+$\eta<\epsilon/2$. If $s_i<\eta$ then $B_i\le D_i/2$.
+Otherwise $r_i=\min(u_i,v_i)\le 2K_i/\eta$, and
+\[
+ B_i\le r_i\log(e/r_i)\le (1+\log m)r_i+1/m.
+\]
+The last inequality follows by maximizing $r\log(1/(mr))$.
+Summing in~\eqref{eq:KL} and absorbing half the left side yields
+\[
+ \sum_i\mathbb E D_i\le
+ 2\Delta+2+4(1+\log m)I_0/\eta .
+\]
+In particular $\sum_i\Pr(s_i<\eta)=O_\epsilon((1+\log m)^2)$.
+
+Set $\tau=\eta/4$. Put $i\in P(X)$ when $a_i\ge\tau$ and put
+$i\in Q(Y)$ when $b_i<\tau$. A disagreement with both probabilities
+at least $\tau$ costs $K_i\ge\tau^2$. If both are below $\tau$ and
+$s_i\ge\eta$, the two laws defining $K_i$ differ by at least $\eta/2$
+on the event that some bit is one. Thus $K_i\ge\eta^2/2$ by Pinsker's
+inequality. This bounds the expected symmetric difference as claimed.
+
+By conditioning the divergence defining $K_i$ first on $Y_i$ and then
+in reverse order, we obtain
+$K_i\ge v_i[-\log(1-a_i)]$ and $K_i\ge u_i[-\log(1-b_i)]$,
+where a zero-probability condition contributes zero.
+Hence $\mathbb E[|Y\cap P(X)|+|X\setminus Q(Y)|]\le 2I_0/\tau$.
+The triangle inequality completes the proof.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:unordered}]
+We may suppose $|\mathcal L|+|\mathcal R|\le\exp\{mh(d)/2\}$.
+Then $I_0=\HH(X)+\HH(Y)-\HH(Z)\le\Delta$. Choose a sufficiently
+small constant $\delta>0$ with $h(2\delta)<h(\epsilon)/2$ and
+$2\delta<1/2$. The number of representations with $|X|<2\delta m$
+is at most $\exp\{mh(2\delta)\}|\mathcal R|$, exponentially small
+relative to $\binom{m}{t}$. The same holds for $Y$. By
+Lemma~\ref{lem:unpredictable} and Markov's inequality,
+\[
+ \Pr\bigl(|P(X)|\notin[\delta m,(1-\delta)m]\bigr)
+       =O_\epsilon((1+\log m)^2/m).
+\]
+
+Draw $X'$ independently of $X$ conditional on $Y$, with the same
+conditional distribution. Then $|X'|=|X|=t-|Y|$. The two predictions
+from $X$ and $X'$ are close on average because both are close to
+$Q(Y)$. In particular for
+$E(Z,X')=\bigl||Z\cap P(X')|-|X'|\bigr|$ we have
+\[
+ \mathbb E E(Z,X')
+ \le \mathbb E\bigl[|X\setminus P(X)|+|Y\cap P(X)|
+                       +|P(X)\triangle P(X')|\bigr]
+ =O_\epsilon((1+\log m)^2).
+\]
+The resampling is important. Since $Y$ is a function of $Z$ and
+$X'$ is conditionally independent of $Z$ given $Y$, we have
+$I(Z;X')=I(Y;X')=I_0$.
+
+Under the product law $\nu=\mathcal L(Z)\otimes\mathcal L(X')$,
+condition on a fixed $X'$ with $p=|P(X')|\in[\delta m,(1-\delta)m]$.
+The hypergeometric count $|Z\cap P(X')|$ has point masses
+$\binom p j\binom{m-p}{t-j}/\binom m t$ at most $C_\epsilon/\sqrt m$.
+Indeed, the ratio of successive masses places a mode within a constant
+of $dp$, where uniform Stirling bounds apply. Put $L=(1+\log m)^2$.
+Summing the two geometric tails and adding the probability of an
+exceptional partition gives
+\[
+ \mathbb E_\nu \exp\{-E(Z,X')/L\}\le C_\epsilon L/\sqrt m.
+\]
+For any finite laws $\mu,\nu$ and test $f$, nonnegativity of divergence
+from the law proportional to $e^f\nu$ gives
+$\KL(\mu\Vert\nu)\ge\mathbb E_\mu f-\log\mathbb E_\nu e^f$.
+Use the actual joint law of $(Z,X')$ and $f=-E/L$. It follows that
+\[
+ I_0\ge\tfrac12\log m-2\log(1+\log m)-O_\epsilon(1).
+\]
+Finally $\log(|\mathcal L||\mathcal R|)\ge\HH(Z)+I_0$.
+Apply the arithmetic--geometric mean inequality.
+\end{proof}

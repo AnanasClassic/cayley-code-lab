@@ -1,0 +1,14 @@
+{
+  "equal": 1074,
+  "grid": 16384,
+  "odd_7_to_253_cells": 4442,
+  "odd_7_to_253_rows": 599950,
+  "other_lengths": {
+    "equals": 4332,
+    "total": 7855077
+  },
+  "over": 0,
+  "possible_relaxed": 10476,
+  "threshold255_above_cells": 24,
+  "threshold255_above_rows": 4979
+}

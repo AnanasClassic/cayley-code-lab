@@ -1,0 +1,14 @@
+{
+  "cannot_exclude_full": [],
+  "conditions": {
+    "Gram": 329,
+    "no cyclic factors": 253,
+    "no triple": 4,
+    "parity": 68,
+    "projection": 2,
+    "square": 15
+  },
+  "count": 129,
+  "rows": 671,
+  "rows_full_repeat": 456
+}

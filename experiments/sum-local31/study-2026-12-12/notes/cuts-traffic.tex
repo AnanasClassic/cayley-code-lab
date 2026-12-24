@@ -1,0 +1,34 @@
+\section{Coverage at a given storage capacity}\label{sec:traffic}
+
+Return to the product alphabets of Section~\ref{sec:layer}. A target is counted when some pass contains a disjoint pair with that union. Repeated occurrences of the same record are charged each time. Write $N_D$ for the number of targets in the layer and $S=e^{E/2}$.
+
+\begin{theorem}[Uniform dependence on capacity and traffic]\label{th:traffic}
+For integers $V\ge2$ and $C\ge1$ the maximum coverage attainable at cost at most $V$ is
+\begin{equation}\label{eq:trafficvolume}
+          \Theta\bigl(\min\{V^2,CV,SV/\sqrt B,N_D\}\bigr).
+\end{equation}
+This holds both for unrestricted disjoint pairs and for whole-site ordered pairs. Full coverage has minimum cost $\Theta(S+N_D/C)$. More precisely it is between $N_D/C$ and $N_D/C+O(S)$. In particular the leading constant in front of $N_D/C$ is one if $C=o(S/\sqrt B)$.
+\end{theorem}
+\begin{proof}
+A pass storing $a$ and streaming $b$ tests at most $ab\le Cb$ pairs. Sum over passes. The distinct records on either side are at most $V$, so using $a=b=V$ in Theorem~\ref{th:product} gives the other bounds.
+
+For a matching construction under a budget, use the mutually disjoint rectangles in the partial coverage proof in Section~\ref{sec:layer} with $\lambda=1/2$. Let $L=\lfloor cS/\sqrt B\rfloor$ with small enough fixed $c>0$. There are at least $c'\sqrt B$ rectangles from each of which we may take $L$ records on each side, all their pairs giving distinct ordered targets. Put $h=\min(C,L)$. A pass of size $h$ on both sides buys $h^2$ targets at cost $2h$. From a rectangle one can take $\lfloor L/h\rfloor^2$ such passes, pairing every full batch with every full batch. Use them until the budget or supply of batches runs out. For $V\ge 2h$ this gives $\Omega(\min\{hV,\sqrt B L^2\})$ targets. For $2\le V<2h$ take one pass with both sizes $\lfloor V/2\rfloor$.
+
+To achieve full coverage for the stated cost, treat each nonempty symbol at a site as a single token. The ordered libraries obtained from the information cut in the full coverage proof of Section~\ref{sec:layer} have $O(S)$ records and may be closed. Theorem~\ref{th:closed} therefore gives closed libraries of total size $O(S)$ with a unique split on each target. For every weight $j$ join a left record of weight $j$ to a right record of weight $D-j$ exactly when the last occupied site of the former is strictly before the first occupied site of the latter. Use endpoints $0,B+1$ for empty records. These are disjoint Ferrers graphs. Every edge gives a target and uniqueness implies their total number of edges is exactly $N_D$.
+
+In any such component, group the rows by decreasing degree into consecutive batches of size $C$, with the last one possibly shorter. Each batch streams just the neighbours of its first row. The total cost for the component is
+\[
+ m+\sum_{i\ge0:\,iC<m}d_{iC+1}
+ \ \le\ m+n+\frac{1}{C}\sum_{p=1}^m d_p ,
+\]
+since every term after the first is bounded by the average of the preceding $C$ row degrees. Summing proves the additive estimate. The matching $\Omega(S)$ lower bound follows from Theorem~\ref{th:product}.
+\end{proof}
+
+This statement counts record generations for exhaustive coverage. It applies before imposing any additional equations used as equality keys. A procedure may instead produce one feasible word without visiting most of the layer. The requirement of paying for both lists in every pass also matters. Computation within a pass, the storage of the input and auxiliary planning tables are outside the traffic model.
+
+\subsection{The compatibility graph when a group can be split}
+In the even-group system of Section~\ref{sec:paths}, define the boundary of a nonempty prefix by its last occupied physical position. For a suffix take the first. When a group is represented by whole tokens move a prefix boundary to the end of that group, and a suffix boundary to its beginning. Empty boundaries lie strictly outside the coordinate range.
+
+Label each record by zero if every group has even intersection with its support, and otherwise by the index of the unique group of odd intersection. A singleton with no parity constraint does not count as a group. For each complementary pair of weights and each label, consider the pairs having that label on both sides and with prefix boundary strictly smaller than suffix boundary. These conditions are necessary and sufficient for concatenation at an allowed token boundary. In fact they prevent overlap, ensure even parity at every group and deny a cut through any whole token. Within a group of pair tokens they ensure that each part has even size. Within a group represented by individual bits the two parities agree, as required. Thus every component is Ferrers even for a mixture of the three descriptions.
+
+Under the assignment in Theorem~\ref{th:closed}, the number of edges over these graphs again equals the exact number of targets. For an arbitrary assignment of a full side at each state it is at least that number, since a path may have more than one transition. In both cases each record belongs to just one component after discarding isolates. Theorem~\ref{th:cost} and Corollary~\ref{cor:components} now apply, giving exact minimum traffic for these prescribed pairs. An optimization that can discard alternative representations before scheduling is a separate problem.

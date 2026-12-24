@@ -1,0 +1,121 @@
+\section{Examples and exhaustive checks}
+
+\paragraph{Projection.}
+Consider $m=192$, $v=24$ and six disjoint circuits, each containing
+four marks and $g$ unmarked elements. All remaining positions are
+coloops. The input $K$ has six distinct unit columns, each repeated
+$4+g$ times, and $168-6g$ zero columns. Here $s=186$ and both
+$\rk K_X$ and $\rk K_Y$ equal six at every value of $g$ below.
+Erase $t=172$ independent columns. We report the probability that
+at most four marks remain. The uniform reference erases an arbitrary
+172-subset without enforcing independence.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$g$ & Support lower & Exact & Support upper & Uniform reference\\
+\midrule
+1  & $1.78\cdot10^{-21}$ & .271936 & .958862 & .916506\\
+4  & $3.77\cdot10^{-15}$ & .751061 & .958862 & .916506\\
+12 & $6.54\cdot10^{-8}$ & .899529 & .958861 & .916506\\
+28 & .066290 & .916315 & .958714 & .916506\\
+\bottomrule
+\end{tabular}
+\end{center}
+A short circuit forces the omission of a position likely to be marked.
+The rank-only bounds on this remaining-count probability
+from \eqref{eq:hyp} are $[0,.978882]$ throughout.
+A mark pattern in this example is a possible part of a word in a
+larger code. If necessary append a column equal to the sum of the
+marked columns and include it in the support. No claim is made
+about the weight outside the example or the minimum distance.
+
+\paragraph{Fixed information coordinates.}
+Take 48 independent even-parity blocks of length six with a total of
+24 marks, arranged as two, four or six marks per nonempty block.
+These patterns are valid words. Use the columns of a generator for
+forward greedy, so there is one relation per block. The table shows
+$\Pr(Z_t\le4)$ from Proposition~\ref{prop:sum}. The last column
+again ignores independence.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$t$ & $12\times2$ & $6\times4$ & $4\times6$ & Uniform reference\\
+\midrule
+48 & .631053 & .631047 & .631038 & .631051\\
+96 & .051685 & .051540 & .051513 & .051775\\
+144 & .000458 & .000436 & .000433 & .000485\\
+192 & $9.17\cdot10^{-8}$ & $5.39\cdot10^{-8}$ & $4.92\cdot10^{-8}$ & $2.01\cdot10^{-7}$\\
+216 & $1.91\cdot10^{-11}$ & $1.80\cdot10^{-12}$ & $9.60\cdot10^{-13}$ & $4.52\cdot10^{-10}$\\
+240 & 0 & 0 & 0 & $3.62\cdot10^{-14}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The full prefix keeps at least one mark from each two-mark block,
+three from each four-mark block and five from each six-mark block.
+At small $t$ the reference is close. In the far tail the difference
+can be several orders of magnitude.
+
+\paragraph{A choice before the support is known.}
+Suppose only a rank $s=192$ and an upper bound $V=24$ on the number
+of local ones are given. For a search of order four with risk allowance
+$0.10$, the largest prefix certified by \eqref{eq:safe} is 20. The
+upper bound on the chance of more than four selected ones is
+$0.083494$ there and $0.100135$ at 21. This guarantee is for each
+fixed eligible word and a uniform permutation. It does not cover
+all words simultaneously, the cost of the remainder of the search,
+or a biased permutation chosen using earlier successes.
+
+\paragraph{Verification.}
+We enumerated all binary relation spaces on $m=0,\ldots,6$
+labelled coordinates and all $m!$ permutations for each space.
+For every $t$, substitute $x_i=(m!+1)^{2^i}$, with indices starting
+at zero, and multiply the expectation by $m!$. Each coefficient then
+occupies its own digit in base $m!+1$. The equality check covers
+every monomial, including the zero coefficients. It uses a direct
+sum over all subspaces for \eqref{eq:mob}, separately from the
+implementation using only cover relations.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Length & Spaces & Orders & Polynomials & Nontrivial lower tails tested\\
+\midrule
+0--2 & 8 & 13 & 14 & 2\\
+3 & 16 & 96 & 40 & 39\\
+4 & 67 & 1,608 & 201 & 644\\
+5 & 374 & 44,880 & 1,309 & 11,630\\
+6 & 2,825 & 2,034,000 & 11,300 & 253,264\\
+\midrule
+Total & 3,290 & 2,080,597 & 12,864 & 265,579\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We also checked the component calculation against permutation
+counts on all 3,290 spaces with one reproducible mark pattern
+per space. Of these spaces, 2,722 split into multiple nonempty
+components. The cover calculation passed 28,801 histogram tests
+and as many tests with a cutoff. We used all mark patterns through
+length four and two prescribed or sampled patterns per space beyond
+that. The support refinement passed 98,274 tail tests and 116,232
+conditional transition tests on these inputs.
+
+For the extremal tests we used every marked subset, including all
+at lengths five and six. The last column counts $1\le h\le\min(t,l)$
+with $h>t-d$. Retaining the unmarked restriction improved the lower
+bound over $I=g$ in 85,237 cases. The special identity for the first
+mark when $Y$ is a flat passed all 56,852 applicable positive
+prefix tests with $t\le d$ and $l>0$.
+These finite tests concern the marginal laws. The simultaneous
+path assertion is established by the coupling proof.
+
+\paragraph{Limits for minimum-weight search.}
+The exact law needs the marked set, typically unknown during search.
+It is useful for explaining a miss on a known word or testing a proposed
+model. Even \eqref{eq:safe}, which needs only a size bound, controls
+one reason for a miss. It gives no general runtime guarantee and
+no certificate of minimum distance.

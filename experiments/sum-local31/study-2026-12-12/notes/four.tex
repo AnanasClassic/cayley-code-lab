@@ -1,0 +1,456 @@
+\input{style}
+\renewcommand{\docsection}{Extremal set theory}
+\renewcommand{\docname}{Two lists generating the four-sets}
+\newcommand{\U}{\mathcal U}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\T}{\mathcal T}
+\newcommand{\miss}{\mathcal M}
+\newcommand{\col}{\operatorname{col}}
+\hypersetup{pdftitle={Two lists generating the four-sets}}
+\begin{document}
+\paperhead{RESEARCH NOTE \quad / \quad DISJOINT REPRESENTATIONS}
+{Two lists generating the four-sets}
+{An exact extremal formula for all sufficiently large ground sets}
+
+\noindent\textbf{Abstract.}
+Let $\A,\B$ be families of nonempty subsets of $[m]$. Suppose every
+four-set is the disjoint union of an element of $\A$ and one of $\B$.
+We determine the least possible $|\A|+|\B|$ for all sufficiently
+large $m$ and characterize the minimizers. They consist solely of
+pairs. The construction uses a five-cycle, two additional parts,
+and a deleted bipartite graph of degree two. In particular the minimum
+is $4m^2/7-9m/7+O(1)$. Two steps needed for the exact result are a
+stability argument that locates the missing pairs and an accounting
+inequality for representations using a singleton and a triple.
+
+\section{Problem and result}
+Write $N=\binom m2$, and define $P_7(z)$ as the number of within-part
+pairs in a balanced partition of $z$ vertices into seven parts, allowing
+empty parts. For $z=7q+r$, $0\le r<7$, this is
+\[
+ P_7(z)=7\binom q2+rq.
+\]
+Let $U_4(m)$ be the minimum in the abstract. A pair belonging to both
+families is charged twice. The families have distinct roles. This is a
+two-family version on a single layer of the disjoint generation problem
+studied for the whole Boolean lattice in \cite{ellis}. The cost measures
+the total length of two lists of records. A computational procedure with
+one table joined to itself can have a different cost.
+
+\begin{theorem}\label{th:4}
+For all sufficiently large $m$,
+\begin{equation}\label{eq:4}
+ \boxed{\quad U_4(m)=\binom m2+P_7(m-2)-2 .\quad}
+\end{equation}
+All minimizers arise from the construction below up to relabelling.
+\end{theorem}
+
+\paragraph{Construction.}
+Partition $[m]$ into $C_0,\dots,C_4,U,V$ of sizes $c_0,\dots,c_4,u,v$
+so that $u=v\ge 2$ and $c_0,\dots,c_4,u-1,v-1$ are as equal as possible.
+This is feasible since the balanced partition of $m-2$ has two equal
+positive parts when $m$ is large. Use only pairs. Store within-part
+pairs on both lists. A red pair is stored on the first list alone, a
+blue pair on the second alone.
+\begin{itemize}
+ \item Between $C_i$ and $C_j$ colour all pairs red for $j=i\pm1\bmod5$
+ and blue otherwise.
+ \item From $U$ to the five cycle parts use red, and from $V$ use blue.
+ \item Between $U$ and $V$ omit the edges of any spanning bipartite
+ 2-regular graph, for example a cycle. Colour each remaining pair
+ red or blue arbitrarily.
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\small\sffamily}]
+\foreach \i in {0,1,2,3,4}{\coordinate (c\i) at ({90-72*\i}:1.38);}
+\coordinate (u) at (-3.65,0); \coordinate (v) at (3.65,0);
+\foreach \i in {0,1,2,3,4}{
+ \pgfmathtruncatemacro{\j}{mod(\i+1,5)}
+ \pgfmathtruncatemacro{\k}{mod(\i+2,5)}
+ \draw[rust,thick] (c\i)--(c\j);
+ \draw[deep,densely dashed] (c\i)--(c\k);
+ \draw[rust,line width=.55pt,opacity=.7] (c\i)--(u);
+ \draw[deep,densely dashed,opacity=.7] (c\i)--(v);
+}
+\foreach \i in {0,1,2,3,4}{\node[draw=ink,circle,fill=white,inner sep=2pt] at (c\i){$C_\i$};}
+\node[draw=rust,fill=paleorange,circle] at (u){$U$};
+\node[draw=deep,fill=paleblue,circle] at (v){$V$};
+\draw[rust,thick] (4.8,.65)--(5.55,.65) node[anchor=west,text=ink]{First list only};
+\draw[deep,densely dashed] (4.8,0)--(5.55,0) node[anchor=west,text=ink]{Second list only};
+\node[anchor=west,align=left,text=muted] at (4.75,-.91){Pairs inside a part\\go on both lists.};
+\end{tikzpicture}
+\caption{The seven parts. The omitted $U,V$ connection is the only one with
+freedom of colouring and the only one with missing pairs.}
+\end{figure}
+
+\section{A colouring constraint and the upper bound}\label{sec:blueprint}
+A complete graph with edges red or blue is \emph{good} if every
+four vertices have a red edge and a disjoint blue edge. Failure on
+four vertices means that each edge has the colour of its opposite
+edge. Equivalently, the red graph induced on those vertices is regular,
+so it is empty, $2K_2$, a four-cycle, or complete.
+
+\begin{lemma}\label{lem:7}
+There is no good colouring of $K_8$. Every good colouring of $K_7$
+has the seven roles shown in the construction, with one vertex per
+part and either colour on $UV$. Replacing one vertex while keeping
+the other six and their colours forces the same colours to those six
+except possibly on $UV$.
+\end{lemma}
+\begin{proof}
+Use the characterization of graphs with no induced $2K_2$ or four-cycle
+by Blázsik et al.\ \cite{pseudo}, also stated in
+\cite[Theorem 2.1]{barrus}. The red graph partitions into a clique,
+an independent set and possibly an induced five-cycle. The clique
+is complete to the cycle and the independent set anticomplete to it.
+Without a cycle each of the two parts has size at most three. With a
+cycle each has size at most one by the forbidden four-cliques and
+four-element independent sets. The stated seven-vertex patterns
+satisfy all four exclusions, as one also checks directly. Their red
+degrees are $3$ on the cycle, at least $5$ at $U$, and at most $1$
+at $V$. When a cycle vertex is replaced the two special roles are
+therefore fixed, and the remaining four-vertex path has only one
+completion to a cycle. When a special vertex is replaced the old cycle
+is still present and the other special role is fixed.
+\end{proof}
+
+A four-set in the construction meeting at most one of $U,V$ is
+represented by Lemma~\ref{lem:7} if its parts are distinct. If a
+part repeats, take a pair within it and the complementary pair.
+When both $U,V$ occur with two cycle vertices, match each of the
+two special vertices to a cycle vertex. With two in one special part,
+one in the other and a cycle vertex, take the repeated part as a pair.
+With two in each, take both internal pairs. With three in one special
+part and one in the other, at most two of the three cross pairs are
+missing. Thus all cases are covered. The volume is
+\[
+ N+\sum_{i=0}^4\binom{c_i}{2}+\binom{u}{2}+\binom{v}{2}-(u+v)
+ =N+P_7(m-2)-2.
+\]
+
+\section{Counting exceptions}\label{sec:exceptions}
+Work along any sequence of minimizers with $m\to\infty$.
+Members of size at least four are useless and can be discarded. Let
+$T$ be the number of triple records and $R$ the number of singleton
+records, counting multiplicity between lists. Let $\T$ be the set
+of underlying triples, so $|\T|\le T$. Call a pair \emph{double}
+if on both lists, \emph{single} if on exactly one, and \emph{missing}
+if on neither. Write $G$ for the graph of all pairs that are not
+double, including missing pairs. Write $\miss$ for the graph of missing
+pairs. Put $g=e(G)$, $a=e(\miss)$. The volume is exactly
+\begin{equation}\label{eq:vol4}
+ 2N-g-a+T+R .
+\end{equation}
+Colour the single pairs by list membership. Every eight-clique of
+$G$ contains a triple of $\T$. Indeed, complete any missing colours
+arbitrarily. Lemma~\ref{lem:7} gives a bad four-set even in this
+completion. The actual four-set must use a triple and a singleton.
+In particular, writing $k_s$ for the number of $s$-cliques in $G$,
+\begin{equation}\label{eq:k8}
+ k_8\le T\binom{m-3}5 .
+\end{equation}
+
+\begin{lemma}\label{lem:star}
+We have $a,T,R=O(m)$ and $g=3m^2/7+O(m)$. For any set of $o(m)$
+vertices, the number of missing pairs incident with it is $o(m)$.
+\end{lemma}
+\begin{proof}
+Select vertices independently with probability $1/2$. In the induced
+graph delete at most one edge per surviving triple of $\T$, choosing
+an edge inside the triple if it induces a triangle. This destroys all
+eight-cliques. By Turán's theorem, taking expectations gives
+\[
+ g/4-T/8\le(3/7)(m^2/4+m/4).
+\]
+Using the construction and \eqref{eq:vol4}, we obtain
+$T/2+R\le a+O(m)$.
+
+Let $d_v$ be the missing degree of $v$. Orient missing edges towards
+the endpoint of lower missing degree, breaking ties arbitrarily,
+and let $s_v$ be the outdegree. Every triple of out-neighbours together
+with $v$ gives a four-set requiring a triple record. Give each such
+occurrence weight $1/d_v$, omitting zero degrees. A fixed triple
+containing $v$ is charged at most one for this centre, and can have
+three centres. A triple not containing its centre is charged at most
+one in total over all such centres. Indeed, fix a vertex $w$ of the
+triple. Such centres are among its $d_w$ missing neighbours, each
+of degree at least $d_w$. Consequently
+\begin{equation}\label{eq:star}
+ \sum_{v:d_v>0}\frac{\binom{s_v}3}{d_v}\le4T,\qquad
+ A:=\sum_{v:d_v>0}\frac{s_v^3}{d_v}=O(T+m).
+\end{equation}
+By Hölder and Cauchy--Schwarz,
+$a^3=(\sum_v s_v)^3\le A(\sum_v\sqrt{d_v})^2\le 2maA$.
+Together these estimates give $a=O(m)$, and then the claims on the
+other counts.
+
+For $L\to\infty$, the number of edges incident with a vertex of degree
+at least $L$ in $\miss$ is at most
+\[
+ \sum_{v:d_v\ge L}s_v
+ \le A^{1/3}\left(\sum_{v:d_v\ge L}\sqrt{d_v}\right)^{2/3}
+ =O(mL^{-1/3}),
+\]
+since their tails have such degree. For a set of $o(m)$ vertices
+choose $L$ tending to infinity so slowly that the size of the set times
+$L$ is $o(m)$. This proves the last assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:clq}
+For the graph $G$ above,
+\[
+ g\le 3m^2/7+O(T/m).
+\]
+The same bound with $m$ replaced by $n$ holds in every induced subgraph
+on $n\ge m/2$ vertices, keeping the global value of $T$.
+\end{lemma}
+\begin{proof}
+Here is the clique count argument of Moon and Moser \cite{moon}.
+In a graph on $n$ vertices with $e$ edges write $b_j=jk_j/k_{j-1}$
+when defined. For each $j$-clique $S$ and common-neighbour count $d$,
+\[
+ \sum_{v\in S}d(S\setminus\{v\})\le n+(j-1)d(S).
+\]
+Summing and applying Cauchy--Schwarz to the sum of squares on the left
+gives $j^2k_j^2/k_{j-1}\le nk_j+(j-1)(j+1)k_{j+1}$.
+It follows by induction from $b_2=2e/n$ that
+$b_{j+1}\ge n-j(n-2e/n)$ as long as the preceding denominators are
+positive. If $e>3n^2/7$ this yields $k_7\ge c n^7$ and then
+$k_8\ge c' n^6(e-3n^2/7)$ for absolute $c,c'>0$.
+Apply \eqref{eq:k8} on the induced graph.
+\end{proof}
+
+\section{Locating the missing pairs}\label{sec:location}
+We next obtain an approximate partition, including the colours.
+Throughout, assertions about all but $o(m)$ entries in a row are
+uniform over the rows retained.
+
+\begin{lemma}\label{lem:approx}
+There are seven disjoint classes of size $m/7+o(m)$ covering all but
+$o(m)$ vertices, with the following properties.
+\begin{enumerate}
+ \item From each retained vertex, all but $o(m)$ edges to the other
+ six classes are single with the prescribed colours of the construction,
+ leaving the colour between the special classes free. Only $o(m)$
+ edges to its own class belong to $G$.
+ \item All but $o(m)$ missing pairs have one endpoint in each of
+ the two special classes.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+First, successively remove any vertex of current degree below
+$6n/7-m^{3/4}$, where $n$ is the current order. At each step the
+edge count minus $3n^2/7$ rises by at least $m^{3/4}-1$.
+Lemmas~\ref{lem:star} and \ref{lem:clq} show that only $O(m^{1/4})$
+vertices can be removed. In the remaining graph each vertex has
+degree at least $6m/7-o(m)$. There are $\Omega(m^7)$ seven-cliques,
+for instance by extending successively using the degree bound.
+
+Choose a seven-clique $S$ with the following properties. It has no
+extension to an eight-clique, all its edges are single, no triple
+in $\T$ contains two of its vertices, and every vertex of $S$ has
+missing degree $o(m)$. This choice is possible since
+$k_8=O(m^6)$, $a,T=O(m)$, and only $o(m)$ vertices have missing degree
+above $\sqrt m$. In detail, each forbidden pair is in $O(m^5)$
+seven-cliques, and each exceptional vertex is in $O(m^6)$.
+The colouring on $S$ must be good. Label its roles by Lemma~\ref{lem:7}.
+
+Every vertex outside $S$ sees at most six members of $S$ in $G$.
+Summing the seven degrees into the remaining graph shows that all
+but $o(m)$ see exactly six, all six singly after deleting another
+$o(m)$ exceptions. Put each such vertex in the class of its one
+non-neighbour in $S$. Class sizes are at most $m/7+o(m)$ by the
+degree bound, hence all are $m/7+o(m)$. Replacing the non-neighbour
+in $S$ by the new vertex gives a good colouring, since no triple
+of $\T$ contains two vertices in $S$. The replacement rule in
+Lemma~\ref{lem:7} fixes the colours to $S$.
+
+Two vertices in the same class forming an edge of $G$ would yield
+an eight-clique together with their six neighbours in $S$. Some
+triple of $\T$ must contain both vertices and one from $S$. There
+are only $O(m)$ such pairs. Hence by the edge count all but $o(m^2)$
+cross pairs are single. For a single cross pair replace the two
+corresponding roles in $S$. Except for $O(m)$ pairs the resulting
+seven-clique contains no triple of $\T$, so the replacement rule,
+applied twice, fixes the colour except for $UV$. Discard vertices
+incident to more than $o(m)$ exceptions, with the threshold chosen
+so that only $o(m)$ vertices are discarded. For example, with $b$
+exceptional pairs take threshold $\sqrt{b+1}$. This proves part 1.
+
+Consider two retained vertices forming a missing pair outside the
+special bipartite graph. There is a third class to which their
+prescribed colours agree. Two cycle roles can use $U$. For a special
+role and a cycle role take a suitable neighbour or non-neighbour on
+the cycle. Two equal special roles can use any cycle class. This
+also covers two equal cycle roles. There are $\Omega(m^2)$ choices
+of two vertices from that third class with all four cross edges
+single of the same colour. Each resulting four-set needs a triple.
+Only $O(T)=O(m)$ choices can be helped by a triple not containing
+both given vertices, as such a triple fixes both new vertices.
+Thus $\Omega(m)$ triples must contain the given pair. Since $T=O(m)$
+there are only $O(1)$ such pairs. Lemma~\ref{lem:star} handles the
+discarded vertices.
+\end{proof}
+
+\section{Cost of a bipartite set of omissions}
+The following inequality will retain a strictly positive cost for
+triples even after paying for missing pairs. The constant $9/10$
+is convenient and is not optimized.
+
+\begin{lemma}\label{lem:fee}
+Let $U,V$ be any two disjoint sets of vertices, and let $D$ be the
+bipartite graph of missing pairs between them. Then
+\[
+ e(D)\le |U|+|V|+\tfrac9{10}(T+R).
+\]
+\end{lemma}
+\begin{proof}
+Give each vertex of $D$ one unit and each singleton and triple
+record $9/10$ unit. We distribute this budget to the edges of $D$.
+Discard any unneeded budget. For a vertex $v$ of degree $a>0$, split
+its unit equally over its incident edges. When $a\ge3$, let $\sigma=1$
+if the vertex appears as a singleton on at least one list, and
+$\sigma=0$ otherwise. If $\sigma=1$, split one such singleton budget
+equally over its edges.
+
+Every three neighbours of $v$ form with it a star of missing pairs.
+A representation must use a triple either containing $v$ and two
+neighbours (internal), or formed by the three neighbours (external).
+The latter is possible only if $\sigma=1$. Fix one representation
+per star. A mixed triple, having two vertices in one part and one
+in the other, can only be internal with the lone vertex as centre.
+A triple in one part can only be external. These budgets therefore
+do not conflict.
+
+For an edge from the centre of degree $a\ge3$ to a neighbour of
+degree $b$, charge the following amount for this edge in each star
+containing it at this centre, from the chosen triple:
+\[
+ \frac{9}{10}\cdot\frac1{3L},\qquad
+ L=\begin{cases}
+ a-2,&\sigma=0,\\
+ \max\{a-2,b\},&\sigma=1.
+ \end{cases}
+\]
+An internal triple is used by at most $a-2$ such stars, each charging
+for three edges. An external triple with vertices of degrees $b_1,b_2,b_3$
+is used by at most $\min_i b_i$ centres. At each centre its charge is
+at most $\tfrac9{10}\sum_i 1/(3b_i)$. Thus the budgets suffice.
+
+For one incident edge the contribution from its endpoint of degree $a$
+is at least
+\[
+ f(a,b,\sigma)=
+ \begin{cases}
+ 1/a,&a\le2,\\
+ (1+0.9\sigma)/a+0.9(a-1)(a-2)/(6L),&a\ge3,
+ \end{cases}
+\]
+because it is in $\binom{a-1}{2}$ stars at that endpoint. Take $a\ge b$.
+For $a\ge8$, the first contribution alone is at least one, as seen
+by substituting $b=a$ and checking both values of $\sigma$. For the
+remaining cases the minima of $f(a,b,\sigma)+f(b,a,\tau)$ over
+$1\le b\le a$ and the two binary flags, by direct substitution, are
+\[
+\begin{array}{c|ccccccc}
+a&1&2&3&4&5&6&7\\ \hline
+\text{minimum}&2&1&17/15&6/5&13/10&17/12&54/35 .
+\end{array}
+\]
+Every edge has received at least a unit.
+\end{proof}
+
+\section{Exact structure}
+\begin{proof}[Proof of Theorem~\ref{th:4}]
+In the approximate partition let $U,V$ be the two special classes.
+Lemmas~\ref{lem:approx} and \ref{lem:fee} imply
+\[
+ a\le 2m/7+o(m)+0.9(T+R).
+\]
+Our construction has volume $2N-3m^2/7-2m/7+O(1)$. By \eqref{eq:vol4}
+and Lemma~\ref{lem:clq}, $g\le3m^2/7+O(1)$, so minimality forces
+\[
+ T+R=o(m),\qquad g=3m^2/7+o(m),\qquad k_8=o(m^6).
+\]
+By applying Lemma~\ref{lem:clq} to every vertex deletion, we obtain
+minimum degree at least $6m/7-o(m)$ in the whole graph.
+
+Each of the previously discarded vertices has only $o(m)$ neighbours
+in at least one of the retained classes. Otherwise for some fixed
+$\delta>0$ along a subsequence it has at least $\delta m$ neighbours
+in each class. All but $o(m^7)$ transversals through these seven
+neighbour sets are cliques by Lemma~\ref{lem:approx}, producing too
+many eight-cliques. Assign each discarded vertex to such a sparse
+class. The minimum degree now ensures that every vertex sees all but
+$o(m)$ vertices in each other class. These statements are uniform,
+by taking a worst vertex in the subsequence argument. No pair in
+one class can belong to $G$. Such a pair would extend, using one
+common neighbour per other class, to $\Omega(m^6)$ eight-cliques.
+
+For completeness the colour assertion extends to every single
+cross edge. Each vertex is incident to $o(m)$ missing pairs by
+Lemma~\ref{lem:star}. Fix the endpoints of the single edge. Select a
+transversal of the seven retained classes disjoint from them. Require
+that it and the three transversals obtained by substituting either
+or both endpoints use only single pairs, contain no triple in $\T$,
+and that the original transversal has the prescribed colours.
+There are $\Omega(m^7)$ choices before exclusions and only $o(m^7)$
+excluded. For the pair conditions use the uniform bounds above and
+Lemma~\ref{lem:approx}. For the triple conditions even a triple
+containing both fixed vertices excludes only $O(m^6)$ choices and
+$T=o(m)$. The replacement rule gives the claimed colours on the
+given edge, except possibly between $U,V$.
+
+Now the last argument of Lemma~\ref{lem:approx} excludes every
+missing pair outside $U,V$, because such a pair would need
+$\Omega(m)$ triples. With the class sizes denoted as in the
+construction, $G$ is a subgraph of the complete seven-partite graph.
+By Lemma~\ref{lem:fee},
+\begin{align*}
+ 2N-g-a+T+R
+ &\ge N+\sum_{i=0}^4\binom{c_i}{2}
+        +\binom u2+\binom v2-u-v+0.1(T+R)\\
+ &\ge N+P_7(m-2)-2+0.1(T+R).
+\end{align*}
+Here $\binom u2-u=\binom{u-1}2-1$ and balancing the seven arguments
+minimizes the sum by convexity. Equality forces $T=R=0$, a complete
+seven-partite $G$, balanced adjusted sizes and $a=u+v$.
+Without any triple, every missing degree is at most two, by the
+star observation. Hence the missing graph on $U,V$ is 2-regular
+and $u=v$. These are exactly the stated minimizers. Since the argument
+holds along any sequence of minimizers with unbounded ground-set
+size, the conclusion holds for all sufficiently large $m$.
+\end{proof}
+
+\paragraph{Finite checks and limits.}
+The accompanying program \texttt{fourcover.py} independently grows all
+good colourings on labelled vertices. It finds 1,008 on seven vertices
+and none on eight, tests every one-vertex replacement on seven, and
+recomputes the edge charges with rational arithmetic. It also checks
+all 8,259,888 four-sets across $4\le m\le64$ in one deterministic
+instance of the construction per size. The proof does not specify the
+least $m$ for exactness. At $m=4$ the displayed formula is four, whereas
+two records suffice. The construction permits multiple representations.
+Eliminating them in actual joins and accounting for shared storage
+are separate computational issues.
+
+\begin{thebibliography}{9}\small
+\bibitem{pseudo} Z. Blázsik, M. Hujter, A. Pluhár and Z. Tuza.
+Graphs with no induced $C_4$ and $2K_2$.
+\emph{Discrete Mathematics} 115 (1993), 51--55.
+\dlink{10.1016/0012-365X(93)90477-B}.
+\bibitem{barrus} M. D. Barrus.
+Hereditary unigraphs and Erdős--Gallai equalities.
+\arx{1302.2703}.
+\bibitem{ellis} D. Ellis and B. Sudakov.
+Generating all subsets of a finite set with disjoint unions.
+\emph{J. Combin. Theory Ser. A} 118 (2011), 2319--2345.
+\arx{1010.4877}.
+\bibitem{moon} J. W. Moon and L. Moser.
+\href{https://real.mtak.hu/201267/}{On a problem of Turán}.
+\emph{Magyar Tud. Akad. Mat. Kutató Int. Közl.} 7 (1962), 283--286.
+\end{thebibliography}
+\end{document}

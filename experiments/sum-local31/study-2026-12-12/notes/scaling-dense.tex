@@ -1,0 +1,141 @@
+\section{A sharper comparison on dense random codes}
+Now $B=M=n$, $p_i=c_i=1$ and $K=k$. Put $r_0=n-k$ and
+$\delta=h^{-1}(1-R)$ on the increasing branch.
+The classical typical-distance result \cite{barg} and
+\eqref{eq:exponent} give the covering-set exponent
+\begin{equation}\label{eq:dense}
+ E_0=h(\delta)-(1-R)h\big(\delta/(1-R)\big).
+\end{equation}
+At $R=1/2$, $\delta=0.110027864\ldots$ and $E_0=0.119865375\ldots$.
+A random permutation followed by greedy elimination does not in
+general produce a uniform basis on a fixed matrix. Here we can
+compare the two laws even before passing to the exponential scale.
+
+\begin{theorem}[Rare intersections for a typical code]\label{th:dense}
+Let $J_n\ge1$ be any integer sequence with $J_n=o(n)$.
+With probability tending to one over the binary code, for each
+minimum support $S$ of size $d$ and each $1\le j\le J_n$,
+\begin{equation}\label{eq:hyp}
+ \Prob\{|I\cap S|=j\}
+  =(1+o(1))\frac{\binom dj\binom{n-d}{k-j}}{\binom nk}.
+\end{equation}
+The error is uniform, both for a uniform valid information set
+$I$ and for the complement of a greedy basis of $H$ in a uniform
+column order. The probability for $j=0$ is exactly zero. For
+either law the probability that at least one minimum support meets
+$I$ in at most $J_n$ positions equals the sum over the positive
+$j$ in \eqref{eq:hyp} times the number of minimum words, up to a
+relative $o(1)$.
+\end{theorem}
+
+\begin{proof}
+Use a fair $r_0\times n$ check matrix. Let $d_+$ be the first
+integer for which the expected cumulative number of nonzero words
+up to that weight is at least $n^2$. The adjacent binomial ratios
+near $\delta n$ are bounded, so the expectation is $O(n^2)$
+and $d_+/n\to\delta$. Pairwise independence makes the probability
+of no such word at most $n^{-2}$. With high probability the
+minimum lies in a shrinking window around $\delta n$, below
+$d_+$, and its multiplicity is at most $n^4$. We will transfer
+conditional bounds with failure probability smaller than any
+inverse polynomial to all words in this window. This uses the
+$O(n^2)$ expected count, as in Lemma~\ref{lem:slice}.
+
+For a fixed $x$ supported on $S$, condition on $Hx=0$. The matrix
+is now a uniform linear map on the quotient
+$\FF_2^n/\langle x\rangle$ into $\FF_2^{r_0}$. A prescribed set
+$P=[n]\setminus I$ of $r_0$ pivot positions, missing $j\ge1$
+positions of $S$, spans an $r_0$-dimensional coordinate subspace
+in that quotient. The probability it is a basis is $c_{r_0}$.
+For two choices $P,P'$ the corresponding intersection dimension
+is at most $|P\cap P'|+1$. The slice with $|I\cap S|=j$ has
+exponentially many elements uniformly in the stated range,
+since $\delta<1-R$ and $k/n\to R$. A vanishingly small linear
+radius has a strictly smaller ball exponent. The second moment
+calculation \eqref{eq:joint} thus gives a fraction
+$c_{r_0}+o(1)$ of valid sets with exponentially high probability.
+The same is true of the overall fraction, using the original
+unconditioned matrix and all $r_0$-sets. This proves the uniform
+valid-set assertion.
+
+\paragraph{A bound uniform over all greedy orders.}
+For an ordered valid pivot basis let $e_i$ count the columns
+outside it which lie in the span of its first $i$ columns.
+The probability ratio of this ordered basis under greedy sampling
+to its probability as an unconstrained uniform ordered tuple is
+\begin{equation}\label{eq:distortion}
+             D=\prod_{i=0}^{r_0-1}\frac{n-i}{n-i-e_i}.
+\end{equation}
+The next greedy choice is uniform among the columns outside the
+present span. All denominators are at least the minimum distance
+of the row space, by taking a nonzero row functional annihilating
+the span. This distance exceeds $a n$ with high probability for
+some $a>0$, by a union bound over the nonzero row functionals.
+
+Express each outside column in the ordered pivot basis and let
+$L$ be its number of trailing zero coordinates. Then
+$\sum_i e_i=\sum L$. For a fixed unordered pivot set, conditional
+on its validity, the $k$ outside columns have independent uniform
+representations. Compress an ordering to the nested suffix sets
+of sizes $1,2,4,\dots,2^{\lfloor\logtwo r_0\rfloor}$. There
+are at most $2^{3r_0}$ such chains, by first choosing the largest
+set and then successively choosing halves. Let $Y$ be the greatest
+dyadic size at most $L$, or zero. Then $L\le2Y$ and $Y$ depends
+only on the chain. For a fixed chain the independent variables
+satisfy $\Exp 2^{Y/2}\le\Exp 2^{L/2}\le(2-\sqrt2)^{-1}<2$.
+Hence $\Prob(\sum Y>10n)\le 2^{k-5n}$. A union bound over all
+chains and at most $2^n$ pivot sets shows that $\sum L\le20n$
+simultaneously with high probability. By \eqref{eq:distortion},
+$D\le\exp(20/a)$ for every valid ordering on this event.
+
+\paragraph{Mean distortion on the rare slice.}
+Draw a uniform ordered tuple in the prescribed slice, under
+$Hx=0$, and condition on validity. Of the outside columns
+$k-1$ have independent uniform representations, and a remaining
+one in $S$ is determined by the relation $Hx=0$. For $j\ge2$
+that last column is marginally uniform. For $j=1$ its coordinates
+are the indicators of the $d-1$ support positions in the randomly
+ordered pivot basis. With $T=\lceil(\ln n)^2\rceil$ the probability
+its last $T$ entries all vanish is at most
+$\exp(-(d-1)T/r_0)$ in this case. With failure probability smaller
+than any inverse polynomial, every column has $L<T$ and, by
+Hoeffding's inequality, simultaneously for $1\le t\le T$,
+\[
+                 e_{r_0-t}=(k-1)2^{-t}+O(n^{2/3}).
+\]
+In \eqref{eq:distortion} these estimates give
+$D=(1+o(1))\prod_{t=1}^T(1-2^{-t})^{-1}=(1+o(1))/\rc$.
+Indeed $n-i=k+t$ and the summed errors in log factors are
+$O(T n^{-1/3}+T^2/n)$.
+
+Markov's inequality and the window argument show that the
+exceptional fraction of valid orders in each required slice is
+$o(1)$ simultaneously. The uniform bound on $D$ controls their
+total contribution. The mean distortion cancels the validity
+fraction $c_{r_0}$, yielding \eqref{eq:hyp} for the greedy law.
+
+\paragraph{Distinct minima.}
+Two distinct supports of weight $d$ have union of size at least
+$3d/2$, by applying the distance bound to the sum of their words.
+Hitting both with at most $J_n$ positions requires meeting this
+union in at most $2J_n$ positions. Under a uniform unconstrained
+set the event is exponentially rarer than meeting one support
+once, by binomial counting. For example, the exponent of avoiding
+a fraction $s$ up to $o(n)$ hits is
+$h(R)-(1-s)h(R/(1-s))$, strictly increasing for $s<1-R$.
+Larger infeasible unions have zero probability, and one can always
+use a smaller fixed subset of the union with density strictly
+between $\delta$ and $\min(3\delta/2,1-R)$. The uniform bound on
+$D$ and the total validity fraction transfer the comparison to
+both laws. The polynomial multiplicity bound and the first two
+inclusion-exclusion terms complete the proof.
+\end{proof}
+
+\paragraph{Consequence.}
+With compulsory singleton sweeps and independent restarts, changing
+a fixed order from four to six, or using a sublinear number of
+data-dependent changes of basis per round, cannot improve the
+exponent in \eqref{eq:dense}. Exact enumeration up to any fixed
+order can change the polynomial factor from the intersection
+probabilities. The conclusion does not ascribe singleton coverage
+to a program which skips it on some or all restarts.

@@ -1,0 +1,120 @@
+\section{Finite instances and independent checks}\label{sec:finite}
+The first experiment fixes $\C$ to be the graph $b=L(y)$ of a
+binary linear map from $(p-1)B$ bits to $B$ bits. This is the
+uniform model conditioned on the simplex readings having full
+rank. We used two fixed pseudorandom seeds for each of eight
+sizes, retaining both instances in every case. The generator
+columns were checked to be distinct and nonzero. The check matrix
+has one triangular equation for each nonsystematic coordinate.
+We use all simplex positions here, including when $m<4B$.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+$p$&$B$&$n$&$K$& $d$ & $s$ & $3m$ & Assignments & $V(n,K,d)$ \\
+\midrule
+7&70&4550&420&70,73&4,4&96&9\,589\,545&$7.46\cdot10^{12}$\\
+7&84&5460&504&86,84&7,6&96&13\,841\,226&$1.59\cdot10^{15}$\\
+8&80&10\,320&560&110,108&7,6&192&10\,160&$4.54\cdot10^{11}$\\
+8&96&12\,384&672&126,123&9,9&192&12\,192&$1.26\cdot10^{14}$\\
+9&81&20\,817&648&176,171&6,6&384&20\,655&$9.44\cdot10^{11}$\\
+9&99&25\,443&792&188,189&11,11&384&25\,245&$2.58\cdot10^{12}$\\
+10&80&41\,040&720&301,299&6,6&768&40\,880&$1.60\cdot10^{12}$\\
+10&100&51\,300&900&312,313&11,11&768&51\,100&$4.89\cdot10^{12}$\\
+\bottomrule
+\end{tabular}
+\caption{Two codes per row. The two values of $s$ are certified
+allowances. Every nonempty sum of at most $s$ rows of any
+whole-block systematic generator has weight at least $3m$.
+Assignments count the nonzero local patterns examined in the
+certificate phase per code. The last column is rounded down.}
+\end{table}
+
+\paragraph{Exact count and obstruction.}
+Every word of weight less than $3m$ has one or two active $y$-blocks.
+For each instance we enumerated all
+$B(2m-1)+\binom B2(2m-1)^2$ such messages and recorded the
+minimum weight and the least number $a$ of nonzero $(y,b)$ blocks
+over this entire enumeration. The two minima can occur at
+different words. Each listed distance was attained uniquely,
+with only one active $y$-block. A whole information set exists
+on every instance, verified by rank and recorded in the archive.
+A sum of $s$ rows can touch at most $B/p+s$ blocks, because the
+measured blocks carry a full set of $p$ readings each. Taking
+$s=a-1-B/p$ proves the obstruction. The argument also covers
+$e$ exchanges followed by at most $s-e$ row additions.
+
+\paragraph{Two computations.}
+A direct implementation adds rows of $L$ as packed binary vectors
+and uses \eqref{eq:cost}. A separate implementation forms the
+histogram of column restrictions to each one- or two-block set.
+Its Walsh transform gives $B-2\wt(b)$ for each assignment. The
+values of $b$ at the active $y$ positions are computed separately,
+so that both weight and number of nonzero blocks are recovered.
+The two implementations agree on all minima, multiplicities and
+active-count minima over the same 5\,583\,830\,936 messages.
+
+\paragraph{Input restricted to the parity checks.}
+The independent solver \texttt{flatdistance.py} receives the
+matrix alone. The solver tried all single-group directions and,
+when required by \eqref{eq:local}, pairs. It also checked the
+systematic rows as initial candidates. On all 16 matrices it
+proved the listed distance. We repeated the tests after a column
+permutation, row permutations, invertible row additions and six
+redundant equations. All 16 returned the same unique words under
+the inverse permutations. Smaller tests include 1\,520 solver
+calls checked against exhaustive enumeration, with dependent
+local bases and incomplete projection rank among the cases.
+
+\paragraph{Varying the outer rank and the local sets.}
+A separate fixed schedule generated 18 subspaces without
+conditioning on the simplex rank. For each block we deleted a
+number of non-unit simplex columns drawn uniformly between
+$m/8$ and $m/4$, inclusive, preserving all unit positions.
+The row and column transformations above were applied to every
+matrix. There were four instances at each of $(p,B)=(7,7)$,
+$(8,16)$, $(9,27)$ and $(10,60)$ and two at $(11,121)$.
+All 18 were certified using at most one active simplex group.
+Three had full simplex rank, fourteen had one dimension missing
+and one had two missing. On the two largest matrices with
+$n=111\,971$ and $112\,059$ and $K=1210$, the respective
+distances were 98 and 94. In these two cases the zero reading
+alone supplied all required lifts. The bound \eqref{eq:cover}
+can be small or even zero on these finite examples. Its
+asymptotic conclusion does not predict every finite instance.
+
+\paragraph{Relation to other search rules.}
+Search by permuting generator columns and using systematic
+rows as candidates appears explicitly in Cuéllar et al.~\cite{perm}.
+For any fixed linear code some physical information set meets
+a minimum support in exactly one coordinate. Indeed, the
+minimum support is a circuit of the check matrix. Its positions
+except one can be extended to a column basis of the checks,
+whose complement is the desired information set. Thus the
+obstruction for whole plans is a restriction on the sets
+searched. The comparisons do not extend to an arbitrary walk
+on bases, or to all exact distance algorithms.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{perm} M. P. Cuéllar, J. Gómez-Torrecillas, F. J. Lobillo
+and G. Navarro. Genetic algorithms with permutation-based
+representation for computing the distance of linear codes.
+\arx{2002.12330}.
+\bibitem{lt} P. Lišonek and L. Trummer.
+Algorithms for the minimum weight of linear codes.
+\emph{Adv. Math. Commun.} 10 (2016), 195--207.
+\dlink{10.3934/amc.2016.10.195}.
+\bibitem{wei} V. K. Wei. Generalized Hamming weights for linear
+codes. \emph{IEEE Trans. Inform. Theory} 37 (1991).
+\dlink{10.1109/18.133259}.
+\bibitem{types} I. Csiszár. The method of types.
+\emph{IEEE Trans. Inform. Theory} 44 (1998).
+\dlink{10.1109/18.720546}.
+\bibitem{barg} A. Barg and G. D. Forney, Jr.
+Random codes: minimum distances and error exponents.
+\emph{IEEE Trans. Inform. Theory} 48 (2002), 2568--2573.
+\href{https://user.eng.umd.edu/~abarg/reprints/rce.pdf}{Author copy}.
+\end{thebibliography}
+\endgroup

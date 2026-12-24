@@ -1,0 +1,90 @@
+\section{Linear tests in a fixed order}\label{sec:chain}
+Let $x\in\FF_2^r$ and let $c_1,\dots,c_r$ be nonnegative costs. Write
+$|x|_c=\sum_j c_j x_j$. Imagine computing $r$ independent linear
+forms in a fixed order. Here independence means linear independence,
+and imposes no distribution on $x$. At depth $i$ we may keep at most
+$M_i$ distinct strings of $i$ answers. A rejected prefix is never
+extended. In particular a binary linear address of $h$ bits with
+$P$ permitted values has $M_h=P$. To allow all strings at a given
+depth take $M_i=2^i$. Free choices of the remaining coordinates are
+expressed by appending any completion to a basis of forms and setting
+the later caps to $2^i$.
+
+\begin{theorem}[Prefix budgets]\label{th:flag}
+Among all such sequences of forms and surviving prefixes, the
+following rule simultaneously maximizes
+\[
+           \#\{x:\text{$x$ survives and }|x|_c\le w\}
+                   \quad\text{for every real }w.
+\]
+Inspect individual coordinates in order of nonincreasing cost.
+Extend every survivor by both possible values of the next coordinate,
+then keep the $M_i$ cheapest extensions or all of them if fewer exist.
+Equal costs may be resolved arbitrarily. If $b_1\ge\dots\ge b_r$
+are the sorted costs, the optimal count is $F_r(w)$, where
+\begin{equation}\label{eq:flag}
+ F_0(w)=\mathbf1_{\{w\ge0\}},\qquad
+ F_i(w)=\min\{M_i,F_{i-1}(w)+F_{i-1}(w-b_i)\}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+First fix any sequence of forms. There are nested sets $I_i$ of
+$i$ coordinate positions such that the first $i$ forms restricted to
+$I_i$ have an invertible matrix. Indeed, the previous columns keep
+their rank when the next row is appended, and can be extended by one
+column. Denote the cost of the new column by $b_i$ for now, without
+sorting.
+
+Fix the coordinates outside $I_i$. At most $M_i$ assignments on
+$I_i$ can survive, since the current answer string distinguishes
+them. Count those of cost at most $w$ \emph{within} $I_i$. According
+as the newly added coordinate is zero or one, the induction bound
+on $I_{i-1}$ gives the two summands in~\eqref{eq:flag}. This proves the
+upper bound in that order. Testing coordinates in this same order
+and retaining cheapest prefixes gives equality in the recurrence.
+
+It remains to sort the costs. Suppose $s\ge t$. With $G$ the previous
+nondecreasing count function, put
+\[
+ x=G(w),\quad y=G(w-t),\quad u=G(w-s),\quad v=G(w-s-t).
+\]
+Thus $x\ge y\ge u\ge v$. Before the second cap, testing $s$ then
+$t$ gives $f(x+u)+f(y+v)$, where $f(z)=\min\{M_i,z\}$ is the first
+cap. Reversing them gives $f(x+y)+f(u+v)$. The first pair of arguments
+has the same sum and is less spread, so concavity gives the desired
+inequality. Applying the second cap and all subsequent recurrences
+preserves the comparison pointwise. Adjacent exchanges finish the proof.
+\end{proof}
+
+The proof requires only the nested sets of coordinates on which the
+strings of answers are bijective for every fixing of the other bits.
+It therefore extends to any nonlinear tests with this property.
+It also allows a common initial multiset of costs, for instance the
+information weights of records with different labels. If the caps
+limit the total number of labelled answer strings, start $F_0$
+with the cumulative count of these costs. Use the same forms for
+all labels. The induction then counts labelled assignments.
+
+\paragraph{Consequences for a table.}
+Consider equal costs and a rank-$h$ address followed by $p$ additional
+independent bits. Allow $P$ addresses and at most $M$ accepted pairs
+of address and signature. First keep the $P$ lightest addresses. Then
+keep the $M$ lightest concatenations, with ties arbitrary. No other
+fixed linear measurements of these ranks and no other masks with
+these caps can capture more points from any Hamming ball.
+For $P\le h+1$ and
+$M=P\sum_{s=0}^{\tau}\binom ps$, it suffices to test whether the
+signature alone has weight at most $\tau$. All accepted strings
+have weight at most $\tau+1$, and all omitted extensions of a kept
+address have weight at least $\tau+1$. This explains why making a
+threshold one unit stricter on nonzero addresses need not improve
+on the common threshold at the same budget.
+
+\paragraph{Varying the observations.}
+The fixed order of the forms is substantive. On six bits, two
+length-three answer strings of a fixed full-rank map cover at most
+five of the seven vectors of weight at most one. Test the parity
+of the first three bits. If even, require the first two bits to be
+zero. If odd, require the fourth and fifth bits to be zero. These
+two accepting leaves cover all seven. We next determine the best
+possible choice of two such leaves.

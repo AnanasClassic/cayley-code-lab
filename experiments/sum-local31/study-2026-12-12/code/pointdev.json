@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "pointdev00000",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590341,
+    "n": 378,
+    "k": 88,
+    "r": 290,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          126
+        ]
+      ]
+    },
+    "sha256": "ed88be43b74b0b791b513f6b614bdb71f7a602bbad67d87bf24452904d6c7ae1",
+    "rref_sha256": "f24b1fa37b5e5f91ac03fe39f84c70763614ec294b8aa01bac59c93395a393ac",
+    "rref": "f24b1fa37b5e5f91ac03fe39f84c70763614ec294b8aa01bac59c93395a393ac",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00010",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590351,
+    "n": 378,
+    "k": 126,
+    "r": 252,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          126
+        ]
+      ]
+    },
+    "sha256": "cfc3e5746468faf8e9f6642f980da91d37e186a5f813b80bca8aeb6766c2422a",
+    "rref_sha256": "61a1681ee1c20d440f7e4e3d1fb319b60a91fdf36fbdd90cc278487200b2de2a",
+    "rref": "61a1681ee1c20d440f7e4e3d1fb319b60a91fdf36fbdd90cc278487200b2de2a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00020",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590361,
+    "n": 378,
+    "k": 164,
+    "r": 214,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          126
+        ]
+      ]
+    },
+    "sha256": "72856d8ff016288134326aa2b74f1ecd5bd87302463d42620d2c34eee93757d4",
+    "rref_sha256": "4ecac0c77e7030ad32ea8e1096e90ee5f19f23eff6d857a35b7de7a13b937b7a",
+    "rref": "4ecac0c77e7030ad32ea8e1096e90ee5f19f23eff6d857a35b7de7a13b937b7a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00100",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590441,
+    "n": 516,
+    "k": 120,
+    "r": 396,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          172
+        ]
+      ]
+    },
+    "sha256": "d0a383be4487a16475861e7f41d823c91147b2b76e2f132214f908b16db126e8",
+    "rref_sha256": "7cad7e7d8f46678eb6db44ca2c57a2375f73e99c75cc95f9b39b30d14cfcc45a",
+    "rref": "7cad7e7d8f46678eb6db44ca2c57a2375f73e99c75cc95f9b39b30d14cfcc45a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00110",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590451,
+    "n": 516,
+    "k": 172,
+    "r": 344,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          172
+        ]
+      ]
+    },
+    "sha256": "12827fb0a9cf7f3c94c99907c93ddff8944bffe155f537215b2d583001fd5fd9",
+    "rref_sha256": "97eaffaf53a457a6753c3d84c6511f91aec4440d96e048aeb4690fa1331eecf8",
+    "rref": "97eaffaf53a457a6753c3d84c6511f91aec4440d96e048aeb4690fa1331eecf8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00120",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590461,
+    "n": 516,
+    "k": 224,
+    "r": 292,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          172
+        ]
+      ]
+    },
+    "sha256": "b006f2867b1f3d5410fd201fc953dc9a5e2551e8ba53e9691fc73ecc16fc2831",
+    "rref_sha256": "d07eab15ce6b58af948ea77d60dde6e88b6e969d6d9582a4c5c538d4e178d477",
+    "rref": "d07eab15ce6b58af948ea77d60dde6e88b6e969d6d9582a4c5c538d4e178d477",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00200",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590541,
+    "n": 612,
+    "k": 143,
+    "r": 469,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          204
+        ]
+      ]
+    },
+    "sha256": "04367075ca49f7876dad17c6f01070be25a9e2c5db209e9acd5870a2832f06b3",
+    "rref_sha256": "0858bff3b6b1eb3feb71397ae331bd033aa19c05e370478ba9ff4a3dc99f6843",
+    "rref": "0858bff3b6b1eb3feb71397ae331bd033aa19c05e370478ba9ff4a3dc99f6843",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00210",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590551,
+    "n": 612,
+    "k": 204,
+    "r": 408,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          204
+        ]
+      ]
+    },
+    "sha256": "963f278676653f6c2508acfb7dfc446ff136e6b64845da1e9a57b4ff568034ed",
+    "rref_sha256": "487b64745a4e47ba953a8d39dd85d992b6b82ee560493ffff3122dfd2c5c5614",
+    "rref": "487b64745a4e47ba953a8d39dd85d992b6b82ee560493ffff3122dfd2c5c5614",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev00220",
+    "stage": "pointdev",
+    "family": "S2",
+    "source": 261590561,
+    "n": 612,
+    "k": 265,
+    "r": 347,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          204
+        ]
+      ]
+    },
+    "sha256": "6121f10616f0ad30dd34c35ba62e3ed4ca1f67d84f03f6875d34482675150714",
+    "rref_sha256": "2e6ed07d7ddf341b5f1c2a94bafdc4983e79d463c7711a18781761ec46e583d3",
+    "rref": "2e6ed07d7ddf341b5f1c2a94bafdc4983e79d463c7711a18781761ec46e583d3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01000",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591341,
+    "n": 588,
+    "k": 88,
+    "r": 500,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          84
+        ]
+      ]
+    },
+    "sha256": "113db9fc8896837d19fd7c3e9a9c80c4f6b1a3ffccaccb85976a8aa5804d4433",
+    "rref_sha256": "8af8fd3536dfeb51089b51d48ade19a8daa3646725c13246cbee5e36d7ee3b43",
+    "rref": "8af8fd3536dfeb51089b51d48ade19a8daa3646725c13246cbee5e36d7ee3b43",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01010",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591351,
+    "n": 588,
+    "k": 126,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          84
+        ]
+      ]
+    },
+    "sha256": "0e6d4986d5046358739801dd39aae8cbca9f935283460f031ddcdb6cd3f3fa15",
+    "rref_sha256": "32b2c458662e4d333a7746bea6d127da5a33305689d3478c4eaf24985388a65e",
+    "rref": "32b2c458662e4d333a7746bea6d127da5a33305689d3478c4eaf24985388a65e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01020",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591361,
+    "n": 588,
+    "k": 164,
+    "r": 424,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          84
+        ]
+      ]
+    },
+    "sha256": "d33d250481db15c96ddc3c2b9f8cd480961331f928ab63c6d95f820c2b43b706",
+    "rref_sha256": "ef6631408eae9f7121ace2c54b896fa692554dbc10b40570ca82822d933d91e6",
+    "rref": "ef6631408eae9f7121ace2c54b896fa692554dbc10b40570ca82822d933d91e6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01100",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591441,
+    "n": 805,
+    "k": 121,
+    "r": 684,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          115
+        ]
+      ]
+    },
+    "sha256": "312a496f5a2e50e310d854dfa95a8102afd64738c558abe81a4d70a64703fc8c",
+    "rref_sha256": "414942bf967efbd844e94e7cdd842c4968a9dedc4148922b9cb338d2b0d33421",
+    "rref": "414942bf967efbd844e94e7cdd842c4968a9dedc4148922b9cb338d2b0d33421",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01110",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591451,
+    "n": 805,
+    "k": 172,
+    "r": 633,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          115
+        ]
+      ]
+    },
+    "sha256": "95e224cc3c4eca9c5a2d1ea7930595d57ee4e28b3933b542c6d46038f347d706",
+    "rref_sha256": "94c0f03ca789e10353c0d187c10b52739677270651db44d24f5424465c20239f",
+    "rref": "94c0f03ca789e10353c0d187c10b52739677270651db44d24f5424465c20239f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01120",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591461,
+    "n": 805,
+    "k": 224,
+    "r": 581,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          115
+        ]
+      ]
+    },
+    "sha256": "5168f3e009c887523144ab0579ea079e316d59e35c5d41327ac5cc39a003b46c",
+    "rref_sha256": "9f7889916f14b6d312ec4f24c73eb10813cddccfa58a4b2ac89567396bc46e39",
+    "rref": "9f7889916f14b6d312ec4f24c73eb10813cddccfa58a4b2ac89567396bc46e39",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01200",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591541,
+    "n": 952,
+    "k": 143,
+    "r": 809,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          136
+        ]
+      ]
+    },
+    "sha256": "c0c78ceedc9b57e1a7f94b96614da1ed8712440fdd0615c2a9deeb1d9c555ccc",
+    "rref_sha256": "4c244acc9cafa891120e6fdc6b75ec648a708a86bbf4c2bc9b9761e171171ebc",
+    "rref": "4c244acc9cafa891120e6fdc6b75ec648a708a86bbf4c2bc9b9761e171171ebc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01210",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591551,
+    "n": 952,
+    "k": 204,
+    "r": 748,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          136
+        ]
+      ]
+    },
+    "sha256": "ebfac9edd808e94b8a84202cafc7f40f463af4408b75947b9ce671a1d087af8d",
+    "rref_sha256": "e256b7dd448d0de983eea8af215c1176554525cb0b2e3e7cf037aee26dfd9c47",
+    "rref": "e256b7dd448d0de983eea8af215c1176554525cb0b2e3e7cf037aee26dfd9c47",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev01220",
+    "stage": "pointdev",
+    "family": "S3",
+    "source": 261591561,
+    "n": 952,
+    "k": 265,
+    "r": 687,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          136
+        ]
+      ]
+    },
+    "sha256": "a8d244e29444ea09a8ce88e4eb4c314a856d207e593731cb467b546adc10073b",
+    "rref_sha256": "890ac9737b73a36fe7d558bc8852ddaed08d236facccc33e910a750c84b898c5",
+    "rref": "890ac9737b73a36fe7d558bc8852ddaed08d236facccc33e910a750c84b898c5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02000",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592341,
+    "n": 945,
+    "k": 88,
+    "r": 857,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "fd7ae19441427f08d889e3d13d4d439f66eeb02f95b0200ee77d392c95d2a5cf",
+    "rref_sha256": "f3f111c9502ded0030d8e9c0fd0130cac9292030a41d7baf8bee7b23c0112cf9",
+    "rref": "f3f111c9502ded0030d8e9c0fd0130cac9292030a41d7baf8bee7b23c0112cf9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02010",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592351,
+    "n": 945,
+    "k": 126,
+    "r": 819,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "f22fcc359f6bf68c254f14baeb62e32767525bfb780e8e4df65312b347a35e1e",
+    "rref_sha256": "1bdbb43bc6a660d6f08359d9dad8c90e0f4e8fdfa6f56586e28c6cdac6185b49",
+    "rref": "1bdbb43bc6a660d6f08359d9dad8c90e0f4e8fdfa6f56586e28c6cdac6185b49",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02020",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592361,
+    "n": 945,
+    "k": 164,
+    "r": 781,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "61c7ff8c98390f87143316d09c7339524c945ac57f3401c89321d386c1d3c1f0",
+    "rref_sha256": "98f781ce456fcb37ad81540f81bbe20fe4712a12a8c31c0a35b6e37b8fb4a4f9",
+    "rref": "98f781ce456fcb37ad81540f81bbe20fe4712a12a8c31c0a35b6e37b8fb4a4f9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02100",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592441,
+    "n": 945,
+    "k": 88,
+    "r": 857,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "8594af2ea5b23e46c0762d677dca18e9eedecb8ec4e87102f7f9c80287c4194a",
+    "rref_sha256": "b8274e1d18f1a7bd2d6a7377b129a11f9c00698654e780e2a2ffdc1dd64589a0",
+    "rref": "b8274e1d18f1a7bd2d6a7377b129a11f9c00698654e780e2a2ffdc1dd64589a0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02110",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592451,
+    "n": 945,
+    "k": 126,
+    "r": 819,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "d08d1b3d0166e349976bd2ecd04ea7ef826c8ac92e57680fd0f5efd2ef827112",
+    "rref_sha256": "432097f3725c34912c911f38710c7deecdc5a4f20772be62c289a1700de4ab15",
+    "rref": "432097f3725c34912c911f38710c7deecdc5a4f20772be62c289a1700de4ab15",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02120",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592461,
+    "n": 945,
+    "k": 164,
+    "r": 781,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "e4ba669deda9586a2cae9b32968ae5f8f6c0577a0b759455ca90768ed9bde1e6",
+    "rref_sha256": "3bb24324819b17c6b5d1ce773c7a7e1fe13b43085b5a4349f13157fb28ed6952",
+    "rref": "3bb24324819b17c6b5d1ce773c7a7e1fe13b43085b5a4349f13157fb28ed6952",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02200",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592541,
+    "n": 990,
+    "k": 92,
+    "r": 898,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 264,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          66
+        ]
+      ]
+    },
+    "sha256": "3f1839f0488ebdf1906cef5dcb8034a495be105e2cf92592ccc3c7300a86d625",
+    "rref_sha256": "05b3ee96616412629c26f2b0f9066cbac7ae339692c4e6193906781b2faf8e1f",
+    "rref": "05b3ee96616412629c26f2b0f9066cbac7ae339692c4e6193906781b2faf8e1f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02210",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592551,
+    "n": 990,
+    "k": 132,
+    "r": 858,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 264,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          66
+        ]
+      ]
+    },
+    "sha256": "078a6fa4755dd05b9eca18ec0ed770dd78e9cee2f6ae9c3f8be6ef84117db636",
+    "rref_sha256": "bccae22d8c386181b66ea1904e4929c3d388cef9d9d942772849057081f18607",
+    "rref": "bccae22d8c386181b66ea1904e4929c3d388cef9d9d942772849057081f18607",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev02220",
+    "stage": "pointdev",
+    "family": "S4",
+    "source": 261592561,
+    "n": 990,
+    "k": 172,
+    "r": 818,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 264,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          66
+        ]
+      ]
+    },
+    "sha256": "2a766c235ed8ddadbd7f4b0b1b071ec3d858c00b377f78cacb0ef6807f02aa2d",
+    "rref_sha256": "614610cb4a23dbec84615da12154031a82b3acac3505222940536979a802357f",
+    "rref": "614610cb4a23dbec84615da12154031a82b3acac3505222940536979a802357f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03000",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593341,
+    "n": 296,
+    "k": 88,
+    "r": 208,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          164
+        ],
+        [
+          2,
+          1,
+          44
+        ]
+      ]
+    },
+    "sha256": "d67a448f37745cbb3fa69190045af6ebda14140d769d7ba0320029a4eb9aea8b",
+    "rref_sha256": "005a1b99f9eb812d4884ac6b4f037846cbae867a955d206981b23585e46b8b9a",
+    "rref": "005a1b99f9eb812d4884ac6b4f037846cbae867a955d206981b23585e46b8b9a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03010",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593351,
+    "n": 296,
+    "k": 126,
+    "r": 170,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          164
+        ],
+        [
+          2,
+          1,
+          44
+        ]
+      ]
+    },
+    "sha256": "a963be91cdaf58bd59605d4757bac4f537943db503d1f8373849498fc2cf9ed6",
+    "rref_sha256": "a2b84975bdfe511e9540479fe1be4016271519304343582557781e63bcfcb8a0",
+    "rref": "a2b84975bdfe511e9540479fe1be4016271519304343582557781e63bcfcb8a0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03020",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593361,
+    "n": 296,
+    "k": 164,
+    "r": 132,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          164
+        ],
+        [
+          2,
+          1,
+          44
+        ]
+      ]
+    },
+    "sha256": "0675f1dc487d84a52330cc62f2273133830629398c9f899097040751c5827afc",
+    "rref_sha256": "050006a5c093ba4dd86e35e4c6b5e644b071515642871445592a9195ce38fc20",
+    "rref": "050006a5c093ba4dd86e35e4c6b5e644b071515642871445592a9195ce38fc20",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03100",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593441,
+    "n": 404,
+    "k": 120,
+    "r": 284,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          224
+        ],
+        [
+          2,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "bccf709d21751d0861632d94f72050728d7133575a04f7f4a13cc4c7def9daf3",
+    "rref_sha256": "2952b029e535f1ff40a60bc72bf62afd02325efcdba10161dee8ddcccbf21f59",
+    "rref": "2952b029e535f1ff40a60bc72bf62afd02325efcdba10161dee8ddcccbf21f59",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03110",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593451,
+    "n": 404,
+    "k": 172,
+    "r": 232,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          224
+        ],
+        [
+          2,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "2a760812a41ff3365349987933fef1e5e26747d60f949444733020762cab7dad",
+    "rref_sha256": "c3a9f60218aea9864e4117845f0848dfe889878edcd9c6c48315ebd1f3884c69",
+    "rref": "c3a9f60218aea9864e4117845f0848dfe889878edcd9c6c48315ebd1f3884c69",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03120",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593461,
+    "n": 404,
+    "k": 224,
+    "r": 180,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          224
+        ],
+        [
+          2,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "c5a4f5192c0100bb3a0697198fe23debd9d6635df7b9bbd42d300338f4c01c13",
+    "rref_sha256": "89f482f5887f9d57dd1159d3e4323fd14f815179b2fb8ef7b8044f3877fa0cd2",
+    "rref": "89f482f5887f9d57dd1159d3e4323fd14f815179b2fb8ef7b8044f3877fa0cd2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03200",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593541,
+    "n": 478,
+    "k": 142,
+    "r": 336,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 407,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          265
+        ],
+        [
+          2,
+          1,
+          71
+        ]
+      ]
+    },
+    "sha256": "c4715b2f53f5c5b175594e92d26de06b7567c0b7ec94417698fa5b076153dc08",
+    "rref_sha256": "75430fccdba42a79a9419b8bb09f2ed755bc03e44920767f015ef70ce82b1f6e",
+    "rref": "75430fccdba42a79a9419b8bb09f2ed755bc03e44920767f015ef70ce82b1f6e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03210",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593551,
+    "n": 478,
+    "k": 204,
+    "r": 274,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 407,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          265
+        ],
+        [
+          2,
+          1,
+          71
+        ]
+      ]
+    },
+    "sha256": "837e3db50eb21735bd4bfb81ab65f91af5cf31bd6c4dfe95875001eec52bb3f0",
+    "rref_sha256": "9ed7ba6d31c62b85ed2f8e80501e301ea61ce0c482da88f46eaa11648047b84c",
+    "rref": "9ed7ba6d31c62b85ed2f8e80501e301ea61ce0c482da88f46eaa11648047b84c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev03220",
+    "stage": "pointdev",
+    "family": "bit-S2",
+    "source": 261593561,
+    "n": 478,
+    "k": 265,
+    "r": 213,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 407,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          265
+        ],
+        [
+          2,
+          1,
+          71
+        ]
+      ]
+    },
+    "sha256": "dca5542ca32a2b5e89171b42c2dfec555dea6deb51eca585ac56f72ccd8b979b",
+    "rref_sha256": "7549ec57d8ef23efc457523e01c22f5b353815e9e0d8f1a959442400e976b7c7",
+    "rref": "7549ec57d8ef23efc457523e01c22f5b353815e9e0d8f1a959442400e976b7c7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04000",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594341,
+    "n": 348,
+    "k": 88,
+    "r": 260,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          60
+        ],
+        [
+          2,
+          1,
+          96
+        ]
+      ]
+    },
+    "sha256": "9c491557847c53414048641dc733c586c7c31c6de01b7c81774c2884a6077a9a",
+    "rref_sha256": "7c302efeac23f569a4ba8e2337209208d4c7962d2bace7157d14e080c17279f7",
+    "rref": "7c302efeac23f569a4ba8e2337209208d4c7962d2bace7157d14e080c17279f7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04010",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594351,
+    "n": 348,
+    "k": 126,
+    "r": 222,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          60
+        ],
+        [
+          2,
+          1,
+          96
+        ]
+      ]
+    },
+    "sha256": "d724e57c907139ad2ba8460821f0b6cbe61c653a2daa8aae720c48476874f2a5",
+    "rref_sha256": "2a7d8a96ba3469b8208e0d48fabc0673d79295aee15c3c005d25274546e9b799",
+    "rref": "2a7d8a96ba3469b8208e0d48fabc0673d79295aee15c3c005d25274546e9b799",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04020",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594361,
+    "n": 348,
+    "k": 164,
+    "r": 184,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          60
+        ],
+        [
+          2,
+          1,
+          96
+        ]
+      ]
+    },
+    "sha256": "45391825b6b7d2bc15def7a4d4b0a61f6e5a751707fc1a9ca69d5b77e7a5d9da",
+    "rref_sha256": "577c3211e3987f08cf5c2f264d582b4a6710ac2f4fb76948b8de7633b46d1e16",
+    "rref": "577c3211e3987f08cf5c2f264d582b4a6710ac2f4fb76948b8de7633b46d1e16",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04100",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594441,
+    "n": 476,
+    "k": 121,
+    "r": 355,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          83
+        ],
+        [
+          2,
+          1,
+          131
+        ]
+      ]
+    },
+    "sha256": "b746338e1d605464c4ae2a0e74b73313d51a41a8c4fe646e77ad2ba801a79ab9",
+    "rref_sha256": "cc283a6243566e1c6561bbf464240dc0353e283f38a383ffab8270645a9eeaa1",
+    "rref": "cc283a6243566e1c6561bbf464240dc0353e283f38a383ffab8270645a9eeaa1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04110",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594451,
+    "n": 476,
+    "k": 172,
+    "r": 304,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          83
+        ],
+        [
+          2,
+          1,
+          131
+        ]
+      ]
+    },
+    "sha256": "8dd943594c85f59cfcdb093e05ede40d5ecadca145b1053ade0e72c67c96d4e7",
+    "rref_sha256": "59878d843a9549f280d25778fcd2f535533397d944fe65524c46b03fb5b1a147",
+    "rref": "59878d843a9549f280d25778fcd2f535533397d944fe65524c46b03fb5b1a147",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04120",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594461,
+    "n": 476,
+    "k": 224,
+    "r": 252,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          83
+        ],
+        [
+          2,
+          1,
+          131
+        ]
+      ]
+    },
+    "sha256": "7b616f3617b278229298c9d92650553ff1eef611be51c766864411024a156548",
+    "rref_sha256": "4a1badb790c7e4a36e8236dfffdacff50e98951a71eea362d0a86db263e2557b",
+    "rref": "4a1badb790c7e4a36e8236dfffdacff50e98951a71eea362d0a86db263e2557b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04200",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594541,
+    "n": 563,
+    "k": 143,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          98
+        ],
+        [
+          2,
+          1,
+          155
+        ]
+      ]
+    },
+    "sha256": "c115126d6e51e93a667cc707cfe133ed9ae23e115e633584eeb877d319d85971",
+    "rref_sha256": "0fa53cf50404bdf3831fefd589c72ed821274d298862bc743d15bcfb56ade76b",
+    "rref": "0fa53cf50404bdf3831fefd589c72ed821274d298862bc743d15bcfb56ade76b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04210",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594551,
+    "n": 563,
+    "k": 204,
+    "r": 359,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          98
+        ],
+        [
+          2,
+          1,
+          155
+        ]
+      ]
+    },
+    "sha256": "0bb0f2ffd5c21715045010969b8b6b8808e4977d9350f638be5fd3259d906b95",
+    "rref_sha256": "128147630d534632f169514ab909d033d63e15a64011c1b273c5ad9f6b1e15c6",
+    "rref": "128147630d534632f169514ab909d033d63e15a64011c1b273c5ad9f6b1e15c6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev04220",
+    "stage": "pointdev",
+    "family": "S2-bit",
+    "source": 261594561,
+    "n": 563,
+    "k": 265,
+    "r": 298,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          98
+        ],
+        [
+          2,
+          1,
+          155
+        ]
+      ]
+    },
+    "sha256": "a4bdd475f073ceb97f5994f8939c4dc15504a50314a64d944ed31a507595ce09",
+    "rref_sha256": "48416b3aa65d0ecffaa08407b4b3c86baa00a62e6e10f78cd92a8d6e0a6c84da",
+    "rref": "48416b3aa65d0ecffaa08407b4b3c86baa00a62e6e10f78cd92a8d6e0a6c84da",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05000",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595341,
+    "n": 420,
+    "k": 88,
+    "r": 332,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "7a388757148af29a3ec6a58cec5de95127c08c00eb2717cf4a5c851977a8af28",
+    "rref_sha256": "48c7be0bc28e0a86278deed9b5e84e5a17f65729be9613b0662e4b3369b1f28d",
+    "rref": "48c7be0bc28e0a86278deed9b5e84e5a17f65729be9613b0662e4b3369b1f28d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05010",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595351,
+    "n": 420,
+    "k": 126,
+    "r": 294,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "e9a6c00aec418fd7f67ed94a3bc4ff0fe16be6e28148bf7f8c48916d7f787fa0",
+    "rref_sha256": "624c18580fc14721ffe2d551444bfe639406e6343592110e89cc8fa67b6daa41",
+    "rref": "624c18580fc14721ffe2d551444bfe639406e6343592110e89cc8fa67b6daa41",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05020",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595361,
+    "n": 420,
+    "k": 164,
+    "r": 256,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "9a62e6e835d2a3722546ca9f6391d68cb51b79e7d4d4264122adb04a1d4c5142",
+    "rref_sha256": "4ef51a7199dd9ca4543f6f1f464c209d5d03d413f65ccbde91cb2b7fc541cfc5",
+    "rref": "4ef51a7199dd9ca4543f6f1f464c209d5d03d413f65ccbde91cb2b7fc541cfc5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05100",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595441,
+    "n": 578,
+    "k": 121,
+    "r": 457,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          3,
+          1,
+          58
+        ]
+      ]
+    },
+    "sha256": "49daf5334d9c0e1057933f3788d6bb42402a34e4d59461682477743bef746841",
+    "rref_sha256": "2770740ee5c2c26786f353c5495f5167ceb574e61c8f447e4a30a5a2617f53d2",
+    "rref": "2770740ee5c2c26786f353c5495f5167ceb574e61c8f447e4a30a5a2617f53d2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05110",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595451,
+    "n": 578,
+    "k": 173,
+    "r": 405,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          3,
+          1,
+          58
+        ]
+      ]
+    },
+    "sha256": "0ea9a43801e3d70b27d33469e79b99566f834307f6ec26a3661412d9d343a035",
+    "rref_sha256": "d11703d9b48f5ec21dbbc6ae166da5d90acd724589fc99c6e8433f14fad07b7b",
+    "rref": "d11703d9b48f5ec21dbbc6ae166da5d90acd724589fc99c6e8433f14fad07b7b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05120",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595461,
+    "n": 578,
+    "k": 225,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          3,
+          1,
+          58
+        ]
+      ]
+    },
+    "sha256": "9c9fbcc8e87f3588fabd2e2c79957400555daec0a10ca032c5c4ea121c40b66f",
+    "rref_sha256": "c3a59b883638a403e8f6e1cee15871d52f21b40f069706ec1127c6cf139c986a",
+    "rref": "c3a59b883638a403e8f6e1cee15871d52f21b40f069706ec1127c6cf139c986a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05200",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595541,
+    "n": 680,
+    "k": 143,
+    "r": 537,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "014fe324386c92f3b38ae0ba6455475fddfc90dd0eb705032a13733c9bc19ea7",
+    "rref_sha256": "2474ec660cf6c3c54caa98a0da3fc5fb4f9981ce4ffd25f1a283a2168c6294e1",
+    "rref": "2474ec660cf6c3c54caa98a0da3fc5fb4f9981ce4ffd25f1a283a2168c6294e1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05210",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595551,
+    "n": 680,
+    "k": 204,
+    "r": 476,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "56b85ec781578c99855faa41a88d02fff8dcdb4710c7da2cbff3fa69da26b862",
+    "rref_sha256": "3567485e420b4ff94bac0ef5fb2be25d0764b57e84efb441520029b188f673ea",
+    "rref": "3567485e420b4ff94bac0ef5fb2be25d0764b57e84efb441520029b188f673ea",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev05220",
+    "stage": "pointdev",
+    "family": "bit-S3",
+    "source": 261595561,
+    "n": 680,
+    "k": 265,
+    "r": 415,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "2d62600968f858a748cca97284db0a4fe5a83c0abc84b5998b68512e1a44176f",
+    "rref_sha256": "4307575af355f0df48b418d126b007448e2611169880365ff199e59c5b7c6205",
+    "rref": "4307575af355f0df48b418d126b007448e2611169880365ff199e59c5b7c6205",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06000",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596341,
+    "n": 483,
+    "k": 88,
+    "r": 395,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          63
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "a5520f6b73a0415a841a4ab33c69650f946e9682f4a7b71af6fd0c7847f4d84b",
+    "rref_sha256": "b7e4f7a98ae28b2a8775b24c0c6054e4338c606c7cb2be0987cec505a89c22e3",
+    "rref": "b7e4f7a98ae28b2a8775b24c0c6054e4338c606c7cb2be0987cec505a89c22e3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06010",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596351,
+    "n": 483,
+    "k": 126,
+    "r": 357,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          63
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "932aa9c16cd7e19e4d1b2b8b310b2c6c5ff03023c2f9d6184fbbd8630770dcb8",
+    "rref_sha256": "b4460b34bcb00068dc468fcfbe2a40641d90550093e032614e0fdeecc9609a50",
+    "rref": "b4460b34bcb00068dc468fcfbe2a40641d90550093e032614e0fdeecc9609a50",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06020",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596361,
+    "n": 483,
+    "k": 164,
+    "r": 319,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          63
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "cd2c76521d6aa53098ee78e82e4cb9d6d70a8df17a0870a682292a2b871e0b98",
+    "rref_sha256": "a52e3a317d94090636bef6a2f6aa921657e18a001a597cf58a6f0ead236576e3",
+    "rref": "a52e3a317d94090636bef6a2f6aa921657e18a001a597cf58a6f0ead236576e3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06100",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596441,
+    "n": 664,
+    "k": 121,
+    "r": 543,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          86
+        ],
+        [
+          3,
+          1,
+          58
+        ]
+      ]
+    },
+    "sha256": "0f4495d2f356ad36fe816e98d99bf80963e6031cb6000e2ae2ef2967a37dda52",
+    "rref_sha256": "578787d649c6ece187cbc2bef81da6dc0748001aa92655041293314277a4eb19",
+    "rref": "578787d649c6ece187cbc2bef81da6dc0748001aa92655041293314277a4eb19",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06110",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596451,
+    "n": 664,
+    "k": 173,
+    "r": 491,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          86
+        ],
+        [
+          3,
+          1,
+          58
+        ]
+      ]
+    },
+    "sha256": "d28a994bcf4050d5490d78819c1b429aaa74bb65cf68c65a44ba08b90d66b4c8",
+    "rref_sha256": "6a837e08b2db8f367e75a7d941d36ee973b92e6e2656c816d1f7678e137c41ee",
+    "rref": "6a837e08b2db8f367e75a7d941d36ee973b92e6e2656c816d1f7678e137c41ee",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06120",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596461,
+    "n": 664,
+    "k": 225,
+    "r": 439,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          86
+        ],
+        [
+          3,
+          1,
+          58
+        ]
+      ]
+    },
+    "sha256": "6c52a49dd3d0c40c570cd70d8d778f18393f258074ec6996422ad44eb20e4c1d",
+    "rref_sha256": "1a10174ac77d0173fdfade52edd1dc4a587751f641a172d2ae3a07749802397a",
+    "rref": "1a10174ac77d0173fdfade52edd1dc4a587751f641a172d2ae3a07749802397a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06200",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596541,
+    "n": 782,
+    "k": 143,
+    "r": 639,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          102
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "608970f8b63f6cfbab169b1c0d744cf375c2992619b4717896b68f850b6bd0fc",
+    "rref_sha256": "b2c5e77ddedac36bbc0dc49df3dba262d3a2ca38b40f9b92c825528ab687cd1c",
+    "rref": "b2c5e77ddedac36bbc0dc49df3dba262d3a2ca38b40f9b92c825528ab687cd1c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06210",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596551,
+    "n": 782,
+    "k": 204,
+    "r": 578,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          102
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "072c1af3d61e591a78df41830b5d4a468a8b7abcdfb5b11ba4046b4e77a22491",
+    "rref_sha256": "03b79389440ea759935323ee2136a15f9cfa3c0fa48621f40c145ba547bc0565",
+    "rref": "03b79389440ea759935323ee2136a15f9cfa3c0fa48621f40c145ba547bc0565",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev06220",
+    "stage": "pointdev",
+    "family": "S2-S3",
+    "source": 261596561,
+    "n": 782,
+    "k": 265,
+    "r": 517,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          102
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "860242b3a470fceef8c859ce638e72833f8f7fe9144ce84bc666dcd2f68bae54",
+    "rref_sha256": "d6498278fb1dd71c716f42b3551e4ca10f82bceaf402f45283fc3607be69d8be",
+    "rref": "d6498278fb1dd71c716f42b3551e4ca10f82bceaf402f45283fc3607be69d8be",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07000",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597341,
+    "n": 522,
+    "k": 88,
+    "r": 434,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          94
+        ],
+        [
+          4,
+          1,
+          16
+        ]
+      ]
+    },
+    "sha256": "88ec14fb3228bb46cb1dcae350856487504bbf4d8fda662107d2e67ac9f79228",
+    "rref_sha256": "7344bb11fb67778788f741852b5ec8b4debfc687197ca36668475e7988df1430",
+    "rref": "7344bb11fb67778788f741852b5ec8b4debfc687197ca36668475e7988df1430",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07010",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597351,
+    "n": 522,
+    "k": 126,
+    "r": 396,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          94
+        ],
+        [
+          4,
+          1,
+          16
+        ]
+      ]
+    },
+    "sha256": "b63107fe15dd4feb2d30ff1ec51025cd014b2584323ab42be3b5088e3997a9cd",
+    "rref_sha256": "600c689ee00cd96f8d0c9c1d277841f5849ae59a22c3d39789aa890647dec50b",
+    "rref": "600c689ee00cd96f8d0c9c1d277841f5849ae59a22c3d39789aa890647dec50b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07020",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597361,
+    "n": 522,
+    "k": 164,
+    "r": 358,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          94
+        ],
+        [
+          4,
+          1,
+          16
+        ]
+      ]
+    },
+    "sha256": "40a680fc4be08f03bc39d80cc3580108e6af5b02cd67b8769e6250586d2bf936",
+    "rref_sha256": "ee62f5aa0d3d4af170c2d0f5a1e1ecea433fc54856eccc43b929c779230a6f0f",
+    "rref": "ee62f5aa0d3d4af170c2d0f5a1e1ecea433fc54856eccc43b929c779230a6f0f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07100",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597441,
+    "n": 717,
+    "k": 121,
+    "r": 596,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          129
+        ],
+        [
+          4,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "6bbff44a5927a0875667000e425ce5cff032cfa67f10781ecf62d0d685135ea4",
+    "rref_sha256": "37e48f235d060c5c7e6da38c4cd2c75790d7b6ba82b563bc70970405572a0b33",
+    "rref": "37e48f235d060c5c7e6da38c4cd2c75790d7b6ba82b563bc70970405572a0b33",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07110",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597451,
+    "n": 717,
+    "k": 173,
+    "r": 544,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          129
+        ],
+        [
+          4,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "91a44d90b0639783896cb65b5250358f1734027be133d45167cf1048712a59c6",
+    "rref_sha256": "34471acf5f534381338d90c2c0aa937e3803f7d9adf67ecaf0c0822429e65009",
+    "rref": "34471acf5f534381338d90c2c0aa937e3803f7d9adf67ecaf0c0822429e65009",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07120",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597461,
+    "n": 717,
+    "k": 225,
+    "r": 492,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          129
+        ],
+        [
+          4,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "51cb6e4f889d915086fc4997d696caa9181e32af9d2824100086e072234c33e1",
+    "rref_sha256": "e4ac31554453ad20d4b373e5b1428c74ecedab48e35090dced6d99ebf7bc2b06",
+    "rref": "e4ac31554453ad20d4b373e5b1428c74ecedab48e35090dced6d99ebf7bc2b06",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07200",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597541,
+    "n": 834,
+    "k": 142,
+    "r": 692,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 406,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          153
+        ],
+        [
+          4,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "9ad852823963ce17c5dcc637c0b7489adf3085fe2adfd8bd212102e56b8beb59",
+    "rref_sha256": "2848be44294b8e6c0907714bd9eb3ce8641a80df93edb096d6d71550dcb87885",
+    "rref": "2848be44294b8e6c0907714bd9eb3ce8641a80df93edb096d6d71550dcb87885",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07210",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597551,
+    "n": 834,
+    "k": 203,
+    "r": 631,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 406,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          153
+        ],
+        [
+          4,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "b319766f9193b3d2b785882c052ef9557bfaa7ff687a45c568ade80c99ac9f20",
+    "rref_sha256": "6605d5c2e07c6d8912a54075d9079a199004206d3e065a33f9be0cbba5cd464c",
+    "rref": "6605d5c2e07c6d8912a54075d9079a199004206d3e065a33f9be0cbba5cd464c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev07220",
+    "stage": "pointdev",
+    "family": "S2-S4",
+    "source": 261597561,
+    "n": 834,
+    "k": 264,
+    "r": 570,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 406,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          153
+        ],
+        [
+          4,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "cadd8525e114215c631a0aae9a761e93b23234cc0d67c7f886b219ece3763d3b",
+    "rref_sha256": "71f395d645d4aebde91244f1f216f9dd0281299b5357b5491330c66c39411348",
+    "rref": "71f395d645d4aebde91244f1f216f9dd0281299b5357b5491330c66c39411348",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08000",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598341,
+    "n": 371,
+    "k": 88,
+    "r": 283,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 251,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          101
+        ],
+        [
+          2,
+          1,
+          48
+        ],
+        [
+          3,
+          1,
+          18
+        ]
+      ]
+    },
+    "sha256": "9d9ece8e4ada425a9596c080b8d027ef33965bf251a99d8a498a776354214c8d",
+    "rref_sha256": "4c66525a8570f0f92876fa3224901357d65866fb0ef8bcade4f8faa919767210",
+    "rref": "4c66525a8570f0f92876fa3224901357d65866fb0ef8bcade4f8faa919767210",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08010",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598351,
+    "n": 371,
+    "k": 126,
+    "r": 245,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 251,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          101
+        ],
+        [
+          2,
+          1,
+          48
+        ],
+        [
+          3,
+          1,
+          18
+        ]
+      ]
+    },
+    "sha256": "42e0f7609646b252879cd788380d4ba4ef906c4c851c05b898539db19d0de34a",
+    "rref_sha256": "6e0d0954e292eb6d2162ade700dd887d45a62aae7c83d2502bfef90fb733da5a",
+    "rref": "6e0d0954e292eb6d2162ade700dd887d45a62aae7c83d2502bfef90fb733da5a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08020",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598361,
+    "n": 371,
+    "k": 163,
+    "r": 208,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 251,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          101
+        ],
+        [
+          2,
+          1,
+          48
+        ],
+        [
+          3,
+          1,
+          18
+        ]
+      ]
+    },
+    "sha256": "b24e73fb82a70c23f71e8d334266260628b52973c73aedca068b7c07b8100e38",
+    "rref_sha256": "a95fe29b8040b93678e81e297813dab87a26b673ffeddd66b6dea8076dea9341",
+    "rref": "a95fe29b8040b93678e81e297813dab87a26b673ffeddd66b6dea8076dea9341",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08100",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598441,
+    "n": 511,
+    "k": 121,
+    "r": 390,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          138
+        ],
+        [
+          2,
+          1,
+          66
+        ],
+        [
+          3,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "aef51020d3f083586bd49397b5609372c2ab6e054a4207a7f15c5bcf3c3a6276",
+    "rref_sha256": "79448d6e728bb56eb9cf56d2cd1e4b56db760e3059520caf98c4ca473a646635",
+    "rref": "79448d6e728bb56eb9cf56d2cd1e4b56db760e3059520caf98c4ca473a646635",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08110",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598451,
+    "n": 511,
+    "k": 172,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          138
+        ],
+        [
+          2,
+          1,
+          66
+        ],
+        [
+          3,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "060b1698c372f17b3bc8ee92d10f6d1f7b51484a64a6341de434029bbf59a4de",
+    "rref_sha256": "4aaf80335bf1e832e755cd2344c5987968919f3a1f7ec9b1a12e44214067f358",
+    "rref": "4aaf80335bf1e832e755cd2344c5987968919f3a1f7ec9b1a12e44214067f358",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08120",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598461,
+    "n": 511,
+    "k": 224,
+    "r": 287,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 345,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          138
+        ],
+        [
+          2,
+          1,
+          66
+        ],
+        [
+          3,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "f3f395a6537d09075edde3ee8b980e0e1e867b393539f778c17c14c0d7ba7121",
+    "rref_sha256": "aa16aac3347bc38b2693169dd41047b52d4a7dbe1296832f4326ded4c2ccece1",
+    "rref": "aa16aac3347bc38b2693169dd41047b52d4a7dbe1296832f4326ded4c2ccece1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08200",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598541,
+    "n": 604,
+    "k": 142,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 407,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          163
+        ],
+        [
+          2,
+          1,
+          77
+        ],
+        [
+          3,
+          1,
+          30
+        ]
+      ]
+    },
+    "sha256": "6fbb165ef914d0f35817aa1b4bbd04dc8905a71fb9b0ce6671b8fa206a68c254",
+    "rref_sha256": "009762b80b588cc68182cb990503a70717f7dd56c08cf3c0940cc87dd45b03ea",
+    "rref": "009762b80b588cc68182cb990503a70717f7dd56c08cf3c0940cc87dd45b03ea",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08210",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598551,
+    "n": 604,
+    "k": 204,
+    "r": 400,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 407,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          163
+        ],
+        [
+          2,
+          1,
+          77
+        ],
+        [
+          3,
+          1,
+          30
+        ]
+      ]
+    },
+    "sha256": "bd5d8e730b4baaa182dfc5be8c795c1ea504141eafc259696871807f1605ef28",
+    "rref_sha256": "1b5fd99c39536b2d6422c93ff1d448881839579c6e2f0bfeb89329952784e9d2",
+    "rref": "1b5fd99c39536b2d6422c93ff1d448881839579c6e2f0bfeb89329952784e9d2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev08220",
+    "stage": "pointdev",
+    "family": "bits-S2-S3",
+    "source": 261598561,
+    "n": 604,
+    "k": 265,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 407,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          163
+        ],
+        [
+          2,
+          1,
+          77
+        ],
+        [
+          3,
+          1,
+          30
+        ]
+      ]
+    },
+    "sha256": "d4321470faa00143acc74ba05dc44a7e69c452e56d41ab96249f90197c9daaa4",
+    "rref_sha256": "a07f382131cf5cf4b4a3041827eaff36d35401cde63222c8f17780f8c229a3a7",
+    "rref": "a07f382131cf5cf4b4a3041827eaff36d35401cde63222c8f17780f8c229a3a7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09000",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599341,
+    "n": 756,
+    "k": 88,
+    "r": 668,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          126
+        ]
+      ]
+    },
+    "sha256": "7f74118d7483891c61ed0c68792f556adc40e2f56b83025e468248475179f883",
+    "rref_sha256": "ce375267d286ef3799c1dd26dd6281c07df91f8f42901d1dd07f884be320200c",
+    "rref": "ce375267d286ef3799c1dd26dd6281c07df91f8f42901d1dd07f884be320200c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09010",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599351,
+    "n": 756,
+    "k": 126,
+    "r": 630,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          126
+        ]
+      ]
+    },
+    "sha256": "b3da8995cece336d5d7d646a9a43eff4d8e4a7e14bd0659b0660c060302a3cb9",
+    "rref_sha256": "0ada6001e67faf6fdabce308701ae665a460f8001108fbabb7b019abab6a6678",
+    "rref": "0ada6001e67faf6fdabce308701ae665a460f8001108fbabb7b019abab6a6678",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09020",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599361,
+    "n": 756,
+    "k": 164,
+    "r": 592,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          126
+        ]
+      ]
+    },
+    "sha256": "d421535abea63597f74d55039efb061b47ddb14c831eb34f8ce09f31ebc6dd8a",
+    "rref_sha256": "be48a2e335e1ef9d14bb6b9ea361a099fca739a0d2ec669e2a6cadcc9adc679c",
+    "rref": "be48a2e335e1ef9d14bb6b9ea361a099fca739a0d2ec669e2a6cadcc9adc679c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09100",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599441,
+    "n": 876,
+    "k": 102,
+    "r": 774,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 292,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          146
+        ]
+      ]
+    },
+    "sha256": "8cceb340227939c0067afe89150159132271b57585397d046dbc2ca21addb49f",
+    "rref_sha256": "0a58c8074a09f472193392e727148e9aba94a8bc4c236e3837742fe086c86242",
+    "rref": "0a58c8074a09f472193392e727148e9aba94a8bc4c236e3837742fe086c86242",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09110",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599451,
+    "n": 876,
+    "k": 146,
+    "r": 730,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 292,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          146
+        ]
+      ]
+    },
+    "sha256": "1512f3d743ed774dbc3a9417ce3f0ebc642fb086e3cba1e306aff2f7f759a3c6",
+    "rref_sha256": "2bc058c8dc7ed5a9ffaae52c7c501d3c78552dcd5385500f652da6ce1ff67cf3",
+    "rref": "2bc058c8dc7ed5a9ffaae52c7c501d3c78552dcd5385500f652da6ce1ff67cf3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09120",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599461,
+    "n": 876,
+    "k": 190,
+    "r": 686,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 292,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          146
+        ]
+      ]
+    },
+    "sha256": "3ea948006749c64371f53ceb00874ede33de28fcb18ad27f31e00014e2b1c63d",
+    "rref_sha256": "b97a922764de939b8c2d5208bba11c34301967d9a0b848784cbb6c38ddd53580",
+    "rref": "b97a922764de939b8c2d5208bba11c34301967d9a0b848784cbb6c38ddd53580",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09200",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599541,
+    "n": 960,
+    "k": 112,
+    "r": 848,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 320,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          160
+        ]
+      ]
+    },
+    "sha256": "dc48a50cdf38dc2b09f7b2febb00c40f12f69924e071d2a477b7ff5a09993fb9",
+    "rref_sha256": "1c2bdafd28416e89dcdf359ece10c6bb0e42cb64629d6128cc1310fbb8891ee6",
+    "rref": "1c2bdafd28416e89dcdf359ece10c6bb0e42cb64629d6128cc1310fbb8891ee6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09210",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599551,
+    "n": 960,
+    "k": 160,
+    "r": 800,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 320,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          160
+        ]
+      ]
+    },
+    "sha256": "5149ddd4051878b377fb6c4b0841fe46dc056b4c414082b2280cf96a933b0a8d",
+    "rref_sha256": "9d1e53a46e63fd570a5aaf5a08f10fdfc84521c7423c4ed92cc772a182b9d8aa",
+    "rref": "9d1e53a46e63fd570a5aaf5a08f10fdfc84521c7423c4ed92cc772a182b9d8aa",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev09220",
+    "stage": "pointdev",
+    "family": "S2-doubled",
+    "source": 261599561,
+    "n": 960,
+    "k": 208,
+    "r": 752,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 320,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          160
+        ]
+      ]
+    },
+    "sha256": "064cb5e773fad084e3ebd4d40d6f79baf716e746157b1647cc48f76ed9f6f60e",
+    "rref_sha256": "648b2da588976d148fdf1b8deb8887a8187d05fef4d60993f8f9ff88ddfb80d3",
+    "rref": "648b2da588976d148fdf1b8deb8887a8187d05fef4d60993f8f9ff88ddfb80d3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10000",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600341,
+    "n": 492,
+    "k": 88,
+    "r": 404,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          88
+        ],
+        [
+          2,
+          2,
+          38
+        ]
+      ]
+    },
+    "sha256": "7913bb18961231a8d432777dccb9d3ab8e3f719a285e6a9e1eda57e9e5b149f8",
+    "rref_sha256": "614f57b31e2aa144513b51983a96af36a46af43f3838f75eec4368dd5d8177ed",
+    "rref": "614f57b31e2aa144513b51983a96af36a46af43f3838f75eec4368dd5d8177ed",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10010",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600351,
+    "n": 492,
+    "k": 126,
+    "r": 366,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          88
+        ],
+        [
+          2,
+          2,
+          38
+        ]
+      ]
+    },
+    "sha256": "ec65282f16fb6844a7b8412cae61bd237cc2537d11e006dab0aec476d6e3dbf4",
+    "rref_sha256": "3c227662e291f41b385131d3f9c590170dfb8d2b5af6f44c381b2c3ecd317637",
+    "rref": "3c227662e291f41b385131d3f9c590170dfb8d2b5af6f44c381b2c3ecd317637",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10020",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600361,
+    "n": 492,
+    "k": 164,
+    "r": 328,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          88
+        ],
+        [
+          2,
+          2,
+          38
+        ]
+      ]
+    },
+    "sha256": "44171476e8a7a436a264b555a71639c09220304cf4415ee1270116b46ed85f08",
+    "rref_sha256": "651c7c7cf3fec16e4817316a131fecb43b7be7713c374c15b0106f7f00ea43a5",
+    "rref": "651c7c7cf3fec16e4817316a131fecb43b7be7713c374c15b0106f7f00ea43a5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10100",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600441,
+    "n": 675,
+    "k": 121,
+    "r": 554,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          121
+        ],
+        [
+          2,
+          2,
+          52
+        ]
+      ]
+    },
+    "sha256": "f49ec7e61950e9761b432846b8993c7b4f646bc96541dcb5f900be556bf943da",
+    "rref_sha256": "f20365b20de243bd2b9e0ef2630bb229dc2bdc2b9d5984ae3f1ff786ed826e47",
+    "rref": "f20365b20de243bd2b9e0ef2630bb229dc2bdc2b9d5984ae3f1ff786ed826e47",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10110",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600451,
+    "n": 675,
+    "k": 173,
+    "r": 502,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          121
+        ],
+        [
+          2,
+          2,
+          52
+        ]
+      ]
+    },
+    "sha256": "ea942787d5255f60cb815bade859b4bffc4de63ddfd409770c81be7780729699",
+    "rref_sha256": "e7e958ff1452b8fbe731cc9470508c4c167d04e37307e1f28dedd5e7b0a76491",
+    "rref": "e7e958ff1452b8fbe731cc9470508c4c167d04e37307e1f28dedd5e7b0a76491",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10120",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600461,
+    "n": 675,
+    "k": 225,
+    "r": 450,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 346,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          121
+        ],
+        [
+          2,
+          2,
+          52
+        ]
+      ]
+    },
+    "sha256": "aaaf53a27fc798e59118e3312b54e626c83201fcd95b15e8cd69c2d01eab40ac",
+    "rref_sha256": "65d1e9f1eed7fdd709f20f49a5ed2aeed4246a23f1cfb908d268ad90869b6b5f",
+    "rref": "65d1e9f1eed7fdd709f20f49a5ed2aeed4246a23f1cfb908d268ad90869b6b5f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10200",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600541,
+    "n": 792,
+    "k": 142,
+    "r": 650,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 406,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          142
+        ],
+        [
+          2,
+          2,
+          61
+        ]
+      ]
+    },
+    "sha256": "5955f2933ca4370e19cbad8518258977d254838a6aae64615712dd27efd695cb",
+    "rref_sha256": "eea372592d42c600cefbfe1d3eba96bfd0a4c5cbcef5761f929e9adcfb30540f",
+    "rref": "eea372592d42c600cefbfe1d3eba96bfd0a4c5cbcef5761f929e9adcfb30540f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10210",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600551,
+    "n": 792,
+    "k": 203,
+    "r": 589,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 406,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          142
+        ],
+        [
+          2,
+          2,
+          61
+        ]
+      ]
+    },
+    "sha256": "6cffe938fe7ed1e49027344bebc6d5f3fc06b040ac6e116f0e13edf0fe0c7a48",
+    "rref_sha256": "ba4f8f1d2b5bc292c89f71ddffebc88a494de6ce32de04247946df419e548c44",
+    "rref": "ba4f8f1d2b5bc292c89f71ddffebc88a494de6ce32de04247946df419e548c44",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev10220",
+    "stage": "pointdev",
+    "family": "S2-and-doubled",
+    "source": 261600561,
+    "n": 792,
+    "k": 264,
+    "r": 528,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 406,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          142
+        ],
+        [
+          2,
+          2,
+          61
+        ]
+      ]
+    },
+    "sha256": "a9c5a863810fb924403f00f6f8b3407309021afc43697529970246d469910344",
+    "rref_sha256": "b53020f183bd53e4da9ecd9aba756f4c4deb83403f0e38349c154e61713b1ddb",
+    "rref": "b53020f183bd53e4da9ecd9aba756f4c4deb83403f0e38349c154e61713b1ddb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11000",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601341,
+    "n": 441,
+    "k": 88,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          126
+        ],
+        [
+          2,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "2fb01076424099eee00a6c75ada5b864d5f716f041c0c0e78e5225342223ca7d",
+    "rref_sha256": "3449e38a258cc3811e1980939b94d7ac0843736addc92a9cde7038ff68a545ec",
+    "rref": "3449e38a258cc3811e1980939b94d7ac0843736addc92a9cde7038ff68a545ec",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11010",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601351,
+    "n": 441,
+    "k": 126,
+    "r": 315,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          126
+        ],
+        [
+          2,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "99046f8d230900e6fa18254c6c44032d9ecd69b0c7495d68e931a1c8650b98e9",
+    "rref_sha256": "0641f5d114fc09fc10a6d7357b7b07ed68b38d8c6c156b5e48b48ff532151a14",
+    "rref": "0641f5d114fc09fc10a6d7357b7b07ed68b38d8c6c156b5e48b48ff532151a14",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11020",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601361,
+    "n": 441,
+    "k": 164,
+    "r": 277,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          126
+        ],
+        [
+          2,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "96601af27cad35de3d4dab4cc5b5de383097d1edc873307f5d67d7da32f2e12a",
+    "rref_sha256": "48e41e36de1b4805e46eead490c245b9b5495e17f5e3fbca3b2f917f5d1451b7",
+    "rref": "48e41e36de1b4805e46eead490c245b9b5495e17f5e3fbca3b2f917f5d1451b7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11100",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601441,
+    "n": 602,
+    "k": 120,
+    "r": 482,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          172
+        ],
+        [
+          2,
+          1,
+          86
+        ]
+      ]
+    },
+    "sha256": "f6419fdf875741468b6f098329b77bb4bb86845cc01645a7d640f67bccb649a0",
+    "rref_sha256": "f8fc1628ad27bd8b296996bee7c617eaacc12c5a07839e6a09308749996893f9",
+    "rref": "f8fc1628ad27bd8b296996bee7c617eaacc12c5a07839e6a09308749996893f9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11110",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601451,
+    "n": 602,
+    "k": 172,
+    "r": 430,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          172
+        ],
+        [
+          2,
+          1,
+          86
+        ]
+      ]
+    },
+    "sha256": "4c684df7185504112e553bf70ad64f3dd1c9074dfa7d0f68247c63922fd6ef55",
+    "rref_sha256": "e1408fa575a7b21ff73f124bd1a7ef9112c3821390063ad37c0e8ffa4c19d02f",
+    "rref": "e1408fa575a7b21ff73f124bd1a7ef9112c3821390063ad37c0e8ffa4c19d02f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11120",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601461,
+    "n": 602,
+    "k": 224,
+    "r": 378,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          172
+        ],
+        [
+          2,
+          1,
+          86
+        ]
+      ]
+    },
+    "sha256": "311c0af8b30a03b4995cb6a2cb71928817c3cb43cb80d2e39b7eb03d71ae6ed8",
+    "rref_sha256": "e62f62a61ca965d788033038f6c62c68cf23c6d29b9927c675544a3cf4c8ed6b",
+    "rref": "e62f62a61ca965d788033038f6c62c68cf23c6d29b9927c675544a3cf4c8ed6b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11200",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601541,
+    "n": 714,
+    "k": 143,
+    "r": 571,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          204
+        ],
+        [
+          2,
+          1,
+          102
+        ]
+      ]
+    },
+    "sha256": "ee5bd37d5fd412c9179af61932aaa08f2e441660550236cbdf661fb22a347e43",
+    "rref_sha256": "64cb403703e1462b65c6f639ca3df359a7e97e9768141242fe779dd4f638ab36",
+    "rref": "64cb403703e1462b65c6f639ca3df359a7e97e9768141242fe779dd4f638ab36",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11210",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601551,
+    "n": 714,
+    "k": 204,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          204
+        ],
+        [
+          2,
+          1,
+          102
+        ]
+      ]
+    },
+    "sha256": "02444c18684de95fef357572ebd83c763446ff0934f4d3414069e071b3d6de48",
+    "rref_sha256": "128464c13442d8d5e928b2dcc8bed86cd6a96808c04cc3e5312673413c8b3067",
+    "rref": "128464c13442d8d5e928b2dcc8bed86cd6a96808c04cc3e5312673413c8b3067",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev11220",
+    "stage": "pointdev",
+    "family": "doubles-S2",
+    "source": 261601561,
+    "n": 714,
+    "k": 265,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          204
+        ],
+        [
+          2,
+          1,
+          102
+        ]
+      ]
+    },
+    "sha256": "bb702719c08d77630452622ce4ad22195314cdb71e254ef8eef644664ac5a703",
+    "rref_sha256": "f555bcc3de43e86cca1ca7d3fc26c7e1d399c5a7657abd9d1bdba08bbc744db3",
+    "rref": "f555bcc3de43e86cca1ca7d3fc26c7e1d399c5a7657abd9d1bdba08bbc744db3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12000",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602341,
+    "n": 642,
+    "k": 88,
+    "r": 554,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          81
+        ],
+        [
+          3,
+          1,
+          57
+        ]
+      ]
+    },
+    "sha256": "d61af22b47c4a93b0d0dee848d2c41fc3ea6c8b7d49efdab343d02ab11ebb5b4",
+    "rref_sha256": "5a9f5e810270235f76e344d4f4abe88eb03eabd0579db584b70ec4283f334bee",
+    "rref": "5a9f5e810270235f76e344d4f4abe88eb03eabd0579db584b70ec4283f334bee",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12010",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602351,
+    "n": 642,
+    "k": 126,
+    "r": 516,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          81
+        ],
+        [
+          3,
+          1,
+          57
+        ]
+      ]
+    },
+    "sha256": "27308600927a11bd85d9d79567a33d39fadc556d22e8ed63d39570602d984c0b",
+    "rref_sha256": "ee32afcf1511dc4a6c28e421b04bbfe72662e6d1fab3a313846fd36319700283",
+    "rref": "ee32afcf1511dc4a6c28e421b04bbfe72662e6d1fab3a313846fd36319700283",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12020",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602361,
+    "n": 642,
+    "k": 164,
+    "r": 478,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          81
+        ],
+        [
+          3,
+          1,
+          57
+        ]
+      ]
+    },
+    "sha256": "a95a016227ef64eee441a7a1bc7dd2aee31f3a7ae3267f4060f528c678238e7c",
+    "rref_sha256": "0bb08e300bec5bc85247b1566fb897cd37e89422ed99d109c14a9179ecc067e0",
+    "rref": "0bb08e300bec5bc85247b1566fb897cd37e89422ed99d109c14a9179ecc067e0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12100",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602441,
+    "n": 876,
+    "k": 120,
+    "r": 756,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          110
+        ],
+        [
+          3,
+          1,
+          78
+        ]
+      ]
+    },
+    "sha256": "8ffb65db8fca7384e73cc0812cac01394765889d4cd9aae78ca1bd3f5967c54c",
+    "rref_sha256": "dfbea872c7539b22bb5b2c722019801abac108f81a435c68206538503c2f7409",
+    "rref": "dfbea872c7539b22bb5b2c722019801abac108f81a435c68206538503c2f7409",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12110",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602451,
+    "n": 876,
+    "k": 172,
+    "r": 704,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          110
+        ],
+        [
+          3,
+          1,
+          78
+        ]
+      ]
+    },
+    "sha256": "30df0ab22fc1f07499a62daaa963cee260ca0e7bf3ac29d6bbf3ad91421c1b63",
+    "rref_sha256": "b0e1161732afe5bbbda1e89f9b496559ffb519a73513e33fb8b40141eb31e5c9",
+    "rref": "b0e1161732afe5bbbda1e89f9b496559ffb519a73513e33fb8b40141eb31e5c9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12120",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602461,
+    "n": 876,
+    "k": 224,
+    "r": 652,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          110
+        ],
+        [
+          3,
+          1,
+          78
+        ]
+      ]
+    },
+    "sha256": "8f47cb82f9d2634d2c4053ed146fcf35fdc16cb942cb9f7872bd6ef89a05b952",
+    "rref_sha256": "0ab1de0eea22bb6c1080af1adb88cbb0aa1de4c7cee31f2059d22ffb9e895bca",
+    "rref": "0ab1de0eea22bb6c1080af1adb88cbb0aa1de4c7cee31f2059d22ffb9e895bca",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12200",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602541,
+    "n": 955,
+    "k": 131,
+    "r": 824,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 375,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          120
+        ],
+        [
+          3,
+          1,
+          85
+        ]
+      ]
+    },
+    "sha256": "875e69174e941959ddca0ab2e1d0ae7df13c187fe87f8c01cd6eb9b73e3f98e3",
+    "rref_sha256": "d21cd8aac5ae77e5d3aa89a1107c1a2439a419252de1b730979a0e0934f84375",
+    "rref": "d21cd8aac5ae77e5d3aa89a1107c1a2439a419252de1b730979a0e0934f84375",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12210",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602551,
+    "n": 955,
+    "k": 188,
+    "r": 767,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 375,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          120
+        ],
+        [
+          3,
+          1,
+          85
+        ]
+      ]
+    },
+    "sha256": "ecda1be2a51815dbf472393f7fc4f200c1ffcd39d694d2ee957a08e9ce440d6d",
+    "rref_sha256": "17706b95509e3773dd1e74f8e66f4b3b4a60844161fa6233376d1c5dab1d3285",
+    "rref": "17706b95509e3773dd1e74f8e66f4b3b4a60844161fa6233376d1c5dab1d3285",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev12220",
+    "stage": "pointdev",
+    "family": "tripled-S3",
+    "source": 261602561,
+    "n": 955,
+    "k": 244,
+    "r": 711,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 375,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          120
+        ],
+        [
+          3,
+          1,
+          85
+        ]
+      ]
+    },
+    "sha256": "5d39e7a3ac3b5ee1bb73e2c6c46876bd697161ece2b8133101f3d6445bd859cb",
+    "rref_sha256": "02bc1364fb5c43338a7f84d172cf44e6af66cc42f77c5bba010faeb688739a55",
+    "rref": "02bc1364fb5c43338a7f84d172cf44e6af66cc42f77c5bba010faeb688739a55",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13000",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603341,
+    "n": 475,
+    "k": 88,
+    "r": 387,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 251,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          63
+        ],
+        [
+          1,
+          3,
+          45
+        ],
+        [
+          2,
+          1,
+          34
+        ],
+        [
+          3,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "306fdb1304acbb2cbaf8d2e09ee3871b011bc63aa21822fc9e63ef31b5149acb",
+    "rref_sha256": "188dea9f1f89d473aee654b928d731ea8a80aa81606d3444dd9e8c42eb27057b",
+    "rref": "188dea9f1f89d473aee654b928d731ea8a80aa81606d3444dd9e8c42eb27057b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13010",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603351,
+    "n": 475,
+    "k": 126,
+    "r": 349,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 251,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          63
+        ],
+        [
+          1,
+          3,
+          45
+        ],
+        [
+          2,
+          1,
+          34
+        ],
+        [
+          3,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "81063f35feaf1aff355fd8fdaf7577789407f6a37d34607cd0bb869c00cc39cc",
+    "rref_sha256": "f3bfb93b8b3cd6b1e765832f8a698d179d60e287a11475f5579d947f76757cd3",
+    "rref": "f3bfb93b8b3cd6b1e765832f8a698d179d60e287a11475f5579d947f76757cd3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13020",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603361,
+    "n": 475,
+    "k": 163,
+    "r": 312,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 251,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          63
+        ],
+        [
+          1,
+          3,
+          45
+        ],
+        [
+          2,
+          1,
+          34
+        ],
+        [
+          3,
+          1,
+          25
+        ]
+      ]
+    },
+    "sha256": "7c8ed7c5f0b07e1a04365d72307a32986099eaeb9fb8e06bd419837b232a2a9c",
+    "rref_sha256": "f26f6eae18bb37f8fb84a3ffe06e0cab9b081cc582b0ffc5139a98f4407eeb3d",
+    "rref": "f26f6eae18bb37f8fb84a3ffe06e0cab9b081cc582b0ffc5139a98f4407eeb3d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13100",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603441,
+    "n": 651,
+    "k": 120,
+    "r": 531,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          86
+        ],
+        [
+          1,
+          3,
+          62
+        ],
+        [
+          2,
+          1,
+          47
+        ],
+        [
+          3,
+          1,
+          34
+        ]
+      ]
+    },
+    "sha256": "4dab826834ad71b65f6945f073e13ba6202af06afc9219c898ec99a8073a964b",
+    "rref_sha256": "33bdd362c0972402fda6917fe0b8d3f674f4ab1ca42fe9bf0cd1230b70c04986",
+    "rref": "33bdd362c0972402fda6917fe0b8d3f674f4ab1ca42fe9bf0cd1230b70c04986",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13110",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603451,
+    "n": 651,
+    "k": 172,
+    "r": 479,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          86
+        ],
+        [
+          1,
+          3,
+          62
+        ],
+        [
+          2,
+          1,
+          47
+        ],
+        [
+          3,
+          1,
+          34
+        ]
+      ]
+    },
+    "sha256": "c3e7d5a6ff2927843ca48cc11c8f5099e074a3042428e8fffb98981a0b7d777a",
+    "rref_sha256": "901d0932060ac7884f9c297644c9e5c73e6bd73d67a4559c34c5e1e3cf6270c9",
+    "rref": "901d0932060ac7884f9c297644c9e5c73e6bd73d67a4559c34c5e1e3cf6270c9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13120",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603461,
+    "n": 651,
+    "k": 224,
+    "r": 427,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          86
+        ],
+        [
+          1,
+          3,
+          62
+        ],
+        [
+          2,
+          1,
+          47
+        ],
+        [
+          3,
+          1,
+          34
+        ]
+      ]
+    },
+    "sha256": "1aa30cadc6eb32c1316eef0b403b7f9cb57df0c0c2fb0a6edb0b4d9200dd55f1",
+    "rref_sha256": "e559713a9218ccea267edf3a8dae4dd63d50611e5f858b5adb6755a476875703",
+    "rref": "e559713a9218ccea267edf3a8dae4dd63d50611e5f858b5adb6755a476875703",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13200",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603541,
+    "n": 773,
+    "k": 143,
+    "r": 630,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          102
+        ],
+        [
+          1,
+          3,
+          73
+        ],
+        [
+          2,
+          1,
+          55
+        ],
+        [
+          3,
+          1,
+          41
+        ]
+      ]
+    },
+    "sha256": "627a0f2fb5818d1ec4b65245fa2ffc85c0ed06b92cee155c2a48cb245eb57bb8",
+    "rref_sha256": "d386d92515bf80f1849dc303ec0f3a88723daa6434a58c6397e36322d927a271",
+    "rref": "d386d92515bf80f1849dc303ec0f3a88723daa6434a58c6397e36322d927a271",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13210",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603551,
+    "n": 773,
+    "k": 204,
+    "r": 569,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          102
+        ],
+        [
+          1,
+          3,
+          73
+        ],
+        [
+          2,
+          1,
+          55
+        ],
+        [
+          3,
+          1,
+          41
+        ]
+      ]
+    },
+    "sha256": "3a159e59475900e83bd4778e86b441c19755d2d0c1887a9857bb9ef3c672ef2b",
+    "rref_sha256": "3eab3e9f214f916aae50e27d332baed3be75c8a7ab7155e6ca42fa322f5ea3a1",
+    "rref": "3eab3e9f214f916aae50e27d332baed3be75c8a7ab7155e6ca42fa322f5ea3a1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev13220",
+    "stage": "pointdev",
+    "family": "combined",
+    "source": 261603561,
+    "n": 773,
+    "k": 265,
+    "r": 508,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          102
+        ],
+        [
+          1,
+          3,
+          73
+        ],
+        [
+          2,
+          1,
+          55
+        ],
+        [
+          3,
+          1,
+          41
+        ]
+      ]
+    },
+    "sha256": "d3e53518c799689f5a00014059e2afc99faab40a5eca5367a71a35a819de41f8",
+    "rref_sha256": "8484ba55523789aacf341293edb8513049f0d42ae7adca06fa69734790702ed4",
+    "rref": "8484ba55523789aacf341293edb8513049f0d42ae7adca06fa69734790702ed4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14000",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604341,
+    "n": 378,
+    "k": 88,
+    "r": 290,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          1,
+          2,
+          126
+        ]
+      ]
+    },
+    "sha256": "305c9ab9ef148fc74eeaf01539d1026bb96638486bbfaa884ddc6b1bde7b251e",
+    "rref_sha256": "6cc348ba083c83fdfd8658ef3127c13972044d3d6394eb90a21d4e1aecca2f78",
+    "rref": "6cc348ba083c83fdfd8658ef3127c13972044d3d6394eb90a21d4e1aecca2f78",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14010",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604351,
+    "n": 378,
+    "k": 126,
+    "r": 252,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          1,
+          2,
+          126
+        ]
+      ]
+    },
+    "sha256": "b2d31587a298663d670f0a9e5ffa82b61b84f879b05ddcdf9da30ff2a088a9f7",
+    "rref_sha256": "b8978d4643b9794daceefc89d4babb8d0adeec764f5eb0e8f36e6bb8f2b16121",
+    "rref": "b8978d4643b9794daceefc89d4babb8d0adeec764f5eb0e8f36e6bb8f2b16121",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14020",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604361,
+    "n": 378,
+    "k": 164,
+    "r": 214,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          1,
+          2,
+          126
+        ]
+      ]
+    },
+    "sha256": "c3651eb747adcd1c067ba32e7ad68800efbb80a5cb3f3bcb8e8eb8c2de7bff97",
+    "rref_sha256": "237b7d7447ce30f1411600020d691478b0a7fda557da19378846af85ad7e962c",
+    "rref": "237b7d7447ce30f1411600020d691478b0a7fda557da19378846af85ad7e962c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14100",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604441,
+    "n": 516,
+    "k": 120,
+    "r": 396,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          1,
+          2,
+          172
+        ]
+      ]
+    },
+    "sha256": "4240d772f2c61eace222870693f08bf4f4ca39535420dfc2805f33112d701253",
+    "rref_sha256": "773d093eafe4ecd2b71c227d061430e6f874c9c201d907b86c77c90b4f39c597",
+    "rref": "773d093eafe4ecd2b71c227d061430e6f874c9c201d907b86c77c90b4f39c597",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14110",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604451,
+    "n": 516,
+    "k": 172,
+    "r": 344,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          1,
+          2,
+          172
+        ]
+      ]
+    },
+    "sha256": "7a7b516634e5a47eb50e48085bab66d462d13286c77d57c77bedfef58667784e",
+    "rref_sha256": "b7ef72b5075c73ea1801ce1f48cb19fad01577023b2538f6ba36eacac5c08c23",
+    "rref": "b7ef72b5075c73ea1801ce1f48cb19fad01577023b2538f6ba36eacac5c08c23",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14120",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604461,
+    "n": 516,
+    "k": 224,
+    "r": 292,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          1,
+          2,
+          172
+        ]
+      ]
+    },
+    "sha256": "0ded46b5b1c25857de17dee7fa6547a2aa9c54c3cdd955290abf11aadc01e1ea",
+    "rref_sha256": "368dfc90704735ea2b5fde8120839370ac34876731c66b42c1edbd73d87139e5",
+    "rref": "368dfc90704735ea2b5fde8120839370ac34876731c66b42c1edbd73d87139e5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14200",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604541,
+    "n": 612,
+    "k": 143,
+    "r": 469,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          1,
+          2,
+          204
+        ]
+      ]
+    },
+    "sha256": "5fdd57feb4e82b0ca50cb050de6832c502c4bed15806de2165f17b538da10545",
+    "rref_sha256": "167f9d6d63896de3ece1d5665a77161895c0247ed228e49ca0d57a4460213799",
+    "rref": "167f9d6d63896de3ece1d5665a77161895c0247ed228e49ca0d57a4460213799",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14210",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604551,
+    "n": 612,
+    "k": 204,
+    "r": 408,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          1,
+          2,
+          204
+        ]
+      ]
+    },
+    "sha256": "98d7feeac762f5cc240c3a4bf4315c9bb117ee0e0c2e5df9c11c661d770bd944",
+    "rref_sha256": "439179462bea2b35de2438cb5d8ae57a1ef3f8f27de86e63e39d10fa9e2b18da",
+    "rref": "439179462bea2b35de2438cb5d8ae57a1ef3f8f27de86e63e39d10fa9e2b18da",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev14220",
+    "stage": "pointdev",
+    "family": "twice-and-once",
+    "source": 261604561,
+    "n": 612,
+    "k": 265,
+    "r": 347,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          1,
+          2,
+          204
+        ]
+      ]
+    },
+    "sha256": "42324182afea3893feee8c9a88cf9d8248425b30b881624ecafe736b484d0957",
+    "rref_sha256": "2780404b9bb5f6d22f00a2667b8a90391ae8fe1c6dfa47ed6deb3e20af8a9db1",
+    "rref": "2780404b9bb5f6d22f00a2667b8a90391ae8fe1c6dfa47ed6deb3e20af8a9db1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15000",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605341,
+    "n": 494,
+    "k": 88,
+    "r": 406,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          1,
+          2,
+          68
+        ],
+        [
+          1,
+          4,
+          58
+        ]
+      ]
+    },
+    "sha256": "20e2ff5461ae3d24cf747461754415277b2f5932e468e53cf4a75dc87180efa7",
+    "rref_sha256": "2916482103c1e001d1ea45e64cd4cf2999724efb388a8e506be88118c052981c",
+    "rref": "2916482103c1e001d1ea45e64cd4cf2999724efb388a8e506be88118c052981c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15010",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605351,
+    "n": 494,
+    "k": 126,
+    "r": 368,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          1,
+          2,
+          68
+        ],
+        [
+          1,
+          4,
+          58
+        ]
+      ]
+    },
+    "sha256": "215b52ef25a2baa9ac7b24182d86a6f423ea53a9c1a0c528b9f071ec8d9f26ca",
+    "rref_sha256": "69df678b56445fe967474ee9e041bc9f4fc849ad3d0f3b3665e401a259e888f3",
+    "rref": "69df678b56445fe967474ee9e041bc9f4fc849ad3d0f3b3665e401a259e888f3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15020",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605361,
+    "n": 494,
+    "k": 164,
+    "r": 330,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "range": 252,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          126
+        ],
+        [
+          1,
+          2,
+          68
+        ],
+        [
+          1,
+          4,
+          58
+        ]
+      ]
+    },
+    "sha256": "26eafb8b383fadf682a9ee0dce6e6891a565a509a7af20201077bbda66826f4d",
+    "rref_sha256": "104e5b154b5b52bc1299fa341ee845ba6887241ae2f8ae5ef90a28287d44b0ed",
+    "rref": "104e5b154b5b52bc1299fa341ee845ba6887241ae2f8ae5ef90a28287d44b0ed",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15100",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605441,
+    "n": 674,
+    "k": 120,
+    "r": 554,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          1,
+          2,
+          93
+        ],
+        [
+          1,
+          4,
+          79
+        ]
+      ]
+    },
+    "sha256": "511e1d15bcd3ccd446f72358c0dc803aabba1ebf42539645ae818eff5655eb0b",
+    "rref_sha256": "6d03353ef15a757c85f3eff41bf669fbb652c62b13c89bcb02854eb9c3991fec",
+    "rref": "6d03353ef15a757c85f3eff41bf669fbb652c62b13c89bcb02854eb9c3991fec",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15110",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605451,
+    "n": 674,
+    "k": 172,
+    "r": 502,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          1,
+          2,
+          93
+        ],
+        [
+          1,
+          4,
+          79
+        ]
+      ]
+    },
+    "sha256": "c96c8e97606e5368121ba3dfd15445d92970036e8668fae081bfd40032730674",
+    "rref_sha256": "ecc73b0e781b19c3fe1d215d8718ce9a3e9d9a6c067b1606f3d596dfb0c8d3a9",
+    "rref": "ecc73b0e781b19c3fe1d215d8718ce9a3e9d9a6c067b1606f3d596dfb0c8d3a9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15120",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605461,
+    "n": 674,
+    "k": 224,
+    "r": 450,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 344,
+      "range": 345,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          172
+        ],
+        [
+          1,
+          2,
+          93
+        ],
+        [
+          1,
+          4,
+          79
+        ]
+      ]
+    },
+    "sha256": "4360c55a8101951c91c36e827837685904987254f4cef8410bacabadc7b886d9",
+    "rref_sha256": "9b64c3dc422c51dcd1c1ad29b0d717a7ab571b375f4bd3c1ba803ab0595f038f",
+    "rref": "9b64c3dc422c51dcd1c1ad29b0d717a7ab571b375f4bd3c1ba803ab0595f038f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15200",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605541,
+    "n": 800,
+    "k": 143,
+    "r": 657,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          1,
+          2,
+          110
+        ],
+        [
+          1,
+          4,
+          94
+        ]
+      ]
+    },
+    "sha256": "d8f92d1a83f430b1126ecee42edde36e92873c8ac2f17dc6c6f4779c9908de76",
+    "rref_sha256": "f9a3628199802f98b84b81e872a779ebd0bf557370cdf69e9af8f89f08dcf142",
+    "rref": "f9a3628199802f98b84b81e872a779ebd0bf557370cdf69e9af8f89f08dcf142",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15210",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605551,
+    "n": 800,
+    "k": 204,
+    "r": 596,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          1,
+          2,
+          110
+        ],
+        [
+          1,
+          4,
+          94
+        ]
+      ]
+    },
+    "sha256": "0a781161ec9324714d3ca8375667791072410d0ddcd241e430da484f0d0d0637",
+    "rref_sha256": "aaf84f9339bc8dfcc48ae1a17302037bc775ae0fce6e2936b99f8294f7609e1c",
+    "rref": "aaf84f9339bc8dfcc48ae1a17302037bc775ae0fce6e2936b99f8294f7609e1c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointdev15220",
+    "stage": "pointdev",
+    "family": "bit-costs",
+    "source": 261605561,
+    "n": 800,
+    "k": 265,
+    "r": 535,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "range": 407,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          204
+        ],
+        [
+          1,
+          2,
+          110
+        ],
+        [
+          1,
+          4,
+          94
+        ]
+      ]
+    },
+    "sha256": "36db3a07e3fd751b2137fef6e6d5f9d5ed5bac941644945529e5d0df4b02b256",
+    "rref_sha256": "01793a0320ccfe34c781131de11b5d9f9d631c1340b4b636d9775b8309d72724",
+    "rref": "01793a0320ccfe34c781131de11b5d9f9d631c1340b4b636d9775b8309d72724",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

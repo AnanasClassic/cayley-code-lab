@@ -1,0 +1,15 @@
+{
+  "all_moments_check_count": 14605,
+  "checked_rows": 69369,
+  "d_counts": {
+    "16": 20,
+    "32": 127,
+    "64": 102,
+    "128": 21,
+    "256": 5
+  },
+  "minimum": "word in rowspace + Vandermonde parity checks",
+  "pairs": 275,
+  "support": "full; all columns distinct",
+  "zip_sha256": "a176acd463f25ffb35a51ce1074dc7122aeb087a7ce82d54e86ef0885f8ab396"
+}

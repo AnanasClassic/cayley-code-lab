@@ -1,0 +1,119 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=20mm,top=22mm,bottom=22mm,headheight=15pt,headsep=12pt,footskip=27pt]{geometry}
+\usepackage{fontspec,polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\setmainfont{PT Serif}
+\setsansfont{PT Sans}
+\newfontfamily\cyrillicfont{PT Serif}
+\newfontfamily\cyrillicfontsf{PT Sans}
+\IfFontExistsTF{Menlo}{\setmonofont[Scale=0.84]{Menlo}\newfontfamily\cyrillicfonttt[Scale=0.84]{Menlo}}{\setmonofont[Scale=0.84]{DejaVu Sans Mono}\newfontfamily\cyrillicfonttt[Scale=0.84]{DejaVu Sans Mono}}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,xcolor,tabularx,enumitem,titlesec,fancyhdr,needspace}
+\usepackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\definecolor{ink}{HTML}{193047}
+\definecolor{slate}{HTML}{405D72}
+\definecolor{teal}{HTML}{006C62}
+\definecolor{linec}{HTML}{BED1D6}
+\definecolor{sheet}{HTML}{EDF6F4}
+\usepackage[unicode,colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,bookmarksnumbered=true,
+pdftitle={Поиск слов минимального веса при ограниченной памяти},
+pdfsubject={Двоичные линейные коды. Нижние оценки и достигающие конструкции в двух классах алгоритмов},
+pdfauthor={Исследование линейных кодов}]{hyperref}
+\input{notation.tex}
+\makeatletter
+\newcommand{\inputrows}{\@@input memory-rows.tex }
+\makeatother
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt plus 0.5pt minus 0.5pt}
+\setlength{\emergencystretch}{2.5em}
+\setcounter{tocdepth}{1}
+\setlist[enumerate]{leftmargin=1.75em,label={\textcolor{teal}{\sffamily\bfseries\arabic*.}},nosep,itemsep=3pt}
+\titleformat{\section}{\sffamily\bfseries\fontsize{18}{21}\selectfont\color{ink}}{\textcolor{teal}{\thesection}}{0.65em}{}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{13.2}{15.4}\selectfont\color{ink}}{\textcolor{teal}{\thesubsection}}{0.55em}{}
+\titlespacing*{\section}{0pt}{13pt plus 3pt}{5.5pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt}{3pt}
+\newtheoremstyle{findings}{7pt}{6pt}{\normalfont}{}{\sffamily\bfseries\color{teal}}{.}{.55em}{}
+\theoremstyle{findings}
+\newtheorem{theorem}{Теорема}
+\newtheorem{lemma}[theorem]{Лемма}
+\newtheorem{proposition}[theorem]{Предложение}
+\renewcommand{\sg}[1]{\par\Needspace{3\baselineskip}\smallskip\noindent{\sffamily\bfseries\color{ink}#1.}\enspace}
+\newcommand{\minor}[1]{\par\smallskip{\sffamily\bfseries\fontsize{13}{15}\selectfont\color{teal}#1\par}\nopagebreak}
+\newcommand{\hi}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\colorbox{sheet}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\small\color{teal}ДВОИЧНЫЕ ЛИНЕЙНЫЕ КОДЫ}
+\fancyhead[R]{\sffamily\small\color{slate}Время и память поиска}
+\fancyfoot[L]{\sffamily\small\color{slate}Исследовательская записка\quad\textbullet\quad 16 декабря 2026}
+\fancyfoot[R]{\sffamily\small\bfseries\color{teal}\thepage\enspace/\enspace\pageref*{enddoc}}
+\renewcommand{\headrule}{\color{linec}\hrule height .6pt}
+\renewcommand{\footrule}{\color{linec}\hrule height .6pt\vspace{4pt}}
+\raggedbottom
+\widowpenalty=9500 \clubpenalty=9500 \displaywidowpenalty=9000
+\renewcommand{\arraystretch}{1.13}
+\begin{document}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\pdfbookmark[1]{Основные результаты}{summary}
+{\sffamily\bfseries\fontsize{26}{29.5}\selectfont\color{ink}Поиск слов минимального веса\\при ограниченной памяти\par}
+\vspace{3pt}
+{\sffamily\fontsize{12.3}{15.5}\selectfont\color{slate}Нижние оценки и достигающие конструкции для случайных плотных матриц\par}
+\vspace{6pt}
+\hi{\textbf{Задача.} Сколько машинных операций нужно до первой находки ненулевого $x$ с $Hx=0$ и $\wt x\le w$? Для прямой таблицы и двух классов списочных алгоритмов совпадают нижняя и верхняя оценки. Для таблицы определён также полиномиальный множитель через спектр весов. Общая экспоненциальная нижняя граница для всех способов поиска остаётся открытой.}
+\minor{Два списка пар}
+Пусть $L=\binom{\floor{k/2}}2$, $S_*$ есть число доступных записей прямой таблицы, ограниченное сверху числом $L$, а $U$ — масса полезных пересечений из~\eqref{eq:U}. При $q=\lim w/r<1/2$, $\theta=-\log_2(1-q)$ оптимальное время в классе $\mathcal T$ по порядку равно
+\[
+ \frac{L^2}{U\,S_*^{1-\theta}} .
+\]
+Этот порядок получен и для медианы, и для среднего на типичной фиксированной матрице. Окно из $\Theta(\log n)$ позиций сокращает ожидаемую стоимость прохода до $\Theta(k^2)$ и сохраняет долю $1-O(n^{-3})$ прежних шансов. При группировке по префиксу достаточно $O(k)$ дополнительных слов для достижения насыщения $S_*=L$.
+\minor{Четыре списка и линейное число информационных единиц}
+При скорости $1/2$ для класса $\mathcal L_4$ с явным перечислением внутри прямоугольников показатель времени падает с $0{,}1198654$ до $0{,}1154679$. Для этого требуется экспоненциальная память. При субэкспоненциальной памяти в этом классе сохраняется первый показатель.
+\begin{center}
+\includegraphics[width=0.977\linewidth]{curve.pdf}
+\end{center}
+{\small\color{slate}Кривая вычислена из теоремы~\ref{thm:expo} для цели $w=d(H)$. При двух полных списках для того же значения до насыщения требуется вдвое больший показатель памяти. Рекорд среди всех методов и ускорение архивной программы не установлены.}
+\minor{Граница без ограничений на списки}
+Если даны только исходные биты $H$, для поиска минимума нужно прочитать не менее $rn-O(n\log n)$ битов, даже выбирая их адаптивно. Для порога выше типичного минимума необходимая доля задаётся уравнением~\eqref{eq:readroot}. Теорема~\ref{thm:read} даёт точный ведущий член числа чтений. Остальные операции в этой оценке не оплачиваются.
+\clearpage
+\pdfbookmark[1]{Содержание и обозначения}{contents}
+\tableofcontents
+\minor{Как пользоваться оценками}
+\textbf{Для проверки исходной записки} нужны разделы~\ref{sec:audit}–\ref{sec:mass}. В частности, условие на маргинальные вероятности базисов достаточно для нижней оценки числа посещений. Для верхней оценки времени требуется отдельно контролировать возвраты к удачному состоянию.
+
+\textbf{Для выбора ёмкости} сначала определяют, должна ли таблица целиком находиться в памяти. Для прямой таблицы применяют~\eqref{eq:tabletime} и при известных ценах операций~\eqref{eq:optim}. Если допустим обход по префиксам, применяют предложение~\ref{prop:prefix}. Частоту перезапусков учитывают в~\eqref{eq:restart}. Для жадного порядка без перемешивания см. теорему~\ref{thm:noshuffle}. 
+
+\textbf{Для сравнения показателей} условия перечислены перед теоремой~\ref{thm:expo}. Правило~\eqref{eq:integerrule} использует лишь размеры матрицы и память. Например, $\mu=0$ объединяет все полиномиальные бюджеты, хотя их влияние на полиномиальный множитель может различаться.
+\minor{Основные обозначения}
+\begin{tabularx}{\linewidth}{@{}p{.225\linewidth}X@{}}
+\toprule
+$H,\ n,\ k,\ r$ & Проверочная матрица, длина кода, размерность и число проверок $r=n-k$.\\
+$B,\ I,\ A$ & Базис, прочие столбцы и блок $H_B^{-1}H_I$.\\
+$d,\ w,\ A_j$ & Минимальный ненулевой вес, порог выдачи и число слов веса $j$.\\
+$\rho,\ \alpha,\ \delta$ & Пределы $k/n,\ r/n,\ w/n$. Для минимума $h(\delta)=\alpha$.\\
+$N,\ g,\ S$ & Число ключей $2^b$, число записей на ключ и логическая ёмкость $Ng$.\\
+$W,\ D$ & Биты в машинном слове и слова в строке полной длины, $D=\ceil{n/W}$.\\
+$M,\ F_{\rm full}$ & Число сравнений записей и полных подсчётов веса в проходе.\\
+$T_{1/2},\ V_{1/2}$ & Бюджеты операций и посещений для вероятности успеха $1/2$.\\
+\bottomrule
+\end{tabularx}
+\vspace{8pt}
+
+\hi{\small\textbf{Уровень гарантии.} С вероятностью $1-o(1)$ по случайной полноранговой матрице получаем оценку по внутренней случайности алгоритма при фиксированной $H$. Все нижние оценки действуют при ограничениях указанного класса. Выдача первого слова веса $d(H)$ не удостоверяет минимальность.}
+\clearpage
+\input{parts/01-audit.tex}
+\input{parts/02-mass.tex}
+\Needspace{9\baselineskip}
+\input{parts/03-table.tex}
+\input{parts/04-filter.tex}
+\input{parts/05-capacity.tex}
+\input{parts/06-restarts.tex}
+\input{parts/06b-order.tex}
+\input{parts/07-exponent.tex}
+\clearpage
+\input{parts/07b-input.tex}
+\input{parts/08-evidence.tex}
+\input{sources.tex}
+\label{enddoc}
+\end{document}

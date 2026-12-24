@@ -1,0 +1,5 @@
+﻿row,id,possibilities,columns,chosen_column,zero_sums_through_chosen
+18,dup23068-perm,"[(3, 2, 2, 85, 28, 12)]",255,255,0
+89,dup23068-mix,"[(3, 2, 2, 85, 28, 12)]",255,255,0
+105,dup23068-base,"[(3, 2, 2, 85, 28, 12)]",255,255,0
+501,common483601,"[(3, 2, 2, 264, 111, 0)]",792,792,0

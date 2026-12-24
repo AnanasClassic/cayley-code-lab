@@ -1,0 +1,64 @@
+\section{An entropy dual}
+The full-type exponent has a useful dual that separates the different inner codes. Define the triangle
+\[
+  \mathcal S=\{(s,t): s,t\ge0,\ s+t\le1\},\qquad
+  \kappa=(1+s+t)/2,\qquad q=1/(1-\kappa),
+\]
+using $q=\infty$ when $\kappa=1$. At a single kind of site omit the type index. For a nonnegative vector $z=(z_x)_{x\in G}$ define
+\[
+  (A_*z)_y=\sum_{x:Ax=y}z_x,\qquad
+  \mathcal K_{\kappa,s}
+    =\{z\ge0:\|A_*z\|_q\le 2^{-s\rk A}\ \text{for all }A\}.
+\]
+This is a compact convex set. The zero map imposes $\sum z_x\le1$. Strictly positive vectors of sufficiently small norm are feasible. Use the convention $0\log 0=0$ and always take a negative infinite objective if $P(x)>0=z_x$.
+
+\begin{theorem}[Dual for the full-type cost]\label{th:dual}
+For every $P$,
+\begin{align}
+ E_\mu(P)&=\max_{(s,t)\in\mathcal S}
+     \left\{s k-t\mu+\sum_i\alpha_i g^{(i)}_{\kappa,s}(P_i)\right\},
+       \label{eq:dual}\\
+ g_{\kappa,s}(P)&=
+   \max_{z\in\mathcal K_{\kappa,s}}
+       \left\{\HH(P)+\sum_x P(x)\lgm z_x\right\}.
+       \label{eq:localdual}
+\end{align}
+For fixed dual parameters $g$ is concave in the input law. The maximum over cost-constrained $P$ in the covering exponent can be taken separately at each $(s,t)$.
+\end{theorem}
+\begin{proof}
+Write the maximum of the three affine costs inside \eqref{eq:full} as the maximum of their convex combinations, with weights $1-s-t,t,s$ in the displayed order. The objective at given $(s,t)$ is
+\[
+   I+\kappa\eta-sv+sk-t\mu .
+\]
+It is convex and continuous in the channel at fixed $P$, using the conditional entropy form of the three costs. The dependence on $(s,t)$ is affine, so the minimax theorem \cite{sion} interchanges the minimum and maximum. At fixed $(s,t)$ the minimization separates by site kind.
+
+Let $R_a$ be the conditional law of $X$ given map $a$ and $\pi_a$ its mixing probability. The local minimum equals $\HH(P)$ minus
+\begin{equation}\label{eq:envelope}
+ \max_{\sum_a\pi_aR_a=P}
+ \sum_a \pi_a
+ \left\{\HH(R_a)-\kappa\HH(aX\mid A=a)+s\rk a\right\}.
+\end{equation}
+For each map, the braced function of $R$ is
+$\HH_R(X\mid aX)+(1-\kappa)\HH_R(aX)+s\rk a$.
+It is concave, so one conditional law per map is enough even if repetitions are allowed. The expression in \eqref{eq:envelope} is the upper concave envelope of these functions. Its hypograph is closed by compactness, after adjoining the vertical downward ray. Therefore its value is the infimum of all affine majorants at $P$ by separation. On the probability simplex write any affine function as $-\sum_x R(x)\lgm z_x$ for some strictly positive vector $z$, absorbing the constant.
+
+For one fixed map $a$, test domination by maximizing
+$\HH_R(X\mid aX)+(1-\kappa)\HH_R(aX)+\E_R\lgm z_X+s\rk a$.
+Condition on $aX$ first. The entropy identity within a fiber gives $\lgm (a_*z)_y$ as the conditional maximum. The remaining maximization over the output law gives
+\[
+ (1-\kappa)\lgm\sum_y (a_*z)_y^{1/(1-\kappa)}
+           +s\rk a
+       =\lgm\|a_*z\|_q+s\rk a,
+\]
+with a maximum over fibers at $\kappa=1$. The trial affine function dominates for all maps if and only if $z\in\mathcal K_{\kappa,s}$. Nonnegative feasible vectors can be approximated by positive ones by mixing with a small positive feasible vector. This gives \eqref{eq:localdual}, including boundary marginals. The objective there is minus relative entropy against a subprobability vector and is jointly concave in $(P,z)$ by the log-sum inequality. Maximizing over the convex set of $z$ preserves concavity in $P$. The two maxima for the covering exponent commute.
+\end{proof}
+
+\paragraph{One-dimensional pricing of the cost constraint.}
+Let $\sigma_i(y)=\max_{z\in\mathcal K^{(i)}_{\kappa,s}}\sum_x y_x z_x$.
+For given $s,t$ the maximum of $\sum_i\alpha_i g^{(i)}_{\kappa,s}(P_i)$ under $D(P)\le\delta$ is
+\begin{equation}\label{eq:supportpricing}
+  \inf_{\theta\ge0}
+       \left\{\theta\delta+
+       \sum_i\alpha_i\lgm\sigma_i\big((2^{-\theta w_i(x)})_x\big)\right\}.
+\end{equation}
+Indeed, use the Lagrange multiplier $\theta$ for the mean constraint and optimize first over each input law by the entropy identity. Strong duality follows by the supporting line for the concave value as a function of its cost bound, since $0<\delta$ and the law concentrated at zero is strictly feasible. The fixed-$P$ exponent is a maximum of affine functions of $\mu$. This gives a second proof of its convex dependence on storage.

@@ -1,0 +1,81 @@
+\section{Converse for arbitrary linear measurements}
+\subsection{The random outer subspace}
+For every nonzero $x\in\V_B$,
+\[
+ \Prob(x\in\mathcal C_B)=q_B=\frac{2^{K_B}-1}{2^{M_B}-1}=2^{-rB+o(B)} .
+\]
+This follows by symmetry. For two distinct nonzero vectors the conditional inclusion probability of the second given the first is $(2^{K_B}-2)/(2^{M_B}-2)\le q_B$ since distinct nonzero vectors are independent over $\F$. Thus the number of codewords in a fixed nonzero ambient set has variance at most its expectation. Sets of size at most $2^{(r-\eps)B}$ are missed with high probability. Sets of size at least $2^{(r+\eps)B}$ are hit with high probability.
+
+The number of possible empirical inputs is polynomial in $B$. Each type has $2^{BF(P)+o(B)}$ words by the multinomial estimate, uniformly in empirical laws, using $B_i/B$ in the finite formula. No type with $F(P)<r-\eps$ contributes with high probability. The entropy identity
+\begin{equation}
+ F(P)=r+\lambda(D(P)-\delta)
+                  -\sum_i\alpha_i\KL(P_i\Vert\nu_i)
+ \label{eq:gibbs}
+\end{equation}
+shows that all types of cost per site below $\delta-\eps$ are excluded. Conversely mix $\nu$ slightly with the uniform laws to obtain entropy above $r$ at cost below $\delta+\eps$, and approximate by empirical types. This proves convergence of the distance and, by \eqref{eq:gibbs} and compactness, of every minimum type to $\nu$.
+
+\subsection{Paying for a prefix}
+For a plan write $a=B^{-1}\lgm |S|$ and $v=\ell/B$. The number of ambient preimages of $S$ is $2^{M_B-\ell}|S|$, with at most one zero word. If $L$ is the sum of list lengths, then
+\[
+  \frac{\lgm L}{B}\ \ge\ \max\{a/2,a-\mu\}-o(1).
+\]
+Indeed the product of lengths is at least $|S|$, and at least one list is subject to the memory bound. If $W$ is the sum of $L$ and the expected nonzero lift count, then
+\begin{equation}
+   B^{-1}\lgm W \ \ge\ 
+     c(a,v)-o(1),\qquad
+   c(a,v)=\max\{a/2,a-\mu,a+k-v\}.
+ \label{eq:cost}
+\end{equation}
+The possible zero affects no positive exponent, since $L\ge1$.
+
+\begin{lemma}[Deterministic envelope]\label{lem:prefix}
+Fix $e\ge0$ and $\eps>0$. With probability tending to one, every successful prefix charged at most $2^{eB}$ belongs to the deterministic prefix of its schedule with total $W$ at most $2^{(e+\eps)B}$. This holds simultaneously over the permitted menu.
+\end{lemma}
+\begin{proof}
+Examine the first prefix exceeding the deterministic threshold, if one exists. Let $L_0$ be its total explicit list length. If $L_0>2^{eB}$ it is already too costly. Otherwise the plans whose individual expected lift counts are below $2^{\eps B/2}$ contribute at most $L_0 2^{\eps B/2}$ expected lifts. Thus the remaining plans have total expected lift count $W_1\ge 2^{(e+\eps)B}/2$ for all large $B$.
+
+For each remaining plan with mean $w$ the probability of observing fewer than $w/2$ lifts is at most $4/w$ by the variance bound. The expected sum of means over such deficient plans is at most $4\cdot 2^{-\eps B/2}W_1$. With probability at least $1-8\cdot2^{-\eps B/2}$ the deficient plans have at most half the total mean, by Markov's inequality. Thus the actual charge is at least $W_1/4>2^{eB}$. This argument allows arbitrary dependencies between the plans. Take a union bound over the menu and use monotonicity of the charge.
+\end{proof}
+
+\subsection{Single-site reduction}
+\begin{lemma}[Type intersection]\label{lem:echelon}
+Consider a fixed type $P$ and a map of rank $\ell$. If the set $Y$ of words of that type with output in $S$ is nonempty, there are local joint laws with marginal $P$ and average rank $v=\ell/B$ such that
+\begin{equation}
+ \frac1B\lgm |Y|\le\min\{C,U+a\}.
+ \label{eq:intersect}
+\end{equation}
+Here all averages use the exact finite frequencies.
+\end{lemma}
+\begin{proof}
+Order all sites and put the rows of the global map in echelon form using pivots from the last columns first. Group rows by the site of their last pivot. The rows for site $j$ vanish on all later sites and on site $j$ restrict to an independent set of forms $A_j$. They may be expressed in the prescribed representative basis by invertible combinations. The ranks sum to $\ell$. Given the output and all input symbols before $j$, the value $A_jX_j$ is determined.
+
+Draw a word uniformly from $Y$. Within each kind of site, draw its position uniformly and use the law of the symbol at that position together with its deterministic map label. The symbol marginal is $P_i$. By subadditivity of entropy and concavity on averaging positions with identical labels,
+\[
+   \lgm|Y|\le \sum_j\HH(X_j)\le BC .
+\]
+Alternatively, reveal the global output first. This costs at most $aB$ bits. Subsequently the chain rule, the determined local images and concavity of conditional entropy give
+\[
+  \lgm|Y|\le aB+\sum_j \HH(X_j\mid A_j X_j)
+                   \le B(a+U).
+\]
+This proves \eqref{eq:intersect}. A dense projection receives exactly the same bound as the local ones in the theorem.
+\end{proof}
+
+\subsection{Two lower bounds from the same calculation}
+Suppose the goal for a type of entropy $F(P)$ is to cover an ambient subset of size at least $2^{B h_0-o(B)}$ inside it. Use $h_0=r$ for a hit and $h_0=F(P)$ for full coverage. By \eqref{eq:cost} and \eqref{eq:intersect} a plan costs, in exponent, at least
+\begin{equation}
+ c(a,v)+\pos{h_0-\min(C,U+a)}
+ \label{eq:pay}
+\end{equation}
+per unit fraction of this goal, with each plan's contribution capped at one unit. More explicitly, its fraction is at most $2^{-B\pos{h_0-\min(C,U+a)}}$. Dividing by $W$ and summing proves the lower bound given by the minimum of \eqref{eq:pay}. A subexponential menu does not change it.
+
+For fixed joint laws, $c$ is nondecreasing and has slope at most one in $a$. Therefore the minimizing value can be taken to be
+\begin{equation}
+ a_*=\min\{C-U,\pos{h_0-U}\}.
+ \label{eq:astar}
+\end{equation}
+When $h_0\le U$ the value of \eqref{eq:pay} is $\max(0,k-v)$. For $U\le h_0\le C$ it is $c(h_0-U,v)$. For $h_0\ge C$ it is $h_0-C+c(C-U,v)$. With $h_0=r$ these pieces combine into the maximum in \eqref{eq:time}, using $m-v-U\ge0$. With $h_0=F(P)\ge C$ they give \eqref{eq:full}.
+
+To justify the hit argument, suppose $e<T_\mu(d)$. Choose the prefix slack in Lemma~\ref{lem:prefix} smaller than a fixed fraction of this gap. On types with $D(P)\le d+o(1)$ and $F(P)\ge r-o(1)$, the infimum of \eqref{eq:pay} with $h_0=r$ remains strictly above $e$ plus that slack by compactness, including the convergence of frequencies. We may choose a slowly vanishing entropy allowance that excludes all remaining low-entropy types with high probability, by the first moment. Thus even the union over all deterministic prefixes in the menu covers an exponentially vanishing fraction of $2^{rB}$ for each relevant type. Sum over polynomially many types and multiply by $q_B$ to bound the probability of any hit. The probability of a successful adaptive choice of the permitted kind also tends to zero.
+
+For certification take any fixed laws with $D(P)<\delta$ and positive entropy. Approximate by empirical laws. With high probability the whole corresponding type is lighter than the true minimum. Every certifying prefix must cover this type. The preceding full-coverage bound applies. Approximate the boundary by mixing with the zero laws and use continuity. The all-zero type has zero exponent and does not affect the maximum. This completes the converse parts of both theorems.

@@ -1,0 +1,85 @@
+\input{style}
+\renewcommand{\docname}{Partial information sets}
+\renewcommand{\docsection}{Minimum distance of binary codes}
+\hypersetup{pdftitle={Partial information sets can outperform every whole-block basis}}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\C}{\mathcal C}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\DW}{D_{\rm all}}
+\newcommand{\DS}{D_{\rm split}}
+\newcommand{\lgm}{\log_2}
+\newcommand{\U}{\mathsf U}
+\newcommand{\W}{\mathsf W}
+\newcommand{\SP}{\mathsf S}
+\newcommand{\bbone}{\mathbf 1}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace ERROR-CORRECTING CODES}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+Partial information sets can outperform\\every whole-block basis}
+{Sharp limits for systematic rows and a local enumeration certificate}
+
+\noindent\textbf{Abstract.}
+A binary code may have groups of coordinates with many short linear
+dependencies. A natural way to search for a word of small weight is
+to take complete local bases in some groups and leave the other
+groups free. For random binary subcodes of a product of identical
+inner codes we give a sharp formula for the best weight available
+to this rule, even if all whole-block bases can be inspected.
+A single systematic reduction using a partial basis in every group
+can do strictly better.
+
+We determine the largest possible asymptotic ratio between
+unlimited whole-block search and optimized subexponential
+partial search in terms of the expansion of the inner code.
+Connected examples with distinct columns approach the bound at
+every prescribed physical rate in $(0,1)$. A second family
+permits an exact algorithm from the parity checks alone.
+As the local dimension grows logarithmically, polynomially many
+local assignments suffice with high probability. A class of
+certificates based on averaging information-set weights requires
+superpolynomially many explicit words on the same instances.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Fixed inner encoder & Rate & One split & All whole & One whole \\
+\midrule
+Dimension 8, length 129 & $7/129$ & 1 & 2.9357 & 8.0625 \\
+Dimension 64, length 108 & $1/2$ & 5.5 & $\ge 6.2068$ & 8.4375 \\
+Dimension 640, length 765 & $4/5$ & 14.5 & $\ge 15.0018$ & 16.7344 \\
+Dimension 3200, length 3480 & $9/10$ & 34.5 & $\ge 35.0252$ & 36.9750 \\
+\bottomrule
+\end{tabular}
+\caption{Limiting binary weights per inner block as the number of blocks
+grows. The rate is that of the final binary code. One reduction tests all
+systematic rows. The third numerical column optimizes over all whole-block
+bases. Sections~\ref{sec:high} and \ref{sec:simplex} give constructions.}
+\end{table}
+
+\paragraph{Finite example.}
+For a full-rank $9\,760\times10\,320$ binary check matrix in the
+companion archive, the distance is 108. A partial basis gives a
+row of this weight. Every sum of at most six distinct rows from
+any one whole-block systematic generator has weight at least 192,
+apart from the empty sum. We give an independent lower bound of
+108 from the matrix and a witness that attains it.
+
+\paragraph{Scope.}
+The ratio and the lower bounds concern specified search and
+certificate classes. In particular, a general algorithm can
+leave a given basis, use the code to plan its next move or
+exploit further structure. We make no general running-time
+lower bound for computing minimum distance.
+
+\input{part-model}
+\input{part-curve}
+\input{part-high}
+\input{part-example}
+\input{part-algo}
+\input{part-tests}
+\end{document}

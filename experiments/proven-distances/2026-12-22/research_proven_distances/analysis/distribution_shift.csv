@@ -1,0 +1,79 @@
+﻿left,right,measure,N,M,bin,total_variation
+frame,D20,n,671,15019032,exact integer,0.8702168217033788
+frame,D20,k,671,15019032,exact integer,0.6521980865967871
+frame,D20,n-k,671,15019032,exact integer,0.7826876693525869
+frame,D20,R,671,15019032,0.1,0.28670083031039684
+frame,D102,n,671,39010,exact integer,0.69150521609538
+frame,D102,k,671,39010,exact integer,0.8033533378846266
+frame,D102,n-k,671,39010,exact integer,0.8090336422584143
+frame,D102,R,671,39010,0.1,0.35147910028037443
+frame,S,n,671,1743274,exact integer,0.9999661556358898
+frame,S,k,671,1743274,exact integer,0.6804178292564936
+frame,S,n-k,671,1743274,exact integer,0.7763156721058564
+frame,S,R,671,1743274,0.1,0.3052693559059224
+frame,C140,n,671,140,exact integer,1.0
+frame,C140,k,671,140,exact integer,0.9464019586970407
+frame,C140,n-k,671,140,exact integer,0.9857142857142857
+frame,C140,R,671,140,0.1,0.166329572067277
+frame,frame_A2,n,671,56,exact integer,0.8330849478390462
+frame,frame_A2,k,671,56,exact integer,0.862917819885033
+frame,frame_A2,n-k,671,56,exact integer,0.8137641047477113
+frame,frame_A2,R,671,56,0.1,0.2684958484138812
+frame,frame_AB,n,671,224,exact integer,0.6572346710666382
+frame,frame_AB,k,671,224,exact integer,0.6289453374494358
+frame,frame_AB,n-k,671,224,exact integer,0.6393708750266127
+frame,frame_AB,R,671,224,0.1,0.22283505428997236
+frame,control_pair_weighted,n,671,275,exact integer,0.37752608047690017
+frame,control_pair_weighted,k,671,275,exact integer,0.385096870342772
+frame,control_pair_weighted,n-k,671,275,exact integer,0.39022354694485845
+frame,control_pair_weighted,R,671,275,0.1,0.0957973174366617
+frame,control_row_weighted,n,671,671,exact integer,0.0
+frame,control_row_weighted,k,671,671,exact integer,0.0
+frame,control_row_weighted,n-k,671,671,exact integer,0.0
+frame,control_row_weighted,R,671,671,0.1,0.0
+frame_pair,control_pair_weighted,n,275,275,exact integer,0.0
+frame_pair,control_pair_weighted,k,275,275,exact integer,0.0
+frame_pair,control_pair_weighted,n-k,275,275,exact integer,0.0
+frame_pair,control_pair_weighted,R,275,275,0.1,0.0
+frame_A2,control_on_A,n,56,56,exact integer,0.0
+frame_A2,control_on_A,k,56,56,exact integer,0.0
+frame_A2,control_on_A,n-k,56,56,exact integer,0.0
+frame_A2,control_on_A,R,56,56,0.1,0.0
+frame_A2,control_on_A,d,56,56,exact integer,0.875
+frame_A2,control_on_A,delta,56,56,0.1,0.2857142857142857
+frame_AB,control_on_AB,n,224,224,exact integer,0.0
+frame_AB,control_on_AB,k,224,224,exact integer,0.0
+frame_AB,control_on_AB,n-k,224,224,exact integer,0.0
+frame_AB,control_on_AB,R,224,224,0.1,0.0
+frame_AB,control_on_AB,d,224,224,exact integer,0.9598214285714286
+frame_AB,control_on_AB,delta,224,224,0.1,0.2946428571428571
+frame_AB,D102,n,224,39010,exact integer,0.4141682993371663
+frame_AB,D102,k,224,39010,exact integer,0.6875180814443183
+frame_AB,D102,n-k,224,39010,exact integer,0.7318929212289889
+frame_AB,D102,R,224,39010,0.1,0.3906008532610686
+frame_AB,D102,d,224,39010,exact integer,0.7109395026916175
+frame_AB,D102,delta,224,39010,0.1,0.3113663621049548
+frame_AB,D20,n,224,15019032,exact integer,0.8615383468122313
+frame_AB,D20,k,224,15019032,exact integer,0.5625595577664393
+frame_AB,D20,n-k,224,15019032,exact integer,0.799957813526198
+frame_AB,D20,R,224,15019032,0.1,0.394466950333417
+frame_AB,D20,d,224,15019032,exact integer,0.8406534955115615
+frame_AB,D20,delta,224,15019032,0.1,0.711913107981926
+frame_AB,S,n,224,1743274,exact integer,0.9999661556358898
+frame_AB,S,k,224,1743274,exact integer,0.7336176580880082
+frame_AB,S,n-k,224,1743274,exact integer,0.771193353098005
+frame_AB,S,R,224,1743274,0.1,0.5044487259112943
+frame_AB,S,d,224,1743274,exact integer,0.9594270403193729
+frame_AB,S,delta,224,1743274,0.1,0.9131352589192192
+frame_A2,S,n,56,1743274,exact integer,0.9999799228348498
+frame_A2,S,k,56,1743274,exact integer,0.8076544478951674
+frame_A2,S,n-k,56,1743274,exact integer,0.8695001474237555
+frame_A2,S,R,56,1743274,0.1,0.2881986095456841
+frame_A2,S,d,56,1743274,exact integer,0.8524149715666368
+frame_A2,S,delta,56,1743274,0.1,0.6867117971291784
+D20,S,n,15019032,1743274,exact integer,0.7115164638973767
+D20,S,k,15019032,1743274,exact integer,0.4126330730523409
+D20,S,n-k,15019032,1743274,exact integer,0.3915601638332327
+D20,S,R,15019032,1743274,0.1,0.3705288078732738
+D20,S,d,15019032,1743274,exact integer,0.5936630349934543
+D20,S,delta,15019032,1743274,0.1,0.20217867973541936

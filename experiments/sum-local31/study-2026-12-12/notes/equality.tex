@@ -1,0 +1,88 @@
+\section{A residual code at equality}\label{sec:boundary}
+The strict covering inequality can lose information. Consider an
+$[n,k]$ binary linear code $C$ with generator columns $g_1,\ldots,g_n$.
+We search for a nonzero $x\in C$ with $\wt(x)\le W$. Choose coordinate
+sets $U_i$ and integers $q_i\ge1$. Write $w_i(x)=\wt(x|_{U_i})$.
+Suppose we have examined every word with $w_i(x)<q_i$ for at least
+one $i$. The zero word is always omitted from the objective.
+The following argument is independent of how each list was generated.
+
+\begin{proposition}[Deficit identity]\label{prop:deficit}
+Choose integer multipliers $\lambda_i>0$, and an integer $b>0$ such
+that $d_j=\sum_{i:j\in U_i}\lambda_i\le b$ at every coordinate.
+For any unexamined word with weight at most $W$,
+\begin{equation}\label{eq:deficit}
+ bW-\sum_i\lambda_i q_i
+ = b(W-\wt(x))+\sum_{j=1}^n(b-d_j)x_j
+   +\sum_i\lambda_i\bigl(w_i(x)-q_i\bigr).
+\end{equation}
+All three terms on the right are nonnegative integers.
+Thus a negative left side proves completeness. If the left side is
+zero, every unexamined candidate of weight at most $W$ has weight exactly
+$W$, vanishes on $T=\{j:d_j<b\}$, and satisfies $w_i(x)=q_i$ for every $i$.
+\end{proposition}
+\begin{proof}
+Expand the right side and cancel
+$\sum_i\lambda_i w_i(x)=\sum_jd_jx_j$. Nonnegativity follows
+from the assumptions and the definition of an unexamined word.
+\end{proof}
+
+Write $g(U)=\sum_{j\in U}g_j$ over $\mathbb F_2$. The equality conditions
+imply affine equations on a message $u$ with $x=uG$,
+\begin{align}\label{eq:affine}
+ ug_j&=0 \quad (j\in T), &
+ ug(U_i)&=q_i\bmod 2, &
+ ug([n])&=W\bmod 2 .
+\end{align}
+The next proposition gives the smallest linear space containing the
+solutions of these affine equations. It makes no minimality claim for
+the set of words that meet the original \emph{integer} conditions.
+
+\begin{proposition}[Contraction at equality]\label{prop:quotient}
+Let $E$ be the span of all columns of equations with right side zero
+in~\eqref{eq:affine}, together with every difference of two columns
+whose right sides are one. If there is a right side one, let $z$ be any
+corresponding column. If $z\in E$ the system is inconsistent.
+Otherwise the linear span of its solutions is $E^\perp$, both
+when $z$ exists and when every right side is zero.
+With $s=\dim E$, represent the images $g_j+E$ in a basis of
+$\mathbb F_2^k/E$ and remove the zero columns indexed by $T$.
+The resulting generator defines a code of length $n-|T|$ and
+dimension $k-s$ containing every remaining candidate after shortening.
+Extending any of its words by zeros on $T$ gives a word of $C$
+of the same weight.
+\end{proposition}
+\begin{proof}
+The equations are equivalent to $u\in E^\perp$ and, when applicable,
+$uz=1$. This proves the inconsistency test. For $z\notin E$ the latter
+equation cuts out a nonempty affine hyperplane in $E^\perp$.
+Differences of its points span the parallel hyperplane through zero.
+One solution completes the span. The quotient columns span their
+ambient space because the original columns span $\mathbb F_2^k$.
+Each linear functional on the quotient pulls back to a functional
+vanishing on $E$, and conversely. The deleted columns are zero in
+the quotient. These facts prove all distance and lifting assertions.
+\end{proof}
+
+\paragraph{Use in the solver.}
+At equality we can raise the global lower bound to $W$ if no already
+examined nonzero word has smaller weight. Inconsistent equations or a
+zero-dimensional quotient finish the stage. Otherwise a second strict
+cover on the contracted code suffices. A lower bound from an unfinished
+second cover applies only to that subproblem. A global increase beyond
+$W$ requires its completion, or a separate valid proof.
+We only use this transition when it reduces dimension. Numerical costs
+choose among plans and never decide feasibility. In the experiments
+each projection has multiplier one. This allows us to compare the
+transition with the very same strict-cover program.
+
+\paragraph{An example.}
+Partition twelve coordinates into three sets $A,B,D$ of size four.
+Take $U_1=A\cup B$, $U_2=B\cup D$, $U_3=A\cup D$ and $b=2$.
+With $W=6$ and $q_i=4$, a missed word must have exactly two ones in
+each part, by solving the three equations for the part weights.
+If more coordinates are appended outside these sets, each extra
+coordinate must be zero in a missed word. This is the effect of
+underfilled columns. With an odd threshold the equations in
+\eqref{eq:affine} can also cut down the message dimension when no
+column is underfilled.

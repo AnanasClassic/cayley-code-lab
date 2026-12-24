@@ -1,0 +1,145 @@
+\section{Sharp lower bound without closure}\label{sec:sharp}
+The closure restriction can be removed in the low-weight regime.
+The threshold below is exact. In particular it also applies when $t$ is
+fixed and $m$ tends to infinity.
+
+\begin{theorem}[Ordered library optimum]\label{th:sharp}
+For $2\le t\le m$ let $V(m,t)$ denote~\eqref{eq:mass}. Among \emph{all}
+pairs of ordered libraries representing every $t$-subset, the minimum
+volume equals $V(m,t)$ if $m\ge 2t$ or $t=2$. For $t\ge 3$ and $m<2t$,
+there is an ordered pair of volume at most $V(m,t)-1$.
+\end{theorem}
+
+This statement concerns a representation of \emph{all} supports
+before imposing equations on them. Each distinct record in each
+library has unit cost. A large list may be streamed. The theorem does
+not measure peak memory, total arithmetic or the number of words in a
+particular code.
+
+\paragraph{Marked supports.}
+Give nonnegative mass to pairs $(S,p)$ consisting of an increasing
+$t$-tuple and a marked rank $1\le p\le t$. Require for every nonempty
+prefix $P$ and every nonempty suffix $Q$ that
+\begin{align}
+ \sum_{S\ {\rm starts\ with}\ P}\ \sum_{p\le |P|} z(S,p)&\le 1,
+ &\sum_{S\ {\rm ends\ with}\ Q}\ \sum_{p>t-|Q|} z(S,p)&\le 1.
+ \label{eq:mark}
+\end{align}
+Every ordered representation of $S$ covers its mark on one side.
+Summing~\eqref{eq:mark} over the stored records gives a lower bound
+$\sum_{S,p}z(S,p)$, even if splits are nonunique and the libraries lack
+closure. This is weak duality for a finite fractional packing problem.
+
+\paragraph{Transition classes.}
+Use the optimal closed construction of Theorem~\ref{th:closed}
+\emph{only to index the masses}. Fix one possible transition after
+rank $j$. Write $h=t-j$ and $M=m-t$. Let $i=y_j$ and $w=M-y_{j+1}$
+be the last left gap and the reversed first right gap. Set
+\[
+ L_i=\binom{j-1+i}{j-1},\qquad R_w=\binom{h-1+w}{h-1},\qquad
+ P_i=\sum_{v=0}^i L_v=\binom{j+i}{j},\quad
+ Q_w=\sum_{v=0}^w R_v=\binom{h+w}{h}.
+\]
+Take $P_{-1}=Q_{-1}=0$. Row $i$ is active if $L_i\le Q_{M-i}$,
+and column $w$ is active if $R_w<P_{M-w}$, with the last rank always
+assigned to the right. These are the tests for a left state at rank $j$
+and a right state at rank $j+1$. When $j=1$ all rows qualify. When
+$h=1$ all columns qualify and $R_w\le P_{M-w}$.
+For active indices with $i+w\le M$, every one of $L_i$ possible
+prefixes can be joined to every one of $R_w$ suffixes. This gives
+$L_iR_w$ distinct supports with transition $j$.
+
+\begin{lemma}[An explicit allocation]\label{lem:allocate}
+If $M\ge j+h$, the active cells admit nonnegative numbers $r_{iw},c_{iw}$
+such that
+\[
+ \sum_w r_{iw}=L_i,\qquad \sum_i c_{iw}=R_w,\qquad
+ r_{iw}+c_{iw}\le\min(L_i,R_w).
+\]
+Row and column equalities apply to active indices. The entries vanish
+off the active cells with $i+w\le M$.
+\end{lemma}
+\begin{proof}
+Use the rectangle $0\le i\le h$, $0\le w\le j$. Every cell is allowed.
+Indeed,
+\[
+ P_{h-1}=R_j,\quad Q_{j-1}=L_h,\quad
+ P_h=Q_j=L_h+R_j
+\]
+by the binomial identities above. Monotonicity and $M\ge j+h$ give
+activity. Suppose $L_h\ge R_j$. On the rectangle take the following
+entries, with all unspecified entries zero.
+\begin{align*}
+ r_{hw}&=R_w &&(w<j), & c_{hj}&=R_j,\\
+ r_{ij}&=L_i &&(i<h), & c_{iw}&=L_iR_w/R_j &&(i<h,\ w<j).
+\end{align*}
+The identities give the required sums. For $i<h$ we have
+$L_i\le P_{h-1}=R_j$, and for $w<j$ we have $R_w\le R_j\le L_h$.
+These inequalities give both cell capacity bounds. If $L_h<R_j$,
+transpose the construction.
+
+For each additional active row $i>h$, allocate to successive columns
+from $0$ upwards, giving
+\[
+ r_{iw}=\min\{R_w,(L_i-Q_{w-1})_+\}.
+\]
+This finishes by $w=M-i$ since $Q_{M-i}\ge L_i$. For each additional
+active column $w>j$ take, symmetrically,
+$c_{iw}=\min\{L_i,(R_w-P_{i-1})_+\}$. It finishes by $i=M-w$.
+The capacity of each allocation by itself is at most $\min(L_i,R_w)$.
+
+Only cells with $i>h$ and $w>j$ could receive both extra allocations.
+In such cells
+\[
+ P_{i-1}Q_{w-1}
+  =\frac{i}{j}L_i\frac{w}{h}R_w>L_iR_w .
+\]
+A positive row allocation implies $L_i>Q_{w-1}$, hence $P_{i-1}>R_w$.
+Thus the column receives no conflicting allocation there. It is also
+active, since $P_{M-w}\ge P_i>R_w$. The same argument with the roles
+reversed proves that an extra column only uses active rows. No extra
+allocation enters the original rectangle.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:sharp}]
+Assume $m\ge 2t$, so $M\ge j+h$ at every transition.
+For every cell of Lemma~\ref{lem:allocate}, give \emph{each} of the
+$L_iR_w$ supports mass $r_{iw}/(L_iR_w)$ with mark $j$ and
+$c_{iw}/(L_iR_w)$ with mark $j+1$. Every support has exactly one
+transition. The total mass at split $j$ is the number of left records
+of length $j$ plus the number of right records of length $t-j$ in the
+closed construction. Its sum over $j$ is $V(m,t)$.
+
+To check a prefix of length $d$, first suppose its last state is on the
+left. All extensions split at $j\ge d$. A mark at most $d$ can only
+be a row mark at $j=d$. Its total mass is
+$\sum_w R_w r_{iw}/(L_iR_w)=1$. If its last state is on the right,
+the prefix already determines the transition $j<d$, the cell $(i,w)$
+and the left record through rank $j$. There are at most $R_w$ extensions.
+Their total mass is at most $(r_{iw}+c_{iw})/L_i\le 1$.
+For a suffix starting at rank $d$ on the right, a covered mark can
+only be a column mark at split $d-1$ and its mass sums to one.
+A suffix starting on the left determines the transition and the right
+record. At most $L_i$ extensions contribute, so their mass is at most
+$(r_{iw}+c_{iw})/R_w\le 1$. This proves~\eqref{eq:mark}. The upper
+bound is Theorem~\ref{th:closed}. For $t=2$ the only split is forced,
+regardless of $m$.
+
+Finally let $t\ge 3$ and $M<t$. Assign \emph{all} second-rank states
+to the left and keep the other assignments. The states of any support
+still change sides exactly once, now after at least two positions.
+Omit every singleton left record, saving $M+1$. At rank two write
+$y=M-w$. For $w\ge 1$ one has
+$A_{2,y}=M-w+1\le M\le t-1\le\binom{t-2+w}{t-2}=B_{2,y}$.
+Only $w=0$ can incur an increase, from $1$ to $M+1$.
+The net saving is at least one record.
+\end{proof}
+
+\paragraph{A consequence for a coding algorithm.}
+The ordered rule uses the smallest possible number of distinct records
+even against an adversary who may choose an arbitrary split for every
+support separately, provided $2t\le m$ and the representation has the
+specified ordered form. In particular, for the projection layers used
+in our fixed-window experiment, this is an exact comparison independent
+of any instruction set. The throughput of particular implementations
+must still be measured.

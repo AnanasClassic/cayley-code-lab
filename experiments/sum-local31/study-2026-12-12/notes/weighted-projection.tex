@@ -1,0 +1,107 @@
+\section{Searching near the coordinates at risk}
+\label{sec:complement}
+
+Fixing representatives in the information set can exclude exactly
+the word that matters. Suppose for example that $a>4$ independent
+classes all have value one on a particular light codeword. If their
+representatives are fixed in every information set, this word cannot
+occur in any of the order-two to order-four lists. An initial
+candidate before locking and a subsequent search with a different
+rule are separate chances.
+
+Let $T$ be a set of original coordinates, such as the union of all
+classes of size at least two, and $U$ its complement. The additional
+phase below searches for words near $T$. The algebra applies
+to every matrix and every $T$. Write $s=\operatorname{rk}H_T$,
+$b=|T|-s$. By permuting columns within $T$ and applying invertible
+row operations to $H$ one obtains, after removing zero rows,
+\[
+ \left(\begin{array}{cc|c}
+       I_s & D & B\\
+       0   & 0 & Q
+ \end{array}\right).
+\]
+Here the last block of columns is $U$. Every codeword has the
+unique representation
+\begin{equation}\label{eq:projection}
+                 (Dz+By,\ z,\ y),\qquad Qy=0,\quad
+                       z\in\FF_2^b .
+\end{equation}
+This is just elimination. It identifies the code shortened to $T$
+as the case $y=0$ and the code punctured on $T$ as $\ker Q$.
+The two dimensions are $b$ and $k-b$ respectively. Even a
+perfect search in the shortened code can miss a word with one
+nonzero coordinate outside $T$.
+
+\begin{proposition}[Exact first four projected layers]\label{prop:guard}
+Let $m=|U|$, and let $P_d$ count words of weight $d$ in $\ker Q$
+for $0\le d\le4$, including $P_0=1$.
+After elimination, all original nonzero words of projected weight
+at most four can be enumerated with $O(m^2)$ records and
+\[
+              2^b\sum_{d=0}^4 P_d-1
+\]
+full word visits. With exact column sums as keys, sorting and
+matching require $O(m^2\log(m+2)+\sum_{d=0}^4 P_d)$ key operations
+in addition to the output work.
+\end{proposition}
+\begin{proof}
+Write $q_i$ for the columns of $Q$. Zero columns and pairs of equal
+columns give projected weights one and two. Make a list of the
+$\binom m2$ pairs $i<j$ keyed by $q_i+q_j$. A singleton and a pair
+of the same key give a triple if the singleton precedes both members
+of the pair. Two pairs of the same key give a quadruple if both
+members of the first precede both members of the second. These
+are unique ordered decompositions. Visit $y=0$ once. For each
+projected support, vary $z$ in Gray order in \eqref{eq:projection}
+and omit only the all-zero word.
+
+For the operation bound, sort pairs by key and first index within
+each key. For any singleton or pair on the left, binary search
+for the suffix of its key with first index larger than the last
+index on the left. Iterating over this suffix costs one operation
+per output in the key model. Each lift or XOR of long binary vectors
+has its own length-dependent cost.
+\end{proof}
+
+\paragraph{Finite implementation.}
+For small radius, the implementation sorts by a 64-bit linear
+fingerprint and verifies the entire sum in every matched group.
+It tests the index order directly. Collisions and large groups
+can make this version slower than the sorted-suffix bound.
+It checks all reported words against the input $H$. A complete
+flag for the restricted enumeration requires that neither the time limit
+nor the work limits interrupted it. The implementation uses at
+most one million full visits and skips enumeration if $b>24$.
+A completed flag certifies the local minimum on these layers.
+If that minimum is $d_0$ (infinite for an empty set), the global
+distance is at least $\min(d_0,5)$ because every missing word has
+at least five ones outside $T$.
+
+For the remaining budget we use random information sets of $\ker Q$.
+With one or two active information coordinates we test an inexpensive
+necessary condition for projected weight at most 16. The sum of
+the information weight and the number of ones on at most 64 residual
+positions must be at most 16. Above that bound the same test can
+still pass. Each candidate is scored after lifting, with all $2^b$
+translations when $b\le3$ and one lift otherwise. The method is
+heuristic beyond the completed projected layers. A random set
+of the same size as $T$ and a run on the full code provide controls
+for the benefit of targeting the repeated coordinates.
+
+\paragraph{Extension to local checks.}
+For any set $F_0$ of independent columns of $G$, let $D$ be its
+closure, the set of all columns in their span, including the zero
+columns. The map from the code to its restriction on $D$ has rank
+$|F_0|$ and its kernel has dimension $k-|F_0|$. In a systematic
+generator containing $F_0$ in its information set, a coordinate
+belongs to $D$ precisely when it vanishes on all generator rows
+outside $F_0$. This gives a direct test of the closure, independent
+of a particular completion to a basis. Exchanging a free position
+outside $F_0$ with a residual column on which that row is one
+preserves the closure. A search can therefore keep $F_0$ fixed,
+sample only the changing residual positions for the filters,
+and allow a prescribed fraction of the $F_0$ rows in the lists.
+Omitting every such row is shortening. Keeping every row allows
+the entire code at the linear-algebra level, subject to the search
+order cap. The two endpoints serve as controls for partial shortening.

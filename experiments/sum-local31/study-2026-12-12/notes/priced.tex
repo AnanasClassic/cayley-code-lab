@@ -1,0 +1,103 @@
+\section{Choosing splits for a finite machine}\label{sec:price}
+
+The minimum number of records is a useful reference value, but a
+record inserted at a random address may cost more than a record
+consumed immediately. We now allow a different price for each kind of
+operation. The optimization will be exact for the specified prices.
+Prediction of elapsed time is a separate empirical question.
+
+\paragraph{Counting compatible pairs.}
+For a support $S$, write $y_j(S)$ for its gap of rank $j$. For
+$0\le x\le M+1$, set
+\[
+ N_j(x)=\#\{S:y_j(S)<x\}=
+     \sum_{z=0}^{x-1} A_{j,z}B_{j,z}.
+\]
+Take thresholds $b_1=M+1\ge b_2\ge\cdots\ge b_t=0$. On a transition
+$j$ with $x=b_j$, $y=b_{j+1}$, the number of compatible pairs
+\emph{before} testing their linear labels is precisely
+\begin{equation}\label{eq:pairs}
+             N_j(x)-N_{j+1}(y).
+\end{equation}
+In fact the event $y_{j+1}(S)<y$ implies $y_j(S)<x$. The difference of
+the two events is equivalent to the claimed transition, and each set
+in the difference has exactly one such pair. The counts telescope to
+$\binom mt$ irrespective of the thresholds.
+
+If $x=0$ or $y=M+1$, the transition is impossible. We omit the
+entire merge at that rank. This can remove records required solely by
+closure. At each remaining rank one may either store the left list
+or reverse the order and store the right one. Consider any finite
+number $s$ of choices per rank, called modes. Allow arbitrary prices
+of the form
+\begin{equation}\label{eq:cost}
+ f_{jh}(x)+g_{jh}(y)+
+ \gamma_{jh}\bigl(N_j(x)-N_{j+1}(y)\bigr),\qquad 1\le h\le s.
+\end{equation}
+Infinite values of $f$ or $g$ forbid a choice. For example, a mode
+can require a left table with
+$2^e\le\binom{j+x-1}{j}<2^{e+1}$ and cap its size by the memory budget.
+It can use different per-record prices for insertion and streaming,
+and a separate cost for comparing matching labels.
+
+\begin{proposition}[Minimum predicted time]\label{prop:dp}
+Given constant-time price queries, a cheapest monotone threshold
+vector and its modes can be found in $O(st(M+1))$ operations with
+$O(t(M+1))$ working storage. Infeasibility can be detected in the
+same bounds. The claim uses a unit-cost arithmetic model.
+\end{proposition}
+\begin{proof}
+Compute the tables $N_j$ by running sums, generating their binomial
+factors along each row by the consecutive ratio formula. Start with
+$D_1(M+1)=0$ and all other costs infinite. For each rank and mode,
+compute in decreasing $y\le M$ the suffix minima
+\[
+ T_h(y)=\min_{x\ge\max(1,y)}
+       \{D_j(x)+f_{jh}(x)+\gamma_{jh}N_j(x)\}.
+\]
+Update $D_{j+1}(y)$ by minimizing
+$T_h(y)+g_{jh}(y)-\gamma_{jh}N_{j+1}(y)$ over modes. Also carry
+$D_j(0)$ to state zero and $D_j(M+1)$ to state $M+1$ at zero cost.
+These are exactly the two skipped edges. The recurrence tests all
+feasible transitions by~\eqref{eq:cost}. Store the predecessor and the
+chosen mode at each winning state. Backtracking from $D_t(0)$ gives the
+result. Processing one mode at a time gives the claimed storage bound.
+\end{proof}
+
+\paragraph{Labels and multiplicities.}
+The table keys are the columns of a parity check of a puncturing of
+the code to $m$ positions. Let $s_0$ denote the dimension of that
+puncturing and $c=m-s_0$. An initial estimate for the number of
+weight-$t$ supports passing the check is $2^{-c}\binom mt$, doubled
+for an even layer if the punctured code is even. For some matrices the
+estimate is poor by orders of magnitude.
+
+To take exact coordinate equalities into account, discard zero columns
+of a \emph{generator} of the puncturing, and collapse each group of
+identical nonzero columns to one coordinate of multiplicity $w_i$.
+Let $a$ be the number of groups. This operation preserves dimension.
+If the original puncturing is even and some multiplicity is odd, set
+$\eta=1$, and otherwise set $\eta=0$. For $t>0$ not excluded by parity
+we use
+\begin{equation}\label{eq:predict}
+ \widehat A_t=
+ 2^{-(a-s_0-\eta)}
+ [z^t]\prod_{i=1}^{a}(1+z^{w_i}).
+\end{equation}
+Indeed, every resulting assignment has weight
+$\sum_i w_i u_i$, and the known parity equation is independent of
+the coordinate equalities exactly when $\eta=1$. The coefficient
+counts all eligible assignments before the residual constraints.
+It gives an upper bound on the actual count. The factor outside
+assumes uniform acceptance by the residual equations. It is exact
+when no residual constraints remain. For comparison, a uniformly
+chosen $s_0$-subspace of the $(a-\eta)$-dimensional ambient space
+would give the slightly smaller nonzero acceptance probability
+$(2^{s_0}-1)/(2^{a-\eta}-1)$ if $s_0>0$. The collapse itself
+can bias that random model.
+
+We use $\widehat A_t/\binom mt$ as a common estimate of the success
+probability of a compatible pair at each rank. Even with the exact
+total count, transitions may have different probabilities. Neither
+the count estimate nor the time prediction can delete supports.
+The output of the optimization is always checked for feasibility.

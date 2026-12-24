@@ -1,0 +1,170 @@
+\section{An observable bound with an unknown target dimension}
+\label{sec:rule}
+Let $T_D=\{x\in C:1\le\wt(x)\le D\}$ and $V_D=\Span(T_D)$.
+Write $s=\dim V_D$. A pilot of any kind provides a subspace
+$W_0\subseteq V_D$ spanned by verified words from $T_D$.
+An empty pilot is allowed. At round $t$ let $W_t$ be the
+span obtained by retaining all rank gains. Write $R_t=\dim W_t$
+and $G_t=s-R_t$. The only random objects are the search history
+and any external interruptions. All conditional statements include
+the entire available past $\mathcal F_{t-1}$, the input and the pilot.
+
+\begin{theorem}[Observable rank rule]\label{th:rank}
+In each round let $W_t^\star$ be the result of a virtual complete
+search starting at $W_{t-1}$. Suppose that for each $x\in T_D$
+\[
+       \Prob(x\in W_t^\star\mid\mathcal F_{t-1})\ \ge\ p_t
+\]
+for a predictable $p_t\in[0,1]$. The actual result satisfies
+$W_{t-1}\subseteq W_t\subseteq V_D$. When a completion indicator
+$I_t$ equals one, require $W_t^\star\subseteq W_t$.
+Choose $\lambda_t\in[0,1]$ before the round. Put
+\[
+  B_t=\prod_{j=1}^t
+     \frac{1-\lambda_j p_j}{1-\lambda_j+\lambda_j I_j},
+  \qquad B_0=1.
+\]
+For $0<\alpha<1$, the probability of \emph{ever} observing
+\begin{equation}
+  (1+R_t-R_0)\,B_t\le\alpha
+            \qquad\text{while}\qquad R_t<s
+  \label{eq:rank-cross}
+\end{equation}
+is at most $\alpha$. A completed round of probability one
+certifies full recovery. An interruption at stake one disables
+the product for all subsequent rounds. For the indeterminate
+case $p_t=\lambda_t=1$, use the deterministic conclusion if
+complete and disable the product otherwise.
+\end{theorem}
+
+\begin{proof}
+Condition on the past, and suppose $G_{t-1}=g>0$. Extend a basis
+of $W_{t-1}$ to one for $V_D$ by $g$ members of $T_D$.
+This choice exists by the definition of $V_D$ and is needed
+only for the proof. If $l$ of these members belong to the virtual
+result then its dimension increased by at least $l$. Thus with
+$G_t^\star=s-\dim W_t^\star$ we have
+\[
+          \Exp(G_t^\star\mid\mathcal F_{t-1})\le(1-p_t)G_{t-1}.
+\]
+Linearity of expectation suffices, even if the discoveries are
+strongly dependent. The inequality also holds at $g=0$.
+Pathwise, for $\lambda=\lambda_t$,
+\[
+ G_t(1-\lambda+\lambda I_t)
+ \le (1-\lambda)G_{t-1}+\lambda G_t^\star.
+\]
+The right hand side dominates on interruption by monotonicity,
+and on completion by the assumption on the spans. Its conditional
+mean is at most $(1-\lambda p_t)G_{t-1}$.
+
+Conditional on $G_0>0$, the process $M_t=G_t/(G_0 B_t)$ is
+therefore a nonnegative supermartingale starting at one. Use zero
+after a disabled product or certain completion. On $G_t\ge1$,
+\[
+       \frac{G_t}{G_0}=\frac{G_t}{G_t+R_t-R_0}
+                      \ge\frac{1}{1+R_t-R_0}.
+\]
+At a false crossing $M_t\ge1/\alpha$. Stopping at its first
+crossing or at a finite horizon gives probability at most $\alpha$,
+and increasing the horizon proves the claim of validity over time.
+If $G_0=0$ there is no false crossing.
+\end{proof}
+
+\paragraph{Implementation.}
+If rounds always finish, take $\lambda=1$ and
+$B_t=\prod_{j\le t}(1-p_j)$. The usual upper bound on the initial
+deficit, $\dim C-R_0$, gives the more conservative test
+$(\dim C-R_0)B_t\le\alpha$. When the true span is small, this
+replacement can be expensive. At rank $\dim C$ the final
+threshold is settled by linear algebra. A richer initial pilot
+can change the cost of the criterion as well as of the rounds.
+One may start the process after any pilot measurable from past
+draws. Trying many pilots retrospectively and using the first
+favorable test would require separate error accounting.
+
+\begin{proposition}[Sharpness]\label{prop:sharp}
+For each $1\le s\le n$ let $C$ be the coordinate space on the
+first $s$ positions, $D=1$, and the pilot know the first $r<s$
+unit vectors. In each round draw one uniform position and reveal
+all short words zero there. With full stakes and independent draws,
+for any positive integer $t$ with $\alpha=(s-r)/n^t<1$,
+the probability of a false crossing by time $t$ is exactly $\alpha$.
+\end{proposition}
+\begin{proof}
+A word is revealed with probability $1-1/n$. At any positive
+time $j$, the only way to be incomplete is to have drawn the same
+one of the $s-r$ unknown coordinates in all $j$ rounds. Then the
+observed rank is $s-1$, and the test statistic is $(s-r)/n^j$.
+The $s-r$ failing sequences of length $t$ are disjoint.
+\end{proof}
+
+\paragraph{Failure of deleting interrupted rounds.}
+Place a single unit vector at the first of two positions. Sample
+one position as in Proposition~\ref{prop:sharp}, and interrupt the
+round precisely when it would discover the vector, withholding the
+hit. Every retained round is a miss. With $\alpha=1/4$, deleting
+interruptions gives a false crossing once there have been two
+retained rounds. In eight rounds the probability is
+$1-(1+8)/256=247/256$. With $\lambda=3/4$, the inverse factors
+are $5/8$ on completion and $5/2$ on interruption. Enumerating
+all 256 sequences gives 44 false crossings, a probability of
+$11/64$. The stake is chosen before observing completion.
+
+\subsection{Two different targets}
+
+\begin{corollary}[All cutoffs in a fixed range]\label{cor:profile}
+Suppose every round meets the same assumptions at each cutoff
+$1,\ldots,D$, with a common lower bound $p_t$ and a common
+completion indicator. Let $R_t(u)$ be the observed rank at cutoff
+$u$. In~\eqref{eq:rank-cross} replace the rank by
+$A_t=\sum_{u=1}^D R_t(u)$. This controls the probability of a
+premature claim that all $D$ spans are complete by $\alpha$.
+\end{corollary}
+\begin{proof}
+Apply the conditional contraction inequality to each deficit and
+sum. A positive total deficit is at least one.
+\end{proof}
+
+For the profile, keep a basis selected in nondecreasing order
+of actual word weight, breaking ties by arrival time. A basis
+element of weight $w$ contributes $D+1-w$ to the sum. In online
+elimination the lower-cost row wins a pivot, while the other
+continues after adding the pivot row. This is equivalent to
+eliminating the rows in sorted order. At each pivot the earliest
+row in that order is retained, and the same invariant applies
+to the rows passed on to subsequent pivots. A rank of $\dim C$
+at $D$ alone cannot settle the smaller cutoffs.
+
+\begin{theorem}[Minimum distance]\label{th:min}
+Suppose full rounds enumerate actual words through weight $D$.
+Let $p_t(u)$ be a predictable nonincreasing lower bound on
+the conditional inclusion probability of each particular word of
+weight $u\le D$. Let $B_t(u)$ use this probability in
+Theorem~\ref{th:rank}. A verified incumbent has weight $U_t$,
+taken as $n+1$ before the first hit. Whenever $1\le u\le D$,
+$u<U_t$ and $B_t(u)\le\alpha$, report $d(C)>u$.
+The probability that \emph{any} such report, at any time and
+for any choice of $u$, is false is at most $\alpha$.
+\end{theorem}
+\begin{proof}
+If $d=d(C)>D$ there is no possible error. Otherwise fix one
+minimum word, independently of the draws. The indicator that this
+particular word has not yet been encountered contracts in
+conditional mean by the factor $1-p_t(d)$ in the virtual search.
+The interruption proof applies unchanged to this indicator.
+A false report would have $d\le u<U_t$, so the indicator still
+equals one, while $B_t(d)\le B_t(u)\le\alpha$. This is a crossing
+for the single fixed word. The conclusion also follows directly by
+tracking the event that no minimum word has been seen.
+\end{proof}
+
+\paragraph{Interpretation.}
+A lower confidence endpoint can increase as the search proceeds.
+Once it equals a verified upper bound the randomized procedure can
+stop. The guarantee concerns the chance of any false report over
+search draws, conditional on the fixed input. It is not a posterior
+probability of correctness, a simultaneous guarantee for many
+inputs, or a deterministic certificate. Reporting independent
+claims about the minimum and the span from one search requires
+error allocation if a joint level is desired.

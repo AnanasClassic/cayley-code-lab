@@ -1,0 +1,61 @@
+\input{style}
+\renewcommand{\docname}{Search and certification in random subcodes}
+\renewcommand{\docsection}{Time, space and weight}
+\hypersetup{pdftitle={Search and certification in random subcodes of a local product}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\G}{\mathcal G}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\V}{\mathcal V}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\Lcal}{\mathcal L}
+\newcommand{\Tcal}{\mathcal T}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\lgm}{\log_2}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ind}{\boldsymbol 1}
+\newcommand{\hint}{\mathsf{Hit}}
+\newcommand{\pint}{\mathsf{Cover}}
+\newcommand{\vol}{\mathsf{Vol}}
+\newcommand{\pos}[1]{[#1]_+}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace INFORMATION THEORY}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+Search and certification in random\\subcodes of a local product}
+{Sharp weight--time and time--space exponents for projection and two-list enumeration}
+
+\noindent\textbf{Abstract.}
+A uniform binary subcode of a product of fixed inner codes has a typical minimum distance. Consider searches that prescribe linear measurements, enumerate selected measurement outputs by two lists, and check all codeword extensions of these outputs. We charge every explicit list entry and every nonzero extension. The measurements can mix arbitrary sites. Within this model we determine the best asymptotic weight at every time exponent and every storage exponent. A finite-dimensional convex program suffices. The construction uses only measurements within individual sites. When time is subexponential, the answer is half the minimum total support of local unmeasured subspaces subject to a rank constraint.
+
+\medskip
+\noindent We distinguish finding a minimum word with high probability from certifying it by covering the entire lighter ambient ball. The corresponding sharp exponents admit a common entropy dual. For binary repetition groups of at least two different lengths the covering exponent is strictly larger for \emph{every} nontrivial outer rate and every storage budget. For one common length the exponents agree.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Repetitions & Physical rate & Minimum$/n$ & Find & Certify by cover\\
+\midrule
+All once & $1/2$ & 0.110028 & 0.115152 & 0.115152\\
+Half once, half twice & $1/3$ & 0.098590 & 0.063120 & 0.071226\\
+Half once, half five times & $1/6$ & 0.063376 & 0.014613 & 0.026167\\
+Half once, half nine times & $1/10$ & 0.041938 & 0.004535 & 0.011660\\
+\bottomrule
+\end{tabular}
+\caption{Outer rate $1/2$, unrestricted list storage. Exponents are per physical bit, so a displayed value $e$ denotes $2^{en+o(n)}$ work. Rows concern different ensembles. Compare the last two columns within a row. Intervals in the supplement certify the rounding.}
+\end{table}
+
+\paragraph{Scope.}
+Schedules are fixed independently of the random subcode up to a subexponential menu. Each completed plan is charged in full. An ambient cover is one particular certification scheme. No lower bound on unrestricted distance algorithms, adaptive search or multi-list procedures is asserted. The results are proposed for review.
+\input{lifts-model}
+\input{lifts-converse}
+\input{lifts-achieve}
+\input{lifts-frontier}
+\input{lifts-dual}
+\input{lifts-gap}
+\input{lifts-evidence}
+\end{document}

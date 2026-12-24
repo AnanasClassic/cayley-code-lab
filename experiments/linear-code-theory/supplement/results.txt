@@ -1,0 +1,19 @@
+delta=0.110027864438 E0=0.119865375401
+expanded=0 s=0.033172549036 mu=0.016586274518 p=0.009228767852 E=0.115467864491 derivative=+0
+expanded=1 s=0.033172549036 mu=0.016586274518 p=0.009080965911 E=0.115193082328 derivative=-0.02131
+expanded=1 s=0.037081213089 mu=0.018540606544 p=0.010421829486 E=0.115151664688 derivative=+0
+direct minimum expanded=0: s=0.033172551
+direct minimum expanded=1: s=0.037081213
+adaptive, 256 matrices: true first hit=24/256 <= dropped-rank mass=7/16, total mass=15/16
+strict descents, 4096 systematic blocks, paths from 1 to 3 info bits=36
+first-change rank checks: 3840
+expanded quotient, distinct nonzero residual columns up to order: 645120/1290240
+pairs 120 win/tie/loss [83, 9, 28]
+Linear weight, %, capped time 428.975 19.5221 0.913869
+Sisyphus weight, %, capped time 431.6 19.713787 1.668601
+pairs 30 win/tie/loss [18, 2, 10]
+Linear weight, %, capped time 890.1 21.816176 1.389434
+Sisyphus weight, %, capped time 893.9 21.909314 1.384061
+pairs 6 win/tie/loss [2, 2, 2]
+Linear weight, %, capped time 888 21.764706 0.510255
+Sisyphus weight, %, capped time 892.333333 21.870915 0.745079

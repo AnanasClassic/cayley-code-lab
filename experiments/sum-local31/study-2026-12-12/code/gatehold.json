@@ -1,0 +1,5330 @@
+[
+  {
+    "id": "gatehold00000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073205,
+    "params": {},
+    "sha": "83e0ec4f5c9cc638a02372a679c86a71c0ecadf2c1bf0ceed9add3256969553e",
+    "rref": "a1e300c790bcd505201f1dfc0ff9e8bf539088639adc00fb60523c9a3770b21b"
+  },
+  {
+    "id": "gatehold00001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073206,
+    "params": {},
+    "sha": "fe85746436403c0cb93ee2cd8bfe343a656428d18a8ac17ddf980043bbc1fcfc",
+    "rref": "197febdcc5c7b53eec03d147a2ab94f3bea020afb3bb378975f8a8ce67aeeeb2"
+  },
+  {
+    "id": "gatehold00002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073207,
+    "params": {},
+    "sha": "6a95392b3e088f2d7306dfb0183f09651ccc9c8ceb8fed9f67bf0465133f738f",
+    "rref": "8a42eb10f565652331722eb1309b414051a3eefa8bfcc66437d5c5daa3eaf741"
+  },
+  {
+    "id": "gatehold00003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073208,
+    "params": {},
+    "sha": "6aa2ce3a716094a653e5f76ee535ab4e10e7b88bf972655c285e5b85a46e827b",
+    "rref": "5c13b99142105ebd5bfe4efafd4b1a26a3b46bb36bbb39f76bab06010b64350b"
+  },
+  {
+    "id": "gatehold00004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073209,
+    "params": {},
+    "sha": "f6188a0ae8f3125553203fc804889662f22f723a170fb83f5972ca344b5ce378",
+    "rref": "6fbb8d3f451d4944e4b9cae9f4c86f656812c6cd891cf87a043bf8412f308a87"
+  },
+  {
+    "id": "gatehold00005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073210,
+    "params": {},
+    "sha": "7a50c6f04472119fc42a6ed5ffc79f9040846046545ae1b5c388a6b043150f84",
+    "rref": "d0bce7933f44f931dd4cba0861e8bfbd290831297d52fc22f42b4ed08ddd8e98"
+  },
+  {
+    "id": "gatehold00006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073211,
+    "params": {},
+    "sha": "a3165046239d0a467002cd7473fde77ed358219f7c11d516f5e5c07fc4f11298",
+    "rref": "29a23114e5fef719df974e1facc26d4b641c37888b8f9fbbe43652db9b00d5fb"
+  },
+  {
+    "id": "gatehold00007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073212,
+    "params": {},
+    "sha": "4b34ab66f1e2799b2304482898996ddf70ac30bc876cc283f5808f75c27ce86f",
+    "rref": "bbfcc447d73c36c03223efc22621bec0beb1fc5eef5b3558c1de8fb319fc8548"
+  },
+  {
+    "id": "gatehold00008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073213,
+    "params": {},
+    "sha": "864627b85c0ece9e36d7e42a71403c2d526bfe5ee06218531d742d772ae3a393",
+    "rref": "0b66d6b4725e50b2fc315d9247d7bae935bdf77f77df525e27342d6c5885eb4d"
+  },
+  {
+    "id": "gatehold00009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073214,
+    "params": {},
+    "sha": "af0ef0a792c126d2f9134e1c346ad73240848389c0140587b5d6c9346749b868",
+    "rref": "bbd2ed2b0d2f2250df792dfca3d5c1b912e7ac7a795b876bc2a9628051550abe"
+  },
+  {
+    "id": "gatehold00010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073215,
+    "params": {},
+    "sha": "242b5e12a312bc82b349330bc404077ad29cb4cb17b977bfc20b2d63aaea1e16",
+    "rref": "69d0e205554efdc47cd60bd7ce821c2e608fe1b925c0596a18518b01c1ccf954"
+  },
+  {
+    "id": "gatehold00011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073216,
+    "params": {},
+    "sha": "d1ba9ee247721affa90214beaacfd645c34544fef6e0a00aec3e4c704db37e91",
+    "rref": "7e4c0c49e4b8e1ecbe790802192f4155e1baa6c1af748088a6853302f31cec4d"
+  },
+  {
+    "id": "gatehold00012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073217,
+    "params": {},
+    "sha": "3010b93c79ca39b93fcca9500e83816b6edb5d51b2d5c3f58881ae0ffb3f0b02",
+    "rref": "2f20bd3d8db6f7aea9f612baaae0766baab5cb238949e2cb61d208ae95d1d546"
+  },
+  {
+    "id": "gatehold00013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073218,
+    "params": {},
+    "sha": "723f123ed6ab81ae9e415eeaeef6cdfc46fa1411e25a43545cf243d126bde6ad",
+    "rref": "1cc8fbd075b8c1dcf82320db653d57401d74c170fd7eabf8490ddd09a89f219e"
+  },
+  {
+    "id": "gatehold00014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073219,
+    "params": {},
+    "sha": "a8429eee0efa3251a9feb7c652a9778a8aa9248d2a6e8c1b5f020c7187d739d3",
+    "rref": "6bbbde1010693a815643e54f0d3bf28a305efb6c1535f46437cdb926d44bdb4a"
+  },
+  {
+    "id": "gatehold00015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073220,
+    "params": {},
+    "sha": "d78631f16c56a1ed30a251adcc668fdac79affecebad469d6b2d21a87d657510",
+    "rref": "f93ee4232d92261820799761dba2d1c929556d21ca90078761e74c32ed7205e5"
+  },
+  {
+    "id": "gatehold00016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073221,
+    "params": {},
+    "sha": "b578ef3010c0fc350fa1f9cdbe07a1a5a7595c1236c0137dea59f9e699c75633",
+    "rref": "4ff1e5535f862d9ae2f42afc5ae7c5cabfd34f6d5a1286bcc8a1f76f1afd2574"
+  },
+  {
+    "id": "gatehold00017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073222,
+    "params": {},
+    "sha": "c4f09d24f0fc75e2d24f3729d02e623c403a8e4ed6f648130fd171f7ef8c5acf",
+    "rref": "4851e984a7f72f35d7e8157f0db8aa6fe3ae52dac8477c82854093c7fa48c90f"
+  },
+  {
+    "id": "gatehold00018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073223,
+    "params": {},
+    "sha": "dac4b43d53cd937d056cbd2b982e30e8c6b88026cfcd07fb4e5e2bbf343205d7",
+    "rref": "77c4eb42a88f28bcea507b1c0dc3c54455bbe7a2f999309111d5e817bb027aab"
+  },
+  {
+    "id": "gatehold00019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073224,
+    "params": {},
+    "sha": "12d3a6412706085e6eb48bc407cea3f79e2d5a575f50eebbe271394101ecd13b",
+    "rref": "a9d3ce8bf8315098fe1463d9e53bb2149105b4ca98df77a9d43c95e321ffe552"
+  },
+  {
+    "id": "gatehold00020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073225,
+    "params": {},
+    "sha": "5ae2f200a746487400386277ede96fb8ba513115dbca2ab1eba3b4c038fa0c6e",
+    "rref": "582ac126d9dc408e495b8a9932c80a8f52e2cf9516ceda28cbe4398d80451d5e"
+  },
+  {
+    "id": "gatehold00021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073226,
+    "params": {},
+    "sha": "a3092e5424ad02a2824a1c7ef8451ca597d4cb636e3909777b83f59b0e4f591d",
+    "rref": "2acf46836d229883f14e8576533c8f6356c6043bcff9bb18c8f4daf93ab6efda"
+  },
+  {
+    "id": "gatehold00022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073227,
+    "params": {},
+    "sha": "194dfd69f11f915fc6a7564feb81105f07adf0b2895325156763a71b18f242be",
+    "rref": "3d21e3271649bcd6cde31957ab64e62945acb7520674ab6812df8ab063e71e1e"
+  },
+  {
+    "id": "gatehold00023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "dense",
+    "seed": 616073228,
+    "params": {},
+    "sha": "0400eef8b630d4f656feb0ed32c0250692c3715b5c3cda60954c51965ab605a4",
+    "rref": "089859da9190dbd2a61e04ca5c95dda131295fd8a98fab726e3e840e2b319144"
+  },
+  {
+    "id": "gatehold01000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074205,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "316db8e1b6d9d45dc88f671ac8c9fc35c4f3358f02b3afba72ae4877ff8bc578",
+    "rref": "6537f0f04c1c8b4f2c2e4d194770a4f3de68e70cb4e8e85b82525185db1cc98a"
+  },
+  {
+    "id": "gatehold01001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074206,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "2e7e911eb0117968c50b8abba6cdc1becf75aa3ada3ea7e0fa95ace49fd64e74",
+    "rref": "ff91325d4f48f5d048129a0521e0f5f8148acd4d05544879ef8599c0e0e59c47"
+  },
+  {
+    "id": "gatehold01002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074207,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e7c1a95a973d7a130b5bd04f46a830ee07b4c4fd272e0964be354e3ca7a97071",
+    "rref": "0ad5769813639b2cb529cb6f4b22cd2fc817bd82e85cbdb24ca870d87333900f"
+  },
+  {
+    "id": "gatehold01003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074208,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "8e51254d7eb8a12489e6b59032745f083c934b4097e320f89891f3b823712f12",
+    "rref": "32c09eb5272dbd1ede0e2956f3fbc3342b7fbeb1b30519736d1a6157cccd4804"
+  },
+  {
+    "id": "gatehold01004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074209,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "50def101b322ec1cc87f3802a7337e1514cc1068832c82e38512916c19fd84cf",
+    "rref": "0efeb44307e4defe278cc49134bf8152da7dac96eb97096bdf299cd24f71ef13"
+  },
+  {
+    "id": "gatehold01005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074210,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "ace25f55e00224b1012ba1784cd1c4d43f223840ec0fa3fab2bc9a0ebc096dd6",
+    "rref": "9911cadf243a0da153568e7783353490389d3905d5f1dfc5aa9c0a3e768f0a92"
+  },
+  {
+    "id": "gatehold01006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074211,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "3f8b242b2e58b6deb4c03802135871875fab496fabf3cb521dee22793bec549c",
+    "rref": "a04f6be9116cf9b2da1def2930578b05a1390ffc538f67876c0330957d87ebf3"
+  },
+  {
+    "id": "gatehold01007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074212,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "2e6d4d41dd016ecf126bb5389a83b9df873df7e3f85d8aa6a712ffb5299cd6b1",
+    "rref": "1f2b8a705f15fbc7819f59cb87814c4554f048228f551a3daa918e04f0239433"
+  },
+  {
+    "id": "gatehold01008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074213,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "06239e9bc3ff5551962c30ce04ba9e53cc6e5778d9bf7bce43f24df9c8e212bc",
+    "rref": "3b625cc6416b51e3eedd3b65c3cd68574d8c0562c9c521a4e7f4f5a5bd47fb71"
+  },
+  {
+    "id": "gatehold01009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074214,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "15f982644201c2695a3d49ab3b045d08bc8ec23f00020e8402b743c80b700645",
+    "rref": "da333b170332aad7114481d738c86ad21a7ad45746e91f171b457dbee04398e0"
+  },
+  {
+    "id": "gatehold01010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074215,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "803dd65dfa5806453664d38e9bba9826634090baa112be3e31ef1da896b5d4e0",
+    "rref": "5e56331e50a3aa8aaa0a8471a9ecdf41faf2e3b1c595b8ebe11813252bef9a35"
+  },
+  {
+    "id": "gatehold01011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074216,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "623bd8914e38dba6b01151907b303215f6ac5439aba6b166134f488cfb93da80",
+    "rref": "b3c93a6953dfa2510f9d762ee3f2372fdcad69f8e5b3bcc225b232db6fbb8760"
+  },
+  {
+    "id": "gatehold01012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074217,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "361ed00e5fe646f14b0a8d852a27695bd54be9184527f7fd105ebb34ef93fad8",
+    "rref": "bcc52176e7185be18673139ef42daf86e041b315c180b368f4f4768c83543965"
+  },
+  {
+    "id": "gatehold01013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074218,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "6954b68099009d506fe2404ea1670d303cd88e5677d3f26f50a3dee8525ed894",
+    "rref": "b5182e8a85f1e73a745089762914f07db2054ac7704105a7a0db42ddc00d6aa8"
+  },
+  {
+    "id": "gatehold01014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074219,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "abd69a8b57ce631ad6809cd18815f327f933a33b38eec921aa4af5e0e35de8ca",
+    "rref": "4796b6d9f3d1f04b8971d4386115c55f0840a073e4d3e917015dadd6641e2bd8"
+  },
+  {
+    "id": "gatehold01015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074220,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "7b7ef68d6bd4e121c6ce7b9b66ae722ad907e0df474fa5d79055240d200bc4b0",
+    "rref": "6662364f866d4e4d73e86faa433081dbe2dc4a74396d8bf8e662eef8a0fc11e4"
+  },
+  {
+    "id": "gatehold01016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074221,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "3453c896019ee3220dd519a523f77ee0c991d2674276568b5ca75f8667ba84af",
+    "rref": "74e2eafc4f3ed6902b6c7cae02899e1a9edb3bd288d6eeffa8f2be38064728d9"
+  },
+  {
+    "id": "gatehold01017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074222,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "b9b8205a9b4ed4e21de83458d7924beda7fd8d61d93535f6a4efa1405453ee5a",
+    "rref": "8bd6012c33a3d5d41aafb734b77601f9f07332c056df50c83746b06c5463cab4"
+  },
+  {
+    "id": "gatehold01018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074223,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "cc02da1d765a5a119597f192a436e533fcefc5dc68d8e9e54b94432f59933076",
+    "rref": "a32dfe2946cc93005d708baee5da508d92010939adf2839ed2bc80c65478f49b"
+  },
+  {
+    "id": "gatehold01019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074224,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "381fd16fcd3b256a5a1e8d12ba1819e6a3ad569e42cd6b240a5da2c1570d83e1",
+    "rref": "38a4b917ad12c9be749f198d1f69dc8b6e948e4eb0f256c0dc01234b55c489b1"
+  },
+  {
+    "id": "gatehold01020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074225,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "62e2a4d8235616c59c6d46e0f96f959fe281c9202920b1e91002dcdede543e3e",
+    "rref": "710c211848697bec80f153f0a60168ab973b5c0871f062a66160b1a348fff4c4"
+  },
+  {
+    "id": "gatehold01021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074226,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "983772ca74679bbfb73dd4e56a3ec52a4ce78a20f00df9fefb31e2203fbd712c",
+    "rref": "b6ca6b225479acffb6791f05719009cdfe35fe78e34ae82f674ab06d7c64331f"
+  },
+  {
+    "id": "gatehold01022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074227,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "7dc27072e36efd5dffe81a5b99e9f6cbb7a7de0c05e8a3e7e186d0d9dc2df33c",
+    "rref": "f869e0cc2cdb4c2755c7ea622fe484d1d10a9cf9d73db76be7a636d87f3a6a74"
+  },
+  {
+    "id": "gatehold01023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 616074228,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "77e40643786c8688ffc5dbda49c0ecd0be2ae43b82dcf962d1c6bfc4c3a5e963",
+    "rref": "33f68d63618ab5decd0376feb8e553016f7405b47439ece21808308aa7860092"
+  },
+  {
+    "id": "gatehold02000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075205,
+    "params": {
+      "inserted": 17
+    },
+    "sha": "0cb93839bf4b5a57feeacb613f073ed8e9bd7953718b0787e6eca5d3e7d8b4c0",
+    "rref": "017d4047ed23384fb7a7eac92f5af21a7cdbcfffd87bf581af818bbd9777d333"
+  },
+  {
+    "id": "gatehold02001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075206,
+    "params": {
+      "inserted": 14
+    },
+    "sha": "b52729622d31925a0fd4d12c8f380a028208b5925af92f76b4e9bc0b3e15aa01",
+    "rref": "c258e452f4587138d672a6f42e43b1e153e4826da1bd7fc4f94406283cf50167"
+  },
+  {
+    "id": "gatehold02002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075207,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "cb7f5399f9788c157a3289c2fe7080adb71da5f764334b0b5d0f9456a8fb42c2",
+    "rref": "bde858670afea4d062abceb68a660e0d078cc702d164633557107e259bcb0590"
+  },
+  {
+    "id": "gatehold02003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075208,
+    "params": {
+      "inserted": 11
+    },
+    "sha": "63706c05e0765db63114e53c42a05d86bd12a5f29e99f7130804232bcd7e24b2",
+    "rref": "27179758b2ad0e7d6869d1ce8a6f546fea4f2abbe7f1b42a919dd90f2cddd795"
+  },
+  {
+    "id": "gatehold02004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075209,
+    "params": {
+      "inserted": 8
+    },
+    "sha": "f7ab9d0282cd4b368336a8c9e0b619904a153f88e918c198e900057b42cefb9c",
+    "rref": "7c0a67c3e7fd18b51e99f7e720d69102c49ccd89366a06ca5779f7360d8d7f80"
+  },
+  {
+    "id": "gatehold02005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075210,
+    "params": {
+      "inserted": 6
+    },
+    "sha": "7e6494d5371746bce364f69320ffe8d58a3dcda2a9a481e47c642d75c42fc49f",
+    "rref": "2dee7edb8b416bcbbdfebaab1bacef36f043e59f4de0242dd55b5f5a8aa33c23"
+  },
+  {
+    "id": "gatehold02006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075211,
+    "params": {
+      "inserted": 6
+    },
+    "sha": "ae8c4709ecd702a8e0e401b7d68567e27d19d97c672c3fed14c75422455a1032",
+    "rref": "06b28f683bb1c760e8d0f37fd37e85ed860a9676fd65f8daf398bc49edbdcd2f"
+  },
+  {
+    "id": "gatehold02007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075212,
+    "params": {
+      "inserted": 20
+    },
+    "sha": "4c53c6381306360a284110396db7d2d9cd8f28c7acc0caff0f7710d075457a47",
+    "rref": "380c6ba9617a5890d8dee88da9682b538e385a84e0adbc99d06a6e5939541b88"
+  },
+  {
+    "id": "gatehold02008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075213,
+    "params": {
+      "inserted": 17
+    },
+    "sha": "0c5eb7bcdc776ac5ee25a755f5725baebddafc1a3ed6920782d4756abdb800d2",
+    "rref": "2c87f6a195641fb260e37c8408d501aa567b43d4d1a4ddf143efe88d3968ee1f"
+  },
+  {
+    "id": "gatehold02009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075214,
+    "params": {
+      "inserted": 14
+    },
+    "sha": "e33dee29c554b4a2228a040c47c9ffa7290a9a0f49553923c6a9196137b07d01",
+    "rref": "e1df494b1628a29c6f1c3dfaf4ac8f6ea82356db18b835418206d24e9d7ba5de"
+  },
+  {
+    "id": "gatehold02010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075215,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "08cff98faf9d34871c62e2d22e2d5fb23b4b28582201ecb1dbc4ab39e191b230",
+    "rref": "f65dfdf3c6aa6e53551a714a30e37171acc8853c4f6b9ccb4c950c8ce1456988"
+  },
+  {
+    "id": "gatehold02011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075216,
+    "params": {
+      "inserted": 10
+    },
+    "sha": "f7ce8994a32ed251dab6f69b216f23bff01838c2acebcf57c9dbe8bf5f0e9295",
+    "rref": "88103a2058616ca25c2314d577b61db0a3e70854c2794e6ad442f6737d49658f"
+  },
+  {
+    "id": "gatehold02012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075217,
+    "params": {
+      "inserted": 10
+    },
+    "sha": "3019bc76ec5c462f42f0a52bf83285ac47e115aa8be8889b7d9da6768393eb16",
+    "rref": "5ef51b83c50050880cf0160d7eb3f86d33f7c5e48931da094a57892ce2486efe"
+  },
+  {
+    "id": "gatehold02013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075218,
+    "params": {
+      "inserted": 7
+    },
+    "sha": "86fc247e326a2ece23500e31691805ff0e5d4e2f097c340fd49e138bc80f6216",
+    "rref": "ae06eb42c00a0dfc4dbe4208eebf65aa368deeb158a9dc3fcfd7435662c80add"
+  },
+  {
+    "id": "gatehold02014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075219,
+    "params": {
+      "inserted": 22
+    },
+    "sha": "43429bff08c25b86bac621c30299a8117a13de6d439da6d0bef2c8492c1d8793",
+    "rref": "4ca7231a9304af0f7713e5acf3b8f7d9014b44bf48ba571d7bf137d5db59c0b5"
+  },
+  {
+    "id": "gatehold02015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075220,
+    "params": {
+      "inserted": 19
+    },
+    "sha": "39b4ef009ccbfa8086ad3ab198ec23f2816f4c30ce0b4f61769eab1f1e629134",
+    "rref": "111a8dd8b36b6efcfe392249a45e20c67c0368e3771afb626614d321b0ad524d"
+  },
+  {
+    "id": "gatehold02016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075221,
+    "params": {
+      "inserted": 16
+    },
+    "sha": "488068472dc19453daba96382002335f4b2bb4d4510b6d3fafb0db39873fbf2e",
+    "rref": "bbfe9a2bf39b6f52eec06324547160ca8a6fe41c624d16686fb58bacd59c8e70"
+  },
+  {
+    "id": "gatehold02017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075222,
+    "params": {
+      "inserted": 14
+    },
+    "sha": "41224a4cf14c957a85bde010b5742108cac636244d4afabcb4272d27e0b2a0a0",
+    "rref": "9a358477c53d880a6adedcf1ccb133727900b463205bc8f7f4a6613f3f3bf51f"
+  },
+  {
+    "id": "gatehold02018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075223,
+    "params": {
+      "inserted": 14
+    },
+    "sha": "3284c320a55283e37409f646a6dd5f3c721b6f0b57a4fc8e141ce90c4aed2b18",
+    "rref": "a1188e14dd9f4570f3cd8ff1e1fc27135d136fa7361e28bcfbcbdf79c8470a34"
+  },
+  {
+    "id": "gatehold02019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075224,
+    "params": {
+      "inserted": 11
+    },
+    "sha": "4b77e4e339e10437b127f663ab7a8e4732ac7e04737e3275d66948167e1285fa",
+    "rref": "57da5a7a01e34ace2a5ec1d49b573f9e852b2a28b60ecfba4d6dafc6ff378888"
+  },
+  {
+    "id": "gatehold02020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075225,
+    "params": {
+      "inserted": 8
+    },
+    "sha": "0e6fa88d225e33a1d9e479d5a1e8e9c85f15a54ab9dfa79aa20e3baecf58ba73",
+    "rref": "479ef75a81885c0158a50ed07a205f36751c191ee1c2cbf5ec032315d03bdda0"
+  },
+  {
+    "id": "gatehold02021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075226,
+    "params": {
+      "inserted": 25
+    },
+    "sha": "c96f4753231468734c05ae0a0e49de4714cfbeda121741f8033fd55fd0d7d6e7",
+    "rref": "171939f5f1c9e6ac4d6c47fb70915a7e364b57df9f27856f8924b342132749fa"
+  },
+  {
+    "id": "gatehold02022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075227,
+    "params": {
+      "inserted": 22
+    },
+    "sha": "08ae34aa66dfbf1d93a16b6c8c92b9c65b2e863954218328773ae295949de159",
+    "rref": "fe60520411c18f187607c58b600ee32a57138e56833f382c4395ed76b16c3ec0"
+  },
+  {
+    "id": "gatehold02023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "planted",
+    "seed": 616075228,
+    "params": {
+      "inserted": 18
+    },
+    "sha": "c46ebc7be95a47831c2c4d300749a024b75265010f89af4d305e74f82588ed70",
+    "rref": "5762f9c1e37e4b797ff1d0e0a05b4ee2c7cd6401305512dd0b59406e2c74cf1b"
+  },
+  {
+    "id": "gatehold03000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "even",
+    "seed": 616076205,
+    "params": {},
+    "sha": "80eb64eeb4ce6b5fd6f1c39662f6c6c16b0296547c0779d7fa59095d7fda4cc8",
+    "rref": "e95fee50f24a090a13f2430a00c58ef788558634bcc5783b6a99c34781ca71ba"
+  },
+  {
+    "id": "gatehold03001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "even",
+    "seed": 616076206,
+    "params": {},
+    "sha": "27c870e54cee32ee9ac20901bdab3fd4dd554fe63381406eeb05a382d69e4807",
+    "rref": "e256a3eff5690eebd81004670b783b7e89ca101d9a205a07f51a414449041353"
+  },
+  {
+    "id": "gatehold03002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "even",
+    "seed": 616076207,
+    "params": {},
+    "sha": "a716dc4133af444e3c9a82268b25f8c19e65b9168c863bfba072c47888e86a37",
+    "rref": "f1c77e7a2cfed45ed9451575f64b6fbb5dca23e6ca1af8acdb86362a1f403a21"
+  },
+  {
+    "id": "gatehold03003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "even",
+    "seed": 616076208,
+    "params": {},
+    "sha": "2d92223a701cad5d2fa733d943380c9a9c43580b99c0ea5b00a38c070ad2a664",
+    "rref": "2951f27322db9ce1469bf6dcedb53270b8446a94f108a329c4062fa637e02a7f"
+  },
+  {
+    "id": "gatehold03004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "even",
+    "seed": 616076209,
+    "params": {},
+    "sha": "76db8dd78842643f5e1aaaea01a8290abef670c3d4919dae55db03193fa2c5e8",
+    "rref": "bd6dd58b97c41fd490efe287f522462c75ee8633372a50de8162832d0bcaefbd"
+  },
+  {
+    "id": "gatehold03005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "even",
+    "seed": 616076210,
+    "params": {},
+    "sha": "29cbe4b439bc4054066f3a33364763cb48b79d1c4ff252886117c1d798353b58",
+    "rref": "7948da26e511e1d72c34634e085bec50f9f5a489c6ce53b26cb8911b97a9f877"
+  },
+  {
+    "id": "gatehold03006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "even",
+    "seed": 616076211,
+    "params": {},
+    "sha": "d719f2f60d5ee82bd68700f504bee5f9c000dfb73c856f1fc93f8287b0d3da77",
+    "rref": "1c4908798243f892f51ec920c859ed18625448249a66a69a9b2a5b72f5864e42"
+  },
+  {
+    "id": "gatehold03007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "even",
+    "seed": 616076212,
+    "params": {},
+    "sha": "3fe27a8cfd28cce9f97003f8fa09fc2b931492928fb38b2c26bf8c59dbc452b4",
+    "rref": "4a660beff7d110c4ce1b515d86454ad2a28fc7a6b475ce7c2b9a9efcca1cba9e"
+  },
+  {
+    "id": "gatehold03008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "even",
+    "seed": 616076213,
+    "params": {},
+    "sha": "773dac6c45b9eed532388b24018df210408626282baae9e543b56e333c72d08a",
+    "rref": "83adeeb976aaf7cc353948ee20241a2911769f9aecf4173f1b3edd762a160ebd"
+  },
+  {
+    "id": "gatehold03009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "even",
+    "seed": 616076214,
+    "params": {},
+    "sha": "dc873682aced37efc209692496aed9e035849f706eb83748bedb9e3bbe8617bb",
+    "rref": "a721614049ce0d6945bacdebc27f8115fea41480395e479f6c83d9ae81c0380e"
+  },
+  {
+    "id": "gatehold03010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "even",
+    "seed": 616076215,
+    "params": {},
+    "sha": "3b2cfd77f61f7e7e8ac82eb96c9de5d037450c6733ef1e92643cc3a2dca6e0fa",
+    "rref": "8ffecee76ffe6823134200ee12a757e2ec6105093155b72cba16e9794fa510a6"
+  },
+  {
+    "id": "gatehold03011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "even",
+    "seed": 616076216,
+    "params": {},
+    "sha": "9844d4e44db83911275a6a2e4a9b1bfae75c7041257eba332eb99042f7b6fdff",
+    "rref": "4026c0317724abeef2b4589e120961353d02993c3166d052c3ec4db748f2658c"
+  },
+  {
+    "id": "gatehold03012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "even",
+    "seed": 616076217,
+    "params": {},
+    "sha": "c7e72f3516043f83826c803280de39aa97069b0178612e09d04d2bd123ca4229",
+    "rref": "8b81ad87acf00a0af5fe98404af854c5ac581473f08bd457b057db9452b05e5b"
+  },
+  {
+    "id": "gatehold03013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "even",
+    "seed": 616076218,
+    "params": {},
+    "sha": "5b0c1a738d097a41079e93aee7614c1f9cf1a596c79f1cb3d0e03b4a517a5225",
+    "rref": "3941af03726b995a3c011707d8632e1b67a18a36938a1d0d21c03788c9518b0d"
+  },
+  {
+    "id": "gatehold03014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "even",
+    "seed": 616076219,
+    "params": {},
+    "sha": "a470a94d91e3e0db16cd6b86d846467e21f53a160490dff4cc40d60eb0b9c20d",
+    "rref": "8a743a394b5b1c4ffc70091d2f88329b2a8230c90dff33b7d9f4bd015f61759f"
+  },
+  {
+    "id": "gatehold03015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "even",
+    "seed": 616076220,
+    "params": {},
+    "sha": "8e6476aa16e76a8563802d49b8960a92f771dca5ca5a6b7fdaed66d9d88d5f39",
+    "rref": "18ebb2269b4efdb56c05533a69cbff172c035594e91e3e6b9b7fc02162f42375"
+  },
+  {
+    "id": "gatehold03016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "even",
+    "seed": 616076221,
+    "params": {},
+    "sha": "522b7d343eb6b9015015943749d7bb182c98f97d4907775035912a0988e5bb53",
+    "rref": "36d0035e77b8fbc6a9f6675ea38392f273e636d852b700d7c42828e96ef24423"
+  },
+  {
+    "id": "gatehold03017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "even",
+    "seed": 616076222,
+    "params": {},
+    "sha": "7709a6923430ac41fd1e622ac7023de6733d14bf2dafeabf90a4c24c6a7f4fb0",
+    "rref": "0a3622e71d85a204bce3cf735e54434e5cc7a99771eeffef1c42fc702af06be7"
+  },
+  {
+    "id": "gatehold03018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "even",
+    "seed": 616076223,
+    "params": {},
+    "sha": "b2c9dca8952989324e491aa48cf24bc1780ef7897813b195e92366873f5beee8",
+    "rref": "b9d76884fc313b61204503e4b559036ee8665cbc2693b89728de716e389e079e"
+  },
+  {
+    "id": "gatehold03019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "even",
+    "seed": 616076224,
+    "params": {},
+    "sha": "6ef8e97f1cddda9c521cb8407f63d855575fbc3edea087260c5be7d8165f0ebd",
+    "rref": "911ea18cdc675c5f1e9e32228c4bafb888214dcbe06e8b887ede86258971390d"
+  },
+  {
+    "id": "gatehold03020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "even",
+    "seed": 616076225,
+    "params": {},
+    "sha": "2ec93913b4555c1002f405359e43e729c9375747afe0c493beecf82867d19584",
+    "rref": "1e44f9f5a6b931202b15510838ce9c0dfffb978cd6c73e64d788b432f08d789f"
+  },
+  {
+    "id": "gatehold03021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "even",
+    "seed": 616076226,
+    "params": {},
+    "sha": "224c1337d5a349c9a7fd0915f1d502853e5ea92b87576db84bbbd5052bc13464",
+    "rref": "c906790b8754aad6ea5a3d7eb28097fda7be416ef08aca98129feaad5d6de5d3"
+  },
+  {
+    "id": "gatehold03022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "even",
+    "seed": 616076227,
+    "params": {},
+    "sha": "d0afb808aef23ca09777052fa91515529edfe69490a3ab3cd70c83701c893fa3",
+    "rref": "99ba7579d1d1275c769aa364d865821fe0d9687ee0468ec541ee0261678c0e48"
+  },
+  {
+    "id": "gatehold03023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "even",
+    "seed": 616076228,
+    "params": {},
+    "sha": "2c1fa305152a4b2eada70926328aec2c5d73dbae94d5799dbd42989293ee31aa",
+    "rref": "4ed8de001e4801401f5841f966ab3b01d3cd50bbcc2772a23350709076886836"
+  },
+  {
+    "id": "gatehold04000",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077205,
+    "params": {},
+    "sha": "16beb7cde87c3b6699eb9ba51eccf08f6585d0905fbace9e317799ff3f1dcf07",
+    "rref": "0ec800c957a4f6975f559619cb1b86aabf8fb2d77c4c0166ec100dacd0f18550"
+  },
+  {
+    "id": "gatehold04001",
+    "n": 110,
+    "k": 55,
+    "r": 55,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077206,
+    "params": {},
+    "sha": "4216cdabed7514633facb297fdcef65e55badeb29b6534997fad1d23a70dfd4d",
+    "rref": "817716e127a8995a72f2b1b556e45afc1910e19b80c1f33d027f17cba9ab9a83"
+  },
+  {
+    "id": "gatehold04002",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077207,
+    "params": {},
+    "sha": "41502b0cbfd4931b0feaa62d90a018bdadb0c2a85b012e7f06dd2c57a465f77a",
+    "rref": "676e36dc69612bcf776b974c1838c532b71b609cf93e26a9a2539ed60280fe97"
+  },
+  {
+    "id": "gatehold04003",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077208,
+    "params": {},
+    "sha": "4008dedd938744e6261810f21e08c164fdeb88200a2aee4fedd09b4a7848be1b",
+    "rref": "f63a4959d3ff92fa39d23ea11fc30b8c5eec174c0610b8775486a972bfd8d0b0"
+  },
+  {
+    "id": "gatehold04004",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077209,
+    "params": {},
+    "sha": "733ee1d7599ae93e15f3278d8b33b5ff66bd43bbc7851754870d677db725f1fc",
+    "rref": "eb4998714b64dd9f264af8832411c7cfb0235a18c8195db48ece3ad70d48ac73"
+  },
+  {
+    "id": "gatehold04005",
+    "n": 122,
+    "k": 61,
+    "r": 61,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077210,
+    "params": {},
+    "sha": "898dc889886ecccfb5369dc9ee642cafeb3e69a1a4bbea307141bf506289a759",
+    "rref": "7003384fb152d3f9a4f590a9e558c2c3f88034f04b33310db89837dd9805fc97"
+  },
+  {
+    "id": "gatehold04006",
+    "n": 122,
+    "k": 61,
+    "r": 61,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077211,
+    "params": {},
+    "sha": "c6d08186c16fa075c3309baafa0f1125f8edfb62453d7b94779229ed1eb6f703",
+    "rref": "70590cd4ff740b32ebd86265a5218d637120cff422a488e4941c4151248e660e"
+  },
+  {
+    "id": "gatehold04007",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077212,
+    "params": {},
+    "sha": "dcff0c29ea635a540b84d304101fd6c52a84640d14cecf4425f86e3b35d36a25",
+    "rref": "9ce9c3fe22f45e50765056c250ae58c74bb82a7c6faf9450b83fc1a43589c4f7"
+  },
+  {
+    "id": "gatehold04008",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077213,
+    "params": {},
+    "sha": "484f5ad88867ce4f7947ce034715268d6da62df910b104517831ad2f72c0828d",
+    "rref": "2598b736f92f91e4e40094a9313d6acc38d1916fb634eff9d93bcdf59a8febac"
+  },
+  {
+    "id": "gatehold04009",
+    "n": 130,
+    "k": 65,
+    "r": 65,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077214,
+    "params": {},
+    "sha": "c23d7a07527b17208f2b449c4ad319007c51905ab4dc4674a7922c69c892eecf",
+    "rref": "f4cb2499d1b10afc9f80c41a7fc602fe812e69cbd4836894def4173d6bb5c9ae"
+  },
+  {
+    "id": "gatehold04010",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077215,
+    "params": {},
+    "sha": "33fafb9e8db5ed852324707d524ddde11cf72be3251f8b101e74457415284edc",
+    "rref": "2390abcfaffe3f6426be70ae477431df48fbcc78f4f042ff53b24df369da24c8"
+  },
+  {
+    "id": "gatehold04011",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077216,
+    "params": {},
+    "sha": "f0e880eca4174e5db6be9031cf843806c95f7c809c9c96c4830052c4c1a4a4b3",
+    "rref": "fb3dd1461607dfa271f6a36e9440b796f4e6cda78387b9bc772ae7fe4b1e8e45"
+  },
+  {
+    "id": "gatehold04012",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077217,
+    "params": {},
+    "sha": "92cf3c5a16df93e46f48658d6b26bef957cf93cce5130054a7b298aeaa9839c6",
+    "rref": "9d9cc03f523924c75c07ee360c13d40fb33eaf9a2714aacbe528b608aa619818"
+  },
+  {
+    "id": "gatehold04013",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077218,
+    "params": {},
+    "sha": "b4cd72d444d68b078e3ea8b177aafcdbf08ca53d1f71e5f65ae3750b5b236442",
+    "rref": "e30cf207b7816de5c578b063ff8cce19c28607e72b374bbd2dc4e79d9a6fbc58"
+  },
+  {
+    "id": "gatehold04014",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077219,
+    "params": {},
+    "sha": "4be586c07a459304f13a9c255b5906d959e7bc7ecf817e0e36ef9335d00a024a",
+    "rref": "c8044aef71999c00276bf500a95fb98370a7a91f9a7fde8781d2a297107908b8"
+  },
+  {
+    "id": "gatehold04015",
+    "n": 142,
+    "k": 71,
+    "r": 71,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077220,
+    "params": {},
+    "sha": "293a3db4b14149399a2c08acb82cb039a26dbc5054a139145640ecce4663119d",
+    "rref": "def54971c7d24783f72e06512e4d2d513d2ffec3723a2711bfa31a56001c70a8"
+  },
+  {
+    "id": "gatehold04016",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077221,
+    "params": {},
+    "sha": "7b0fde2c20eefb2b1f398ce23517c51dae08441e4f7ff12684c5c809162f61f3",
+    "rref": "aa4cd09c9fb080f017beecc6b9c68e7267059a1c28df3a2f297019b79c7331d3"
+  },
+  {
+    "id": "gatehold04017",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077222,
+    "params": {},
+    "sha": "ba4bb014e68ec26139c1b1360d8939bad295db9187999ab4d190a910439d4a1c",
+    "rref": "3514e48735d7be028c741e5911f3118ed729a746c614c4cba99c0bd5f31bb0f8"
+  },
+  {
+    "id": "gatehold04018",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077223,
+    "params": {},
+    "sha": "553ec786582d1d450b11d26344a13abceaa4c45d3a260068411ed48c794070d6",
+    "rref": "2d15643105886ece86d1170f9b567aeaad76e6af04baa444fd2aad32b396f5b9"
+  },
+  {
+    "id": "gatehold04019",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077224,
+    "params": {},
+    "sha": "334df9fa750fbfca21affc26b889e831384fe439b7d22e6ad5958160771e9576",
+    "rref": "3da1076c3f50a6958a3b74b250d0c4e7e8771b9ade9190e2931074678980cf06"
+  },
+  {
+    "id": "gatehold04020",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077225,
+    "params": {},
+    "sha": "f91294d33d4c426f4ab0171aaab5be74d2ccbcc2708df88c6f753b8107f85af6",
+    "rref": "fd33ee37826968475ba53c790a5b084f0b251ae61d6b850f5b208d348adfae9e"
+  },
+  {
+    "id": "gatehold04021",
+    "n": 154,
+    "k": 77,
+    "r": 77,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077226,
+    "params": {},
+    "sha": "c29ebd4b80231ed7d984cfdcf47a5fd5b31dd1f9f50d5fbb453f642e7d2639ab",
+    "rref": "774437d55bc369d7b4a3d888ce7bacf426727cc338c56bb2c7de7558cbe3156a"
+  },
+  {
+    "id": "gatehold04022",
+    "n": 158,
+    "k": 79,
+    "r": 79,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077227,
+    "params": {},
+    "sha": "58325c7a672d9a3820e90dcda6091d58fcc543b5b073705326bf77077880550b",
+    "rref": "3731b8a6903ae9638bd98f413c5cb79b9185f280bb7491d5ce77a9b10a293f67"
+  },
+  {
+    "id": "gatehold04023",
+    "n": 160,
+    "k": 80,
+    "r": 80,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 616077228,
+    "params": {},
+    "sha": "d0fcca5562528ddad685698d259820f869542224445862c3b1fbf77cf115885c",
+    "rref": "37fcee605c9cc50fb7c755a666ed5e47308c158b9fda3a30afe0c64c587f1e5c"
+  },
+  {
+    "id": "gatehold05000",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078205,
+    "params": {},
+    "sha": "6c588cd93513f24db75575ef324bf79c0238868f36aa50213ebf6ba1d3abd108",
+    "rref": "ce487af427ca5d3bc6f9d8f3efc9e5468350f39b344bc90c1047f7d0c7568c4a"
+  },
+  {
+    "id": "gatehold05001",
+    "n": 110,
+    "k": 55,
+    "r": 55,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078206,
+    "params": {},
+    "sha": "f14df2f456263115b29cf2069b177b7ffd41cd7cb932909aa1a7b0f9003e7d87",
+    "rref": "c1d61696da7accd1ba57bfdad405db3496d004f924e64130d7d725b280af71b2"
+  },
+  {
+    "id": "gatehold05002",
+    "n": 114,
+    "k": 57,
+    "r": 57,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078207,
+    "params": {},
+    "sha": "60440195f4e28a22dc2d3f739f1dd886c04f50e5b405a672590933ed11bd88c2",
+    "rref": "6824bca5b91495ced3a34690feaf605c6756128c5b159c301fb06fa78065269b"
+  },
+  {
+    "id": "gatehold05003",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078208,
+    "params": {},
+    "sha": "e0b0cce90f9d2aa19f35464219713a8977fbcf61b9f854a1603a2f1113f3bba8",
+    "rref": "00297655b2ba00d60e7a5b2dc740e9c405e891b48883c595b87a56342c2f33bd"
+  },
+  {
+    "id": "gatehold05004",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078209,
+    "params": {},
+    "sha": "dded8b2694de9dcdec7675819ddaff0b97d08d63e9ef2518543d2d62366dc135",
+    "rref": "416d39011ad62bc80050a966539dbf1bfd72cca41e63b527a3aa63c5b99e3fe9"
+  },
+  {
+    "id": "gatehold05005",
+    "n": 122,
+    "k": 61,
+    "r": 61,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078210,
+    "params": {},
+    "sha": "0c5056fcae8520235a3586a37d99a7707afa45d5212643238fcb653bc90a8cbf",
+    "rref": "6b99cbdd46e5a087c2ee20d5fb0537de3beb4cc1dc35322aa985e23242971d1e"
+  },
+  {
+    "id": "gatehold05006",
+    "n": 122,
+    "k": 61,
+    "r": 61,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078211,
+    "params": {},
+    "sha": "b56009c185713fc06bb0878dce51d6f7abb7a475bf2c2e5ea80ee538f0e0982e",
+    "rref": "d051f1d4041d2e3b130d11a40e2388fb76a172aebdebcf0c4e91edfd6fd8086e"
+  },
+  {
+    "id": "gatehold05007",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078212,
+    "params": {},
+    "sha": "4b31511d5579dc7864041a6ccb140804c2035104acebd61810c3a70644adb1a0",
+    "rref": "92cccd0c226b032f3af6822489432463c60911c510339c3778922773845f8f9c"
+  },
+  {
+    "id": "gatehold05008",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078213,
+    "params": {},
+    "sha": "e97a66eeb769cece6086e7621875ef33f40b07c9d027bd78c467750a4edf287c",
+    "rref": "de5ce28efe036f99ad9649862979ded70ce88dce95b4e7f1fb082f7e7621f6b9"
+  },
+  {
+    "id": "gatehold05009",
+    "n": 130,
+    "k": 65,
+    "r": 65,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078214,
+    "params": {},
+    "sha": "8779f93014f35d7c0121f043fe8e8eea29111fd4dfd88a2cbf537d119beac7ef",
+    "rref": "0b9170288664b5f1bc7b4105ecc0680eba696427943cd7097d0b303f3f76f63e"
+  },
+  {
+    "id": "gatehold05010",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078215,
+    "params": {},
+    "sha": "030ca2d24db12fbbe872269cddb0a3a7b99b665fec413cdade5f8b40b50a5479",
+    "rref": "1f72ce7289e2f9adc85f1de8a61c29cbd238b132c6fd0a902ca48a1db3259360"
+  },
+  {
+    "id": "gatehold05011",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078216,
+    "params": {},
+    "sha": "444b3f883b0aed12d2d5da4f8d79294f4a6823b668b276d6633e4e56fb9bc08d",
+    "rref": "325cade10074b2ca2506d4cec3b0153ccfbc5e6778ba9020ca449ce159f6418a"
+  },
+  {
+    "id": "gatehold05012",
+    "n": 134,
+    "k": 67,
+    "r": 67,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078217,
+    "params": {},
+    "sha": "0db4e76a799185b4e7f9d1eae5cfe2cc74b3cbedce772b84d2ec7c7daa659b7d",
+    "rref": "36d7946c055e9314e4ae6ec92ad331a4b45f6354579bd3e2d8b01d12a7203dcb"
+  },
+  {
+    "id": "gatehold05013",
+    "n": 136,
+    "k": 68,
+    "r": 68,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078218,
+    "params": {},
+    "sha": "063e1b95e807b312437cad501085523b34b078958e8ecff7f57b6f9940721e92",
+    "rref": "e16100b771c9b633b683653fa6b0861e4a20791592ef5208298212bea42cab6f"
+  },
+  {
+    "id": "gatehold05014",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078219,
+    "params": {},
+    "sha": "1ed0d6a6c4e4a8ff91b2dcbf48c9478ef4d46490caf0692a44c1e8213e3ffc37",
+    "rref": "6083bd83751deda7c451843cbae962e2a3c7be7713fbe249f5d9a1a1ff0a213c"
+  },
+  {
+    "id": "gatehold05015",
+    "n": 142,
+    "k": 71,
+    "r": 71,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078220,
+    "params": {},
+    "sha": "e707865f1dbd79fa4f09d08b8f8315dd45309ca6519311001f10c036a9f8f833",
+    "rref": "9eab253094ca53d8bf03d1e5233c9ffd08c16b2a86ee9c44ac164314a16f2965"
+  },
+  {
+    "id": "gatehold05016",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078221,
+    "params": {},
+    "sha": "4c02376daf08bfaead061c97b5a78911603fd1d367f4be424e0150056354d5da",
+    "rref": "59c43e4465e54d1dce9bb916b3cb4e9f361085cda93b377a166b3d0b3e847693"
+  },
+  {
+    "id": "gatehold05017",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078222,
+    "params": {},
+    "sha": "41c13de5834c37183665e722078e33aaf9c0c411ce1a50f51811ade5300cfc3d",
+    "rref": "d20613ff62f29d910d09ca40119611d09ca78dcec0cc7cada149da59e8d2e682"
+  },
+  {
+    "id": "gatehold05018",
+    "n": 146,
+    "k": 73,
+    "r": 73,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078223,
+    "params": {},
+    "sha": "db322fd6fa366420f003bf72cf2702a4d1dc0e45883a52449babab65768cfdf0",
+    "rref": "fb6b18dfa3361ef314429ddd7a6e8034f17b219c812c5b6fb4cbfae2c171e139"
+  },
+  {
+    "id": "gatehold05019",
+    "n": 148,
+    "k": 74,
+    "r": 74,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078224,
+    "params": {},
+    "sha": "4b8eccb33df715d8f4ac6b9ac3689e121eb81ebb23187bf31ecaca601447534e",
+    "rref": "cff8f7c16627e6eb40346e50e1223888be5050b68cdb1b29a7a57874e31e024f"
+  },
+  {
+    "id": "gatehold05020",
+    "n": 152,
+    "k": 76,
+    "r": 76,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078225,
+    "params": {},
+    "sha": "7308562d17e9eaf5a7524323fb47314c7fa3d443761106da5cbda7dc894017ab",
+    "rref": "63a3a918380566bea3357716db6bd4e74dc70a2eb8e571d1cc6777aeac6d2ffe"
+  },
+  {
+    "id": "gatehold05021",
+    "n": 154,
+    "k": 77,
+    "r": 77,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078226,
+    "params": {},
+    "sha": "a4c1505cbe4705a3eac5db466ef394f38a2cb10c1e8b684135d9cdb02cdccb22",
+    "rref": "1267a45a3ec72e9c40368810357055df41f89d868b70b67b250be0c34b04ac7f"
+  },
+  {
+    "id": "gatehold05022",
+    "n": 158,
+    "k": 79,
+    "r": 79,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078227,
+    "params": {},
+    "sha": "e1f869a309063cdf3dc054b5ad24fdbec87933db1885901099aeaefc73513f5f",
+    "rref": "2b1b5543c78bbf8c0c4d8df119afcfa2081671086ecd1043c572cccbb7424e67"
+  },
+  {
+    "id": "gatehold05023",
+    "n": 160,
+    "k": 80,
+    "r": 80,
+    "w": -1,
+    "family": "circulant",
+    "seed": 616078228,
+    "params": {},
+    "sha": "4a504831aae876f466fa8fc8009d58dd311402a03c51bff2926b9e5cc1fe5f19",
+    "rref": "1b6c0bd050a47c83ffce8f5cd4de038e6fb48316d458bda56f9af44092d19479"
+  },
+  {
+    "id": "gatehold06000",
+    "n": 110,
+    "k": 66,
+    "r": 44,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079205,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "ffa6e0e87a9d84bcd6abaee2aa63a2af7cbfb669dc7d44e08793d6bf7393f3ae",
+    "rref": "2b3c1d49538b414561a141e57ea207d40d8dba72c59798d2c1ea3425d02a60a5"
+  },
+  {
+    "id": "gatehold06001",
+    "n": 110,
+    "k": 44,
+    "r": 66,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079206,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 22
+    },
+    "sha": "54d26951da18e7276c88f420927c3e21565b14f5de06f58b259c3f327963a65d",
+    "rref": "fdc22345e2a972d058d83103bc96641e21b9b683f9444c26daaf8044ef0e2216"
+  },
+  {
+    "id": "gatehold06002",
+    "n": 114,
+    "k": 76,
+    "r": 38,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079207,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 19
+    },
+    "sha": "1e5c18d2aeb40f7748149ba477ac0af4ea99c2cae0868334b01c52f0e3e501cf",
+    "rref": "9f47c804109253081f58fda9476b202a653cb0c0bb9336810aba12354195677a"
+  },
+  {
+    "id": "gatehold06003",
+    "n": 119,
+    "k": 68,
+    "r": 51,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079208,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "1c0d987ff6e1eb5947c10d083dc6f888fb52dc576fb1bd9780c0fd7a13ce83a7",
+    "rref": "97acbdc0e28d514e876c46b1d88cbe166fe275d76dd9864e438d363989081331"
+  },
+  {
+    "id": "gatehold06004",
+    "n": 119,
+    "k": 51,
+    "r": 68,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079209,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "52862313ebf116bce6d563d634f879c508d97730d592313cb51cae7ae90ea5b4",
+    "rref": "0e45fc318e01e35469ec8baa7f49557d2a9f6aad62c6400c79ee45aa3bfd6ee4"
+  },
+  {
+    "id": "gatehold06005",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079210,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "620ac672823dd67d78644c6eb14dcdea63bd75b0bab9ec66d4d49d9dd7644f48",
+    "rref": "9d3016188de2e9330df6710619acae9591e4dcd85a67d88821a740c6bd542990"
+  },
+  {
+    "id": "gatehold06006",
+    "n": 120,
+    "k": 72,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079211,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 24
+    },
+    "sha": "527bb3ab64a61bd3476f2b18914a378b23597a050b2a26e2678969a3c570b349",
+    "rref": "fadc5c8d0891aba7275ef9a1541d601850b392f602b5965c2edaef92a73a102e"
+  },
+  {
+    "id": "gatehold06007",
+    "n": 125,
+    "k": 50,
+    "r": 75,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079212,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "54b397928a2cdab0f0499c1e0004dc0c763d5252132185740f9d11e25ff95d54",
+    "rref": "6a76ab5710bdcd1698c6b3d47edb73155830f8b26a11cdd3fab86ea5c22d2b7b"
+  },
+  {
+    "id": "gatehold06008",
+    "n": 126,
+    "k": 84,
+    "r": 42,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079213,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "aa682805fbf829c7948793e1cdc30e19eeee5b8d6c184222bc38c11b9c081d89",
+    "rref": "924cb123f853191764393ce8eb38a2e54c775dae6141deb2a0553ca94aa95204"
+  },
+  {
+    "id": "gatehold06009",
+    "n": 133,
+    "k": 76,
+    "r": 57,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079214,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "c854422ac6a2cd50c9a6a779e2c9193d3269f300426976bae3d65d37bcf28902",
+    "rref": "3da4c39cb9df673fdb5e4809da42fecc158954e268eb4b77afe689a72267a68c"
+  },
+  {
+    "id": "gatehold06010",
+    "n": 133,
+    "k": 57,
+    "r": 76,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079215,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "1e0408a3b4ac1b7759a65932df27836a99632e5750d02de006b665fc3295cefe",
+    "rref": "e32475d85754b2f66bc7239ef05970d08ac13ae2a021923fc4376ba36b7f70a0"
+  },
+  {
+    "id": "gatehold06011",
+    "n": 138,
+    "k": 69,
+    "r": 69,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079216,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 23
+    },
+    "sha": "6b82e6267f859a207a59a1f79ac042cbe297ae8ebf1cecb9e81348e360504ed7",
+    "rref": "4571c1f4fb6102bdad1f108e51321c7517dd319365002871b24908fe8a8c2b04"
+  },
+  {
+    "id": "gatehold06012",
+    "n": 135,
+    "k": 81,
+    "r": 54,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079217,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 27
+    },
+    "sha": "ef1f327469706584838f62a49fe435290b07559777286f806554364a28cff2b4",
+    "rref": "dd62c49a676cbd5390e0daace8871b1e355a538e543dcd3b4ae64146c166e4b3"
+  },
+  {
+    "id": "gatehold06013",
+    "n": 135,
+    "k": 54,
+    "r": 81,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079218,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 27
+    },
+    "sha": "ee7b7cc90cf208b885464a1db614410f011be328a35ed80ca6d2d10092976468",
+    "rref": "c0231e6c49b137f163a016109be455c33d7eb43e1a8dd2a852a896a95844e383"
+  },
+  {
+    "id": "gatehold06014",
+    "n": 138,
+    "k": 92,
+    "r": 46,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079219,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 23
+    },
+    "sha": "05d0008297a96b1696c051d97970952d1ead95c9de1ff78f505ccffbf721092c",
+    "rref": "23f308bd6ef29747c9843fa6a271a2f41ba6cb78adc360251ab4ef180790866f"
+  },
+  {
+    "id": "gatehold06015",
+    "n": 140,
+    "k": 80,
+    "r": 60,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079220,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "0cb09274cfe429a085a07ff7d1de7f1b6fbc712628e38b77483ba5edb77604e4",
+    "rref": "c3bf7c7796cd8f9107ad0ab758e311da600d52cab6d5694cf19ef9c69f235772"
+  },
+  {
+    "id": "gatehold06016",
+    "n": 147,
+    "k": 63,
+    "r": 84,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079221,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 21
+    },
+    "sha": "841a12e0b56b4c12ef17430b28312b663e38af99a1181975e2474f687dfc820e",
+    "rref": "5de46130bebe84da716f9a9571f2acdf0a37d28efba7b5dc5c06512f272e44e8"
+  },
+  {
+    "id": "gatehold06017",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079222,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 25
+    },
+    "sha": "6e3fc4d02c5eeab6688ebff713c5fe43bec342973fe0038cd442b3aa728bdcee",
+    "rref": "d013627c5bb5a816396aa53702c3e00836bd683ef59257dc08d1fc1be3a65653"
+  },
+  {
+    "id": "gatehold06018",
+    "n": 145,
+    "k": 87,
+    "r": 58,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079223,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 29
+    },
+    "sha": "f6b72fb2e06a5948c45a2bbe482fd4ce0d93a93d910935f9f17d3a70c4897c1d",
+    "rref": "d647cda2c9756444c3689435b8e4daf2b495e3b4e0de966217491644771b2bf3"
+  },
+  {
+    "id": "gatehold06019",
+    "n": 150,
+    "k": 60,
+    "r": 90,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079224,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 30
+    },
+    "sha": "0f20ab974dbe2405f684d49fda13fdb37011686cdf0e0a0e8f2a2567f8b9b19f",
+    "rref": "85250770e9aa25468256d287470c312ce381c5571bf9d3e568c7aca1c095c7b1"
+  },
+  {
+    "id": "gatehold06020",
+    "n": 150,
+    "k": 100,
+    "r": 50,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079225,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 25
+    },
+    "sha": "a20a442fc270d0a4489db2f76a28542fc21c7a50ae323fb63659adc5ffd8dfe1",
+    "rref": "1afc34b84ef151201c5651db46f078709f1fc0028a80e38c5175015a38058a5e"
+  },
+  {
+    "id": "gatehold06021",
+    "n": 154,
+    "k": 88,
+    "r": 66,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079226,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "f204114f1f3d30977f812c39e3981836509166f18160ba214db8bb4a9c5ba5d2",
+    "rref": "5d3b16eaadaf25e883284ac978e1c0a9a21314b01fbafa4085fd5c00520bbeb7"
+  },
+  {
+    "id": "gatehold06022",
+    "n": 161,
+    "k": 69,
+    "r": 92,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079227,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 23
+    },
+    "sha": "fef8dbda228282c06f4bf7afcbc3cefffc4c2046255e4242a3fa368125d65c6c",
+    "rref": "534ce70eb00d08b06290762726af902f96ee10ffb7df37d82e0b3d02da14b83c"
+  },
+  {
+    "id": "gatehold06023",
+    "n": 162,
+    "k": 81,
+    "r": 81,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 616079228,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 27
+    },
+    "sha": "3e1fceb395f80b43ec53c2d82d861369ca9175e4ea4feb7247ae712e46da9800",
+    "rref": "335a18b8e4adc116ce312676c49bae17911adbd7df102a3d85b9060aa7e256f5"
+  },
+  {
+    "id": "gatehold07000",
+    "n": 108,
+    "k": 56,
+    "r": 52,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080205,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "53738f777d98de09dd66eab4a403612a09a4d88d7dff74c5c61ff741d615cf50",
+    "rref": "41134923650b242d5e9111c575f472ae3dec7c57dbcc2b1723ee89d52863ba1e"
+  },
+  {
+    "id": "gatehold07001",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080206,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "774226055e3194cc1cb624a4a02d0e6ef65019b48bf9dcba50a36629aaad107e",
+    "rref": "f8e320c7dc1cd1cf02eff760ad2a0020b2a7d2ad918394d2399e26448a8ca718"
+  },
+  {
+    "id": "gatehold07002",
+    "n": 112,
+    "k": 72,
+    "r": 40,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080207,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "88ebed43af9258062db5863202c63a820683099d12de00ce98be6eb31d9f03f3",
+    "rref": "3f2d859041a3e6d84afb6c21299b7d319800b167bd7e5d2695d93473496caf38"
+  },
+  {
+    "id": "gatehold07003",
+    "n": 119,
+    "k": 54,
+    "r": 65,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080208,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "3303a33afe2858face4ea4a9e80a3f6a96690b142deb898e56a9e32e83133d66",
+    "rref": "230522ebafea8fbbd8add55fd2fec6ee7a52943da3f11147b2099947888d2bdc"
+  },
+  {
+    "id": "gatehold07004",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080209,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "0d9d15a0b89bb4f4a80c2cd4ada9388670dcf60010fd915384302d9ab0be2709",
+    "rref": "3c71dd76e87a69576e382d0f6a443971e22b757a1fd93ff8f0d75867ddcb9ba0"
+  },
+  {
+    "id": "gatehold07005",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080210,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "86dbaaf4dd43abb55b6f3b9e591843ce3f136e7e0bed90b7153f47e466c46774",
+    "rref": "f26ad8df723b3bcecf638365fff43f9401424aaf8a544cb63966cb9022178fbd"
+  },
+  {
+    "id": "gatehold07006",
+    "n": 120,
+    "k": 62,
+    "r": 58,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080211,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "9eb61a8968656054ebfc0db602b27f17b3b1a881eeb7a69194c09a0db800d6b2",
+    "rref": "9c045bfc0fbe5e4b17b916964f10aaccbcde7679fedf03e7eed5a6d120dadcb1"
+  },
+  {
+    "id": "gatehold07007",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080212,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "663f77bbc8f6f96ba6f1397ed034dff1ea2a193f47077c62bfda049a919e0edc",
+    "rref": "4cfb01848233a11091113def59a3ce6584da7b923b30820e55e3ed7450de9c1d"
+  },
+  {
+    "id": "gatehold07008",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080213,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "4e1359f3e2e4727de04670f7bffc66757f2e6b17e915be50e69f8194933931a2",
+    "rref": "3a13c639fff5f9e6e69cc3174806ca5f8874cf1061e5dc907e63d754a668e1ca"
+  },
+  {
+    "id": "gatehold07009",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080214,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "756aa58baabdd355ae58f217cfacc82162f0752edb0832d6b4f69ee58ce3b366",
+    "rref": "4857bf02a856c99678ace938b7a0d4d1cfe7a8105ebdfd8409f8aa369d45658b"
+  },
+  {
+    "id": "gatehold07010",
+    "n": 135,
+    "k": 64,
+    "r": 71,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080215,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "14a35c44aa8c922cb97af6666f4498028b015123bae34917d985390c8932ec3a",
+    "rref": "9601b49aee6fb0727c1883737ae6d79372edfbcb20d32e474eedd29f3c1e6fd4"
+  },
+  {
+    "id": "gatehold07011",
+    "n": 140,
+    "k": 74,
+    "r": 66,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080216,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "ee11692cb0a71a75a271e70e83164dae04a8bd58d7f41254ec29bc08b3f28fe2",
+    "rref": "92f38143773f7ea38599d17e9a2e52e615dddcc7abd29ddf267da141a04fd04b"
+  },
+  {
+    "id": "gatehold07012",
+    "n": 132,
+    "k": 68,
+    "r": 64,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080217,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "9c351646032843f027dcf24f0badd29dfa493a5208124fc92b9e4147ce79c97f",
+    "rref": "4b9dc5e8fe1928f023b6f239b5b0c1931d6d2d6d2982c21a5796ef908c701841"
+  },
+  {
+    "id": "gatehold07013",
+    "n": 136,
+    "k": 71,
+    "r": 65,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080218,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "40ee558fe8b4dc44eac3ae310aadda944e78df0a7d8dec8f88bf98a20a807694",
+    "rref": "55f986c165a79e74e5d41a0e3a0f15ff68833160d43ef525a2a9b6e26bb74c08"
+  },
+  {
+    "id": "gatehold07014",
+    "n": 144,
+    "k": 92,
+    "r": 52,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080219,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "b30d11ae5a288a59e68f11d1f85af16fa89e2e5e39996b2cf7e3f2233bcf052c",
+    "rref": "db1df5afc69e5456759db122a321ce6868c438d54b10b4e313c60a56ed34312a"
+  },
+  {
+    "id": "gatehold07015",
+    "n": 140,
+    "k": 63,
+    "r": 77,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080220,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "331f431039f2cf3fa1101249eb76e3f4debc8a034d4e1176ecdd77d39cb7a4f9",
+    "rref": "82810cf1ab565e9c633f2f4343f63f84a17cf84610c72bccc577d22bda617bcc"
+  },
+  {
+    "id": "gatehold07016",
+    "n": 144,
+    "k": 68,
+    "r": 76,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080221,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 16
+    },
+    "sha": "337e0010d8e844e27f93da70268af9e29c249ac3f18b43fd6fb150a516e80819",
+    "rref": "7161dbae1307901d39157fb4ee1cef5dc320d6b7b7dc6e923b4390d48d0dbbe5"
+  },
+  {
+    "id": "gatehold07017",
+    "n": 150,
+    "k": 79,
+    "r": 71,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080222,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "52e77117f204c8d5cb74edaa84624974ac0ce1df683e10d85d970725346b8346",
+    "rref": "43debae441f7c2a9ed6d20e34b5b3710a596202da18997e94a7db35f7503733b"
+  },
+  {
+    "id": "gatehold07018",
+    "n": 144,
+    "k": 74,
+    "r": 70,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080223,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "c8d84a291a0f9914b46a6ba5442b0abb257979bc41485151577b7eb0fcde1fa6",
+    "rref": "1fd8a61f21c0d30e6292a8d65705ab1a61ae7c56cd3dfc02fbaf23db9df26d95"
+  },
+  {
+    "id": "gatehold07019",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080224,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "b73d49eac0051a94b22f1106a940b27d299261e4fcf06b6b4757fea2f3e89714",
+    "rref": "53ef44d0768c5a76d8ef559e08e34bdc8776fb26725b0a838e396736004d3135"
+  },
+  {
+    "id": "gatehold07020",
+    "n": 152,
+    "k": 97,
+    "r": 55,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080225,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 19
+    },
+    "sha": "0a001f69e69d14ea359c91cf4b20d34743f940d0caeef3024da2572979f81e99",
+    "rref": "ea821e3a320d7be33d6ff7accf9e6259a8a12af3c3703638dff606c97d21851d"
+  },
+  {
+    "id": "gatehold07021",
+    "n": 154,
+    "k": 69,
+    "r": 85,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080226,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "925a1fbac210de3572b46bce084039cbeaf5440215c552feebd6a0caeae5611e",
+    "rref": "cdb497592af865b19074ec086fc7c0a0a93e4fa5eaff7fcbe381485e66614682"
+  },
+  {
+    "id": "gatehold07022",
+    "n": 162,
+    "k": 76,
+    "r": 86,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080227,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 18
+    },
+    "sha": "13fdd106556c90ae0f5fbe555c2d8ff7c7b057c76e28e2b307ef3b1e0253e794",
+    "rref": "0f09fce49df114a6f2e044d47b9c79e54f9a00d8ab145451bff36415a0113dc0"
+  },
+  {
+    "id": "gatehold07023",
+    "n": 160,
+    "k": 84,
+    "r": 76,
+    "w": -1,
+    "family": "permutations",
+    "seed": 616080228,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 16
+    },
+    "sha": "eecaebf77020ab134867b4294fdc03a39737a5114d3885c7058769337982cf86",
+    "rref": "e56e98dcee3e5fa877cf04b402802279396e06d03048be55ec8c8f26278555c4"
+  },
+  {
+    "id": "gatehold08000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081205,
+    "params": {},
+    "sha": "80a9c359b11783fc0ada67e41543136efdd6653f2644e85c8f2ce84c232ffec7",
+    "rref": "3f60406dcffa5a6202508ab55cb652cfb21ef7fa289c272f5779ff22aff93739"
+  },
+  {
+    "id": "gatehold08001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081206,
+    "params": {},
+    "sha": "81e9c7aa511028e37cd18dfd01ba57a3f099e9fa03d79c0aff1f3ef976b3c694",
+    "rref": "621130c916ca44328f875429e8308305559682fff4efec421fb99946c4bccc97"
+  },
+  {
+    "id": "gatehold08002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081207,
+    "params": {},
+    "sha": "be0a65c6e42422f6cd6c9dda81d0b3c0539a35244a39b740f269b9cb2effae68",
+    "rref": "534c05c9b41974f31578f2dd5c3aeea93080885a8cef96a3897c06fdecbe6d6c"
+  },
+  {
+    "id": "gatehold08003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081208,
+    "params": {},
+    "sha": "cba9e583152bd5af9e4481f4263bcf7a1933c483544e30def368ffd96adad837",
+    "rref": "18455c5aafa14f23eafb346af35ba6b321212ca54d184244c83b038306081368"
+  },
+  {
+    "id": "gatehold08004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081209,
+    "params": {},
+    "sha": "77dc7a7dbffcb6e9620ac3a4f722dff10247c248f732505c1fa95bc010d7cf07",
+    "rref": "5c7e8f5e7453d753dc9e07273191c7474b50337679c7d4925557b2f4cf121e74"
+  },
+  {
+    "id": "gatehold08005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081210,
+    "params": {},
+    "sha": "a907367087c463f03f2cf780460bfcc466e8d10e07fc7fb8a8042d7825b0acb1",
+    "rref": "f25dc8b8d2b9c08df0a7f1bea3c954730f5bfb9a90b988ec3f9b89eb906b82c9"
+  },
+  {
+    "id": "gatehold08006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081211,
+    "params": {},
+    "sha": "40edd4f20a04e4cbe87e3ffb25157f592b7ee2ea282c369bd19d18241a5024ad",
+    "rref": "9810df7afa446c38ac444b54bff773619910fa6c309e03a17cf50cba8b2d3b44"
+  },
+  {
+    "id": "gatehold08007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081212,
+    "params": {},
+    "sha": "6ad12ca4e6dd798e58872f5fed477f647a689926cdd30586d378ce591b2ede11",
+    "rref": "b43ec404f57d08580b74a6e85b6f0b5ae327a3d211969cfec7a9685a16113157"
+  },
+  {
+    "id": "gatehold08008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081213,
+    "params": {},
+    "sha": "3d37133b564ed70f8c97e1bfcf9be94985bcaeb0d1b371fb651e548bc473bd97",
+    "rref": "bdc416986504a23bf19b22c064cef5ba70d4a9b432338990891f84f56402c872"
+  },
+  {
+    "id": "gatehold08009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081214,
+    "params": {},
+    "sha": "5d1165951382de0a03c40b6bfe586eb6a24ddee78c2233a9ac759998cefe10ae",
+    "rref": "55df9d59119613a739494aa57c71a192b50a0ea15fbe45ad7aa0ef72c2a2a4af"
+  },
+  {
+    "id": "gatehold08010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081215,
+    "params": {},
+    "sha": "427d68d2f0b4c6beedf732e571dc18e64d2abb9b0a7e9f476e46fe0373605d2f",
+    "rref": "1b26490b771f7b2b142a4fe3439fbdb66447bd81dd813de006247eb8b83dc108"
+  },
+  {
+    "id": "gatehold08011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081216,
+    "params": {},
+    "sha": "6aa4e9dda9de270441c921594e6a94809d1f0872d8f495d373acadc59e1f7086",
+    "rref": "c772d09c665947327c7b2d008c406dd61745de273f03a2891a0feb715aac98e3"
+  },
+  {
+    "id": "gatehold08012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081217,
+    "params": {},
+    "sha": "7b57ecfe02870d53ebd7a765d423c1dc1bc956c2159f2b25e9045c6c657d036b",
+    "rref": "63864fa430c795123e0fce3eca4982cac8e82afbae50119c984ebf0a08e856fa"
+  },
+  {
+    "id": "gatehold08013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081218,
+    "params": {},
+    "sha": "55c44f736853549b5be7b1eac32a0f47fb2f8c9a1c87e0eff5240583fce22264",
+    "rref": "857ece94cce47d0ab6ae4bd929cf49145b94254fd6f2b966cba361d60c66d552"
+  },
+  {
+    "id": "gatehold08014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081219,
+    "params": {},
+    "sha": "743732e32fa821943b7b325e6e8377bc2c1b0125d6a52ffea34087528b253033",
+    "rref": "7ee28e51a7ca9084e78428a69c52c71fb824aca0bac564db72f8f1919df65dcb"
+  },
+  {
+    "id": "gatehold08015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081220,
+    "params": {},
+    "sha": "c8f72c8e00bdcd70dd2e16d2896121f0f0326efdd0b4647b65f5e2955228d491",
+    "rref": "a11bf554c5eeefdf9e2fb5a3630c6a76bb451d57f98149a77fa75073b78b4790"
+  },
+  {
+    "id": "gatehold08016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081221,
+    "params": {},
+    "sha": "e0af6936c4c2a54a0fa8d09c17fb09e9cc700c88d0db671b1446be881a27fae2",
+    "rref": "b5d5e4b46064f4878388f02f0bda867c35f97fe44a5577413664ded791783a84"
+  },
+  {
+    "id": "gatehold08017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081222,
+    "params": {},
+    "sha": "ff5b82ca8750a54938358ceaace9cd6592e30e7d2f48715c60e2d27656cfa995",
+    "rref": "f526457548f59841975484caea146e41c74634454403a2f1a02b6cb459fd2750"
+  },
+  {
+    "id": "gatehold08018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081223,
+    "params": {},
+    "sha": "3f199f7638e9595953921a44c1d5a4c776140401fdb57b4bc4263fa4838ecbb8",
+    "rref": "71420493d69674e86663999de80edac775677b60bbc5e6f00a33aaf3429ac811"
+  },
+  {
+    "id": "gatehold08019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081224,
+    "params": {},
+    "sha": "135f75e4eb7716aad3eb4f79921809009b48b10288ffdc9d6e068b192cc6735e",
+    "rref": "e66098b0c97c2d71b774e68dd7cdeef4c25bbb134dfa3d29c9bbff5048e1930a"
+  },
+  {
+    "id": "gatehold08020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081225,
+    "params": {},
+    "sha": "6d2c91a91e1468382aa08634beab9543e6a390dada800994b46467bd4bfa84c7",
+    "rref": "cb0a89b271a88788d84470c8953ab0d4cb46f0c65efb1589748d0f7a7f0990f5"
+  },
+  {
+    "id": "gatehold08021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081226,
+    "params": {},
+    "sha": "69eaaf67ecc7508cca0703007004879185aa0042fd12557426d38ceb7f1d8387",
+    "rref": "a96409836c8374ccdbed4191c7e9fa77e394a9a02165e9e960cdcc0be60336b0"
+  },
+  {
+    "id": "gatehold08022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081227,
+    "params": {},
+    "sha": "28a866ed5bf4b3dd2a769ddcab5eadd3b04a9eca917c57fe1c0be7477c534695",
+    "rref": "161e3d4e1f58faace9ebbd6260b2bb6e089133081b6aae749bb5fad63a79d9b0"
+  },
+  {
+    "id": "gatehold08023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "irregular",
+    "seed": 616081228,
+    "params": {},
+    "sha": "0ca47b8f031437f9ee12a391613ae95a3162b7e9bbe3ac4e149639e17498b349",
+    "rref": "61849bdd6d5d6e529908cde092bfc2e262c4ae38517817333c76f2dda2c376d2"
+  },
+  {
+    "id": "gatehold09000",
+    "n": 86,
+    "k": 30,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082205,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "0a84c181635d13e588d6593ccbc7991cb96504ba54b34607973089ffce1facc2",
+    "rref": "e37ff1395ad41a7f15db6140d8923d82067ca82d5c197f756dac03829f06a1d9"
+  },
+  {
+    "id": "gatehold09001",
+    "n": 105,
+    "k": 49,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082206,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "79c2683bf26b7185d241e77bf02a81caab7681765ac686a8efe349e47cdb5026",
+    "rref": "392760a6a3f946c87879a0ae95c5129b54f9b8fb65804141c4c3bee9a468711a"
+  },
+  {
+    "id": "gatehold09002",
+    "n": 87,
+    "k": 38,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082207,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "2a8ed8961d7b059e6989cb91cba02fd29122851ed381ba73a0a516db68dea5b0",
+    "rref": "6c96e65bd63b5fa9a8de14a4116ba6ee22696477e3c2d587fcf3a5cfc2efd17f"
+  },
+  {
+    "id": "gatehold09003",
+    "n": 106,
+    "k": 57,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082208,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "8280535d51caf29e92e0e98af09986ac6524d28a7552eeefa247e58ee851d43a",
+    "rref": "9779deaac07fcd13708835c730d99915d572241fef89df66734d07c2594f23aa"
+  },
+  {
+    "id": "gatehold09004",
+    "n": 88,
+    "k": 53,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082209,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "b5a1e1071503ffc2e86651370e3f19cc2a82c86320a8eddaaf565bb5bf927108",
+    "rref": "8aa13f2dafe1502e6554b2d65cd190c276c2c1aae9253ef124b46e2175bf022e"
+  },
+  {
+    "id": "gatehold09005",
+    "n": 107,
+    "k": 72,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082210,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "c5f35843c9d2e4db9d58f24ddb76b0c8fdddcdb005182611b19d9a38461144ad",
+    "rref": "7b8996386e1d81e02cc8a21acefd7149354f9ff159e353ff993e9de43012288c"
+  },
+  {
+    "id": "gatehold09006",
+    "n": 89,
+    "k": 61,
+    "r": 28,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082211,
+    "params": {
+      "bch_t": 4,
+      "m": 7
+    },
+    "sha": "0404b795b995b2138c81b79b4da6b23722ee0de66facdc708844e0d849d37aeb",
+    "rref": "ee2624a41012f0b761bfe389e351a1122f136806c0d0bd7dcc8d74c63cab3852"
+  },
+  {
+    "id": "gatehold09007",
+    "n": 108,
+    "k": 45,
+    "r": 63,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082212,
+    "params": {
+      "bch_t": 10,
+      "m": 7
+    },
+    "sha": "4256e4166cc86e64440d7ed07803aa856ba7be6e149338d8ff5eb3fa3c7c5a26",
+    "rref": "6760341ef4665283f8da40e779201b6282f13410319d32cb97c7434dc8a1860a"
+  },
+  {
+    "id": "gatehold09008",
+    "n": 90,
+    "k": 34,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082213,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "e078b269a007337020293249c82c8eadaf0462368f9728f6d6dcdb03af3101f8",
+    "rref": "33709a56adb6f958bc78439f9d5f70c3fe9715f620a53c02454caa9530243b97"
+  },
+  {
+    "id": "gatehold09009",
+    "n": 109,
+    "k": 53,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082214,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "9cc4a6caf1b590fd287f99df4ad29e0029487a34a091506eca2249acb6eb78c4",
+    "rref": "951d59e221724f7dad4417f0328cf449ca5e8a349304490672ee45cd275c36be"
+  },
+  {
+    "id": "gatehold09010",
+    "n": 91,
+    "k": 49,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082215,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "c3356a374616292d9bc5e02aeb625fe83d40ffc91e204c6cd27e3fbf3d640abe",
+    "rref": "5f9dbbdac67575682d87878538fa8184a3c67f2be3759fe1a2910be29b1275b6"
+  },
+  {
+    "id": "gatehold09011",
+    "n": 110,
+    "k": 61,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082216,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "1fe09fa89c710d315d91effd7417b8a01fefc0726a06fa0adfb8e64991e0dfeb",
+    "rref": "698cee0bb7f23ab82a29ae5395aefa9b6123f07203523f43e87d6725d5def771"
+  },
+  {
+    "id": "gatehold09012",
+    "n": 92,
+    "k": 57,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082217,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "9529a7bda1e405a91c773cfb877a707ba8f279f339db3698459ba1380450159d",
+    "rref": "467a4d97814bc6024cdbf001abbf7805188a9f1e3803d049d6db9e6ff7552b0c"
+  },
+  {
+    "id": "gatehold09013",
+    "n": 111,
+    "k": 76,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082218,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "5b4ea0783a87129225aacc7b235f818635ed8ceec0f1fc75820d8762ba4ade68",
+    "rref": "ce52a5ae4264ca8547acf85d71fe724aa6811e39b3fe429292cd4b5888dba6e6"
+  },
+  {
+    "id": "gatehold09014",
+    "n": 93,
+    "k": 37,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082219,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "b997a0d25cc5b57c4980bd33e5c704b5e5622ad44ee324f6e6213335611a6e33",
+    "rref": "7251bd60cbc7000e385054f110148d8ea825c47ddad414f65a37e059a35a773c"
+  },
+  {
+    "id": "gatehold09015",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082220,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "b967a1918e85c1a78e4ab861f65a9cefe5bf4284c4109ce5ada2f85200737adc",
+    "rref": "e91f422847182ce9a9559d3120a6496c555a8f169c3fa0c6c1c0b98f8768eaf3"
+  },
+  {
+    "id": "gatehold09016",
+    "n": 94,
+    "k": 45,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082221,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "04436fb926e3702c6328f3ab5fdc384a91167159e7b8380eaa870311e8158043",
+    "rref": "48962f935819c1b131aa8063f0bb856c6fd06b6c0456e8755a7e9156d8cefc50"
+  },
+  {
+    "id": "gatehold09017",
+    "n": 113,
+    "k": 57,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082222,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "532e056d87d64dce1134e6233f77bcfe1dde058fd12b832680bf51a5f490fa31",
+    "rref": "0ed9411994f9bdc6e7598e6fd13bd6980d0f2c9b4ba2e33b1d9c23b76b8409fb"
+  },
+  {
+    "id": "gatehold09018",
+    "n": 95,
+    "k": 46,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082223,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "34dc501631bfe0276f907264f867643bf17c1143b3490d1062b40911832ea5e7",
+    "rref": "d4d62a14df92521e65c17695f5a2f2d8f1798b95d557bdd4ab40595e1a134aa3"
+  },
+  {
+    "id": "gatehold09019",
+    "n": 114,
+    "k": 65,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082224,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "0640675e4cbe6b0ad265df8ada24b6ebabef4940d681938749cba22ea277776e",
+    "rref": "3b1c61845da573f6f5f6e4a44e4188a952e3afd5b43a422b1215702196c7f291"
+  },
+  {
+    "id": "gatehold09020",
+    "n": 96,
+    "k": 61,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082225,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "cbf2b02b25f96ed5297021eadcc54629df687e1cb8e03f9c82752be8f2ce5224",
+    "rref": "5deb22f6bafc18be30bbf2089e0574b11365534668d4075f5a046f8884ebad16"
+  },
+  {
+    "id": "gatehold09021",
+    "n": 115,
+    "k": 45,
+    "r": 70,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082226,
+    "params": {
+      "bch_t": 11,
+      "m": 7
+    },
+    "sha": "a93217ba9aa637b66ed1a804617b8cc7238c17acfa3a513435815c30ccccfd06",
+    "rref": "0311e3287bf3ec43896bf248b508251e16c2a63e726c4e2b8536219df6f0369b"
+  },
+  {
+    "id": "gatehold09022",
+    "n": 97,
+    "k": 41,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082227,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "da0c4c19eddc2087ece61f7dd7ec35a57aae606b22b08830978ee66e5c4c0a05",
+    "rref": "7efb76454f2fc4e741427bfcddd386fda14b1b15d06711afb0292c2c0c9008db"
+  },
+  {
+    "id": "gatehold09023",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 616082228,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "3786c9bc5cf12e3a37e09b336f7c2aaa2f3d345204f068e9838210b170c3d872",
+    "rref": "03822829f8bc51b8a6f9939c6a7dac65b1f8145987fb000e67ba071154337808"
+  },
+  {
+    "id": "gatehold10000",
+    "n": 85,
+    "k": 29,
+    "r": 56,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083205,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "8dd713cb8317141860a2e4d7760f4e602c0478066ef0e7f7ea1f5b1b2cf429b8",
+    "rref": "33bf15a9d01d2482af49a347b7344a000a1c749b4b27ab1abe8dd5bdb0915004"
+  },
+  {
+    "id": "gatehold10001",
+    "n": 102,
+    "k": 64,
+    "r": 38,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083206,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "6b954e9652aa567b56f2c658830bd933bb5974128e355fde5afb7fcbc0ee7628",
+    "rref": "5bc28ed309086a688c804c5c63edc5c5b551735aab134f11e06ede179faef561"
+  },
+  {
+    "id": "gatehold10002",
+    "n": 119,
+    "k": 64,
+    "r": 55,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083207,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "c13a677514c8b04bf92565ffa9b74ffe78c25c47fc0a789ecbfb572503a6c8f1",
+    "rref": "3ea13703106db66f915ab0dddef7aeab48943f16666339b74d66014e4e3ae28b"
+  },
+  {
+    "id": "gatehold10003",
+    "n": 99,
+    "k": 29,
+    "r": 70,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083208,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "5e5f5ed91d5592f84b507532c126568b7b4be4f577a81ac0581aa3f2c50eb36f",
+    "rref": "750bfe160a0bf4c51a226314bd1e97aa64bd11ab6a67ab1591902204abe4f21b"
+  },
+  {
+    "id": "gatehold10004",
+    "n": 116,
+    "k": 64,
+    "r": 52,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083209,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "8e8db2ae006005a4ae6762a1ad3906a0f7c3d16c8b2d474b7e928b98becdabfc",
+    "rref": "e6dc3819ff3caaa1263ff26c212d83b4e7716fa2a0367cf97ee1cd504dbfdf1d"
+  },
+  {
+    "id": "gatehold10005",
+    "n": 96,
+    "k": 64,
+    "r": 32,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083210,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "026113761575db252deb5b19619dc7ad7fbf4308bea6bfcdff887dad1011db47",
+    "rref": "634dc2401374c449521c68ed385a699cb616d4f631c46b68328e069a57776d54"
+  },
+  {
+    "id": "gatehold10006",
+    "n": 113,
+    "k": 29,
+    "r": 84,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083211,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "cb5ef02c4752332b140fff8120b13c1d0c923a555ced4ba01e8dc2fcfdd66ec5",
+    "rref": "52bce6ebf91c81da892212eca0c2b2363b22e0869d51ffb3ec64cfa6e15d33f5"
+  },
+  {
+    "id": "gatehold10007",
+    "n": 93,
+    "k": 64,
+    "r": 29,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083212,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "e64e12d0c654fdb93481320522819cebe883d43218721eaa98c7bb8f83b0e8e6",
+    "rref": "da00c2d489815ed143ddda14092c2ef15d23c38124374d06d13d570d4aa76bc2"
+  },
+  {
+    "id": "gatehold10008",
+    "n": 110,
+    "k": 64,
+    "r": 46,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083213,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "1e4ef9615122eafbe18651828ad79d97a69cc662431ab2678508d6a12c02cfb8",
+    "rref": "d0f75bf04ac5f811946139fd091d310218c2415ef7706229c6cf73bf0a4cf6dc"
+  },
+  {
+    "id": "gatehold10009",
+    "n": 90,
+    "k": 29,
+    "r": 61,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083214,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "020a2e2a65f30404bb2722bd0aa027249add9eca6b4829dff90915c01cf79f21",
+    "rref": "3a8191c7445973caef37f25991209827da5083666270a87b3ec1d30bfe592068"
+  },
+  {
+    "id": "gatehold10010",
+    "n": 107,
+    "k": 64,
+    "r": 43,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083215,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "73ad38285e63ec9d64ec85e37812cab0dac83191e9a40a5d315e63975b3d080c",
+    "rref": "067a73a9fb4f2c4bc1f49f5f2652a23506b3695dba9e7b839ff75f77f8d84756"
+  },
+  {
+    "id": "gatehold10011",
+    "n": 87,
+    "k": 64,
+    "r": 23,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083216,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "3cd108dbaecbf127e180a0fcf82f6b1ef1c5b7f6193a842c5f2a7e6b8a960ada",
+    "rref": "161d6a12969e4b1371e5927c784bc4af9743eeadad7648f7a20d8153c8e2b81c"
+  },
+  {
+    "id": "gatehold10012",
+    "n": 104,
+    "k": 29,
+    "r": 75,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083217,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "7bcf9bef27df9c9bf7519d2171226a3f12296d9466e07f8daafe20bbc70e79ce",
+    "rref": "a2bdad600a0dbaccd35e833ee65d015f35d6cbcbd013cda114fd72d40669b7db"
+  },
+  {
+    "id": "gatehold10013",
+    "n": 121,
+    "k": 64,
+    "r": 57,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083218,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "adf23645164d5e3b1c13cbfe835377677fb306c5111055a25f03a76c42f71c01",
+    "rref": "408144de331f9d715ce5cc6451dc343627eb9cc227055de423f8b52909755795"
+  },
+  {
+    "id": "gatehold10014",
+    "n": 101,
+    "k": 64,
+    "r": 37,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083219,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "bec6333e750077e80296a64d1bdc4aba87f4a2bb9fd8ebdacab9024a04533297",
+    "rref": "884a18566d2fd62f4f2b7a080afc1b6439201d56688b0e8f81a69055e0a55fd0"
+  },
+  {
+    "id": "gatehold10015",
+    "n": 118,
+    "k": 29,
+    "r": 89,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083220,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "f9f3ad90b9cd7d4dc22ebf6014dae4a8ba0166833f19ca6c74c69c93909b45cb",
+    "rref": "50ca4b904e02ba703e71c10037fef2dbe267a7adb90726af94b2dee0b0b46d42"
+  },
+  {
+    "id": "gatehold10016",
+    "n": 98,
+    "k": 64,
+    "r": 34,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083221,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "a0fe5ada640393b4d841da2a137c9d86d8f7c5d0e610d14adff539eb8f474297",
+    "rref": "fc96c711843bce3ee0695c3ad6e7975cc06b50aac957a01a47cd3c6b678c57fd"
+  },
+  {
+    "id": "gatehold10017",
+    "n": 115,
+    "k": 64,
+    "r": 51,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083222,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "5799d3485558f72a2f90c23a145ca9222d0e3fd51bd32f80b4204f035b3b0df1",
+    "rref": "e0587f4cfcda18b44e54883ed32361392084d63e0f4220524bdfca4a2da4ddc4"
+  },
+  {
+    "id": "gatehold10018",
+    "n": 95,
+    "k": 29,
+    "r": 66,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083223,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "3d4d60efbebee472a2b8ad0163420e63e12f9167db00642da3a37dbb3a10cbdb",
+    "rref": "5530d6869fdd97d3a3bc29c547cd6c6535f6a305110f0ee3053e48c1b9d0ac94"
+  },
+  {
+    "id": "gatehold10019",
+    "n": 112,
+    "k": 64,
+    "r": 48,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083224,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "dd1162492c05d8cd01c05ebab2e209b9d205dab8083e4d82fd055418660feb1b",
+    "rref": "44ac6f4044536c373b9dcbe6cc15f011246f6e2288cb1251b09b85c7531b3b2c"
+  },
+  {
+    "id": "gatehold10020",
+    "n": 92,
+    "k": 64,
+    "r": 28,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083225,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "5c089b1c0c38a1a2647cb582274ae6f321a6b952bc156d81b7c033505ce399d7",
+    "rref": "829b842b6ae633bf8539d1aa24f34877a8512cda3d55b81f7ac0dff42dbdc42f"
+  },
+  {
+    "id": "gatehold10021",
+    "n": 109,
+    "k": 29,
+    "r": 80,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083226,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "95b92614302c3c578a3380980966dc251a4e0a6fb1f899146e9f76b1a8d86fea",
+    "rref": "cd5fa2393bc41e9e9bc79e509b75ed5fd88c0745f8c54b950872cb993eaff8f0"
+  },
+  {
+    "id": "gatehold10022",
+    "n": 89,
+    "k": 64,
+    "r": 25,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083227,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "ecb3b7f2ac7695feb2d6e71facaa2099e946fe1397af8c087c7fc91213996359",
+    "rref": "ccfb366719ca91854e3a3cd967d80f3ccaae21adcd83e465e97b2b77527b68ad"
+  },
+  {
+    "id": "gatehold10023",
+    "n": 106,
+    "k": 64,
+    "r": 42,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 616083228,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "c2311d94509d42f7af5412cd035a2f7189bc159bcc1793e1ec3b1faefcf0eb29",
+    "rref": "9051ab490bd0a98c32e485f56700e301d60d8c63b20dd4e4dd9ec3ff6021f6f0"
+  },
+  {
+    "id": "gatehold11000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084205,
+    "params": {},
+    "sha": "6852b526fea97f66ccdca1126ba18d52f724922ef3097cb116cb048fd8e31934",
+    "rref": "df025fd8452bed6dc80fad6ddf74c950dd6e720cc1f02c4902fa799eac388f32"
+  },
+  {
+    "id": "gatehold11001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084206,
+    "params": {},
+    "sha": "9539505e9a786b8890b2aa5985aa0eccc2c1e9b7377f2cd3c6623360c03d65ca",
+    "rref": "17c456e4b0164dd3a950c93ddb25c4fb72e6e52fb75c44833e9be700b3fe53da"
+  },
+  {
+    "id": "gatehold11002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084207,
+    "params": {},
+    "sha": "b924152a2469fd22f04d94c25a17618032945d6ef66667a4225df9a00f23731b",
+    "rref": "fd2ad92ccfdc7c67528718abc81e2df42a4cb4f64b25617c227b1df40efd113a"
+  },
+  {
+    "id": "gatehold11003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084208,
+    "params": {},
+    "sha": "69c1458a24bc813cfdb1ad9f8605ce20fe9f73f576e63ffd5926719cd3e02dac",
+    "rref": "cc97400115be08dfb7b65ee38dee61933fee4499290ff9911f3acfdd0154cdd7"
+  },
+  {
+    "id": "gatehold11004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084209,
+    "params": {},
+    "sha": "3d5b891032e64e56c279e06e052024a2c89b64bc3124ac928f1b8c1321ca9b8e",
+    "rref": "1e35ae46a0a2b56e6a01dd27f9894405d70073ddcda77fd311bd648353e78836"
+  },
+  {
+    "id": "gatehold11005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084210,
+    "params": {},
+    "sha": "dfef71f3808483b1efff8b2da94bcda3c1f8a5f67a4779f0fbfd343448f5629a",
+    "rref": "1abf75dfd9af3166e4aa7c30bd17db6b75526048156d14c7fa316c38fbb771dd"
+  },
+  {
+    "id": "gatehold11006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084211,
+    "params": {},
+    "sha": "f56e7d18fe04c76d6f0d3d5dbcf8e5691a26459a57ce5744062b21c00fb9a29e",
+    "rref": "7fecc534f88f27bc981d31b8f8b5bdb51ccc009309b35f40565753af10542489"
+  },
+  {
+    "id": "gatehold11007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084212,
+    "params": {},
+    "sha": "c21719559aa5a554661addaf19e56ee9740e66646bc739cf6e47041f64b9f103",
+    "rref": "fb8bbcadfdf7731f6e93dd0d9fce004a490c4374e7b50e61f6c371bbb7c7518f"
+  },
+  {
+    "id": "gatehold11008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084213,
+    "params": {},
+    "sha": "5de4a455394c1e0015ce7650a062d7c9a2c09fd74268e513aa5923d7ed1918f3",
+    "rref": "6ddda8a416a85a4b5b811f8700569d38a3c8c82dbf81d1492af5741a8b09c1f4"
+  },
+  {
+    "id": "gatehold11009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084214,
+    "params": {},
+    "sha": "d0881ce35d359b9f1e1f96978b6bda72a186fecfc33ea9cf1cf45bb4c87c9134",
+    "rref": "2ca23374cbd69a7f063faad32c8ab8690d835b251320730e384a12c23e59f4e2"
+  },
+  {
+    "id": "gatehold11010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084215,
+    "params": {},
+    "sha": "84e86a9c55b5d84b6d2f2e343e52dd28d9f6a38309baf43a515be082be42d2eb",
+    "rref": "ea2efc19a7ac09dc4a1fc7522faf730d4c6c0c9e1e746c9b5d1d9b1b8e210c59"
+  },
+  {
+    "id": "gatehold11011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084216,
+    "params": {},
+    "sha": "fd1209c74ea45328f403a9d69524cae4d6f1e25f1724ffb506d84a0d681a9d61",
+    "rref": "99d796ae0eb2d02e62d557c6a5b2782fc63a7483b1f4441856bd375d2f28e5af"
+  },
+  {
+    "id": "gatehold11012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084217,
+    "params": {},
+    "sha": "5f37e6e30b40fa5363f21efa2f41eb30c4f399d8f002980dbc59dafb45024feb",
+    "rref": "b1603f9da2f4084d927a972ab8281d129a4496d10ffc3165235633ef926ccb16"
+  },
+  {
+    "id": "gatehold11013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084218,
+    "params": {},
+    "sha": "0419ff508ca70424fdff42e064d626f97ae64a34f7e8666c26ff6151cf8f1b48",
+    "rref": "d18d552505130619eb48565df708ed653e8e86bbf7bacd2b24dda36abbf613af"
+  },
+  {
+    "id": "gatehold11014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084219,
+    "params": {},
+    "sha": "912f55db789e9e9cf4c1666141dfcc31009dcf7826dbeb1aadcebc270b1e7b54",
+    "rref": "0320a2bd5794faacf58ab46ddf6b099513971d67a85ac6929681e2b4516f5dfd"
+  },
+  {
+    "id": "gatehold11015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084220,
+    "params": {},
+    "sha": "d9ef704f8f5d6acbe9ff39fcd15a2279d1bfd544fdebd44af4f4ec6cc39142c3",
+    "rref": "b4cfd983b7d473d2c34180fd8e833f62881309165a09f5bbbc002e4b9515ac4d"
+  },
+  {
+    "id": "gatehold11016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084221,
+    "params": {},
+    "sha": "7b51fa47fe51300680b22cce0739c484d5800a067f17b5986585fc5a076e6fd2",
+    "rref": "44838a680f458499bafd7f7fce736fef1b753215d00ab90c3adb5c7fb6419bd0"
+  },
+  {
+    "id": "gatehold11017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084222,
+    "params": {},
+    "sha": "2b705869b0a641ed8af0b462b0fd319e0c31040b67fd18f2694ec3490feb9e4c",
+    "rref": "ef7e0145230e164fedd459e206b04701d79e80b12bf082b73ef254358d2c3f46"
+  },
+  {
+    "id": "gatehold11018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084223,
+    "params": {},
+    "sha": "5d47558dae59a5f7b4fa530b6039c16ff4d82e438c5a20a9f6e4003120735e35",
+    "rref": "0675bcf1e6f1fae67b98aa156382dd62b361ffcffe77158ec08aabdcd70958ea"
+  },
+  {
+    "id": "gatehold11019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084224,
+    "params": {},
+    "sha": "b56c01c27e606154d4d81aa9f94e8367d6f03ef7143ad14795ba3973447c6168",
+    "rref": "d280c7f13db704abc0dec82d343132383d85995f4a63b07b7fb364471b2cb95f"
+  },
+  {
+    "id": "gatehold11020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084225,
+    "params": {},
+    "sha": "1900bab72f13523cf11dbad0fc950e7fd1a7f0d38cdf5a7307c65f682b78b798",
+    "rref": "83f62cb7038adc1854e563f82f2ce0dea868c8085a9e33088ca801117221b2fe"
+  },
+  {
+    "id": "gatehold11021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084226,
+    "params": {},
+    "sha": "2833d22a943bdeb80dfa29b18a3815199121b9c3b1b41286b3c5113d8edb3b3f",
+    "rref": "ff0c5178d6c577221b3b23c867dc12f7b5c2002213afd5009ad88c67e3579881"
+  },
+  {
+    "id": "gatehold11022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084227,
+    "params": {},
+    "sha": "7ec1eb14757979adf3090faa1fe8a56739f439bd635469a1235ae0d0c744ddd6",
+    "rref": "66a3f2d19be0f317099251f75e0ea9cf424f7ec2564c8753f2659c8e1ed5e5ab"
+  },
+  {
+    "id": "gatehold11023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 616084228,
+    "params": {},
+    "sha": "97a6354c042c0283799f0aa0990c02385cbf892040330ad0e65ebcc545645458",
+    "rref": "31a9c46ca706ef66f01356aeacfb3bcf0fd34baa2491705b65e0760505417812"
+  },
+  {
+    "id": "gatehold12000",
+    "n": 108,
+    "k": 38,
+    "r": 70,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085205,
+    "params": {},
+    "sha": "60595c8e594f7c0bdb57e03bad175c9da3a9d7adccb1c6947045d0db2ce751f2",
+    "rref": "61bffd2ac325cd74cae057ddbfab457f63e749116a45d3b4055a54d33836a49a"
+  },
+  {
+    "id": "gatehold12001",
+    "n": 110,
+    "k": 45,
+    "r": 65,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085206,
+    "params": {},
+    "sha": "e2a46cb39b3f4141c6460b09dc66fbd1d23e59f848065f0a21c372aac279f8ca",
+    "rref": "b0c3c80cdb3fd7196a88f5b61c17663d82477d04e3a7eee2922020dfc38f5d8a"
+  },
+  {
+    "id": "gatehold12002",
+    "n": 114,
+    "k": 54,
+    "r": 60,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085207,
+    "params": {},
+    "sha": "fe5a49acb9154fe95b674ec92dfa6453abef8a87a01f9ae78fe54e13b7a0aedc",
+    "rref": "6b4f6868318de9a5badfa3376a423b18671d25b1b4743ee7cac9dd9b785d05f6"
+  },
+  {
+    "id": "gatehold12003",
+    "n": 116,
+    "k": 60,
+    "r": 56,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085208,
+    "params": {},
+    "sha": "0c4d2cd16fe60f9637081fc5841e3a18de311109366749ef3ac4d55930b049a3",
+    "rref": "9abb4662c758e3656e0bc75fe49ac17b780eaf4663ed5bc5a1564f5d3e83690b"
+  },
+  {
+    "id": "gatehold12004",
+    "n": 120,
+    "k": 70,
+    "r": 50,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085209,
+    "params": {},
+    "sha": "d9943240ad669f5de9aa013250f6371e8dab8c8637268fe00ecadb0b200cdf73",
+    "rref": "2f0b524d5fda9325afcc574ac9890798eabee9990d0f15d8959389077e421b95"
+  },
+  {
+    "id": "gatehold12005",
+    "n": 123,
+    "k": 81,
+    "r": 42,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085210,
+    "params": {},
+    "sha": "74965d222a4662a0aca1453808bb481d90ae015528bb4ed6935d0fdfdc1a1ebc",
+    "rref": "54842a489e1e564498bf3db85ef2cff42d4ab2a752556b18009b011dfd10f06f"
+  },
+  {
+    "id": "gatehold12006",
+    "n": 122,
+    "k": 80,
+    "r": 42,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085211,
+    "params": {},
+    "sha": "dc243bfed3436367dd5ddfc38c27a503792153ee318f22aa12990330c047c3f9",
+    "rref": "2f9aceca504ecf123a5adf82853f143b2d883d2795450791b336ae31730ce7f3"
+  },
+  {
+    "id": "gatehold12007",
+    "n": 124,
+    "k": 43,
+    "r": 81,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085212,
+    "params": {},
+    "sha": "1a4c08ec725e093fe7cd1bd7f533c982eb4d6843ecaa426d1b7a1f6a5ae044c0",
+    "rref": "6eea1f5a115bc8b973a02df58f478e04622cb2673021a2dec606b56bfb16645c"
+  },
+  {
+    "id": "gatehold12008",
+    "n": 128,
+    "k": 52,
+    "r": 76,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085213,
+    "params": {},
+    "sha": "45b318449591456d54035787a6bcdcf83b6640909dac7e79045f122b5d5a75de",
+    "rref": "9cf4b7dd3d76fa248479b576fd55e238ac3f4c59a3c36820f9a9fa25d4593ad7"
+  },
+  {
+    "id": "gatehold12009",
+    "n": 130,
+    "k": 62,
+    "r": 68,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085214,
+    "params": {},
+    "sha": "ec9862a88005ad79b300eb58ad053cd1009217dca9a6f80dec701ddeb76646a5",
+    "rref": "0757553a133cac8081f3b4a4e15d97a1bda979f93b73c0527cd1c04afc273ed8"
+  },
+  {
+    "id": "gatehold12010",
+    "n": 134,
+    "k": 70,
+    "r": 64,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085215,
+    "params": {},
+    "sha": "6f6dd8f9a7cc3639107b639fb166b1678251a0dae3157d7ab1b5dd749819bf22",
+    "rref": "28dfd761e88bdadec6c7edb433fc0510780e050c4813f24c9ce328b7e1502319"
+  },
+  {
+    "id": "gatehold12011",
+    "n": 137,
+    "k": 80,
+    "r": 57,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085216,
+    "params": {},
+    "sha": "26b5a74e67b354ef0bbdbdbe45ccf5a9451151f2830ee6d8f0c2b33a60504d4f",
+    "rref": "6296d53a8ab6971bdb4b5ef05ed12504bf827e3cf4c0d9d4803a3547cc5af537"
+  },
+  {
+    "id": "gatehold12012",
+    "n": 134,
+    "k": 78,
+    "r": 56,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085217,
+    "params": {},
+    "sha": "a265c6deaab9cb34c77250c5ddd18e3ef6fcf0c11e516b2400221d356f7d8576",
+    "rref": "ee7c9d9843868229329d9688ae13bb6b2180b2db7235dcf020fcd96a439096fa"
+  },
+  {
+    "id": "gatehold12013",
+    "n": 136,
+    "k": 89,
+    "r": 47,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085218,
+    "params": {},
+    "sha": "3ef6c65154ba467095807b96ca9451197ff3294caf562efd78459a26d4f0af16",
+    "rref": "325492d9b3b9e006d4639742fcbc468fba8e49e5d7accb4b0be0d4fffa9c6352"
+  },
+  {
+    "id": "gatehold12014",
+    "n": 140,
+    "k": 49,
+    "r": 91,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085219,
+    "params": {},
+    "sha": "f9c28651f77b1f5ca3eb7bf9892077a08d478e89997cc2c94deaa1807d84c402",
+    "rref": "6f5613ffa563aded6b65a04b55d52c20ce1187f501a99141a41b7f25168ac7b8"
+  },
+  {
+    "id": "gatehold12015",
+    "n": 142,
+    "k": 58,
+    "r": 84,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085220,
+    "params": {},
+    "sha": "68c5a60b4016656c912a39e6d1697579dc7bd31d2d57ee7ba7a1a071b0d0b754",
+    "rref": "8fd62fadb559235b816bd3bbbcdc282c25347a9d4f7a67ae29a45a6bee4b4313"
+  },
+  {
+    "id": "gatehold12016",
+    "n": 146,
+    "k": 69,
+    "r": 77,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085221,
+    "params": {},
+    "sha": "f72d37698ab4a5805f4fce1a0c9bd2fccdf46101723538e20127dc78fc0e40b9",
+    "rref": "d1734b1bc87d1ac97e148edd8876290b19e09589049e74cf95bc978b2527acfa"
+  },
+  {
+    "id": "gatehold12017",
+    "n": 149,
+    "k": 77,
+    "r": 72,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085222,
+    "params": {},
+    "sha": "a802b5d3d8a977801ba6a10dd9c6e673554c15d4a72d8d0bef1bda3a7377c191",
+    "rref": "f5ef2bdd10bcd5ca94d97b7c04b89a24429b812aeb2a8838d6ec9b237f7658a7"
+  },
+  {
+    "id": "gatehold12018",
+    "n": 146,
+    "k": 76,
+    "r": 70,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085223,
+    "params": {},
+    "sha": "861615896360177a985b92893d0bc95f78bf86ef805b774ea1a45e7404fb997d",
+    "rref": "d39f528abca80a4fb1a0b840a1c78bb6bd822ea60810c732769136b8e721d913"
+  },
+  {
+    "id": "gatehold12019",
+    "n": 148,
+    "k": 87,
+    "r": 61,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085224,
+    "params": {},
+    "sha": "aa9de6502c0a958f38cdd3ccc51784816110a7ce1105791de47a4c09d00b8bfa",
+    "rref": "7bc7812791c3d2209c07179d6402c5d09d93560c99bdf0a83eeb319f909988bb"
+  },
+  {
+    "id": "gatehold12020",
+    "n": 152,
+    "k": 100,
+    "r": 52,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085225,
+    "params": {},
+    "sha": "11fb67c6594077f278d8d64cefb538ad84eb61af41e807bd6e004860034fc679",
+    "rref": "c7403c06b3e1476bec5f0bbdedefe97a397ef9e911b0363f06c42067ddab3bdd"
+  },
+  {
+    "id": "gatehold12021",
+    "n": 154,
+    "k": 54,
+    "r": 100,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085226,
+    "params": {},
+    "sha": "69a9a26245dbc8c92cac9063e69b0454d41d371b366563268035f59b2e10d10a",
+    "rref": "c10588714d3a66af813cc1290921d898d0951f5b942081c32ebe214973a66857"
+  },
+  {
+    "id": "gatehold12022",
+    "n": 158,
+    "k": 64,
+    "r": 94,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085227,
+    "params": {},
+    "sha": "db0a03c58d79a907088d801a5595e8017578cfb5a3caa8f07c85bed0a11164c5",
+    "rref": "d07e42912a65615df38d69ce976556ae841c63745b3e48a29f99fd9832e1f000"
+  },
+  {
+    "id": "gatehold12023",
+    "n": 161,
+    "k": 76,
+    "r": 85,
+    "w": -1,
+    "family": "repeated",
+    "seed": 616085228,
+    "params": {},
+    "sha": "1f84945e953b999466ae23854efa7c4b417f7c88f38a706084dfe3a5a5dfc9c8",
+    "rref": "453f259666d36aab4ce84e804ace7c60cb70e2ff8134ace3593d2835ce081750"
+  },
+  {
+    "id": "gatehold13000",
+    "n": 108,
+    "k": 56,
+    "r": 52,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086205,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "93f5ae7510c55673eaa20adeb868189088ad1eade5a45e666bde8c02873117ac",
+    "rref": "92057076cd5ae85ba9a5eed3290ceca928b4ec5c59414abcce9bd0a876846040"
+  },
+  {
+    "id": "gatehold13001",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086206,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "67f69bc11f7074287f6bb631de000c5dbc2f3fccb218c825e813dd4c120ee448",
+    "rref": "019e249b5523d4a298be48a243975fec8af2b7512b83d3ca73380e859e622909"
+  },
+  {
+    "id": "gatehold13002",
+    "n": 112,
+    "k": 72,
+    "r": 40,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086207,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "b12fc0470851279d3fff8b0ca218892168a9e12bd4e568da67e151df394358e5",
+    "rref": "bdebc45a89508efa7c969f2ddb62b0305259c028c4adb892c1173eb561e349fc"
+  },
+  {
+    "id": "gatehold13003",
+    "n": 119,
+    "k": 54,
+    "r": 65,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086208,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "46a88147f4db552b680b00c1c705b80263f4898f634a6132111309c760d5aadb",
+    "rref": "5e9deb7ac3e5236d6b5f11a132ec053e5d876b42901dc2972a7006cc0a91b58b"
+  },
+  {
+    "id": "gatehold13004",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086209,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "b21cc507f9b948bce4371f79bbc8b2c55119f5250708d3627f13d74032fbfdee",
+    "rref": "da7f39683ab7aeb5d784d0b3a23fbfa3be34020750fe91fb5ad9bf0122540ada"
+  },
+  {
+    "id": "gatehold13005",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086210,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "b2ec6ce028132fcf38b88b8a225061ae85ef3896c81d55391cae2cae1acda006",
+    "rref": "d5f22a4040d7c0476d46434294bb68d21a5429f7dbdb44e27238339328f6bc52"
+  },
+  {
+    "id": "gatehold13006",
+    "n": 120,
+    "k": 62,
+    "r": 58,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086211,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "e9b8f6fb2b53d3b252214c0b648d3637940ec170e0f80a4d9d58319609f974e9",
+    "rref": "379e23e8dc2f79aaa7e5c5084884b644fb7aa81a0f1e6d110561de8ae45a26b8"
+  },
+  {
+    "id": "gatehold13007",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086212,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "a7d0b4333f0b502a85c68989fd6dd1b44ae7526636b44314a51a1d9b303fd097",
+    "rref": "7bc5f45f8a5f604e87e20f75ea14a68eac64599fbe23fc8f07b1fbf4bd69b61f"
+  },
+  {
+    "id": "gatehold13008",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086213,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "6184b4d6f55f7c3afa864c0885dafa305a34cf2c028f1497224a5dc1b60ec088",
+    "rref": "c35b36ddd5163d88d8c3490bf9c159d4dc5da94848aa49e18530de841af80b32"
+  },
+  {
+    "id": "gatehold13009",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086214,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "eb034e5fab1436056762cbffa38234f60162b0332ed9b724731a9132f7da34ff",
+    "rref": "57cfc172384a7a2d1efd3315fc3dde7a25b124945b1cf24b8cddbdcbd9a9f0fd"
+  },
+  {
+    "id": "gatehold13010",
+    "n": 135,
+    "k": 64,
+    "r": 71,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086215,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "5a52207d5d3fabfa41b144740698b80c3a92bb5dafdb8182216e1c3ab6ee3955",
+    "rref": "7fe8e1aecf8f04b58c195977fddc10249d0f5e0caf9ebbcb2f472ade3b86eac1"
+  },
+  {
+    "id": "gatehold13011",
+    "n": 140,
+    "k": 74,
+    "r": 66,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086216,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "928b8cff32e8e1c9de41b6b1b74bf08da235e4637ce966e812faeeafeb197baf",
+    "rref": "631fefdce771cad0d5008dcf3d20e32458e692cba8c05fd5f64eb0ac1666b326"
+  },
+  {
+    "id": "gatehold13012",
+    "n": 132,
+    "k": 68,
+    "r": 64,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086217,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "a7bab74c836f338b386e98f2bfd59c4c1fc6ce75f5376b925036e731dcdc7803",
+    "rref": "e60c2df25683977e4abc4c0f48d128cc7e0ac76a327f3b98bb592b8d031a2ac9"
+  },
+  {
+    "id": "gatehold13013",
+    "n": 136,
+    "k": 71,
+    "r": 65,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086218,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "a0bc6e638566dd67cd7c6351c3de543cf4fc958b2120ed7f7385706bed8525e6",
+    "rref": "76e6e8c3928a3aa82aa7387628218b42ce6a038e9a49fd3220ad1ce8449c7567"
+  },
+  {
+    "id": "gatehold13014",
+    "n": 144,
+    "k": 92,
+    "r": 52,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086219,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "9a4deebded5ca8e0b27ffbe4372fb088ec1b61dd58e14b7301570f865a78cacd",
+    "rref": "09ea918d096789b1c0b87b0d6059bda2a2c985e1729ae80d1b802c7881d6a38c"
+  },
+  {
+    "id": "gatehold13015",
+    "n": 140,
+    "k": 63,
+    "r": 77,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086220,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "9b0d67b1cf62e8487338df4f6ca03e6cef6ffcb147029a8de075ab7a351cc10b",
+    "rref": "0307db2c39ca8ab3867b7dd412021d52555438a3aa035cc138ae929c0f8044da"
+  },
+  {
+    "id": "gatehold13016",
+    "n": 144,
+    "k": 68,
+    "r": 76,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086221,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 16
+    },
+    "sha": "ca582d9a1ad0797ec737f216738fdc11a03023f9f3b8a37108a7bd2b393d2424",
+    "rref": "7a81a82da548850d1f514720ab122b5a0723631d06aba3d27661ea865d7d42db"
+  },
+  {
+    "id": "gatehold13017",
+    "n": 150,
+    "k": 79,
+    "r": 71,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086222,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "522222267b7bf2ba5699b8a988416c0778b7d0d57ee9dd7a102618ac4fd30304",
+    "rref": "615a9ec70f3adb3c0a96e2b48a4403199f2b74afe6ec5bd63e01225204cb0d7c"
+  },
+  {
+    "id": "gatehold13018",
+    "n": 144,
+    "k": 74,
+    "r": 70,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086223,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "cea0cb499b3de5b38488ea70f3733013e3cf3fcb23911010d5527d07edde599a",
+    "rref": "40492ac466313d2c47d7290ba54a8b1a130abcad655bf3260023206ad2c291f9"
+  },
+  {
+    "id": "gatehold13019",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086224,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "5be409e1d34f4333a6cdceb08eae8aff3a66368be408ccffaaab71a572c7daaf",
+    "rref": "5533663445e3b098ab11a6286bd4f67f538f0719cbc67ab236812a7fa4ce59f1"
+  },
+  {
+    "id": "gatehold13020",
+    "n": 152,
+    "k": 97,
+    "r": 55,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086225,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 19
+    },
+    "sha": "59c29ccb4f856a689cc28e06608893fef40a6a68bf4bb48e4d50c39c18d9deab",
+    "rref": "d12a1b3b115b9ae03290adfedaf6edba820fe1891624a6292779f711eb0f9d5c"
+  },
+  {
+    "id": "gatehold13021",
+    "n": 154,
+    "k": 69,
+    "r": 85,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086226,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "7f17c78c82b2806d36f29df6af6327e0b3d987fd20b7ff55d92d47571634fea0",
+    "rref": "1006369b2e1e72e6d8e46fc800fdedbaeadb5dbe5fecf635fa07af685276f43e"
+  },
+  {
+    "id": "gatehold13022",
+    "n": 162,
+    "k": 76,
+    "r": 86,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086227,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 18
+    },
+    "sha": "0f227526a1a2ebd52f473bc3126fb8fa9192820daca564ee2deb855ca3067a4b",
+    "rref": "d145555538d99ca0006e317ab2cc7ed4ad09f972fbdfafba0c32f205b31882fc"
+  },
+  {
+    "id": "gatehold13023",
+    "n": 160,
+    "k": 84,
+    "r": 76,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 616086228,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 16
+    },
+    "sha": "36552d923afff20018e955e0b99c66ec2b6cbfb1d0f8bdc7db1be43a981c8453",
+    "rref": "ccaeac1eb46d0f102b231f5511eee95492b3183a0ce4cbd775580a1d1db50330"
+  },
+  {
+    "id": "gatehold14000",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087205,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "180f4850fcc2095d3693611d637337950e7800bb2cf841240f3f9d69ab3a2506",
+    "rref": "ee11a50c73a61d8849498e11e4a170a376dacf7c96fc20b956673dd57e99df84"
+  },
+  {
+    "id": "gatehold14001",
+    "n": 112,
+    "k": 57,
+    "r": 55,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087206,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "1b99524fa1ddf36a90aa03f6be17bd96cc4914cb259782ba4a2920822c1258c2",
+    "rref": "3d3893c17a9cbae4c50a2efc5b027ae7400016f898e4026e018e1229c9821028"
+  },
+  {
+    "id": "gatehold14002",
+    "n": 112,
+    "k": 70,
+    "r": 42,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087207,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "6547d44e8f4150a8ef8b9c2e455e64e1d5e659a1c691ba41b4da279ad5a19ebe",
+    "rref": "3f8b6df0f04e1feb67e81a8f0c9467280fdbe9ef5bc725f9f09f2d42cdc77a26"
+  },
+  {
+    "id": "gatehold14003",
+    "n": 119,
+    "k": 52,
+    "r": 67,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087208,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "8bf7e461692591b9f51121d4243b0ac9bca6fee9abc8b14bd1054e183aa2c29c",
+    "rref": "92c801fc83d470abe2945fa40ebb7170a749f2490f2a5f6672d94921c83105ed"
+  },
+  {
+    "id": "gatehold14004",
+    "n": 117,
+    "k": 52,
+    "r": 65,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087209,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "61dc2de1d2a5cc9e2de9333c454fd568ea3b3300cd392ea8f18c6cccc37ab70c",
+    "rref": "eeab6c393c15357e3fc0b82502afc400007b55afa746e2f6e8a066f204363c86"
+  },
+  {
+    "id": "gatehold14005",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087210,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "f016d852bba0101aa6422c06f57e4e6e1eff5d1ab101cf2678945deb1ccbff49",
+    "rref": "b89a111ea0c9f731f791e41a88411d5ec2c8564e81fee48ecc6b1243341692dc"
+  },
+  {
+    "id": "gatehold14006",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087211,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "84ba9a3b3b4d5fb66d980ca3b62acc2df4264222cf197f60bf97c1ec827c517c",
+    "rref": "c704e31c0a682705bdc29d07cd456d3c163c02bf45a0078d7c096d853aa926db"
+  },
+  {
+    "id": "gatehold14007",
+    "n": 128,
+    "k": 65,
+    "r": 63,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087212,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "7eff398b7e391c6de477b3d3f7545343597895a0b5e01e81c76589f8cfc7015e",
+    "rref": "a0c80d9c6e08f984ffc3ab34529078d2620a8b6921f8c4cdda46ba91bf319aa7"
+  },
+  {
+    "id": "gatehold14008",
+    "n": 128,
+    "k": 80,
+    "r": 48,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087213,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "6cd4561c8fe692584a49b1d87921f2153059ed9b1088c9fc9f122d4aa8f0167b",
+    "rref": "3855f938657d5062614c44386dfaa442bc78cc4c3615584852edf64930df116d"
+  },
+  {
+    "id": "gatehold14009",
+    "n": 133,
+    "k": 58,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087214,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "9d3f3fa252cecce84af8e65a74a3f3f39ee0361e12e20132f6a187ba62fd1067",
+    "rref": "62f1b5eab40ff9e98217db382794ef59c63a2fe9959a584f0b878e94e0bb0bdf"
+  },
+  {
+    "id": "gatehold14010",
+    "n": 135,
+    "k": 60,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087215,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "89e6a81f46c619d7a6a1a1a028217cca09123382b1c4bd2addeaf6f9f79fde81",
+    "rref": "9d938532ef63a47ba9f0d74c5a8c2b42957314bfcc27a5d8832a379a00e892fb"
+  },
+  {
+    "id": "gatehold14011",
+    "n": 140,
+    "k": 70,
+    "r": 70,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087216,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "a87442d1006a6cd4d76ccb6aa64688967a386158bf5c93be3b6c85459b7902a0",
+    "rref": "f555b9b2d519e6b9524ae8a26467a2d185e0a03aa3b776c35a17c453c4f8e7c8"
+  },
+  {
+    "id": "gatehold14012",
+    "n": 132,
+    "k": 66,
+    "r": 66,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087217,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "8ab31862602dfa8528663e48c8f30abcc9cada096548eacaf413336253b2982d",
+    "rref": "7bbc7d7e70867983289d5f6f74f2c215b20c41ee7cfe1971c5b647b23ed2b840"
+  },
+  {
+    "id": "gatehold14013",
+    "n": 136,
+    "k": 69,
+    "r": 67,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087218,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "a79c5049641001992835dfd05f87fd7231ef5f627abae5519d341b1c8d6c9d93",
+    "rref": "29700075faeed617b64b0b70bd905fda32e5fc11cf4b69b30d34147ce79cea63"
+  },
+  {
+    "id": "gatehold14014",
+    "n": 144,
+    "k": 90,
+    "r": 54,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087219,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "b1bedd9ca87b274f8cd65a0857247b57436f2bff1bb4e2697030ea59987c2224",
+    "rref": "43d607e841a723f8a44ce7668ecbad1559c91f7fe7d66b52561e6e3ff982707f"
+  },
+  {
+    "id": "gatehold14015",
+    "n": 140,
+    "k": 61,
+    "r": 79,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087220,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "6e798688c4df6cd79147857daa6955caacbcee62cae5fbdd19d1d83ef2e01767",
+    "rref": "7a5cb427455e4a4ee949fc40fe825e348c9ef0d429a1f1ef18e43fc9872e2a42"
+  },
+  {
+    "id": "gatehold14016",
+    "n": 144,
+    "k": 64,
+    "r": 80,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087221,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 16
+    },
+    "sha": "5ce43c93a1f01746443d19080592848466a975614a4375796f2be77514979992",
+    "rref": "77994797ff0452911d20060c71f1330a0533628a60529a007084d7e644173020"
+  },
+  {
+    "id": "gatehold14017",
+    "n": 150,
+    "k": 75,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087222,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "dc8e072e4af341d86cc81e1ade0bf112d459e0e5e386db22b9ec96d36098a816",
+    "rref": "bad6f6b3e70964679a42056971c78e8bce4fe14a05280612ec6b1b46a6287fc6"
+  },
+  {
+    "id": "gatehold14018",
+    "n": 144,
+    "k": 72,
+    "r": 72,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087223,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "03e734577cdcb739f79780fcd28bf85215a92e85dc2bf27eba23995f793a9f4a",
+    "rref": "19ad116af121518f659a92f2ed9e5be4df0ff5659a01a9eba83c24e23e3bce6d"
+  },
+  {
+    "id": "gatehold14019",
+    "n": 144,
+    "k": 73,
+    "r": 71,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087224,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "d9f8b7035191236a2cf9d82ae85689199c7a511734c15e55b58522ca88f195b6",
+    "rref": "582888d6c573efc4e3efa59fdf90409724b7b8c5b33cd6c28f6195b7d7018dcd"
+  },
+  {
+    "id": "gatehold14020",
+    "n": 152,
+    "k": 95,
+    "r": 57,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087225,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 19
+    },
+    "sha": "e9d32519ed9df8ae617d567e03097db5355cccf4b21b53cf8c18001c767b4a44",
+    "rref": "f9ff0a7922bd2ab8765c0c01db5f51afbae3e93b5682a718a4053bb45df43080"
+  },
+  {
+    "id": "gatehold14021",
+    "n": 154,
+    "k": 67,
+    "r": 87,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087226,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "8695c9df7dc756f42051e0d51c64c82c9231b794a468b22f23e513b0f4bc7e14",
+    "rref": "8673e43d9cdfa4bf37a7ce62cea6c8840a1e2ec0631df1383b95bd6dc08d6307"
+  },
+  {
+    "id": "gatehold14022",
+    "n": 162,
+    "k": 72,
+    "r": 90,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087227,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 18
+    },
+    "sha": "95db42421bd344dfb457a853cdf11525cc47f5934dea0c9445a25bb06d1b33c1",
+    "rref": "bdd4657f0f530e24db8f9275438d7268ffe93001e3937c1dbdfd2ccbc089ba91"
+  },
+  {
+    "id": "gatehold14023",
+    "n": 160,
+    "k": 80,
+    "r": 80,
+    "w": -1,
+    "family": "swaps",
+    "seed": 616087228,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 16
+    },
+    "sha": "560db1d2ff062577f4f9953adcab8cd2a6a62748ab759cd6f46f15b9265acaf9",
+    "rref": "465437199f072b24aa02e74b66b752154be5b5c0c987f067ca9ee7464b288403"
+  },
+  {
+    "id": "gatehold15000",
+    "n": 108,
+    "k": 57,
+    "r": 51,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088205,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "62793ae557d1795a8d1b57c36be7573852c0e9db73226b4ead4a3fde0d1985a7",
+    "rref": "e70d13d7e7baee0e343efee76a05920378d23ca07789129445e8747201406294"
+  },
+  {
+    "id": "gatehold15001",
+    "n": 112,
+    "k": 59,
+    "r": 53,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088206,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "6c0944e6f554a48f5b61eaa62b1334aeb2ecaf0d1618267296bc8b6b3844e5bc",
+    "rref": "14d82cdd9f2ec4e1a04b0658a54e474f69f99d6ebe456feb2d92e342bed1caf1"
+  },
+  {
+    "id": "gatehold15002",
+    "n": 112,
+    "k": 72,
+    "r": 40,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088207,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 14
+    },
+    "sha": "d181994ad0bb32b2b41e075c034c8972372bb7af0ff81d69d7ffaae88b9bb947",
+    "rref": "1e09f3ede15bd7d5f772cf9eb84e00aebc5979bfeda3e8664639485bd3a65849"
+  },
+  {
+    "id": "gatehold15003",
+    "n": 119,
+    "k": 54,
+    "r": 65,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088208,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 17
+    },
+    "sha": "403394a41195223f53e1e01f1cd644eb689dab53735feef0fd3bd8033b5f17f7",
+    "rref": "a22515afcc08553e102426111418ce480f4efb51713dbcea4186e31c514e787b"
+  },
+  {
+    "id": "gatehold15004",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088209,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "4e2009e9e648d83a68d347c2b032bff6b1f553d2e874185afed06c9c61c26d34",
+    "rref": "58539bd4187f1a71fb641e1fc96e7faca62bed03eb8f9e062517bf574b9df0ea"
+  },
+  {
+    "id": "gatehold15005",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088210,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "c852597a96b72afda92d2ef1a69e5192ed1f62e3989cf13bb289671483fc0256",
+    "rref": "547c9694f4280b8faddc32c704a09cc1e0965a4babac62c7f597d32348dbe36d"
+  },
+  {
+    "id": "gatehold15006",
+    "n": 120,
+    "k": 62,
+    "r": 58,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088211,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "2759454c4d4041783a66c5a8c75abaa67a27c7be171a714de1900a4735c50de3",
+    "rref": "90efd1547918e248ee8aa047f044c24397323ba654e2d5c2bb2e4aba297b6595"
+  },
+  {
+    "id": "gatehold15007",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088212,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "2875f93030e164549c4775f00c76d93bc3f6017b48d1202a06efdf1575e84ef6",
+    "rref": "09b51f79ece20d86952f0a5a780e4ddf483d9e4d24b1b290d5e2c72b481189a1"
+  },
+  {
+    "id": "gatehold15008",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088213,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "aacfb58201b69fe02ea4ffcce4da9cba91751636e1b202af56dfa26f00f49288",
+    "rref": "32fbfb7d33e30d048c85c676e1b84b6f6a047b873d3926def55cbd1ed3c93bf0"
+  },
+  {
+    "id": "gatehold15009",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088214,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "e514197f5b87f3851a9a6a04a3dae768bbf53ab82612d3eb24b62a60a14a7456",
+    "rref": "e36a50168124075fa8cccea9e08f04c02715ea5a0c387369b1fdec9f4627e9d4"
+  },
+  {
+    "id": "gatehold15010",
+    "n": 135,
+    "k": 64,
+    "r": 71,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088215,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 15
+    },
+    "sha": "166904f8a4a6c77e37c788b4349a1c9339c7920135c9b63d9d7cd45a31077632",
+    "rref": "e0c8462fef4738101f0f8a78ba5fe6e517475f55d1e58316e34ff32513531cee"
+  },
+  {
+    "id": "gatehold15011",
+    "n": 140,
+    "k": 74,
+    "r": 66,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088216,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 14
+    },
+    "sha": "3a2767cfc4f55014f7054dd5c0062104a6f1672344fc3f3164501d4dfe5e45b6",
+    "rref": "034531fcc5a8465e32175a53887fe8aad7a84fda53c9b49e475cb05b6efe9071"
+  },
+  {
+    "id": "gatehold15012",
+    "n": 132,
+    "k": 69,
+    "r": 63,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088217,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 22
+    },
+    "sha": "b93e4e5809a8c96d2ad72c08f4679705f3eeec2e4ddd188e5a1e8b0758d1e2ce",
+    "rref": "be76c33bc0cbe1617b39e627f53b07bd3f2189058de9c728f70b182ca0fe510d"
+  },
+  {
+    "id": "gatehold15013",
+    "n": 136,
+    "k": 71,
+    "r": 65,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088218,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 17
+    },
+    "sha": "6f674dffd93e2248b0bec058f5da0b23d3240c40d73eacae6eaeb9e84ddf017a",
+    "rref": "f5eb2a01ff90effa40e9a293d7cada5093efd5a5430bfea656c453452fff1fb8"
+  },
+  {
+    "id": "gatehold15014",
+    "n": 144,
+    "k": 92,
+    "r": 52,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088219,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "ad72949c9fbc7d7ff8b0be91aff45624e4e2885f469e7b0b38271387d79bef90",
+    "rref": "a73682b7b87b766841094c64f68dfb94881c5d96a4596f59b51131e6939d10fc"
+  },
+  {
+    "id": "gatehold15015",
+    "n": 140,
+    "k": 63,
+    "r": 77,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088220,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 20
+    },
+    "sha": "3518052ee7710003b50cd638071079a4ea24201fff7d0bffd2ca5715da1d24d7",
+    "rref": "398b52e9f12c4735dc40f2529db7b2bfe14e24a878584ef85e431663f62760fb"
+  },
+  {
+    "id": "gatehold15016",
+    "n": 144,
+    "k": 68,
+    "r": 76,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088221,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 16
+    },
+    "sha": "5ef6ebcc8d4c08bce9ddc6609e4f9ec19e5be1d5dbb3e7b121e9e45c9b5ec6ef",
+    "rref": "238baddce890f15b2047f199748ca39741b346676bdd292b3f0f13690c5d1644"
+  },
+  {
+    "id": "gatehold15017",
+    "n": 150,
+    "k": 79,
+    "r": 71,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088222,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 15
+    },
+    "sha": "44b88d859ffb8a2aa2d747152842fc05ebeaa7aaa43d13295efeb0b656b90c96",
+    "rref": "baeb0d1b5da884b31271e7f2bd209927dc1c336408c7d329daefd97442d0c28f"
+  },
+  {
+    "id": "gatehold15018",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088223,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 24
+    },
+    "sha": "4861356e93a517b99d89724c6520db236fbd850880312dffc9fcd899cd64453f",
+    "rref": "e1ddb473ba8b3dd0d439d6efaafb385e0280ff80f92cc69da1a5e1be0192a276"
+  },
+  {
+    "id": "gatehold15019",
+    "n": 144,
+    "k": 75,
+    "r": 69,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088224,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 18
+    },
+    "sha": "fdcfe44f83f7796bf1bdab500a8922a2fb9d8d9af7becf52a45fd6e8cf5e84eb",
+    "rref": "b4fe09f48a3305aad83bca0967a582514adc5f2741a56aba32d28c673767460b"
+  },
+  {
+    "id": "gatehold15020",
+    "n": 152,
+    "k": 97,
+    "r": 55,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088225,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 19
+    },
+    "sha": "ac401f7fccd0ae510725b25a4b71f53b08d49795d1d5ee76567cb5e01e3900e5",
+    "rref": "128b5ccf6da64b5d0e57af67608933c30ca178c81df1019d77353813e31a865a"
+  },
+  {
+    "id": "gatehold15021",
+    "n": 154,
+    "k": 69,
+    "r": 85,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088226,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 22
+    },
+    "sha": "6b0904918e13593e29fa3cbca74e8a7108f0a629cf741c7f92f0f0ebf10616df",
+    "rref": "ab8d1a56a0c59c8c9da666dc30730107f7cd49be646e47541259f98443be30aa"
+  },
+  {
+    "id": "gatehold15022",
+    "n": 162,
+    "k": 76,
+    "r": 86,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088227,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 18
+    },
+    "sha": "cb7026c1b7c9355b7397a5221596133c6e58915b40934ad29fa2c39a144d1631",
+    "rref": "2984d89ab67b35ccca5d3e0fdf1016fa05a9021b4fe763a26129b48f6c9eef89"
+  },
+  {
+    "id": "gatehold15023",
+    "n": 160,
+    "k": 84,
+    "r": 76,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 616088228,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 16
+    },
+    "sha": "3e19f12cc9aee2dcdee48046af2c03647b4f5d0be47eb32498133e2be6e9d5f1",
+    "rref": "10821a868ea9993ec5fd939281a14cc9ad05d6f523cb03e95003f255349bbe6d"
+  }
+]

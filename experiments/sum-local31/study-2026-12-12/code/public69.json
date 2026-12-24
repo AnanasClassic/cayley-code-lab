@@ -1,0 +1,2345 @@
+[
+  {
+    "id": "ext000",
+    "stage": "public69",
+    "family": "M3",
+    "n": 204,
+    "k": 102,
+    "rows": 102,
+    "density": 0.029411764705882353,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b8c7ebd263f04798493769ed2c9430e03e04a4bb2d18339f8897234d00ed059a",
+    "rref_sha256": "867e2f0b668976802794b3d517b678d19dc6a75f57365dbad1dc8bb1f7f6dd6a",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/204.33.484",
+    "file": "M_204.33.484",
+    "file_sha256": "03f8b364a9e731b8df8ce192d3f7a36c4ef58c170f0be8a9662544867be52517",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 204
+    },
+    "checks": {
+      "6": 102
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": "MacKay204"
+  },
+  {
+    "id": "ext001",
+    "stage": "public69",
+    "family": "M3",
+    "n": 204,
+    "k": 102,
+    "rows": 102,
+    "density": 0.029411764705882353,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "bcd57be6923710d7db5d34653ba6b165fdb768d1d4d353ea0bcfddbce098a89b",
+    "rref_sha256": "a76676e4781d257d4032fdad4a3d7a9dfe8161e48d0651bde6af568b02e42f54",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/204.33.486",
+    "file": "M_204.33.486",
+    "file_sha256": "3df076d30c0d179c84de132710f44496f03f11d280c41abe67fab6cbb9e9cf8f",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 204
+    },
+    "checks": {
+      "6": 102
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext002",
+    "stage": "public69",
+    "family": "M3",
+    "n": 204,
+    "k": 102,
+    "rows": 102,
+    "density": 0.029411764705882353,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "b0c72b473f339ea0ec8b7d48051b610495c6c30e37613930c8aca544ebb083d6",
+    "rref_sha256": "2f66c23b882e84c9c99f1f94a0877049cdab772ceebbb847c8c04e0647a0f01d",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/204.33.488",
+    "file": "M_204.33.488",
+    "file_sha256": "8aa95dd5b7b14c1afcb615a9b44fb127ff7910ed670d232e8309765e2694e6bd",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 204
+    },
+    "checks": {
+      "6": 102
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext003",
+    "stage": "public69",
+    "family": "M3",
+    "n": 408,
+    "k": 204,
+    "rows": 204,
+    "density": 0.014705882352941176,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2cad974a53eb27ed9d3ca53a3ecd221f99a1fe15f9d94b5f72a830e04c212a76",
+    "rref_sha256": "8506fbecc395bbba5edda55d1a144d41012f4bb83dbee62276b4b03780fbc31a",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/408.33.844",
+    "file": "M_408.33.844",
+    "file_sha256": "fffe162fd03de09a38c43dd22e81661db36b14441201e23330288fbd87655827",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 408
+    },
+    "checks": {
+      "6": 204
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext004",
+    "stage": "public69",
+    "family": "M3",
+    "n": 408,
+    "k": 206,
+    "rows": 204,
+    "density": 0.014705882352941176,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "28f0525a43d5bf806256e675e4124ebcf9f5cab65689915fdb6f2e925a79e760",
+    "rref_sha256": "53f2dad8d7e0a339c351beb563c87e051586464260f63dbc27380369d815b3d7",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/408.3.854",
+    "file": "M_408.3.854",
+    "file_sha256": "afa554cf96fecc45e490ab54dab72c500005ea034a97bac922365a586dcc6a5c",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 408
+    },
+    "checks": {
+      "6": 204
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext005",
+    "stage": "public69",
+    "family": "M3",
+    "n": 408,
+    "k": 204,
+    "rows": 204,
+    "density": 0.014705882352941176,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5e8c26b42f04a6c98f7cfbb8f13fb21b8634fb1ed618d4e73209ac93fd3b47b1",
+    "rref_sha256": "4a724df50d76cd8f513f76cd234bedd551b30c8599b312dffad6cf16e32e11b8",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/408.33.864",
+    "file": "M_408.33.864",
+    "file_sha256": "d539e2eb295e32a6731f3abe2a23a763aaebf59a1d62ff5154501ee75ffd2f98",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 408
+    },
+    "checks": {
+      "6": 204
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext006",
+    "stage": "public69",
+    "family": "M3",
+    "n": 816,
+    "k": 410,
+    "rows": 408,
+    "density": 0.007352941176470588,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "678ab140cb0b7a5fc250b6867d751562a08f629a6bb2b3ae349ae3e6eb416498",
+    "rref_sha256": "343e94b0e9cd0ee1db065a368f3dc3561b6b127f66b741b1bec40ad8343c4d62",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/816.3.174",
+    "file": "M_816.3.174",
+    "file_sha256": "9f8d3bc342793b3ece1bcd6f818e92c05b9eb241d3880cf1dc40e3586eaade16",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 816
+    },
+    "checks": {
+      "6": 408
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext007",
+    "stage": "public69",
+    "family": "M3",
+    "n": 504,
+    "k": 252,
+    "rows": 252,
+    "density": 0.011904761904761904,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "28f1dd77b808221bfd924f139d82b4aa907855139073f2bc116346d9f67acb99",
+    "rref_sha256": "3d66f0e9eea76fa2480ce7dd0f5ebf62c85a02e0f5dc727dce05d38c569765f0",
+    "source": "https://www.inference.org.uk/mackay/codes/252.252.3.252",
+    "file": "M_252.252.3.252",
+    "file_sha256": "adf7b0303da8190a12722332d5dae2a01622134f217ff96aab8ed9284ab4be3a",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 504
+    },
+    "checks": {
+      "6": 252
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext008",
+    "stage": "public69",
+    "family": "M3",
+    "n": 1008,
+    "k": 504,
+    "rows": 504,
+    "density": 0.005952380952380952,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "febe49314895273654130f178f16cb69547db42ee70e27239f01909aa838822d",
+    "rref_sha256": "310941a4fc8eaf912fa0fe5f6fa0e25a5264e86c3e8b7bbafb9567dfec866f4b",
+    "source": "https://www.inference.org.uk/mackay/codes/504.504.3.504",
+    "file": "M_504.504.3.504",
+    "file_sha256": "d0735fe217b40777da09f5d9c04e25f61b9982c335c7b6ae4ff3aeac9a1d0795",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 1008
+    },
+    "checks": {
+      "6": 504
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext009",
+    "stage": "public69",
+    "family": "M5",
+    "n": 816,
+    "k": 408,
+    "rows": 408,
+    "density": 0.012254901960784314,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5d25226a51ce2ac8fd23200a27e0f2f7ade0746f225703d55561ec035ff233a8",
+    "rref_sha256": "3f9f0d2133c315f7a342ae6562a439546dce67d3495b71878b644a9b1ed9183f",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/816.55.134",
+    "file": "M_816.55.134",
+    "file_sha256": "19f5155309cc7bce49b86748616fb612130d162cbea450a587c6aae60455070d",
+    "J": 5,
+    "L": 10,
+    "col": {
+      "5": 816
+    },
+    "checks": {
+      "10": 408
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext010",
+    "stage": "public69",
+    "family": "M5",
+    "n": 816,
+    "k": 408,
+    "rows": 408,
+    "density": 0.012254901960784314,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "df3dd5fd104462e2b1b39f7ffc3be86b2d01f4056c30625f058064e29bcdbdfc",
+    "rref_sha256": "821fa892e227a269811a6fe94dc3cca81a491007d5cb4dd646d4003911d25054",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/816.55.156",
+    "file": "M_816.55.156",
+    "file_sha256": "b6340dd7625a16ecc1f55e2693d8ab8933900fc46c518eb752caef5af3b6d827",
+    "J": 5,
+    "L": 10,
+    "col": {
+      "5": 816
+    },
+    "checks": {
+      "10": 408
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext011",
+    "stage": "public69",
+    "family": "M5",
+    "n": 816,
+    "k": 408,
+    "rows": 408,
+    "density": 0.012254901960784314,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "9b9ac78ebd712c4dc7a2fee958ba72e3b10c0bf08f34dc364fdd7242a7e12125",
+    "rref_sha256": "a81d66b3b0dd730574afb414c946eb8c05caf4fd1c49d7cb92e1101888ce0867",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/816.55.178",
+    "file": "M_816.55.178",
+    "file_sha256": "a0b8352521ff1e3a0d3bfa224f7d627cf2c7e3772f8e666f17db29eb4cb636c9",
+    "J": 5,
+    "L": 10,
+    "col": {
+      "5": 816
+    },
+    "checks": {
+      "10": 408
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext012",
+    "stage": "public69",
+    "family": "M5",
+    "n": 204,
+    "k": 102,
+    "rows": 102,
+    "density": 0.049019607843137254,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "60c9bc58f8686ecc80e35dd52c2b1ec9c5257c1e6274f816811f7912d2b5d61f",
+    "rref_sha256": "48dd3c00067471b09ea33be78896e348a38fc4e358c21af09410d69319be5ae2",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/204.55.187",
+    "file": "M_204.55.187",
+    "file_sha256": "538d62e6dc21c428ea0bb2fe0d6a4d507f98b39a451d18557b72793e09d66fc1",
+    "J": 5,
+    "L": 10,
+    "col": {
+      "5": 204
+    },
+    "checks": {
+      "10": 102
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext013",
+    "stage": "public69",
+    "family": "M5",
+    "n": 204,
+    "k": 102,
+    "rows": 102,
+    "density": 0.049019607843137254,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "f41c5da9b2ea7b6edb87e073386b842f13791c05e939403326a8bf067678b67c",
+    "rref_sha256": "c11c1b7cfa30d99cddff7dc8d6542d556b9137a26184decce0e5a5084e999e39",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/204.55.165",
+    "file": "M_204.55.165",
+    "file_sha256": "388290122a0e5d893b14846c9b7986bb001a159779591984e99e8f07c22db78a",
+    "J": 5,
+    "L": 10,
+    "col": {
+      "5": 204
+    },
+    "checks": {
+      "10": 102
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext014",
+    "stage": "public69",
+    "family": "M5",
+    "n": 204,
+    "k": 102,
+    "rows": 102,
+    "density": 0.049019607843137254,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0fe7e7ac04ecfca74d3634173c4dffe459ffd540e3804934c2a83d14ffa3f093",
+    "rref_sha256": "0141010b8929deaba8f14d4ad53fcdf5938075ba8108871b0c7ba6c5c2ef2338",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/204.55.153",
+    "file": "M_204.55.153",
+    "file_sha256": "643393121a84a5185413d2341be1f13e15bf58aba04df590d11f664cc3f264df",
+    "J": 5,
+    "L": 10,
+    "col": {
+      "5": 204
+    },
+    "checks": {
+      "10": 102
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext015",
+    "stage": "public69",
+    "family": "M3",
+    "n": 504,
+    "k": 252,
+    "rows": 252,
+    "density": 0.011904761904761904,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "1fa90154fccd4c54bb59a6b581bd6313c1834bb1017d59ea9383f4488008a875",
+    "rref_sha256": "752450a7e55ac59d784d089d5f82fb71bb14f5169b05672bc06205b1fd646a29",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/PEGReg252x504.gz",
+    "file": "M_PEGReg252x504.gz",
+    "file_sha256": "01844219878510f74aad2493c1323fbc94c791cd69ee6b5064ca4804b4fa6372",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 504
+    },
+    "checks": {
+      "6": 246,
+      "7": 3,
+      "5": 3
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext016",
+    "stage": "public69",
+    "family": "M3",
+    "n": 1008,
+    "k": 504,
+    "rows": 504,
+    "density": 0.005952380952380952,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "38ee3e54691997382a397eee82b9f850416172546ebbd383271b63c03b148961",
+    "rref_sha256": "59d94802877c761e1de1535c04303cdfc8f73d6c588a184f70d401797292f14c",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/PEGReg504x1008.gz",
+    "file": "M_PEGReg504x1008.gz",
+    "file_sha256": "a6f0f122aba4f9c71b8d66b98e8cfed3425943e927207aeb395fbeb1e938f41f",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 1008
+    },
+    "checks": {
+      "6": 445,
+      "8": 3,
+      "7": 25,
+      "5": 31
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext017",
+    "stage": "public69",
+    "family": "MPEG",
+    "n": 504,
+    "k": 252,
+    "rows": 252,
+    "density": 0.01585726883345931,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "fdc403f4dcf980d4eb2d9ad413086ea76b6a851367f3596d60b0cb3c2c72392d",
+    "rref_sha256": "67a9d8cefabecdaa3deb36d0a0d7a0411641ca052604425b1cf54148e7da46db",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/PEGirReg252x504.gz",
+    "file": "M_PEGirReg252x504.gz",
+    "file_sha256": "521ba4e5d95ddd2bc8465c6f7d9627516a5eb6397c0490ff9ec6606cab59a52d",
+    "J": 4,
+    "L": 8,
+    "col": {
+      "2": 241,
+      "3": 141,
+      "4": 18,
+      "5": 49,
+      "7": 4,
+      "14": 1,
+      "15": 50
+    },
+    "checks": {
+      "8": 210,
+      "9": 20,
+      "7": 22
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext018",
+    "stage": "public69",
+    "family": "MPEG",
+    "n": 1008,
+    "k": 504,
+    "rows": 504,
+    "density": 0.007938476316452506,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "a4f61fc3c004b3a35f3205dfd134e2e94a7f734df1db3748629efba914be4f6b",
+    "rref_sha256": "09183a91f8919546ae364723f269e15de4ed444ab34b117a9da53557d7841036",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/PEGirReg504x1008.gz",
+    "file": "M_PEGirReg504x1008.gz",
+    "file_sha256": "4d6198fa00a9a6b041dabe76367f73226f2c19715b3241cb1918dd511b76cc48",
+    "J": 4,
+    "L": 8,
+    "col": {
+      "2": 481,
+      "3": 283,
+      "4": 35,
+      "5": 98,
+      "7": 9,
+      "14": 1,
+      "15": 101
+    },
+    "checks": {
+      "8": 493,
+      "9": 6,
+      "7": 5
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext019",
+    "stage": "public69",
+    "family": "M14",
+    "n": 816,
+    "k": 273,
+    "rows": 544,
+    "density": 0.007352941176470588,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "5aeccb143f12210c98324f1fdb5d8f5fca7168a55c35dc0831b8901ef2db3507",
+    "rref_sha256": "3a4cdba391e47e4d273c6b7fb51d699b5cedf35eb84d3897cbc2e2738b3a9def",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/816.1A4.843",
+    "file": "M_816.1A4.843",
+    "file_sha256": "65197d19af24eb3b5fb78e2dbb180aaa63ac2276411450eb7224a1728d6ca89f",
+    "J": 4,
+    "L": 6,
+    "col": {
+      "4": 816
+    },
+    "checks": {
+      "6": 544
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext020",
+    "stage": "public69",
+    "family": "M3",
+    "n": 271,
+    "k": 144,
+    "rows": 127,
+    "density": 0.023622047244094488,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "f30aa4beb6bdd4839fb463de0c127806b5fafd53cf82c163cafc85ffc17e28ef",
+    "rref_sha256": "589d66bfb2940294ea939c705eae60d03fe2e7a198f8c972db7316fe41aaaf54",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/271.127.3.112",
+    "file": "M_271.127.3.112",
+    "file_sha256": "14e828f03b3d6abf75f137c185e4e674db203954c932ae00529ca801b7ffcf35",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 271
+    },
+    "checks": {
+      "7": 51,
+      "6": 76
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext021",
+    "stage": "public69",
+    "family": "M3",
+    "n": 271,
+    "k": 144,
+    "rows": 127,
+    "density": 0.023622047244094488,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "50785c422c4e92def8d0a4cd57c229efbd8e7324ac6c21d7dcd78d31e6257242",
+    "rref_sha256": "cbd2a4be04dae51d2fd2fc36cefd511a96420127e54305b1f2946e4ae7b0effa",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/271.127.3.113",
+    "file": "M_271.127.3.113",
+    "file_sha256": "025fe536d3326e589cef09f38106ed7423c9ae60b4051a65732459706a33833b",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 271
+    },
+    "checks": {
+      "7": 51,
+      "6": 76
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext022",
+    "stage": "public69",
+    "family": "M3",
+    "n": 271,
+    "k": 144,
+    "rows": 127,
+    "density": 0.023622047244094488,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "3030a41bf876bc87a6ee6b2c2a849595b26109225afa530ee037c0f8e111c8d3",
+    "rref_sha256": "3b0d168773a1d46b9eb1e0af53c9974e13b27dd26bb17bf534ff3b3e97008c74",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/271.127.3.114",
+    "file": "M_271.127.3.114",
+    "file_sha256": "08f16e13a375ad1c692290b1a5012d8d910cf7c5abbb5a31789f51437a071379",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 271
+    },
+    "checks": {
+      "7": 51,
+      "6": 76
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext023",
+    "stage": "public69",
+    "family": "M3",
+    "n": 999,
+    "k": 888,
+    "rows": 111,
+    "density": 0.02702702702702703,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "c6b160c03bf43378d6361baf72cc1f95106bc2a3d7a2387acc4c35d13cfbb24d",
+    "rref_sha256": "8f20da7640380cd377edfe4eba28a1328eb086d1d847a5fcd661fb9da21af1ef",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/999.111.3.5543.gz",
+    "file": "M_999.111.3.5543.gz",
+    "file_sha256": "9845f5831263e51e9aee7832cb8e862dd61bb97e4f887930a4ebc63b4ce05a5a",
+    "J": 3,
+    "L": 27,
+    "col": {
+      "3": 999
+    },
+    "checks": {
+      "27": 111
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext024",
+    "stage": "public69",
+    "family": "M3",
+    "n": 999,
+    "k": 888,
+    "rows": 111,
+    "density": 0.02702702702702703,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "44f66b0228766d4e66fa19641c3cff4c3988defd3440586560d7e5f6af5f8975",
+    "rref_sha256": "a966c880f833c407b96adc9e4b2d805247432ad98d992b144ea5dede6fcbcb71",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/999.111.3.5555.gz",
+    "file": "M_999.111.3.5555.gz",
+    "file_sha256": "c333b9c873b47c71290d320c3c2f58a748c78af6cda47065fc08311fc21f4e32",
+    "J": 3,
+    "L": 27,
+    "col": {
+      "3": 999
+    },
+    "checks": {
+      "27": 111
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext025",
+    "stage": "public69",
+    "family": "M3",
+    "n": 999,
+    "k": 888,
+    "rows": 111,
+    "density": 0.02702702702702703,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "d058c1779d1f2e70f51bcf8b25ab1459599f4c4b73ba96e2de49b2e37fa8ec4b",
+    "rref_sha256": "9c07249e22fbdcc6007f1798521f47c4cfded761ef61b0d1c639225429fe0b58",
+    "source": "https://www.inference.org.uk/mackay/codes/EN/C/999.111.3.5565.gz",
+    "file": "M_999.111.3.5565.gz",
+    "file_sha256": "badff40cee35d9f7f6648cd1a3067fa281b478e0f0ab13797be6fb25bb39c6b0",
+    "J": 3,
+    "L": 27,
+    "col": {
+      "3": 999
+    },
+    "checks": {
+      "27": 111
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext026",
+    "stage": "public69",
+    "family": "802.11n",
+    "n": 648,
+    "k": 540,
+    "rows": 108,
+    "density": 0.033950617283950615,
+    "target": 8,
+    "target_kind": "CoCoA",
+    "sha256": "36d31ca9d562a948c342fd3f0e4eddf3b14d213f8e9a22f02d4785bed601dfb7",
+    "rref_sha256": "f0fb58196c171214d6da2673f813418f6770b5cbd98e3a4875c8b24d03212f8c",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wifi/wifi_648_r083.alist",
+    "file": "R_wifi_648_r083.alist",
+    "file_sha256": "e785e0bf825e1d1a441aa6650cff7b782df9b7bad7f5b4c295a21bc91a094019",
+    "J": 4,
+    "L": 22,
+    "col": {
+      "4": 513,
+      "3": 54,
+      "2": 81
+    },
+    "checks": {
+      "22": 108
+    },
+    "period": 27,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.11n",
+      "n": 648,
+      "Z": 27,
+      "rate": "5/6",
+      "d": 8,
+      "count": 54
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext027",
+    "stage": "public69",
+    "family": "ITU",
+    "n": 336,
+    "k": 168,
+    "rows": 168,
+    "density": 0.019097222222222224,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "33693b1511f9b063f89ccc0cb97af664a76107695690d374a9a2ac44599fa93d",
+    "rref_sha256": "704af8e57397c3fc3b03ab0aa02f86494660d5b9a1ec53ef0e56ef9b3439abdb",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_g.h/LDPC_N336_K196_ITU_G.h.alist",
+    "file": "R_LDPC_N336_K196_ITU_G.h.alist",
+    "file_sha256": "12b29c724bdd88f59eb53613be2be657058b474947817d301e075b24e4cb5bfb",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 126,
+      "6": 70,
+      "2": 140
+    },
+    "checks": {
+      "5": 14,
+      "7": 84,
+      "6": 70
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext028",
+    "stage": "public69",
+    "family": "802.11ad",
+    "n": 672,
+    "k": 336,
+    "rows": 336,
+    "density": 0.009672619047619048,
+    "target": 17,
+    "target_kind": "CoCoA",
+    "sha256": "c886768d06a7a5ff0975ef0d06fd676bce5019f6c47e08d5a51016d97748aeea",
+    "rref_sha256": "609c038ae8d3fab60cb63690b3b7563b6b52b494ed2c9c18aee220252a9ef97a",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_11ad/wigig_R05_N672_K336.alist",
+    "file": "R_wigig_R05_N672_K336.alist",
+    "file_sha256": "44a02d686726d7c79d3bdfa522c23f6ea046fb983d9f420732a303515ec2e963",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "4": 378,
+      "3": 126,
+      "2": 126,
+      "1": 42
+    },
+    "checks": {
+      "5": 42,
+      "6": 126,
+      "7": 126,
+      "8": 42
+    },
+    "period": 42,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.11ad",
+      "n": 672,
+      "Z": 42,
+      "rate": "1/2",
+      "d": 17,
+      "count": 84
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext029",
+    "stage": "public69",
+    "family": "802.11ad",
+    "n": 672,
+    "k": 420,
+    "rows": 252,
+    "density": 0.012400793650793652,
+    "target": 12,
+    "target_kind": "CoCoA",
+    "sha256": "32f0d79a57a871695dbbc3b8289b45389910b4c2fcfc24368316f08c5dde0ebe",
+    "rref_sha256": "f0bbdb3e816f7cf0af5580adde4dc0e674f679208f6d080f5e985a3309b7752a",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_11ad/wigig_R063_N672_K420.alist",
+    "file": "R_wigig_R063_N672_K420.alist",
+    "file_sha256": "bccad1f41b130185dc6c1930b3fd969ea3ab90d7c5b606723ea81cac8da16946",
+    "J": 3,
+    "L": 8,
+    "col": {
+      "4": 294,
+      "3": 210,
+      "2": 126,
+      "1": 42
+    },
+    "checks": {
+      "10": 84,
+      "7": 84,
+      "8": 84
+    },
+    "period": 42,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.11ad",
+      "n": 672,
+      "Z": 42,
+      "rate": "5/8",
+      "d": 12,
+      "count": 84
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext030",
+    "stage": "public69",
+    "family": "802.11ad",
+    "n": 672,
+    "k": 504,
+    "rows": 168,
+    "density": 0.020833333333333332,
+    "target": 9,
+    "target_kind": "CoCoA",
+    "sha256": "3be80cd5d3ffed3f37d24fe89a8e21195c5bac0b07b0d582661968e3bfaeb10d",
+    "rref_sha256": "a4225f72f200bec1ad7ab8fe0019b662480d80e7bf8d88eb24709709923c9166",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_11ad/wigig_R075_N672_K504.alist",
+    "file": "R_wigig_R075_N672_K504.alist",
+    "file_sha256": "9688ac37d1483e9dc709454dc2bb9ba0dc5fba690f982212b5b8171702cf4020",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 462,
+      "3": 126,
+      "2": 42,
+      "1": 42
+    },
+    "checks": {
+      "13": 42,
+      "14": 84,
+      "15": 42
+    },
+    "period": 42,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.11ad",
+      "n": 672,
+      "Z": 42,
+      "rate": "3/4",
+      "d": 9,
+      "count": 126
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext031",
+    "stage": "public69",
+    "family": "802.11ad",
+    "n": 672,
+    "k": 546,
+    "rows": 126,
+    "density": 0.022321428571428572,
+    "target": 6,
+    "target_kind": "CoCoA",
+    "sha256": "8409811880a46191101c7db4eda88d336c332411a517bb7815184c9731598481",
+    "rref_sha256": "7edaded45b296f45ed7d5ca641a7568b34b0e9dc0753464bfce3ae72ca80b04a",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_11ad/ieee_802_11ad_p42_n672_r081.alist",
+    "file": "R_ieee_802_11ad_p42_n672_r081.alist",
+    "file_sha256": "7f6c0beb00b35564094dd6095cd077bccbc25b3dd19715fdc61d460f88949ac0",
+    "J": 3,
+    "L": 15,
+    "col": {
+      "3": 588,
+      "2": 42,
+      "1": 42
+    },
+    "checks": {
+      "14": 42,
+      "15": 42,
+      "16": 42
+    },
+    "period": 42,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.11ad",
+      "n": 672,
+      "Z": 42,
+      "rate": "13/16",
+      "d": 6,
+      "count": 882
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext032",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 384,
+    "k": 192,
+    "rows": 192,
+    "density": 0.016493055555555556,
+    "target": 15,
+    "target_kind": "CoCoA",
+    "sha256": "d1ee78ed2312a7a392e4edfc6a96945ff8f6e26c3af985af51ca2fd1adf7d00f",
+    "rref_sha256": "a32d06f7878bd0a0ff89c1280ec286e019bda437d1d5302418dc28915ee14280",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K192_P16_R05.txt",
+    "file": "R_WRAN_N384_K192_P16_R05.txt",
+    "file_sha256": "2a2f81aad38afade0e343b2a182880142325c78aa4e534fcbccfdf1d6c65536c",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 128,
+      "6": 80,
+      "2": 176
+    },
+    "checks": {
+      "6": 128,
+      "7": 64
+    },
+    "period": 16,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 384,
+      "Z": 16,
+      "rate": "1/2",
+      "d": 15,
+      "count": 16
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext033",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 384,
+    "k": 256,
+    "rows": 128,
+    "density": 0.0263671875,
+    "target": 8,
+    "target_kind": "CoCoA",
+    "sha256": "ae740c355b5a2330cc50c4d25aec308b7c1e0c9608952a4608eb7ac10edaa807",
+    "rref_sha256": "8513acbfe129ce336c09ae07302d26c8fe767f5b81a212fa4a7613ced8102c0b",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K256_P16_R066.txt",
+    "file": "R_WRAN_N384_K256_P16_R066.txt",
+    "file_sha256": "8d974a9c13b4a5cb4d1df69639f6956dbe1c3551bedef3dceb500a4bed45660c",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 256,
+      "3": 16,
+      "2": 112
+    },
+    "checks": {
+      "10": 112,
+      "11": 16
+    },
+    "period": 16,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 384,
+      "Z": 16,
+      "rate": "2/3",
+      "d": 8,
+      "count": 16
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext034",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 384,
+    "k": 288,
+    "rows": 96,
+    "density": 0.03689236111111111,
+    "target": 8,
+    "target_kind": "CoCoA",
+    "sha256": "b82774c2f7049d17b37374ed7a1b04b2ac22988394c37efc3463378e9e1c833b",
+    "rref_sha256": "aa08b1a4b854ff8f7339933e22119c006be7593db653def72468ac17353d27d2",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K288_P16_R075.txt",
+    "file": "R_WRAN_N384_K288_P16_R075.txt",
+    "file_sha256": "741af94f9361b57975bc3bef5c6e9411d0fc66b24e30bb8460099565a97a060b",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 288,
+      "3": 16,
+      "2": 80
+    },
+    "checks": {
+      "14": 80,
+      "15": 16
+    },
+    "period": 16,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 384,
+      "Z": 16,
+      "rate": "3/4",
+      "d": 8,
+      "count": 80
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext035",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 384,
+    "k": 320,
+    "rows": 64,
+    "density": 0.052083333333333336,
+    "target": 4,
+    "target_kind": "CoCoA",
+    "sha256": "7c8a93d4d4cc72c8cbf165653b03349b6b50d603e8d6505ac0a44a2cb588355f",
+    "rref_sha256": "03acf0abfd45d418a70e1dda891713f29d852c883767067e45b50a1689574eae",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N384_K320_P16_R083.txt",
+    "file": "R_WRAN_N384_K320_P16_R083.txt",
+    "file_sha256": "6fb4248b31366af74e54901769c993cb59f7f6a9ed5ebec9f21881793996997a",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 160,
+      "4": 176,
+      "2": 48
+    },
+    "checks": {
+      "20": 64
+    },
+    "period": 16,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 384,
+      "Z": 16,
+      "rate": "5/6",
+      "d": 4,
+      "count": 32
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext036",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 480,
+    "k": 240,
+    "rows": 240,
+    "density": 0.013194444444444444,
+    "target": 16,
+    "target_kind": "CoCoA",
+    "sha256": "57aa59fd48211cbe731cce78d8435fb8d46f8e34f5e71904b92cca744dcd0e72",
+    "rref_sha256": "25891e4189880ba3900e1c563b8b2f3012cd6f9c065393b871f9c4f5034c4df4",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K240_P20_R05.txt",
+    "file": "R_WRAN_N480_K240_P20_R05.txt",
+    "file_sha256": "7827b0af330a9b8811195fadacf5d8e02b0f63cf44da0920dfa914c172608cb4",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 160,
+      "6": 100,
+      "2": 220
+    },
+    "checks": {
+      "6": 160,
+      "7": 80
+    },
+    "period": 20,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 480,
+      "Z": 20,
+      "rate": "1/2",
+      "d": 16,
+      "count": 20
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext037",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 480,
+    "k": 320,
+    "rows": 160,
+    "density": 0.02109375,
+    "target": 12,
+    "target_kind": "CoCoA",
+    "sha256": "1c4d5f8e584e13c19bfaae73525611fe52ec2a85d508022b844b747a7dbd27ef",
+    "rref_sha256": "c93f699fe65c1cf12ceef6f1798d9273813188a35a967371d1e20c0d8804fae2",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K320_P20_R066.txt",
+    "file": "R_WRAN_N480_K320_P20_R066.txt",
+    "file_sha256": "93a91b6a8e12f41f6abc17c85b5738d4a65f2dc9a3478505eca2a2ea5d4a228b",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 320,
+      "3": 20,
+      "2": 140
+    },
+    "checks": {
+      "10": 140,
+      "11": 20
+    },
+    "period": 20,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 480,
+      "Z": 20,
+      "rate": "2/3",
+      "d": 12,
+      "count": 80
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext038",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 480,
+    "k": 360,
+    "rows": 120,
+    "density": 0.029513888888888888,
+    "target": 7,
+    "target_kind": "CoCoA",
+    "sha256": "0fcdbe8cef58a96d9e65e05f6de1e9ba0cc87edb8c147f1db5baae539ea6cb17",
+    "rref_sha256": "e34b5e5a7a52e733d2b59ea65b193958257a9f80f23dd764098c53dd6fd1f9f0",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K360_P20_R075.txt",
+    "file": "R_WRAN_N480_K360_P20_R075.txt",
+    "file_sha256": "be066e89e8e288fac2e25be1ca7d4d0465a30f690e38e34ff1ba7607c53ac923",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 360,
+      "3": 20,
+      "2": 100
+    },
+    "checks": {
+      "14": 100,
+      "15": 20
+    },
+    "period": 20,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 480,
+      "Z": 20,
+      "rate": "3/4",
+      "d": 7,
+      "count": 20
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext039",
+    "stage": "public69",
+    "family": "802.22",
+    "n": 480,
+    "k": 400,
+    "rows": 80,
+    "density": 0.041666666666666664,
+    "target": 6,
+    "target_kind": "CoCoA",
+    "sha256": "e6e8d03a5d1ce901d27ab6eca35e8516c9b36095c89f896e8be9bb51f6d44511",
+    "rref_sha256": "639b86a6c392980c8832272677c5081870ae38e004eda3a0309bb733caacaf71",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wran/WRAN_N480_K400_P20_R083.txt",
+    "file": "R_WRAN_N480_K400_P20_R083.txt",
+    "file_sha256": "e564198f7870cbda4b078fad97556453b4b267280812067a4417d7eeb52835fa",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 200,
+      "4": 220,
+      "2": 60
+    },
+    "checks": {
+      "20": 80
+    },
+    "period": 20,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.22",
+      "n": 480,
+      "Z": 20,
+      "rate": "5/6",
+      "d": 6,
+      "count": 80
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext040",
+    "stage": "public69",
+    "family": "CCSDS",
+    "n": 128,
+    "k": 64,
+    "rows": 64,
+    "density": 0.0625,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "acbc0b33e334adc2588eeca1ed4823c29e9a2c9adfb3629149c1faad0ad3c26c",
+    "rref_sha256": "95e4ccaa6e1ed78d1e2ad1cf98430ff4e8ed8585e3ae63c62a5ed983ffbc08d1",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_ccsds/CCSDS_ldpc_n128_k64.alist",
+    "file": "R_CCSDS_ldpc_n128_k64.alist",
+    "file_sha256": "a0980eba6d2bfa39154d6a8d91ba04385979a14383b82c1d35adf752dfcfa1d4",
+    "J": 4,
+    "L": 8,
+    "col": {
+      "5": 64,
+      "3": 64
+    },
+    "checks": {
+      "8": 64
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext041",
+    "stage": "public69",
+    "family": "CCSDS",
+    "n": 256,
+    "k": 128,
+    "rows": 128,
+    "density": 0.03125,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "2f928e194824e560cdc0887b9b6f7e0ad68e3a5ae0a4f824fdbdfb44d7fd3897",
+    "rref_sha256": "65e3e32cdbc7dab11fe8c1d7b893f72bf53d81bfe1f0b8527b70008b4202d144",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_ccsds/CCSDS_ldpc_n256_k128.alist",
+    "file": "R_CCSDS_ldpc_n256_k128.alist",
+    "file_sha256": "85b98c09fb9ffc6f8e1380708591f37360e98a528ae8da39cbcc81dfd097d690",
+    "J": 4,
+    "L": 8,
+    "col": {
+      "5": 128,
+      "3": 128
+    },
+    "checks": {
+      "8": 128
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext042",
+    "stage": "public69",
+    "family": "CCSDS",
+    "n": 512,
+    "k": 256,
+    "rows": 256,
+    "density": 0.015625,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "ecc101bdd89da4e5f5586ccfdffabe12206e8693b6bcd21655e8eb44c7ae4187",
+    "rref_sha256": "a64e07e6d504c8f1bf09c457612a58fa1719e2770b4afd00bcc14ba965a7956f",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_ccsds/CCSDS_ldpc_n512_k256.alist",
+    "file": "R_CCSDS_ldpc_n512_k256.alist",
+    "file_sha256": "8a0265af7b1e7f6a00e6f10696ff762f66fe9e75bff8e06d3691512c0ccb0b13",
+    "J": 4,
+    "L": 8,
+    "col": {
+      "5": 256,
+      "3": 256
+    },
+    "checks": {
+      "8": 256
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext043",
+    "stage": "public69",
+    "family": "Tanner",
+    "n": 155,
+    "k": 64,
+    "rows": 93,
+    "density": 0.03225806451612903,
+    "target": null,
+    "target_kind": "unlabeled",
+    "sha256": "0db3f527da052e217a0e98c28b4d3e4b1168acef0c6f7923361f89dccffa15c7",
+    "rref_sha256": "4e043bf4f7045527b9ae2b7442b41fa748ce2b5a33a25d87d00577177b66063f",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_misc/Tanner_155_64.alist",
+    "file": "R_Tanner_155_64.alist",
+    "file_sha256": "714561882a4b35cb5d8b31e9889e24602606bc3c6cb68c3aab318f7c3d282f4f",
+    "J": 3,
+    "L": 5,
+    "col": {
+      "3": 155
+    },
+    "checks": {
+      "5": 93
+    },
+    "period": null,
+    "cyclic": null,
+    "ref": null,
+    "earlier": null
+  },
+  {
+    "id": "ext044",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 576,
+    "k": 288,
+    "rows": 288,
+    "density": 0.01099537037037037,
+    "target": 13,
+    "target_kind": "CoCoA",
+    "sha256": "577505d915b6ee323e5038a25affe0cb90a173209d8644872fc04dad8e4537e4",
+    "rref_sha256": "17d26267be3df759ee1580b1841843614a92cf952ed0fdccd6bad3258eb660d6",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_576_0.5.alist",
+    "file": "R_wimax_576_0.5.alist",
+    "file_sha256": "b3cac0753262398e99e0cffbbccd750043c93e8d386c3be46f49b76418dde9fb",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 192,
+      "6": 120,
+      "2": 264
+    },
+    "checks": {
+      "6": 192,
+      "7": 96
+    },
+    "period": 24,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 576,
+      "Z": 24,
+      "rate": "1/2",
+      "d": 13,
+      "count": 24
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext045",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 576,
+    "k": 384,
+    "rows": 192,
+    "density": 0.017578125,
+    "target": 12,
+    "target_kind": "CoCoA",
+    "sha256": "e950eee8b732e9e65d0fe674bdbe1ce66da0bd93bc9116b6fe891453bcf8c3d3",
+    "rref_sha256": "15e53c11b9a1a8f4fea918f22e9ce13086a5c13aca2039918fb2f385c2bac988",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_576_0.66B.alist",
+    "file": "R_wimax_576_0.66B.alist",
+    "file_sha256": "fa1e7712f17520ee471bc494d313a7f2de42b15d8529d03c5788a3a1875da884",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 384,
+      "3": 24,
+      "2": 168
+    },
+    "checks": {
+      "10": 168,
+      "11": 24
+    },
+    "period": 24,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 576,
+      "Z": 24,
+      "rate": "2/3 B",
+      "d": 12,
+      "count": 48
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext046",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 576,
+    "k": 432,
+    "rows": 144,
+    "density": 0.024594907407407406,
+    "target": 10,
+    "target_kind": "CoCoA",
+    "sha256": "83e084acf6a850b0c4f1f8cad4e64f24b0b7e30ad86f915d9d9ee473159bc5e0",
+    "rref_sha256": "c3836ec5e68e88f14d5536602c6be8fe01e320f8a024f3e80857f6fc20060ede",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_576_0.75A.alist",
+    "file": "R_wimax_576_0.75A.alist",
+    "file_sha256": "f905170e788bd99f2b8447160fddc827c6bd2e59b5adeded16de606a520c142c",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 432,
+      "3": 24,
+      "2": 120
+    },
+    "checks": {
+      "14": 120,
+      "15": 24
+    },
+    "period": 24,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 576,
+      "Z": 24,
+      "rate": "3/4 A",
+      "d": 10,
+      "count": 84
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext047",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 576,
+    "k": 432,
+    "rows": 144,
+    "density": 0.02546296296296296,
+    "target": 8,
+    "target_kind": "CoCoA",
+    "sha256": "2d09331082e673c6f3084cae8b13dcc9186d85bbd1c0fe4a3e7d73c0c1b0a3c2",
+    "rref_sha256": "00a959ef6e8ec40bce14fe1c26195f32b89ec08354af048312b4105e9f91d18f",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_576_0.75B.alist",
+    "file": "R_wimax_576_0.75B.alist",
+    "file_sha256": "8ad9b407bec118c6e172688ba5a05471c785c0d17be2d8af597f10a5e84351ad",
+    "J": 4,
+    "L": 15,
+    "col": {
+      "3": 288,
+      "6": 168,
+      "2": 120
+    },
+    "checks": {
+      "14": 48,
+      "15": 96
+    },
+    "period": 24,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 576,
+      "Z": 24,
+      "rate": "3/4 B",
+      "d": 8,
+      "count": 48
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext048",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 576,
+    "k": 480,
+    "rows": 96,
+    "density": 0.034722222222222224,
+    "target": 5,
+    "target_kind": "CoCoA",
+    "sha256": "637ff944eecee5f39acc9e4eba7c2fe4a60b64cd8bd76dbdbeb4257c90573e3e",
+    "rref_sha256": "ea1ef2932b38877976218150ece4d81cd0157af09f8a069450d5275f330f2327",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_576_0.83.alist",
+    "file": "R_wimax_576_0.83.alist",
+    "file_sha256": "a9bdf215676f418ea7201571e3bdda2a25535ef9cf75a600be322375512a685b",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 240,
+      "4": 264,
+      "2": 72
+    },
+    "checks": {
+      "20": 96
+    },
+    "period": 24,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 576,
+      "Z": 24,
+      "rate": "5/6",
+      "d": 5,
+      "count": 24
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext049",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 672,
+    "k": 336,
+    "rows": 336,
+    "density": 0.009424603174603174,
+    "target": 19,
+    "target_kind": "CoCoA",
+    "sha256": "c6de3c51e28ab4f99c167ed203495ceceb44b0110e2894c9a08e82a24aaf94aa",
+    "rref_sha256": "dda430b4b988fa24c39999c2f8fabf932f82078e534275248fb3973388eea277",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_672_0.5.alist",
+    "file": "R_wimax_672_0.5.alist",
+    "file_sha256": "b74ffaf35547ec49a7288f2655543553cd72c3a64c667cd8b0ce7fbc83f6534d",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 224,
+      "6": 140,
+      "2": 308
+    },
+    "checks": {
+      "6": 224,
+      "7": 112
+    },
+    "period": 28,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 672,
+      "Z": 28,
+      "rate": "1/2",
+      "d": 19,
+      "count": 56
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext050",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 672,
+    "k": 448,
+    "rows": 224,
+    "density": 0.015066964285714286,
+    "target": 11,
+    "target_kind": "CoCoA",
+    "sha256": "3323a7db0b663a424c5a9e389643128faea9c597e4b1f08fab78feb44140d28b",
+    "rref_sha256": "04f6e6f98ce44f75cc7d5567b0a4beaed3f0efd8a32eacc5b04567f1aa5bbf1c",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_672_0.66B.alist",
+    "file": "R_wimax_672_0.66B.alist",
+    "file_sha256": "7095d3e344fc95012ac821a8594e1f8317d0c197b23915d2803377adf525e335",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 448,
+      "3": 28,
+      "2": 196
+    },
+    "checks": {
+      "10": 196,
+      "11": 28
+    },
+    "period": 28,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 672,
+      "Z": 28,
+      "rate": "2/3 B",
+      "d": 11,
+      "count": 28
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext051",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 672,
+    "k": 504,
+    "rows": 168,
+    "density": 0.021081349206349204,
+    "target": 10,
+    "target_kind": "CoCoA",
+    "sha256": "ecdd26ff5eabdc20ac4991f59b3b1caf14dcc79924b03667ebe9fd914b6af999",
+    "rref_sha256": "19031c9fd6c5538bfbaf14059042c1c79d822ca5fd6e533276257f3ee792d632",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_672_0.75A.alist",
+    "file": "R_wimax_672_0.75A.alist",
+    "file_sha256": "ebcf01735d524f004457a9dae623a6ee602e65d645bd335bcfaffb216f465d59",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 504,
+      "3": 28,
+      "2": 140
+    },
+    "checks": {
+      "14": 140,
+      "15": 28
+    },
+    "period": 28,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 672,
+      "Z": 28,
+      "rate": "3/4 A",
+      "d": 10,
+      "count": 56
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext052",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 672,
+    "k": 504,
+    "rows": 168,
+    "density": 0.021825396825396824,
+    "target": 8,
+    "target_kind": "CoCoA",
+    "sha256": "86b5328ac378e5080824dd288257e3caca6e59207bc05698c90899a326fba19d",
+    "rref_sha256": "0c6acb7eed12e95c9094f02d73ec081710a87a1505b7355047208a234ae89c16",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_672_0.75B.alist",
+    "file": "R_wimax_672_0.75B.alist",
+    "file_sha256": "8996085dafe49ce11982d7a54c92dc4e430f3d3ad2a5891ea6c680948b5192f5",
+    "J": 4,
+    "L": 15,
+    "col": {
+      "3": 336,
+      "6": 196,
+      "2": 140
+    },
+    "checks": {
+      "14": 56,
+      "15": 112
+    },
+    "period": 28,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 672,
+      "Z": 28,
+      "rate": "3/4 B",
+      "d": 8,
+      "count": 14
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext053",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 672,
+    "k": 560,
+    "rows": 112,
+    "density": 0.02976190476190476,
+    "target": 7,
+    "target_kind": "CoCoA",
+    "sha256": "4f718c10c8800976ef5aff1c92f8125d4a5af3d7868665fc33335f654af33e4c",
+    "rref_sha256": "98396290c7427b5866c839401de66cbe78f25d54476f9e46baedca08a1232ceb",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_672_0.83.alist",
+    "file": "R_wimax_672_0.83.alist",
+    "file_sha256": "ed3b6aa822d20faffd9cf5aabd6fd7509ed8e9922f58752ab52ae7031bb03eba",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 280,
+      "4": 308,
+      "2": 84
+    },
+    "checks": {
+      "20": 112
+    },
+    "period": 28,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 672,
+      "Z": 28,
+      "rate": "5/6",
+      "d": 7,
+      "count": 168
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext054",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 768,
+    "k": 384,
+    "rows": 384,
+    "density": 0.008246527777777778,
+    "target": 20,
+    "target_kind": "CoCoA",
+    "sha256": "74bc5359cf738634bbf597806ecdad903a3e59912812571613d787329fa169b4",
+    "rref_sha256": "eddc20b161e36c90a5088b9a8cc67bb2c72bcb2b044f3c2990b869c5699e5268",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_768_0.5.alist",
+    "file": "R_wimax_768_0.5.alist",
+    "file_sha256": "ce27bb664cd381736eb58014f0a63db01698a4ffeac259aa116d6fb8caef8f6b",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 256,
+      "6": 160,
+      "2": 352
+    },
+    "checks": {
+      "6": 256,
+      "7": 128
+    },
+    "period": 32,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 768,
+      "Z": 32,
+      "rate": "1/2",
+      "d": 20,
+      "count": 64
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext055",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 768,
+    "k": 512,
+    "rows": 256,
+    "density": 0.01318359375,
+    "target": 14,
+    "target_kind": "CoCoA",
+    "sha256": "6c425bb7f837004162c9e5fc560e15435d86b6ba4c4c458debeef7c84e07cbfd",
+    "rref_sha256": "291ab2673563d52365a00a1dd26082d0d82afdca96daff842c8b68954d1fac6b",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_768_0.66B.alist",
+    "file": "R_wimax_768_0.66B.alist",
+    "file_sha256": "fbd5337e53178aad39fb266560aba1a29b8c82451895bf2843141dacea00215e",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 512,
+      "3": 32,
+      "2": 224
+    },
+    "checks": {
+      "10": 224,
+      "11": 32
+    },
+    "period": 32,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 768,
+      "Z": 32,
+      "rate": "2/3 B",
+      "d": 14,
+      "count": 64
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext056",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 768,
+    "k": 576,
+    "rows": 192,
+    "density": 0.018446180555555556,
+    "target": 10,
+    "target_kind": "CoCoA",
+    "sha256": "6e48d03a3787219386bf9f88e3376355865e672429128f5f7d437054c9afe451",
+    "rref_sha256": "c14c434fa3c7cd1b8d6e158d962c72f6fc2cb9f7577cfb7a7e48a52c5831f642",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_768_0.75A.alist",
+    "file": "R_wimax_768_0.75A.alist",
+    "file_sha256": "88742c1472295a822930a97fdf2b85d553d35ac03fc88a94ea7b79d36afed567",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 576,
+      "3": 32,
+      "2": 160
+    },
+    "checks": {
+      "14": 160,
+      "15": 32
+    },
+    "period": 32,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 768,
+      "Z": 32,
+      "rate": "3/4 A",
+      "d": 10,
+      "count": 64
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext057",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 768,
+    "k": 576,
+    "rows": 192,
+    "density": 0.01909722222222222,
+    "target": 9,
+    "target_kind": "CoCoA",
+    "sha256": "050599aa5f3c4a1017cea343ad141af70c7afdb98ea8152cf357922c126010fe",
+    "rref_sha256": "bb15e47c6c92ae7af3837850fe3b1b347e9135af3208e468dcb38461c9a91636",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_768_0.75B.alist",
+    "file": "R_wimax_768_0.75B.alist",
+    "file_sha256": "c4b674f74a4ff365993401f109d006d2e0376beade95dff67d6ff089fffabc0a",
+    "J": 4,
+    "L": 15,
+    "col": {
+      "3": 384,
+      "6": 224,
+      "2": 160
+    },
+    "checks": {
+      "14": 64,
+      "15": 128
+    },
+    "period": 32,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 768,
+      "Z": 32,
+      "rate": "3/4 B",
+      "d": 9,
+      "count": 64
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext058",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 768,
+    "k": 640,
+    "rows": 128,
+    "density": 0.026041666666666668,
+    "target": 7,
+    "target_kind": "CoCoA",
+    "sha256": "aec8cc8ba0715b46610a699132e7c7272581ecff00addf859c3dcb5a711f0fbf",
+    "rref_sha256": "cc4281ac2a4ca5dc7939166ef3fc3004f0b35288808ea15843edfeaca903c806",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_768_0.83.alist",
+    "file": "R_wimax_768_0.83.alist",
+    "file_sha256": "ceeb17fcab68c685211c700c993189d2f1129ef7f90219a4f7027de6bbe7a5f7",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 320,
+      "4": 352,
+      "2": 96
+    },
+    "checks": {
+      "20": 128
+    },
+    "period": 32,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 768,
+      "Z": 32,
+      "rate": "5/6",
+      "d": 7,
+      "count": 128
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext059",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 864,
+    "k": 432,
+    "rows": 432,
+    "density": 0.0073302469135802465,
+    "target": 19,
+    "target_kind": "CoCoA",
+    "sha256": "6fda0637a8fc68e823f0d7222b4d5b4fd327cd03a486f5126fbe9c738e8c7033",
+    "rref_sha256": "014fa5c88fcdc12e139f9fe128d2ef9874146b9cba4185bfbe1bbb082526824f",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_864_0.5.alist",
+    "file": "R_wimax_864_0.5.alist",
+    "file_sha256": "b26a529266374491d1423405c0822eaa4bc38d8eb4c5b7c1c98b9ae6e0150e35",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 288,
+      "6": 180,
+      "2": 396
+    },
+    "checks": {
+      "6": 288,
+      "7": 144
+    },
+    "period": 36,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 864,
+      "Z": 36,
+      "rate": "1/2",
+      "d": 19,
+      "count": 36
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext060",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 864,
+    "k": 576,
+    "rows": 288,
+    "density": 0.01171875,
+    "target": 16,
+    "target_kind": "CoCoA",
+    "sha256": "9ffb74c423888db4503654da7d05530593ca8367979d5c44eda749997d31b744",
+    "rref_sha256": "5ef0edf1000d87f3d98d95c2eec7104f286c3679f60bcc1fba58caa5b4385f5c",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_864_0.66B.alist",
+    "file": "R_wimax_864_0.66B.alist",
+    "file_sha256": "15923eb454d75578d98438e77a4ac67d586e90fc2432ed7f631eca99ab0e6a16",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 576,
+      "3": 36,
+      "2": 252
+    },
+    "checks": {
+      "10": 252,
+      "11": 36
+    },
+    "period": 36,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 864,
+      "Z": 36,
+      "rate": "2/3 B",
+      "d": 16,
+      "count": 45
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext061",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 864,
+    "k": 648,
+    "rows": 216,
+    "density": 0.016396604938271605,
+    "target": 12,
+    "target_kind": "CoCoA",
+    "sha256": "dda7e308b7e54e8035209b3042088ffb9c3a40a4819bac551f637bbf7a30acde",
+    "rref_sha256": "5f68f23c26edbcd747aad3487b0f571b18d44c2c37ac1df4657a9ba1d2865955",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_864_0.75A.alist",
+    "file": "R_wimax_864_0.75A.alist",
+    "file_sha256": "f377ea22bbd2db29e04b9237a964099ec8d1f59f3ae5a382c7ff51085acd0d17",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 648,
+      "3": 36,
+      "2": 180
+    },
+    "checks": {
+      "14": 180,
+      "15": 36
+    },
+    "period": 36,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 864,
+      "Z": 36,
+      "rate": "3/4 A",
+      "d": 12,
+      "count": 234
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext062",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 864,
+    "k": 648,
+    "rows": 216,
+    "density": 0.016975308641975308,
+    "target": 11,
+    "target_kind": "CoCoA",
+    "sha256": "b53dbe1738e1f238459c1bf102b327312b58da5aa07103de9248b1897f7f4769",
+    "rref_sha256": "428ee8b0a86665d14318ea467d96e638f43aa0a32515fe679f5c2f831a3e03ca",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_864_0.75B.alist",
+    "file": "R_wimax_864_0.75B.alist",
+    "file_sha256": "44c0eb2d1045c25f9df36192661dd6b9d304e3e79d97f7c048610cc3fc146fe4",
+    "J": 4,
+    "L": 15,
+    "col": {
+      "3": 432,
+      "6": 252,
+      "2": 180
+    },
+    "checks": {
+      "14": 72,
+      "15": 144
+    },
+    "period": 36,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 864,
+      "Z": 36,
+      "rate": "3/4 B",
+      "d": 11,
+      "count": 144
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext063",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 864,
+    "k": 720,
+    "rows": 144,
+    "density": 0.023148148148148147,
+    "target": 7,
+    "target_kind": "CoCoA",
+    "sha256": "094bfd32a77cb5e1045e3f03f2d7aaf8b50770c1bfc19459cb7469c8f9d15ed4",
+    "rref_sha256": "230c4a10f3cd367007e137eb3e3b649c7ecb98087704c3c7903c638414b9264d",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_864_0.83.alist",
+    "file": "R_wimax_864_0.83.alist",
+    "file_sha256": "fa6036e30da9bdaf37cac307cf8e484cf24af5dfb77f7dbd951dcb643f70c446",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 360,
+      "4": 396,
+      "2": 108
+    },
+    "checks": {
+      "20": 144
+    },
+    "period": 36,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 864,
+      "Z": 36,
+      "rate": "5/6",
+      "d": 7,
+      "count": 144
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext064",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 960,
+    "k": 480,
+    "rows": 480,
+    "density": 0.006597222222222222,
+    "target": 19,
+    "target_kind": "CoCoA",
+    "sha256": "f28b3b786263f191a97df7efd8a7065b6af95bdc8ccec8b6afb302f1d2d94de0",
+    "rref_sha256": "fc0f0b9e0926bddf531fe361e8cae289dd2531e9d5cda19854c8b3c136c229de",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_960_0.5.alist",
+    "file": "R_wimax_960_0.5.alist",
+    "file_sha256": "0aa6b81c71f79b6edbcf6e9f096c0e15863676415ac443ac9d10d7e5c3412096",
+    "J": 3,
+    "L": 6,
+    "col": {
+      "3": 320,
+      "6": 200,
+      "2": 440
+    },
+    "checks": {
+      "6": 320,
+      "7": 160
+    },
+    "period": 40,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 960,
+      "Z": 40,
+      "rate": "1/2",
+      "d": 19,
+      "count": 80
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext065",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 960,
+    "k": 640,
+    "rows": 320,
+    "density": 0.010546875,
+    "target": 15,
+    "target_kind": "CoCoA",
+    "sha256": "a6e9ea585fc3578163b6d3d4fa700ca75b76eb9a53bfe230179cfc7c98bed2a0",
+    "rref_sha256": "b5a959bdf7f92bbe366c33ae0748cba3a01ce678e9b21ab6aef98a864a6fd4e6",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_960_0.66B.alist",
+    "file": "R_wimax_960_0.66B.alist",
+    "file_sha256": "72f12a433c48deff4a96ec2206a9374a8fbc57408efab5f6c14b9ae3106a7bfb",
+    "J": 3,
+    "L": 10,
+    "col": {
+      "4": 640,
+      "3": 40,
+      "2": 280
+    },
+    "checks": {
+      "10": 280,
+      "11": 40
+    },
+    "period": 40,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 960,
+      "Z": 40,
+      "rate": "2/3 B",
+      "d": 15,
+      "count": 40
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext066",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 960,
+    "k": 720,
+    "rows": 240,
+    "density": 0.014756944444444444,
+    "target": 12,
+    "target_kind": "CoCoA",
+    "sha256": "e4b53fec7f27db5b07d7e238e03a4df80e66c87e1dfd784ebd16b94fded43ab6",
+    "rref_sha256": "043e4ef9558412ba583ab70aaab798f58a23f24ebb06147e360bc328a2c47410",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_960_0.75A.alist",
+    "file": "R_wimax_960_0.75A.alist",
+    "file_sha256": "f07d1abf09c5e833a70903319584892e3a6c41fa86414ea0b6af608d70637782",
+    "J": 4,
+    "L": 14,
+    "col": {
+      "4": 720,
+      "3": 40,
+      "2": 200
+    },
+    "checks": {
+      "14": 200,
+      "15": 40
+    },
+    "period": 40,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 960,
+      "Z": 40,
+      "rate": "3/4 A",
+      "d": 12,
+      "count": 80
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext067",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 960,
+    "k": 720,
+    "rows": 240,
+    "density": 0.015277777777777777,
+    "target": 11,
+    "target_kind": "CoCoA",
+    "sha256": "042b94e4574a636109c9b054ba610bf1258351f7641c8ffe9165a34a48d364de",
+    "rref_sha256": "51d607bcded53b3002d3cdecbb036a46fde1ed6e460eddbcb2402f1504dd43fa",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_960_0.75B.alist",
+    "file": "R_wimax_960_0.75B.alist",
+    "file_sha256": "abb764d933d70c14b4c18c2d0f0c5358df26e5a442296d695195e5cbb6639052",
+    "J": 4,
+    "L": 15,
+    "col": {
+      "3": 480,
+      "6": 280,
+      "2": 200
+    },
+    "checks": {
+      "14": 80,
+      "15": 160
+    },
+    "period": 40,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 960,
+      "Z": 40,
+      "rate": "3/4 B",
+      "d": 11,
+      "count": 280
+    },
+    "earlier": null
+  },
+  {
+    "id": "ext068",
+    "stage": "public69",
+    "family": "802.16e",
+    "n": 960,
+    "k": 800,
+    "rows": 160,
+    "density": 0.020833333333333332,
+    "target": 7,
+    "target_kind": "CoCoA",
+    "sha256": "e9864e9dbacbe88f077b75d4219903cf20eb62dc6b615d4eec04367326a23cf0",
+    "rref_sha256": "291f1e696a18b27f4af0cd12e0bc9df7473cd1151f4d290845128e9044e1f208",
+    "source": "https://rptu.de/fileadmin/chaco/public/alists_wimax/wimax_960_0.83.alist",
+    "file": "R_wimax_960_0.83.alist",
+    "file_sha256": "c4f1f769d2b199a7079dc39e3f83ee67a5a7b015010bb2ce8de5ec6b293d0932",
+    "J": 3,
+    "L": 20,
+    "col": {
+      "3": 400,
+      "4": 440,
+      "2": 120
+    },
+    "checks": {
+      "20": 160
+    },
+    "period": 40,
+    "cyclic": true,
+    "ref": {
+      "standard": "802.16e",
+      "n": 960,
+      "Z": 40,
+      "rate": "5/6",
+      "d": 7,
+      "count": 80
+    },
+    "earlier": null
+  }
+]

@@ -1,0 +1,61 @@
+\section{Numerical bounds and comparison with earlier work}
+\subsection{Certificates for repetition lengths}
+Table~\ref{tab:bounds} gives a time--space comparison. The memory parameter is per site. The time exponents and the relative minimum in the opening table are per \emph{physical} bit. For example, with equal numbers of lengths one and five the mean number of bits per site is three. The intermediate memory budget in this row is $2^{n/120+o(n)}$ records.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Lengths & Objective & $\mu=0$ & $\mu=1/40$ & $\mu\ge1/2$\\
+\midrule
+1    & Both &0.119865&0.115558&0.115152\\
+1, 2 & Find &0.066557&0.063602&0.063120\\
+     & Cover &0.074293&0.071452&0.071226\\
+1, 5 & Find &0.016176&0.014808&0.014613\\
+     & Cover &0.027543&0.026206&0.026167\\
+1, 9 & Find &0.004996&0.004535&0.004535\\
+     & Cover &0.012396&0.011662&0.011660\\
+\bottomrule
+\end{tabular}
+\caption{Certified rates rounded to six places. The outer rate is $1/2$ throughout and all kinds in each example are equally frequent. Agreement after rounding does not imply equality of exact values.}
+\label{tab:bounds}
+\end{table}
+
+\paragraph{Lower endpoints.}
+The supplement uses bisection in $x=2^{-\lambda}$ for the Gibbs equation with $p_i=x^{c_i}/(1+x^{c_i})$. For a lower bound take any rational $(s,t)$ in the triangle. For finding, bound the objective on the Gibbs bracket. For covering, use a feasible rational input law, reducing it if necessary to meet the lower endpoint of the cost bound. Choose a trial positive dual vector for each kind and divide it by an upper bound on the larger of its sum and $2^s$ times its $q$-norm. The resulting vectors are feasible. This lower certificate works even if the numerical optimizer proposing the candidates misses the optimum.
+
+\paragraph{Convex majorants on the whole triangle.}
+Fix any $0<a\le1$ and $0\le\gamma\le a$ with $\gamma<1$. Every feasible dual vector satisfies, by H\"older's inequality,
+\[
+  z_0+\gamma z_1\le 2^{-s}(1+\gamma^{1/\kappa})^\kappa=:C_\gamma(s,t).
+\]
+Combining this with $z_0+z_1\le1$ gives
+\[
+  \lgm(z_0+a z_1)\le
+   \lgm\left(\frac{1-a}{1-\gamma}C_\gamma(s,t)
+                  +\frac{a-\gamma}{1-\gamma}\right)=:B_{a,\gamma}(s,t).
+\]
+For $a=1$ the bound zero suffices. For fixed $a,\gamma$ the right side is convex in $(s,t)$. Indeed $\lgm C_\gamma$ is a linear function plus the perspective of a convex log-sum-exponential, and a log-sum-exponential of convex functions is convex. The conclusion at zero coefficients follows by continuity.
+
+For finding, each local term $g(p)$ is at most $B_{a,\gamma}(s,t)-p\lgm a$ by the entropy inequality. For covering choose a common rational $b\in(0,1]$ and $a_i=b^{c_i}$. Add $-\delta\lgm b$ to the weighted sum of the corresponding $B_{a_i,\gamma_i}$ by \eqref{eq:supportpricing}. In both cases add $sk-t\mu$. The result is a convex majorant for the desired objective over any chosen triangle, hence is bounded by the largest of its vertex values. One can choose new prices on each cell. At $\mu=0$ only the edge $s+t=1$ is needed and at $\mu\ge1/2$ only $t=0$ is needed, by the bound on output entropy.
+
+The program bisects segments and subdivides triangles into four, retaining every cell until an upper bound is within $10^{-8}$ per physical bit of the trial lower certificate. It never uses an assumed unimodality for the upper bound. Its interval operations use rational arithmetic. After binary scaling to $1\le x\le2$, write $\ln x=2\operatorname{atanh}((x-1)/(x+1))$. The argument is at most $1/3$. The omitted tail after 48 terms is bounded by $3(1/3)^{97}$. For $\exp(y)$ on $0\le y<1$ the residual after degree 48 is at most $2/49!$. Each estimate is below one unit at the internal scale $2^{-126}$. The script rounds integer arithmetic outward at each step. The table of bounds and witness parameters is in \texttt{tables/liftproof.csv}.
+
+\subsection{Relation to distance algorithms}
+The binary case with no repetitions includes familiar choices of information positions and projected weights. Prange's method and Leon's search are early examples of using low-weight restrictions to find small words \cite{prange,leon}. Stern \cite{stern} and Dumer \cite{dumer} developed two-list methods. Punctured bipartition and covering sets are treated explicitly by Dumer, Kovalev and Pryadko \cite{dkp}. The ordinary binary endpoint above is a consistency check. It should not be read as a new record for unstructured codes. In particular the review in \cite{dkp} discusses algorithms outside the two-list model with better exponents in some regimes.
+
+The main distinctions here are a converse permitting arbitrary inter-site linear measurements, the cost of checking all lifts, and the difference between covering a typical minimum type and covering the whole lighter ball. The simple expression \eqref{eq:support} uses established generalized Hamming weights. It derives a specific allocation rule under a stated search budget. Other methods may use code-dependent arguments to prove a lower bound without any ambient cover. Such algorithms are outside the strict separation theorem. No inference about their optimal exponent follows from Table~\ref{tab:bounds}.
+
+\paragraph{Limitations and tests.}
+The product structure and its encoders are available in this model. Recovering a hidden product from a general check matrix is a separate computational task. Finite comparisons should charge that cost to the solver. The asymptotic construction has subexponential preprocessing and is not a proposed practical default for short codes. The accompanying checks include finite enumeration of the type-intersection inequality and the proof of every displayed numerical bound. They cannot establish novelty or replace independent review of the model and proofs.
+
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}\small
+\bibitem{wei} V. K. Wei. Generalized Hamming weights for linear codes. \emph{IEEE Transactions on Information Theory} 37 (1991), 1412--1418. \dlink{10.1109/18.133259}.
+\bibitem{sion} M. Sion. On general minimax theorems. \emph{Pacific Journal of Mathematics} 8 (1958), 171--176. \dlink{10.2140/pjm.1958.8.171}.
+\bibitem{prange} E. Prange. The use of information sets in decoding cyclic codes. \emph{IRE Transactions on Information Theory} 8 (1962), 5--9.
+\bibitem{leon} J. S. Leon. A probabilistic algorithm for computing minimum weights of large error-correcting codes. \emph{IEEE Transactions on Information Theory} 34 (1988), 1354--1359.
+\bibitem{stern} J. Stern. A method for finding codewords of small weight. \emph{Coding Theory and Applications}, LNCS 388 (1989), 106--113.
+\bibitem{dumer} I. Dumer. On minimum distance decoding of linear codes. \emph{Fifth Soviet--Swedish International Workshop on Information Theory} (1991), 50--52.
+\bibitem{dkp} I. Dumer, A. A. Kovalev and L. P. Pryadko. Distance verification for classical and quantum LDPC codes. \arx{1611.07164}. See Sections III and VI and references therein.
+\end{thebibliography}

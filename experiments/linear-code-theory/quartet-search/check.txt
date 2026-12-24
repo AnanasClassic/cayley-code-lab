@@ -1,0 +1,19 @@
+Floyd vs explicit orbit: 6220 cases OK
+ball intersections: 40320 orders x 4 distances, counts [40320, 13440, 13440, 0]
+subset indexing: 504 OK
+conditional pairs: 20 independent pairs, 4096 matrices, mean F2 157/4 <= 219/4
+protocol: 256 inputs, 256 sets of constraints, rectangle and distance OK
+triple moment: 256 matrices, rank increments [(0, 207), (1, 2634), (2, 1920)] moment 14499/400000
+constructed [16,8,4] example, seed=17122026
+trials 1024 min 4 returned 2 optimal 1 first [(107, 4420, (8325, 20610, 16577, 8578))]
+four further systematic codes, d=4, seed=171222
+trials 512 min 4 returned 0 optimal 0 first []
+trials 512 min 4 returned 0 optimal 0 first []
+trials 512 min 4 returned 0 optimal 0 first []
+trials 512 min 4 returned 0 optimal 0 first []
+self-dual direct sum [16,8,4], seed=20261217
+trials 512 min 4 returned 13 optimal 0 first []
+constructed [24,12,4], four weight-6 terms, fixed split, seed=17122026
+trials 128 min 4 returned 9 optimal 3 first [(2, 798720, (6316, 526128, 10916, 263480))]
+same [24,12,4], uniform permutation, seed=17122026
+trials 256 min 4 returned 0 optimal 0 first []

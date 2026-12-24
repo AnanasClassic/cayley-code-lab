@@ -1,0 +1,15 @@
+n r rowspaces B*free-coordinate valid 6 2 651 15360
+j 1 conditioned on pivot invertibility 1/4 rank given split and word 64/155
+j 2 conditioned on pivot invertibility 1/2 rank given split and word 64/155
+j 3 conditioned on pivot invertibility 1/4 rank given split and word 64/155
+n r rowspaces B*free-coordinate valid 6 3 1395 30720
+j 1 conditioned on pivot invertibility 1/8 rank given split and word 64/155
+j 2 conditioned on pivot invertibility 3/8 rank given split and word 64/155
+j 3 conditioned on pivot invertibility 3/8 rank given split and word 64/155
+j 4 conditioned on pivot invertibility 1/8 rank given split and word 64/155
+n r rowspaces B*free-coordinate valid 6 4 651 7680
+j 1 conditioned on pivot invertibility 1/16 rank given split and word 16/31
+j 2 conditioned on pivot invertibility 1/4 rank given split and word 16/31
+j 3 conditioned on pivot invertibility 3/8 rank given split and word 16/31
+j 4 conditioned on pivot invertibility 1/4 rank given split and word 16/31
+j 5 conditioned on pivot invertibility 1/16 rank given split and word 16/31

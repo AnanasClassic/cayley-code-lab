@@ -1,0 +1,189 @@
+\section{Attainment on one fixed subcode}
+We first need to transfer a local counting argument to a statement
+about invertible square systems. A rank calculation for a typical
+unconditioned matrix, by itself, would not justify conditioning on
+a particular minimum word.
+
+\begin{lemma}[Rank on a slice]\label{lem:rank}
+Fix $x\ne0$ in $V$. Consider a distribution on $K$-dimensional
+subspaces $U\subset V^*$, independent of the subcode, with
+$U\not\subseteq x^\perp$. Suppose for some $\gamma>0$ two
+independent draws satisfy
+\[
+  \Prob\{\dim(U\cap U')>K-\gamma B\}\le 2^{-\gamma B}.
+\]
+Condition on $x\in\Cc$. Except with probability $2^{-\Omega(B)}$
+over $\Cc$, the fraction of $U$ (in this distribution) giving an
+invertible restriction to $\Cc$ is $c_{K-1}+O(2^{-\Omega(B)})$,
+where $c_d=\prod_{j=1}^d(1-2^{-j})$ tends to $\rc>0$.
+\end{lemma}
+\begin{proof}
+Use generator rows $x$ and $K-1$ independent uniform vectors of $V$.
+Conditioning on their joint independence as vectors yields the
+desired law. Failure before conditioning has probability
+$O(2^{K-M})$. Before this conditioning, restriction is invertible
+precisely when the last $d=K-1$ rows induce an isomorphism on
+$T=U\cap x^\perp$, of dimension $d$. Its probability is $c_d$.
+For $T,T'$ with $j=\dim(T\cap T')$ the joint probability is
+\[
+ c_d^2\bigg/\prod_{a=0}^{j-1}(1-2^{a-d}).
+\]
+Indeed the images of a common basis must be independent, after
+which the two completions have independent uniform additional
+columns. When $j\le K-\gamma B$ the joint probability differs
+from $c_d^2$ by $2^{-\Omega(B)}$. The other pairs have exponentially
+small mass. This bounds the variance of the fraction by
+$2^{-\Omega(B)}$. Apply Chebyshev and then condition on full rank
+of the generator.
+\end{proof}
+
+\subsection{Product fibers with prescribed counts}
+For a joint type $Q^{(B)}$ with $J_B=r_B$, choose at random a
+uniform assignment to positions of the prescribed counts of local
+affine sets, separately in each type. Only the counts of $A$ are
+used in this draw. In each block measure a basis of the annihilator
+of the direction space of the assigned set. Prescribe its value
+on the assigned translate. For a coordinate fiber choose this
+basis among the defining physical forms. In total there are $K$
+independent measurements and one predicted vector. Solve for a
+codeword on these measurements if the restriction is invertible,
+discarding the zero word.
+
+Fix an ambient word $x$ of the specified marginal type. The event
+that it and the assignment have exactly the desired joint counts
+has probability
+\begin{equation}\label{eq:localhit}
+ \prod_i
+ \frac{\prod_{u\in V_i}\binom{N_i(u)}{(N_i(u,A))_{A\in\Aa_i}}}
+      {\binom{B_i}{(N_i(A))_{A\in\Aa_i}}}
+ = 2^{-B[F_B(P)-G_B(Q^{(B)})]+O(\log B)} .
+\end{equation}
+Here $N_i$ denotes empirical counts and the binomials are
+multinomial coefficients. The exponent is the difference of the
+conditional and marginal entropies of the assigned set. On this
+event $x$ lies in the product fiber.
+
+Suppose that the limiting joint law has positive masses for both
+$(u,V_i)$ and $(u,\{u\})$ for some nonzero $u$ of some type.
+Then the prescribed vector is nonzero. Conditional on the joint
+counts with $x$, two independent assignments have linearly many
+positions where one assigns $\{u\}$ and the other $V_i$, except
+with exponentially small probability. Indeed within the positions
+carrying $u$, the intersection size of the first singleton set
+and second full-space set is hypergeometric with both sample
+fractions bounded below. Its lower tail at half the mean is
+exponentially small by sampling without replacement, or directly
+by the strict entropy gap in the binomial count. At each such
+position one measurement span contributes $p_i$ dimensions and
+the other contributes zero. The spans are direct sums, so
+Lemma~\ref{lem:rank} applies to this conditional distribution.
+On all but an exponentially small fraction of subcodes containing
+$x$, the probability in \eqref{eq:localhit} times a positive constant
+therefore lower bounds the probability of actually producing $x$.
+
+\paragraph{Rounding and universality.}
+For each local value $u$, there is an allowed set through $u$ of
+each dimension from zero to $p_i$, even with physical forms. With
+any fixed full-support marginal, a comparison law with $J=r$
+can give positive mass to all these choices. For example, take
+the dimension binomial with parameters $p_i,r/m$, then assign
+positive probabilities to all eligible sets of that dimension.
+After an arbitrarily small mixture with such a law, any sequence
+of types approaching the specified marginal admits joint types
+approaching the mixture with $J_B=r_B$. First round the
+conditional proportions for each local value. The total dimension
+is correct up to $o(B)$. Within one fixed value move $o(B)$ units
+between two consecutive dimensions, available in linear numbers,
+to obtain equality.
+
+There are only polynomially many vectors of counts $(N_i(A))$
+satisfying the dimension and block constraints. Each subsequent
+round may choose uniformly among all of them and use the above
+assignment. This costs a subexponential factor relative to any
+designated count vector. Enumeration is polynomial for a fixed
+library. Its degree makes it a theoretical implementation. A
+specific good count vector is sufficient when available.
+
+\subsection{Positive budget exponent and exact hits}
+For $\tau>0$ start from a minimizer of \eqref{eq:weight}. There is
+a comparison law with $F>r$, $G>r-\tau$ and $J=r$. Take uniform
+$X_i$ and, independently for each value, assign $V_i$ with
+probability $r/m$ and the singleton of that value otherwise.
+This gives $F=m$ and $G=r$. A sufficiently small perturbation
+using the rounding construction makes all required entries
+positive. Mix an arbitrarily small fixed fraction of this law
+into the optimizer. Concavity gives strict slack in both entropy
+constraints at arbitrarily small excess weight.
+
+Round this perturbed law as above. With high probability the
+subcode has $2^{B(F-r)+o(B)}$ words of the chosen type. The
+expected number exceptional for the rank estimate is exponentially
+small relative to the expected type count. By Markov's inequality
+and the concentration in Lemma~\ref{lem:nu}, almost all the words
+in that count satisfy the rank estimate on the same subcode.
+For an invertible restriction at most one word can have the
+prescribed value. Summing the resulting probabilities from
+\eqref{eq:localhit} gives a per-round probability at least
+$2^{-B(r-G)+o(B)}$ of returning a word of the chosen type. The
+exponent is strictly below $\tau$. Independent rounds give the
+announced convergence.
+
+For an exact hit perturb a maximizer in \eqref{eq:exact} at the
+\emph{fixed} marginal $\nu$ by the rounding construction. For
+all types in the shrinking neighbourhood of Lemma~\ref{lem:nu},
+the conditional rank estimate is uniform for this fixed
+perturbation. The expected number of exceptional words there is
+$2^{o(B)}2^{-\Omega(B)}=o(1)$. Thus on a typical code every
+minimum word qualifies. Equation~\eqref{eq:localhit} gives a
+per-round probability at least $2^{-B(E_*+\epsilon)}$ for every
+fixed $\epsilon>0$ and all sufficiently large $B$, with high
+probability over the code. Independent rounds conditional on that
+code give the bound on expected waiting time. There is no need to
+supply the minimum composition to the universal sampler. Different
+perturbations are used only to analyze that same sampler.
+
+\subsection{The first sweep}
+The inequality $G\le J$ is tight precisely when each conditional
+law of positive mass is uniform on the assigned set. The support
+of a subcode is the union of the supports of its words. For an
+affine set of dimension $t$ uniform sampling gives weight one
+half in expectation on each coordinate of the support of its
+direction code. Other coordinates are constant and cost either
+zero or one. A linear subspace of minimum support therefore
+attains the least cost $d_{i,t}/2$.
+
+Such a subspace is the full shortening to its support. Indeed any
+subcode of dimension at least $t+1$ on that support could be
+intersected with the kernel of an active coordinate, leaving at
+least dimension $t$ and strictly smaller support. Thus a minimizing
+subspace is defined by physical zeros off its support, and
+$p_i-t$ of those forms suffice. Since $F\ge G$, this proves the
+linear program \eqref{eq:ghw}. Integer dimension counts can
+approximate an optimizer with exact total $M-K$ by rounding
+and changing $o(B)$ dimensions. This also follows by rounding
+an optimum for the finite linear program, with bounded changes.
+One may directly minimize the finite sum by dynamic programming.
+
+Take the resulting $K$ physical forms, all with target zero. For
+a fixed such set the probability that its restriction to the
+outer code has deficiency at least $s$ is $O(2^{-s^2})$. Before
+conditioning uniform generator rows on full rank, a prescribed
+$s$-dimensional kernel costs $2^{-Ks}$ and there are at most
+$\rc^{-1}2^{s(K-s)}$ such subspaces. Thus, with high probability,
+greedy extension of a maximal independent subset to a full
+information set exchanges at most $\lceil\sqrt B\rceil$ forms.
+Test every row of the corresponding systematic generator. The
+initial predictions for this round can be all patterns of weight
+at most $\lceil\sqrt B\rceil+1$. If more exchanges are needed,
+skip this round.
+
+For each listed pattern the ambient fiber has size $2^{M-K}$.
+Uniform counting in it gives independent bounded block weights
+whose sum has expectation $B\DD(0)+o(B)$ uniformly, since only
+$o(B)$ blocks can change their translate from zero. The fraction
+with a fixed linear deviation is exponentially small. Multiply by
+the fiber size, the subexponential number of patterns and $q_B$.
+With high probability there is no nonzero codeword deviating by
+that amount. The systematic rows are valid nonzero words. Starting
+with this round and continuing with independent product rounds proves
+the remaining claims of Theorem~\ref{th:main}.

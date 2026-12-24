@@ -1,0 +1,5 @@
+LDPC (3,16)  R_design=13/16
+S(a)<0<S(b)  0.0073662264410 < t* < 0.0073662264412
+0.0008099810945 < delta* < 0.0008099810947
+0.0047432228640 < h(delta*)/2 < 0.0047432228645
+All bounds checked with fractions. Does not assert concentration of d/n.

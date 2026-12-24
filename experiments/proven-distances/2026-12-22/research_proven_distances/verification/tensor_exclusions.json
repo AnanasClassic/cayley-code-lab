@@ -1,0 +1,53 @@
+{
+  "conditions": {
+    "Gram rank or parity": 237,
+    "distance interval": 48,
+    "open": 9,
+    "parity": 54,
+    "projection": 1
+  },
+  "open_ids": [
+    "dup20074-base",
+    "dup23068-perm",
+    "dup23068-mix",
+    "dup23068-base",
+    "dup20074-perm",
+    "dup20074-mix",
+    "common483601",
+    "common483602",
+    "common483600"
+  ],
+  "panels": {
+    "15dec/cyclic": {
+      "Gram rank or parity": 12,
+      "distance interval": 30,
+      "open": 6
+    },
+    "15dec/fresh": {
+      "Gram rank or parity": 15,
+      "parity": 5
+    },
+    "15dec/high": {
+      "distance interval": 15
+    },
+    "15dec/regular": {
+      "Gram rank or parity": 80
+    },
+    "15dec/replay": {
+      "Gram rank or parity": 3,
+      "parity": 6
+    },
+    "area26": {
+      "Gram rank or parity": 102,
+      "parity": 18
+    },
+    "v1/common48": {
+      "Gram rank or parity": 25,
+      "distance interval": 3,
+      "open": 3,
+      "parity": 25,
+      "projection": 1
+    }
+  },
+  "rows": 349
+}

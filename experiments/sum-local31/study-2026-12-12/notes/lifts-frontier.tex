@@ -1,0 +1,38 @@
+\section{Interpreting the time budget}
+\begin{proposition}[Inverting the frontier]\label{prop:frontier}
+For fixed $\mu$, $T_\mu(d)$ is continuous, convex and nonincreasing on $[\delta,\infty)$. It decreases strictly until its first zero $d_0$. With a time budget $2^{\tau B+o(B)}$ the infimal attainable limiting cost per site is
+\begin{equation}
+  d_\mu(\tau)=\min\{d\ge\delta:T_\mu(d)\le\tau\}.
+\end{equation}
+The value $d_0$ is independent of $\mu$. As functions of $\mu$, the exponents in \eqref{eq:time} and \eqref{eq:both} are convex, nonincreasing and $1$-Lipschitz. They are constant for $\mu\ge m/2$.
+\end{proposition}
+\begin{proof}
+Both constraints and the objective in \eqref{eq:time} admit convex interpolation of the joint laws and parameters $d,\mu$. Compactness gives lower semicontinuity, hence right continuity at $\delta$ by monotonicity. Convexity gives continuity in the interior. The objective is nonnegative and will be seen to attain zero. A nonnegative convex function that is nonincreasing and eventually zero cannot be constant on an interval at a positive level. The inverse formula now follows by Theorem~\ref{th:front}. The memory claims follow similarly for $E_\mu(P)$ using its convex channel form at fixed $P$, and by taking maxima for certification. The term $\eta-\mu$ becomes redundant when $\mu\ge m/2$ because $\eta\le m$. In \eqref{eq:time} the same holds since $r-U\le m$.
+\end{proof}
+
+For the physical Hamming weight case write $d_j^{(i)}$ for the least size of the union of supports of a $j$-dimensional subspace of the $i$th inner code, with $d_0^{(i)}=0$. These are the generalized Hamming weights \cite{wei}.
+
+\begin{theorem}[Subexponential time]\label{th:zero}
+For linear inner encoders and physical Hamming weight,
+\begin{equation}\label{eq:support}
+ d_0=\frac12\min_{\pi}
+ \left\{
+ \sum_{i,j}\alpha_i\pi_{ij}d_j^{(i)}:
+ \sum_{i,j}\alpha_i\pi_{ij}j=r,\quad
+ \sum_{j=0}^{p_i}\pi_{ij}=1,\quad \pi_{ij}\ge0
+ \right\}.
+\end{equation}
+The $\pi_{ij}$ are proportions of sites of each kind with $j$ dimensions left unmeasured.
+\end{theorem}
+\begin{proof}
+Zero cost in \eqref{eq:time} requires $k\le v$ and $U\ge r$. Since $U\le m-v$, equality is necessary throughout. Conversely, $v=k$ and $U=r$ suffice because $C\ge U$. Equality in the entropy bound on the fibers means that $X$ given $A,Z$ is uniform on the affine coset $A^{-1}Z$. For any fixed $A$, a physical coordinate nonconstant on its kernel is balanced on every coset. A coordinate constant there contributes nonnegative weight, and choosing the zero coset makes it zero. Thus, for kernel dimension $j$, the best conditional mean is half the least possible support union at this dimension. Taking the mixture gives the lower bound. Conversely use the indicated minimizing kernels, the zero output and uniform fiber laws. The resulting input has $F(P)\ge U=r$, so it is feasible and attains equality. For general site costs the same argument gives the minimum mean over affine fibers instead.
+\end{proof}
+
+\paragraph{Finite interpretation.}
+The support objective decides how many independent positions to use inside each kind of block before correcting any global rank loss. It can be solved from the lower convex hull of each generalized weight sequence. In fact, a linear programming extreme point mixes at most two dimensions within at most one kind, since there is just one rank constraint besides the normalization equations. This is a reason to compare an allocation based on support unions with an order of physical coordinates. The theorem does not assert optimality of a subsequent finite search over combinations of basis rows.
+
+\paragraph{A common special case.}
+For a bit repeated $c_i$ times the two local values are $0$ and $c_i$. Leave the $rB+o(B)$ cheapest sites unmeasured and fix the expensive sites. For frequencies $1/2,1/2$ of lengths one and five and $k=1/2$, the zero-time-exponent limit is $1/4$ per site, or $1/12$ per physical bit. Leaving one half uniformly without regard to repetition length gives $1/4$ per physical bit for a uniform fiber of that fixed design. The typical minimum per physical bit is about $0.063376$. These are three different quantities.
+
+\paragraph{Which limit is being taken?}
+The parameter $\tau$ is the logarithm of the search budget divided by $B$. Two fixed durations such as a minute and an hour have the same limiting $\tau=0$ under a constant operation rate as $B\to\infty$. The assertion at $\tau=0$ concerns the best exponent-zero sequence of algorithms, which may take a growing subexponential amount of work. It does not imply that either particular duration suffices in practice, or that a difference observed at one duration persists at the other.

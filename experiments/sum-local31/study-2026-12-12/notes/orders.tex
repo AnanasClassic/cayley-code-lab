@@ -1,0 +1,96 @@
+\input{style}
+\renewcommand{\docname}{Column orders in minimum-weight search}
+\renewcommand{\docsection}{Binary linear codes}
+\hypersetup{pdftitle={Column orders and local structure in minimum-weight search}}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Cc}{\mathcal C}
+\newcommand{\Aa}{\mathcal A}
+\newcommand{\VV}{\mathcal V}
+\newcommand{\Ll}{\mathsf L}
+\newcommand{\Ph}{\mathsf P}
+\newcommand{\ZZ}{\mathsf Z}
+\newcommand{\lgt}{\log_2}
+\newcommand{\DD}{\mathsf D}
+\newcommand{\MI}{\mathrm I}
+\newcommand{\diff}{\,\mathrm d}
+\newcommand{\cost}{\mathsf E}
+\newcommand{\subexp}{2^{o(B)}}
+\newcommand{\rc}{c_\infty}
+\newcommand{\thalf}{\tfrac12}
+\newcommand{\OO}{\mathsf O}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace COMBINATORIAL OPTIMIZATION}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+Column orders and local structure\\in minimum-weight search}
+{Exact exponents for random binary subcodes of product spaces}
+
+\noindent\textbf{Abstract.}
+A binary linear code is given by a parity-check matrix.
+A common search permutes the columns of a generator, eliminates
+and tests the resulting systematic rows. How much can one gain
+solely by changing the distribution of the permutation?
+For a uniform binary subcode of a product of bounded inner codes
+we give sharp variational formulas for the limiting relative
+weight at every exponential budget and the time exponent to reach
+a true minimum. One local circuit of length at least three in a
+positive fraction of blocks suffices for a strict loss from any
+fixed independent exponential priorities. A correlated order
+attains the better exponent with the very same row tests.
+
+We also analyze the larger class of searches predicting
+$2^{o(n)}$ patterns on $K$ independent linear measurements per
+round, where $K$ is the dimension. The initial plans are independent
+of the outer subcode. Products of local affine sets attain the
+converse even when arbitrary global linear forms are allowed.
+The small-budget endpoint is governed by generalized Hamming
+weights. In a separate family a parity of two physical positions
+strictly improves the exact-hit exponent over all coordinate
+measurement plans. An information bound quantifies the effect of
+choosing the plan adaptively.
+
+\paragraph{Example.}
+Suppose the inner encoder is the $[7,4,3]$ Hamming code and
+the outer dimension is half the ambient dimension. Write $n$
+for physical length. The estimated constants below are rounded
+from rational enclosures in Section~\ref{sec:ordnumbers}.
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Order & Weight$/n$ at $\log T=o(n)$ & $d/n$ & $\log_2 T_{\rm hit}/n$\\
+\midrule
+Uniform shuffle & .322230 & .142381 & .078372\\
+Coordinated by blocks & .250000 & .142381 & .057784\\
+\bottomrule
+\end{tabular}
+\caption{Limits on a typical code. $T_{\rm hit}$ denotes the
+conditional expected number of rounds to an actual minimum.
+For this family the coordinated order attains the best exponent
+even among the stated linear measurement plans.}
+\end{table}
+
+\paragraph{Scope.}
+The results concern returning a witness. They do not prove
+minimality on a given input. For the direct comparison of orders
+see Theorems~\ref{th:ordering} and~\ref{th:ordgap}.
+The constructions have polynomial cost per round for fixed
+inner codes. Searches with exponentially many trials per basis,
+or unrestricted dependence on the outer code, require separate
+analysis. Nothing here assumes that a better exponent for
+structured codes improves the record on dense random codes.
+
+\input{le-model}
+\input{le-count}
+\input{le-achieve}
+\input{le-advice}
+\input{le-dual}
+\input{le-example}
+\input{ord-model}
+\input{ord-proof}
+\input{ord-gap}
+\input{ord-numeric}
+\input{ord-context}
+\end{document}

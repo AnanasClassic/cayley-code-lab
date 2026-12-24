@@ -1,0 +1,118 @@
+\section{Testing translates with the same Hamming distance}
+\label{sec:translates}
+The two zero labels in Theorem~\ref{th:one-table} leave one
+information row unused on each side when $L+R=k$. We can use
+either one or both of these rows as offsets of the information
+message. Here all coordinates have unit cost.
+
+Call the omitted rows $v_i=(e_i,A_i)$, $1\le i\le a\le2$, using
+a temporary indexing of these rows. Choose $h$ address positions
+where all $A_i$ are zero and $p$ signature positions where they
+are all one. The choice may depend on the omitted rows alone.
+If too few positions are available, use fewer rows or reduce $p$.
+The formulas below condition on the omitted rows and the chosen
+positions. All other rows are independent and uniform as before.
+
+For a pair of table records let $x$ denote its unshifted codeword.
+Every word
+\[
+                  x+\sum_{i=1}^{a}\lambda_i v_i,
+                         \qquad\lambda\in\FF_2^a
+\]
+is an admissible nonzero codeword. The information weight increases
+by $\wt(\lambda)$ and the address does not change. If the signature
+weight of $x$ is $s$, the new signature weight is $s$ for even
+$\wt(\lambda)$ and $p-s$ for odd $\wt(\lambda)$. One population
+count is enough to dispatch every case. The even test is
+$s\le\tau$ and the odd test is $s\ge p-\tau'$. Assume
+$\tau+\tau'<p$ so that these two tails are disjoint.
+Full checks of the surviving translations still cost time.
+
+Let $\mu(w,\tau)$ be \eqref{eq:finite} at threshold $w$ with
+the indicated signature cap. The other table parameters, including
+the chosen $p$, stay fixed.
+\begin{proposition}[Expected gains from omitted rows]\label{prop:toggle}
+For one omitted row the expected number of distinct hits is
+$\mu(w,\tau)+\mu(w-1,\tau')$. For two rows it is
+\begin{equation}\label{eq:toggle}
+     \mu_{\rm tr}=\mu(w,\tau)+2\mu(w-1,\tau')+\mu(w-2,\tau).
+\end{equation}
+The same rules for choosing records and offsets in
+Theorem~\ref{th:one-table} optimize each term over its original
+class when the omitted coordinates are reserved.
+\end{proposition}
+\begin{proof}
+Condition also on the left table. The right residual is still uniform
+after any fixed translation. The address and the retention decision
+are common to every translate. The counting argument for
+\eqref{eq:fresh} applies to each with its own information weight
+and signature cap. No two translates of different parent messages
+coincide because deleting the omitted positions from an information
+part recovers its parent. Summation gives both claims.
+\end{proof}
+
+\subsection{Accounting for dependence between the four outcomes}
+
+An increase in expected count can reflect multiple hits for the same
+base pair. For two omitted rows write $d$ for the information weight
+of an unshifted pair, $D$ for the Hamming distance of the omitted
+rows in the remaining $u=r-h-p$ positions, and $a,b$ for the costs
+of two translations of the same parity. The intersection of binary
+balls of radii $i,j$ whose centers are $D$ apart has size
+\[
+ J_u(D,i,j)=\sum_{v=0}^{D}\binom Dv
+          \sum_{\ell=0}^{\min(i-v,j-D+v)}\binom{u-D}{\ell}.
+\]
+This follows by counting ones relative to the first center in the
+$D$ positions of disagreement and then in the positions of agreement.
+For a common signature cap $t$ define
+\[
+ I_d(a,b,t)=2^{-r}\sum_{\delta\in Z}\sum_{s=0}^t\binom ps
+      J_u(D,W-a,W-b),\qquad W=w-d-\wt(\delta)-s .
+\]
+Let $A_d$ be the expected number of available unshifted pairs
+of information weight $d$ after the left cap and before address
+and signature filtering. These are the three coefficients of
+$g_d$ in \eqref{eq:finite}.
+
+\begin{corollary}[Number of successful parent pairs]
+With two omitted rows the expected number of parent pairs for which
+at least one translate passes all tests is
+\[
+ \eta=\mu_{\rm tr}-
+     \sum_{d=2}^4 A_d\big(I_d(0,2,\tau)+I_d(1,1,\tau')\big).
+\]
+For one omitted row use the corresponding expected hit count
+without a correction. With the cap removed denote the result by
+$\eta_\infty$. The probability of at least one hit lies in
+\[
+     \left[\max\{0,\eta-\eta_\infty^2/2\},\;\min\{1,\eta\}\right].
+\]
+\end{corollary}
+\begin{proof}
+Opposite parities are disjoint by the two signature thresholds.
+For equal parity there are precisely two events in each tail,
+hence one intersection to subtract. Both pairs of centers differ
+by the sum of the two omitted rows. Its residual vanishes on the
+chosen address and signature, and its remaining weight is $D$.
+The uniform right residual gives the stated intersection counts.
+Different nonzero parent messages are linearly independent in pairs
+after deleting the omitted coordinates. With no cap their success
+events are therefore pairwise independent conditional on the omitted
+rows and the choice of filters. Restoring the cap can only remove
+events. The first two inclusion-exclusion bounds give the interval.
+\end{proof}
+
+\paragraph{Example with adequate positions.}
+Set $k=r=200$, $L=R=100$, $h=7$, $K=32$, $P=1$, $p=64$,
+$\tau=19$, $\tau'=18$, and $w=50$.
+The expected count for the base pair table is
+$1.3363\cdot10^{-8}$. Its ratios after one and two omitted
+rows are $1.2975$ and $1.6898$ respectively, conditional on being
+able to choose the required positions. Two independent residual
+rows of length 200 have only 50 common ones on average.
+Requiring 64 common ones frequently fails. Using a shorter
+signature changes both the calculation and the cost of the final
+checks. The conditional ratios alone cannot predict a running-time
+gain.
+

@@ -1,0 +1,185 @@
+\subsection{From orders to empirical distributions}
+\begin{proof}[Proof of Theorem~\ref{th:ordering}, converse]
+With probability tending to one, every ambient choice of $K$
+independent physical forms has deficiency at most
+$s_B=\lceil\sqrt{2n}\rceil$ on the subcode. Apply the bound
+$O(2^{-s_B^2})$ from the first sweep to at most $2^n$ subsets.
+A column skipped by ambient greedy choice cannot be selected
+after restriction since it is in the span of earlier columns.
+Thus by the time the ambient greedy set is complete the projected
+greedy set contains all except at most $s_B$ of those $K$ columns.
+
+For a word of the stated kind, at most $o(B)$ of the initial $K$
+ambient measurements are one. Its joint type with the ambient
+zero sets therefore satisfies $J_B=r_B$ and violates $x\in A$ on
+only $o(B)$ blocks. The latter condition passes to exact membership
+on taking limits. For any assignment of the sets, multinomial
+counting gives at most $2^{BG_B(Q)+O(\log B)}$ words with a specified
+joint type, even allowing the exceptional blocks. Each nonzero word
+is in the random subcode with probability $q_B$. We can again
+discard types with $F_B<r_B-B^{-1/3}$ outside an event of
+probability tending to zero. This proves the bound for $\ZZ$ by
+a union over the polynomially many types and the prescribed rounds.
+
+For the clocks, the probability of any histogram near $\pi$ must
+also be charged. Condition on which of the $O(B)$ clocks is the
+$K$th rank increase and integrate over its time. More precisely,
+for an upper bound sum over the possible clocks, using only
+that clock's density for its time and dropping the requirement
+that it is actually the last increase. Omit its block. At the
+specified time the sets on the remaining blocks are independent
+with laws $L_{it}$. If that clock is the last increase these are
+exactly their final ambient zero sets. A histogram on them thus
+costs at least the exponent
+\[
+  \sum_i\alpha_i^{(B)}\KL(\pi_i\Vert L_{it})-o(1)
+\]
+uniformly on any compact time interval in $(0,\infty)$, using
+the full empirical fractions and allowing the omitted block.
+Both tails can be made exponentially negligible with an arbitrarily
+large exponent. By a small fixed time at least $K$ arrivals are
+needed for early completion. For late completion at least $M-K$
+columns of a fixed ambient basis have yet to arrive at a large
+fixed time. Both counts are linear in $B$, so union bounds suffice.
+Also the least divergence at $J=r$ tends to infinity at both
+endpoints, since the limiting set law then has dimension $p_i$
+or zero with certainty. Thus all finite relevant minima over time
+are attained on compact intervals.
+
+Combining this cost with $r-G$ gives \eqref{eq:ordkl}.
+Compactness rules out values below \eqref{eq:iord} by any fixed
+amount, and yields the exact-hit converses after restriction to
+types tending to $\nu$. For both classes the probability
+of success before $2^{B(E-\epsilon)}$ rounds tends to zero
+on a typical code, for each fixed $\epsilon>0$. This gives the
+required lower bounds on expected waiting times.
+\end{proof}
+
+\subsection{Feasibility and perturbations}
+A law $R_{it}$ has $G=J$ after summing and $F>J$ for finite $t$.
+Indeed the conditional laws on $\{0\}$ and $V_i$ differ and both
+are used. Under a common realization of the clocks the mean
+dimension decreases continuously and strictly from $m$ to zero.
+Thus $R_{t_0}$ has $F>r$, with positive joint mass on every
+allowed pair. This allows perturbations for $\ZZ$ at positive
+budgets.
+
+For $\OO$, fix $t$ and minimize $I_t$ subject just to $J=r$.
+The unique solution is
+\begin{equation}\label{eq:ordtilt}
+ Q^{t}_i(x,A)=R_{it}(x,A)2^{s\dim A}/Z_i(s,t),\qquad
+ e(t)=\min_{J=r} I_t=\sup_s\Big\{sr-\sum_i\alpha_i\lgt Z_i(s,t)\Big\}.
+\end{equation}
+Here $Z_i$ normalizes the tilted law. The common tilt $s$ is
+unique and continuous in $t$, since each dimension from zero to
+$p_i$ is possible and the second derivative of the log sum is a
+positive multiple of the tilted variance. Gibbs' inequality proves
+the identities. Every $Q^t$ still has $F>r$. The minimum $e(t)$
+is zero at $t_0$ and strictly decreases when moving toward $t_0$
+from either side. For example, on $t>t_0$ the tilt is positive,
+so for any fixed positive tilt each $Z_i$ strictly decreases
+with $t$. Evaluate the supremum at the optimum of the nearer
+time to show the strict increase away from $t_0$. On $t<t_0$
+the tilt is negative and the argument reverses.
+
+Consequently any feasible pair at $\tau>0$ can be approximated
+with $F>r$, $I_t<\tau$ and positive joint masses everywhere
+on the allowed support. If $e(t)<\tau$ mix towards $Q^t$.
+If $e(t)=\tau$ the pair already uses $Q^t$ and one can move
+the time slightly towards $t_0$. This argument avoids assuming
+convexity of the optimization after profiling out $t$.
+
+For exact hits a perturbation must keep $P=\nu$. Define
+$d_i(x)$ to be the dimension of the smallest member of
+$\mathcal Z_i$ containing $x$. This is the kernel of all physical
+forms vanishing on $x$. Every element of that kernel has weight
+at most $W_i(x)$. The Gibbs law therefore gives
+\[
+            2^{d_i(x)}\nu_i(x)<1.
+\]
+For $x\ne0$ the contribution of the zero vector gives strictness,
+and for $x=0$ use $\nu_i(0)<1$. Averaging yields
+$\sum_i\alpha_i\Exp_{\nu_i}d_i(X_i)<F(\nu)=r<m$.
+All dimensions from $d_i(x)$ to $p_i$ are possible at $x$, by
+taking nested subsets of independent vanishing forms. Hence a
+law with the desired marginals and $J=r$ can put positive mass
+on every allowed pair. For instance, start with a small proportion
+on all pairs conditional on each $x$, then adjust dimension by
+mixing the smallest and largest available sets. Mixing with this
+law gives the needed perturbation at arbitrarily small extra
+exponent for both classes.
+
+\subsection{One nonzero evaluation}
+\begin{proof}[Proof of Theorem~\ref{th:ordering}, attainment]
+Round the joint laws as in Section~\ref{sec:model} and the proof
+of Theorem~\ref{th:main}, using conditional counts at a prescribed
+marginal for exact hits. Exact total dimension is possible by
+moving $o(B)$ counts between consecutive dimensions at $x=0$.
+There are positive fractions of every allowed pair after each
+fixed perturbation.
+
+Fix a word $x$ of the resulting marginal type. To be detected
+by an invertible information set it must have at least one
+nonzero evaluation. Choose a type $i$, a physical nonzero form $l$
+and a value $u$ with $l(u)=1$. Change the desired joint counts
+by replacing one occurrence each of
+\[
+       (0,\ker l),\ (u,V_i)
+              \qquad\text{by}\qquad
+       (u,\ker l),\ (0,V_i).
+\]
+The two marginals and the dimension are unchanged. This costs
+$o(1)$ in the exponent. The sole exceptional block now has
+measurement rank one and contributes exactly one nonzero entry
+regardless of the realizing local order. In all other blocks
+every selected form vanishes on the target word.
+
+In class $\ZZ$ choose a feasible histogram of zero sets uniformly
+among the polynomially many choices. Assign its sets uniformly
+within each type and put physical bases for the corresponding
+annihilators first. Complete the order arbitrarily. In class
+$\OO$ analyze the unmodified clocks at the fixed time $t$ of the
+comparison law. The probability of exactly the prescribed histogram
+at that time is
+$2^{-B\sum_i\alpha_i\KL(\pi_i\Vert L_{it})+o(B)}$.
+Its rank is exactly $K$. The first $K$ ambient independent columns
+therefore span its annihilator, even if extra dependent columns
+have arrived. Conditional on the histogram the allocation is
+again uniform. In either case \eqref{eq:localhit} gives the
+remaining probability $2^{-B(F-G)+o(B)}$ for the modified joint
+counts.
+
+Conditional on these counts the zero-valued positions include
+linearly many full spaces and linearly many singletons of the
+same type. The hypergeometric argument for Lemma~\ref{lem:rank}
+applies on the zero-valued positions. Its other hypothesis is
+guaranteed by the sole nonzero evaluation. A positive fraction of
+these choices thus give full rank on a typical code containing $x$.
+When the restriction has full rank the actual greedy sequence
+retains all $K$ ambient independent choices and $x$ is one of
+the systematic rows.
+
+For the weight result at positive $\tau$, take the perturbation
+with both strict inequalities. Sum over the concentrated count
+of $2^{B(F-r)+o(B)}$ words on one code, removing the exponentially
+small exceptional fraction as before. A basis can succeed for at
+most $K$ such words. Division by $K$ therefore suffices, giving a
+one-round success exponent at most $r-G$ or $I_t$, respectively,
+up to $o(1)$. For an actual minimum, the rank estimate transfers
+to every minimum word by the same shrinking neighbourhood argument.
+Taking arbitrarily small fixed perturbations gives the expected
+waiting times by independent repetition conditional on the code.
+
+At $\tau=0$ the correlated class starts with a generalized-weight
+allocation and the single sweep already proved. For the clock
+class the stopping time concentrates about $t_0$. Indeed at any
+two times bracketing $t_0$ the sums of independent ranks concentrate
+on opposite sides of $K$. The histogram at stopping converges to
+$L_{it_0}$, since the fraction of clocks ringing between those
+two times can be made arbitrarily small. For a given such histogram
+the uniform law on the product of the zero sets has mean weight
+$B D(R_{t_0})+o(B)$. The same exponential concentration and rank
+repair argument as for \eqref{eq:ghw} applies to the actual
+systematic rows. Finally $\nu$ uniquely minimizes $D$ at $F\ge r$.
+This proves the saturation criteria.
+\end{proof}

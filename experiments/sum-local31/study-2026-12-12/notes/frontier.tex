@@ -1,0 +1,122 @@
+\section{The volume and coverage tradeoff}\label{sec:trade}
+
+Let $F(m,t;a,b)$ be the largest number of distinct $t$-sets
+representable as the disjoint union of one member of each of two
+families of sizes at most $a,b$. Members of a family can have
+different sizes. Let $F_{\rm ord}$ have the additional ordered
+concatenation requirement. Put $d=t/m$, $E=mh(d)$ and $B=e^{E/2}$.
+
+\begin{theorem}[Number of distinct supports]\label{th:frontier}
+Fix $0<\epsilon<1/2$ and $0<\delta<1$. Uniformly for
+$\epsilon\le d\le1-\epsilon$, $t\ge2$ and positive integers $a,b$
+satisfying $|\log(a/b)|\le (1-\delta)E$,
+\begin{equation}\label{eq:frontier}
+ F_{\rm ord}(m,t;a,b)\asymp_{\epsilon,\delta}
+ F(m,t;a,b)\asymp_{\epsilon,\delta}
+ \min\left\{ab,\ \frac{B\sqrt{ab}}{\sqrt m},\ \frac{B^2}{\sqrt m}\right\}.
+\end{equation}
+The entire layer can be covered in order if $ab\ge C_{\epsilon,\delta}B^2$
+in this range. With a single integer budget $v\ge2$ for the sum of
+the two sizes, the answer in both models is
+\begin{equation}\label{eq:total}
+ \Theta_\epsilon\left(\min\left\{v^2,\ \frac{vB}{\sqrt m},\
+                                      \frac{B^2}{\sqrt m}\right\}\right).
+\end{equation}
+In particular representing any fixed positive fraction of the full
+layer requires total volume $\Omega(B)$, with the constant allowed
+to depend on the fraction and on $\epsilon$.
+\end{theorem}
+
+\begin{proof}
+The first bound counts record pairs. The third follows from
+$\binom mt=\Theta_\epsilon(B^2/\sqrt m)$.
+For the middle term choose $\gamma>0$ with $2\gamma<\epsilon$ and
+$h(\gamma)<\delta h(\epsilon)/2$. Pairs in which one member has size
+less than $\gamma m$ represent at most
+\[
+ (a+b)e^{mh(\gamma)}
+ \le 2\sqrt{ab}\exp\{(1-\delta)E/2+mh(\gamma)\}
+ =o_{\epsilon,\delta}(B\sqrt{ab}/\sqrt m)
+\]
+supports. This uses the elementary binomial sum bound for all subsets
+of size below $\gamma m$.
+Choose $Z$ uniformly on the remaining distinct supports, and choose
+one representing pair $(X,Y)$ deterministically for each $Z$.
+If there are $M>0$ such supports, then
+\[
+ \HH(Z)=\log M,\qquad I(X;Y)=\HH(X)+\HH(Y)-\HH(Z)
+ \le\log(ab)-\log M.
+\]
+Theorem~\ref{th:info} with parameter $\gamma$ gives
+$M\le C_{\epsilon,\delta}B\sqrt{ab}/\sqrt m$.
+
+For a matching construction set
+$\lambda=\tfrac12+\log(a/b)/(2E)$, bounded away from zero and one.
+Choose integers $j$ with $|j-\lambda t|\le\sqrt m$, at sufficiently
+large constant spacing as specified below. Write $\rho=-\log(1-d)$
+and take $x_j$ to be the nearest integer to
+\[
+ \lambda m-\frac{h'(d)}{\rho}(j-\lambda t).
+\]
+Use all $j$-subsets of $[x_j]$ ending at $x_j$ on the left, and
+all $(t-j)$-subsets of $\{x_j+1,\ldots,m\}$ on the right.
+All pairs at this rank are valid and yield distinct supports. For
+large $m$ the two list sizes are, respectively,
+\[
+ \binom{x_j-1}{j-1}\asymp_{\epsilon,\delta} e^{\lambda E}/\sqrt m,\qquad
+ \binom{m-x_j}{t-j}\asymp_{\epsilon,\delta} e^{(1-\lambda)E}/\sqrt m .
+\]
+Indeed $x_j h(j/x_j)=\lambda E+O_{\epsilon,\delta}(1)$ by Taylor
+expansion, since $\rho(x_j-\lambda m)+h'(d)(j-\lambda t)=O(1)$.
+The complementary expression has the same estimate with $1-\lambda$.
+Use uniform Stirling bounds and $\binom{x_j-1}{j-1}=(j/x_j)\binom{x_j}j$.
+
+Before rounding, $x_j-j$ decreases with slope $\log(d)/\rho$,
+negative and bounded away from zero on the specified range.
+Take the spacing large enough that the rounded gaps strictly decrease.
+Different selected ranks cover disjoint collections of supports
+since the gaps of a fixed support are nondecreasing. Their lists
+are disjoint on each side because record sizes differ.
+
+There are $\Theta_{\epsilon,\delta}(\sqrt m)$ ranks. At each retain
+$\lfloor c e^{\lambda E}/\sqrt m\rfloor$ left and
+$\lfloor c e^{(1-\lambda)E}/\sqrt m\rfloor$ right records for a
+sufficiently small constant $c$. The ratios of the two capacities
+to their respective budgets are comparable, both of order
+$B/\sqrt{mab}$. If one rank is too costly, take as many records
+on each side as possible at a single rank. This retains a constant
+fraction of each budget, yielding $\Omega(ab)$ supports. Otherwise
+take as many whole ranks as fit, up to the number available. The
+number taken is of order $\min\{\sqrt m,\sqrt{mab}/B\}$, each
+giving order $B^2/m$ supports. This proves~\eqref{eq:frontier},
+absorbing bounded $m$ into the constants. Proposition~\ref{prop:encode}
+with this same $\lambda$ proves the assertion about the entire layer.
+Finally sandwich the total-budget problem between the two equal-budget
+cases $a=b=\lfloor v/2\rfloor$ and $a=b=v$.
+\end{proof}
+
+\begin{corollary}[Several disjoint pieces]\label{cor:multi}
+Fix $r\ge2$. If every $t$-set is a disjoint union of $r$ records,
+one from each of $r$ given families, their total size is at least
+$c_{\epsilon,r}\exp\{mh(d)/r\}$ in the same density range.
+\end{corollary}
+\begin{proof}
+Suppose the sum is below $\exp\{E/r\}$. Group the first family
+against all disjoint unions from the remaining $r-1$ families.
+Their respective sizes are at most $\exp\{E/r\}$ and
+$\exp\{(r-1)E/r\}$. Choose $\gamma$ with
+$h(\gamma)<h(\epsilon)/r$ and $2\gamma<\epsilon$. As above,
+representations with either side smaller than $\gamma m$ cover an
+exponentially small fraction of the layer. The entropy bound for
+the remaining supports forces the product of the original $r$
+family sizes to be at least $c_{\epsilon,r}\exp E$. Apply the
+arithmetic--geometric mean inequality.
+\end{proof}
+
+\paragraph{Scope.}
+The bound counts distinct supports even if they have many
+representations. It concerns disjoint unions. It gives no such
+bound for cancellations by symmetric difference or for a procedure
+that constructs records only for solutions of a particular linear
+system. A lower bound on arithmetic time in an unrestricted model
+would require a different argument.

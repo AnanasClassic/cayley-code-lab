@@ -1,0 +1,48 @@
+{
+  "conditioned": {
+    "both": "21/128",
+    "matrices": 4096,
+    "one": "21/64",
+    "product_if_independent": "441/4096"
+  },
+  "greedy": {
+    "bases": 8,
+    "high": "2/15",
+    "low": "7/60",
+    "n": 7,
+    "orders": 5040,
+    "r": 3
+  },
+  "orders": {
+    "after_shuffling": 1152,
+    "caps": [
+      1,
+      32
+    ],
+    "contiguous_zero": 0,
+    "greedy_lower_bound_errors": 0,
+    "greedy_support": 1152,
+    "invariance_error_exact": 0,
+    "n": 7,
+    "r": 3,
+    "subset_zero": "21594/267007",
+    "total_variation": "859/2520"
+  },
+  "walk": {
+    "all_sets": 3003,
+    "bases": 1144,
+    "circuits": 49,
+    "d": 4,
+    "drift_inequalities": 8008,
+    "dual_d": 2,
+    "edges": 28576,
+    "iterations": 4,
+    "k": 6,
+    "marked_probability": "15062/315315",
+    "marked_solutions": 31,
+    "n": 14,
+    "start_density_max": 3.5509011243386244,
+    "start_density_min": 1.6912202380952381,
+    "stationary_error_exact": 0
+  }
+}

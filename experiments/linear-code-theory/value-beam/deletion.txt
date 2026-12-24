@@ -1,0 +1,1 @@
+Counter({'witness': 54926, 'covered_before_test': 25765, 'same_winners': 5875, 'runs': 720})

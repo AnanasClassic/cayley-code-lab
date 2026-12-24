@@ -1,0 +1,91 @@
+{
+  "dense_sum": {
+    "matrices": 128,
+    "reference": "SUM",
+    "interval_s": [
+      1,
+      8
+    ],
+    "times": 1153,
+    "min_pp": -0.091064453125,
+    "max_pp": -0.037109375,
+    "mean_pp": -0.06706747131351143,
+    "end_pp": -0.07845052083333333,
+    "fraction_ahead_tied_behind": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "band_halfwidth_pp": 0.04890950520833333,
+    "envelope_pp": [
+      -0.13997395833333331,
+      0.011800130208333329
+    ]
+  },
+  "repeat_sum": {
+    "matrices": 64,
+    "reference": "SUM",
+    "interval_s": [
+      2,
+      8
+    ],
+    "times": 350,
+    "min_pp": -0.07779947916666666,
+    "max_pp": -0.013671875,
+    "mean_pp": -0.05443939878936088,
+    "end_pp": -0.0693359375,
+    "fraction_ahead_tied_behind": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "band_halfwidth_pp": 0.064453125,
+    "envelope_pp": [
+      -0.14225260416666666,
+      0.05078125
+    ]
+  },
+  "dense_local31": {
+    "matrices": 96,
+    "reference": "local31",
+    "interval_s": [
+      1,
+      8
+    ],
+    "times": 681,
+    "min_pp": 0.020399305555555556,
+    "max_pp": 0.057291666666666664,
+    "mean_pp": 0.03870861560577876,
+    "end_pp": 0.029730902777777776,
+    "fraction_ahead_tied_behind": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "band_halfwidth_pp": 0.06987847222222222,
+    "envelope_pp": [
+      -0.04947916666666667,
+      0.1271701388888889
+    ]
+  },
+  "long_sum": {
+    "matrices": 16,
+    "reference": "SUM",
+    "interval_s": [
+      2,
+      60
+    ],
+    "times": 110,
+    "min_pp": -0.08072916666666666,
+    "max_pp": 0.08854166666666666,
+    "mean_pp": 0.030188865198208514,
+    "end_pp": 0.07942708333333333,
+    "fraction_ahead_tied_behind": [
+      0.15966730453448275,
+      0.0,
+      0.8403326954655173
+    ],
+    "band_halfwidth_pp": null,
+    "envelope_pp": null
+  }
+}

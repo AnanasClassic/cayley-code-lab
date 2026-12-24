@@ -1,0 +1,136 @@
+\section{Work, time and controlled experiments}
+
+\begin{table}[H]\centering\small
+\caption{Fixed-target pattern counts at $W=d$. The cyclic columns use only
+simultaneous rotations. The last column changes the group to include
+the multiplier and gives a parity-model calculation for that group.}
+\label{tab:charges}
+\begin{tabular}{rrrrr}
+\toprule
+$n$&Prefix scan&Cyclic parity&Cyclic exact&Affine parity\\\midrule
+111&6\,513\,829&6\,513\,829&6\,513\,829&2\,171\,737\\
+152&49\,331\,340&48\,869\,340&48\,868\,524&16\,290\,804\\
+159&4\,291\,310\,897&4\,291\,310\,897&4\,291\,310\,897&330\,100\,841\\
+172&515\,505\,798&515\,505\,798&515\,505\,798&171\,837\,770\\
+174&30\,680\,089\,011&30\,519\,768\,795&30\,519\,764\,700&4\,359\,967\,017\\
+\bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{tab:charges} compares the balanced prefix scan, the
+optimum under parity with one representative per necklace, and
+the exact universal optimum of Theorem~\ref{thm:all} with cyclic
+symmetry. The balanced schedule is cheaper than exhausting a block
+in these cases. On the prime lengths $m$ the three answers agree.
+At $m=38,58$ the relative excess of the prefix scan over the exact
+optimum is 0.947\% and 0.525\%, respectively. The affine column
+uses the coefficient of $z^t$ in the group average of
+$\prod_{C}(1+z^{|C|})$ over the position cycles $C$ of each element.
+It counts idealized queries with a stronger symmetry assumption.
+Generating representative messages for this action at high speed
+is a separate algorithmic problem. The timed search uses cyclic
+prefixes only. It starts without $d$ and can do extra work before
+tightening the bound.
+
+\begin{table}[H]\centering\small
+\caption{Median seconds of three one-thread runs per code. The first
+four methods compute $d$ and $A_d$. The last proves only $d$.
+An asterisk means all three runs reached the 180-second ceiling.}
+\label{tab:publictime}
+\begin{tabular}{rrrrrr}
+\toprule
+$n$&Anchor&Anchor with $2j$&Prefix&Prefix with $2j$&Proof with $2j$\\\midrule
+111&0.039&0.020&0.008&0.006&0.005\\
+152&0.296&0.189&0.029&0.022&0.017\\
+159&15.637&11.509&1.266&0.962&0.639\\
+172&3.336&2.081&0.258&0.173&0.115\\
+174&180$^*$&87.423&13.695&6.952&5.835\\
+\bottomrule
+\end{tabular}
+\end{table}
+The anchor principle from Kumar's independent check~\cite{kum}
+requires a one in a fixed position, giving
+$\binom{m-1}{t-1}$ choices. We implement this in our own common
+kernel and extend it to count all minimum words. The stronger anchor
+control uses~\eqref{eq:rule} too. The timings are descriptive for these
+inputs. They make no comparison with the speed of the author's code.
+
+\subsection{Two synthetic panels}
+We next separated the effects of the prefix test, the order in which
+blocks are visited, and the extra increment for common parity.
+Each panel contains 160 fresh parity-check matrices in eight groups
+of 20. Five groups use $\ell=2,\ldots,6$ with independent circulants.
+Two use $\ell=3,4$ with coefficients initially invariant under a
+multiplier of order three. The last uses $\ell=3$ with reflection.
+The coefficient bits are sampled independently on position orbits,
+rejecting nonunits and weights outside $[3,m-2]$. We vary block phases
+and order, then mix and reorder the check rows. Contiguous block
+boundaries are preserved. In each panel $23\le m\le64$ and
+$84\le n\le234$. Exact duplicates by reduced row form in the given
+coordinate order were excluded. Equivalence by coordinate permutation
+was not tested.
+
+Each matrix has three scans with coprime strides, one in reverse
+block order. Methods within a scan run in shuffled order on a
+single pinned logical CPU of an AMD EPYC 9554. The C++17 programs
+use GCC 11.5 with \texttt{-O3 -march=native}. The scalar control
+disables AVX-512, AVX2 and tree vectorization, retaining scalar
+population count. The wall clock includes process launch, construction
+and output. The 6-second cap is charged to any unfinished run.
+We first average the three differences within a matrix. The reported
+95\% intervals are percentile intervals from 20\,000 paired resamples
+of matrices within groups. For each panel we separately adjusted four
+two-sided sign-flip tests by Holm's method, using 200\,000 random
+sign vectors. The sign-flip reference requires symmetry under the
+null. All eight adjusted values are below $0.0001$. The plans and
+hashes were recorded locally before the corresponding runs.
+
+\begin{table}[H]\centering\small
+\caption{Primary contrasts. The proposed method uses the prefix test
+and $2j$. Times are capped means in milliseconds. The last column
+reports how many of 160 matrices had a smaller mean time.}
+\label{tab:comparison}
+\begin{tabular}{llrrrrr}
+\toprule
+Goal&Control&Proposed&Control&Change&95\% interval&Wins\\\midrule
+\multicolumn{7}{l}{\textbf{Panel 1} \quad 4\,320 runs including secondary controls}\\
+$d$&Anchor $+2j$&17.74&130.75&$-113.01$&$[-161.02,-72.34]$&150\\
+$d$&Prefix $+0$&17.74&27.45&$-9.72$&$[-13.93,-6.12]$&138\\
+$d,A_d$&Anchor $+2j$&29.43&252.25&$-222.83$&$[-316.65,-143.60]$&148\\
+$d,A_d$&Prefix $+0$&29.43&55.96&$-26.54$&$[-40.70,-15.60]$&143\\
+\midrule
+\multicolumn{7}{l}{\textbf{Panel 2} \quad 4\,800 runs including secondary controls}\\
+$d$&Prefix $+j$&16.65&21.34&$-4.68$&$[-6.61,-3.01]$&135\\
+$d$&Prefix $+2\lceil j/2\rceil$&16.65&19.29&$-2.64$&$[-4.23,-1.46]$&122\\
+$d,A_d$&Prefix $+j$&26.26&31.02&$-4.76$&$[-6.79,-2.96]$&125\\
+$d,A_d$&Prefix $+2\lceil j/2\rceil$&26.26&29.77&$-3.51$&$[-5.23,-2.05]$&120\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Evidence about the mechanism.}
+With no order correction a layer is entered when $\ell t\le W$.
+Adding $j$ accounts for earlier blocks being strictly heavier.
+Rounding this increment up to even also uses parity of the sum.
+In the second panel the only code change among these options was
+the lower bound for entering a layer, selected at run time within
+one binary. For proving $d$, total tests in the 480 runs fell from
+$37.35$ billion with no correction to $28.60$ with $j$, $24.87$ with
+$2\lceil j/2\rceil$ and $20.49$ with $2j$. Against the rounded
+control, 324 runs required fewer checks and 156 exactly as many.
+All 60 two-block cases were ties in work, as required by the formula.
+The scalar build produced the same totals and reduced mean time from
+42.78 to 35.83 ms. In counting mode, the rounded control used
+45.89 billion checks against 39.62 billion. All panel 2 runs finished.
+In panel 1 three counting runs of the strengthened anchor and six
+of the basic anchor timed out. All proposed runs finished.
+
+\paragraph{Reproduction.}
+The accompanying archive contains the compact generators and source
+digests, both sets of enumeration programs, raw records and the
+tables. Run \texttt{python3 verify.py} for an offline audit.
+Add \texttt{--small --full} to compile and repeat the two enumerations
+and compare with exhaustive short codes. Add \texttt{--panels} with
+NumPy to recompute the two statistical analyses. The integer tests
+include 5\,356 interior layers up to $m=104$, direct enumeration of
+unit classes through $m=11$ and explicit subsets of all possible
+block queries for two blocks through $m=4$.

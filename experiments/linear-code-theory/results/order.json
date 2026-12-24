@@ -1,0 +1,27 @@
+{
+  "moves": {
+    "errors": 0,
+    "moves": 4800,
+    "n": 5,
+    "orders": 120
+  },
+  "prefix": {
+    "cases": 2688,
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "errors": 0,
+    "labelings": 128,
+    "prefixes": 7
+  },
+  "skips": {
+    "errors": 0,
+    "joint_cases": 240,
+    "max_moment_ratio": "6337617/6400000",
+    "ordered_bases": 48,
+    "orders": 5040,
+    "tilt": "21/20"
+  }
+}

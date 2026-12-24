@@ -1,0 +1,56 @@
+\subsection{Fixing the table implementation}
+A first diagnostic forced incremental tables with the two older
+rules for constructing lists. The ratio against the restricted
+schedule was $1.016\ [1.009,1.023]$. At weights $5,6,7,8$ it was
+$0.936$, $1.109$, $0.887$ and $1.157$, respectively.
+Here the restricted rule charged twice as much for a stored record
+as for a probe and used a prescribed direction in each outer merge.
+The volume cut stored the shorter list. These choices did not yet
+isolate the split.
+
+We therefore ran an additional comparison on the same $1\,280$ layers
+using fourteen variants, three new rounds and two builds ($107\,520$
+timed batches). This is a follow-up on known data. For each layout we
+first minimized $L+R$ within each class of schedules, storing the
+smaller side in every merge. The second comparison retained these
+boundaries but priced the choice of direction identically for both
+methods. In the third we also optimized the restricted schedule's
+boundaries by price. Planning was outside the timer throughout.
+Table~\ref{tab:crossed} gives all three comparisons.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Volume cut versus up to three ranks, by fixed implementation.
+Both use the same code. A value above one favours the volume cut.
+The last column is the ratio of sums of native times.}
+\label{tab:crossed}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Table & Selection & Native ratio [95\% interval] & Wins & Scalar & Sums\\
+\midrule
+Incremental & Shorter side & $1.078\ [1.071,1.085]$ &144&1.078&0.934\\
+ & Price direction & $1.120\ [1.110,1.130]$ &152&1.122&0.929\\
+ & Price control cuts & $1.116\ [1.106,1.125]$ &152&1.108&0.885\\
+\midrule
+Histogram & Shorter side & $1.203\ [1.196,1.210]$ &160&1.195&1.202\\
+ & Price direction & $1.157\ [1.150,1.164]$ &160&1.157&1.167\\
+ & Price control cuts & $1.206\ [1.198,1.215]$ &160&1.204&1.214\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The ratios of record counts were identical in both layouts with
+the shorter-side rule. Their geometric mean was $1.328$ and their
+ratio of sums $1.720$. The volume cut attained~\eqref{eq:mass} on
+every layer. At weights $5,6,7,8$, native time ratios were $0.991$,
+$1.142$, $0.939$, $1.270$ for incremental tables and $1.009$, $1.212$,
+$1.064$, $1.609$ for histograms. Cutting the record count did not
+always save time.
+
+In particular, for incremental tables with the shorter-side rule,
+the volume cut took $11.524$ seconds in total against $10.768$.
+Ten matrices with repeated coordinates accounted for $8.169$ versus
+$7.112$ seconds. The remaining 150 accounted for $3.355$ versus
+$3.656$ seconds. The geometric mean gives equal importance to
+each matrix. The sum is dominated by a few long merges. Both effects
+must be considered when choosing a layout.

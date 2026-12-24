@@ -1,0 +1,108 @@
+\section{What changes with exponential lists}
+The measurement converse does not apply when the number of
+predicted patterns in a round is exponential. We give a direct
+comparison for every mixture here using a two-list collision
+search of the type introduced by Stern \cite{stern}. In
+particular, the optimality of the preceding quotas has an essential
+qualification.
+
+\begin{proposition}[A strict improvement with larger memory]\label{prop:lists}
+Choose positive residual fractions $b_i\le\alpha_i$ with
+$\sum p_i b_i=r$, and let $\theta_i=\alpha_i-b_i$. In the
+information part choose nonzero block frequencies $\beta_i$ with
+$0\le\beta_i\le\theta_i$ and put
+\[
+ g=\frac12\sum_{i:\,\theta_i>0}\theta_i
+                      H_i(\beta_i/\theta_i)>0 .
+\]
+Reserve address fractions $a'_i\ge0$ in the residual part with
+$\sum p_i a'_i=g$. Suppose $0<u_i-\beta_i<b_i-a'_i$ for all
+types and, whenever $\theta_i>0$, $\beta_i<\theta_i$.
+On a typical fixed code one can hit a true minimum with probability
+tending to one using memory exponent $g$ and time exponent at most
+\begin{equation}\label{eq:list}
+  E_2=r-g-\sum_i (b_i-a'_i)
+              H_i\left(\frac{u_i-\beta_i}{b_i-a'_i}\right)
+\end{equation}
+per block, up to arbitrarily small positive slack in both bounds.
+There are feasible choices with $E_2<\eopt$ for every mixture at
+every fixed outer rate in $(0,1)$.
+\end{proposition}
+\begin{proof}
+Divide the selected blocks in two equal parts within each type,
+up to rounding. Choose the address blocks uniformly outside.
+For now enlarge their total binary dimension from $gB$ to
+$(g+\epsilon)B$ by a sufficiently small fixed $\epsilon>0$.
+In each half enumerate all assignments of block states with
+$\beta_i B/2+O(1)$ nonzero blocks of each type, allowing every
+nonzero state on them. Use a single prescribed zero on any
+extra partial blocks needed for rounding. Both lists have size
+$2^{gB+o(B)}$ by type counting. If the information set is invalid,
+discard this round. Otherwise extend each half assignment by zeros
+on the other half, then obtain a full word by the systematic
+linear map. In a dictionary indexed by the address bits retain
+one left assignment per address. Scan the right list and check the
+sum with the stored assignment if present. A sorted dictionary
+has the required time and space exponents without assumptions
+on hashing. Coefficients and weights always refer to the full
+binary code.
+
+For a fixed typical minimum word $x$, ask that it has the specified
+nonzero counts in the two halves and is zero on all address and
+rounding blocks. The probability has negative log per block
+\begin{equation}\label{eq:list-hit}
+ r-2g-\sum_i (b_i-\tilde a_i)
+      H_i\left(\frac{u_i-\beta_i}{b_i-\tilde a_i}\right)+o(1),
+\end{equation}
+where $\tilde a_i$ denotes the enlarged address fraction. Indeed
+the nonzero-state factors $(q_i-1)$ cancel, leaving the ratio
+of three-region multinomial counts to the unconditioned counts.
+Given this event the information subspaces still differ in linearly
+many blocks with exponentially high probability. One can use the
+selected zero blocks of any type with $\theta_i>0$, which also
+has a positive proportion of unselected zero blocks by the slack
+condition. Lemma~\ref{lem:slice} applies since the information
+evaluation of $x$ is nonzero for large $B$.
+
+We justify retaining only one left entry per address. For fixed
+valid information positions and $x\in\Cc$, a uniform code in
+systematic form is the graph of a uniform linear map into the
+remaining ambient coordinates, conditioned to take the information
+part of $x$ to its prescribed residual. An alternative left entry
+differs from the target left entry by a nonzero vector supported
+on the left. It is independent of the information part of $x$,
+which has a nonzero right part. Its address is therefore uniform.
+The expected conditional fraction of otherwise qualifying choices
+with any such collision is at most
+$2^{-\epsilon B+o(B)}$. Markov's inequality and the same transfer
+argument used for rank apply to every minimum word on a typical code.
+Thus one round succeeds with at least the probability from
+\eqref{eq:list-hit} up to subexponential factors.
+Adding $g$ for the time per round and taking arbitrarily small
+slack gives \eqref{eq:list}.
+
+For strict improvement take $\bb$ from \eqref{eq:allocation}.
+Pick one type $j$ with $\theta_j>0$, take only $\beta_j=\beta>0$
+and $a'_j=g/p_j$, and set all other new fractions to zero.
+Now $g=\tfrac12\beta\logtwo(1/\beta)+O(\beta)$.
+For this active type the residual entropy has derivative
+$p_j\mu$ with respect to the residual fraction. All derivatives
+in the composition variable are finite at $\uu$. Consequently
+\[
+                E_2-\eopt=-(1-\mu)g+O(\beta+g^2)<0
+\]
+for sufficiently small $\beta$ because $\mu<1$. The strict slack
+assumptions follow by continuity and $b_i>u_i$.
+\end{proof}
+
+\paragraph{Example at binary rate one half.}
+With one bit type, $\theta=R$, $b=1-R$ and
+$g=(R/2)h(\beta/R)$, the bound is
+\[
+ h(\delta)-g-(1-R-g)h\big((\delta-\beta)/(1-R-g)\big).
+\]
+Taking $\beta=0.0092$ gives $g=0.0330901$ and time exponent
+$0.1154679$, strictly below $0.1198654$. This is an explicit
+comparison within familiar methods. Further variants can use
+longer lists, different collisions or more memory. No best-known
+unrestricted complexity is asserted here.

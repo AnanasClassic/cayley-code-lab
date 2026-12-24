@@ -1,0 +1,111 @@
+\section{Exact coverage of a family of codes}
+We now use the requirement that a tuple actually occur in some
+admissible code. Keep the permutation action and let
+\[
+  K=\{A\in {\rm GL}(V)\mid A\gamma=\gamma A
+                     \text{ for every }\gamma\in\Gamma\}.
+\]
+It acts on $\Gamma$-orbits in $V\setminus\{0\}$. Call the orbits
+of this new action classes, and let $c_F(t)$ count the original
+$\Gamma$-orbits of weight $t$ in a class $F$. The group $K$ itself
+need not preserve weight.
+
+\begin{theorem}\label{thm:all}
+A tuple of block orbits occurs in a word of some code in the family
+if and only if all its entries are in one class $F$. For that class
+start with $P_0(0)=0$ and all other entries $+\infty$. For
+$i=1,\ldots,\ell$ compute the following minima, capping sums at $W+1$,
+\[
+  P_i(j)=\min_{\substack{0\le e\le W+1,\ t:\ c_F(t)>0\\
+                        \min(W+1,e+t)=j}}
+       \left(P_{i-1}(e)+\sum_{s<t}c_F(s)\right).
+\]
+The optimum for the family is exactly
+\[
+              \sum_F \min\left\{P_\ell(W+1),\sum_t c_F(t)\right\}.
+\]
+\end{theorem}
+\begin{proof}
+Every transition is in $K$. Conversely, choose any representative
+of the first orbit. For each of the other orbits independently choose
+an element of $K$ mapping that representative into it. These choices
+define a code of the required dimension and symmetry. The block
+weights are determined by the orbits. Thus all combinations in a
+single class are allowed, and a query for one class never covers
+another. Lemma~\ref{lem:prefix} applies separately. The recurrence
+chooses the first omitted weight in each successive block and keeps
+the smallest price for the resulting capped sum. The second choice
+in the final minimum handles an exhausted block.
+\end{proof}
+
+After the counts are known the recurrence costs
+$O(\ell(W+1)\sum_F|\{t:c_F(t)>0\}|)$ arithmetic operations and
+$O(W+1)$ working entries per class. Computing the counts can be
+substantially harder. A parity layer may contain several classes
+whose costs need not be unimodal.
+
+\subsection{Cyclic coordinates, including repeated roots}
+Put $M=X^m+1$ and identify $V$ with $R=\FF_2[X]/(M)$. The shift
+acts by $X$. An endomorphism commuting with the shift is multiplication
+by its value on 1, so $K=R^\times$.
+
+\begin{proposition}
+For cyclic shifts, the classes in Theorem~\ref{thm:all} are indexed by
+$f=\gcd(y,M)$ for the proper monic divisors $f$ of $M$.
+\end{proposition}
+\begin{proof}
+Multiplication by a unit preserves the gcd, and rotations are units.
+Factor $M$ into prime powers. In the factor modulo $P^e$, a component
+of valuation $j<e$ is a unit times $P^j$, and the zero component
+has valuation $e$. Equal gcds specify identical valuations in every
+component. In each nonzero component take the quotient of the two
+unit factors, and in each zero component take 1. The Chinese remainder
+theorem gives a single unit sending one vector to the other.
+\end{proof}
+
+Let $B_{a,g}(t)$ count length-$a$ strings of weight $t$ with gcd
+exactly $g$ against $X^a+1$. We count words in the ideal generated
+by $g$ and subtract the counts for all strict multiples dividing
+$X^a+1$, starting with the largest divisors. For $s\mid m$, put
+$a=m/s$ and $R_s=M/(X^a+1)$. The number of necklaces in class $f$
+at weight $t$ is
+\begin{equation}\label{eq:strata}
+ c_f(t)=\frac{1}{m}
+ \sum_{\substack{s\mid\gcd(m,t)\\ R_s\mid f}}
+       \varphi(s)\, B_{m/s,f/R_s}(t/s).
+\end{equation}
+Indeed, a rotation of order $s$ fixes precisely the $s$-fold repeats
+of an $a$-string $y$. This is $R_s y$ with gcd
+$R_s\gcd(y,X^a+1)$. There are $\varphi(s)$ such rotations.
+
+\paragraph{Counting the ideals.}
+A divisor $g$ of degree $b$ gives a subspace of dimension $a-b$.
+One can enumerate it or its dimension-$b$ dual by a Gray code.
+The dual has generator the reciprocal of $(X^a+1)/g$, by cyclic
+orthogonality and dimension. If the dual counts are $B^\perp_i$,
+the desired weight polynomial is
+\[
+            2^{-b}\sum_i B^\perp_i(1+z)^{a-i}(1-z)^i.
+\]
+This follows by summing $(-1)^{x\cdot y}$ over dual words $y$
+to test membership of $x$. For $a=2h$ a useful shortcut handles
+the divisor $P=(X^h+1)/(X+1)$ and its products with $X+1$ and
+$(X+1)^2$. Multiples of $P$ have equal or complementary halves
+because reducing modulo $X^h+1$ gives zero or $P$.
+Multiples of $X^h+1$ have equal halves, and those of
+$(X+1)(X^h+1)$ have equal halves of even weight. These conditions
+are sufficient by counting dimensions. This avoids enumerating
+a middle-dimensional space in the even-length examples.
+
+\paragraph{A strict improvement.}
+At $m=6$, $\ell=3$, $W=8$, the parity model costs nine
+cyclic queries. The odd part uses three singletons, where each
+singleton query covers one orbit of weight-one messages in its block.
+In the even part it uses two weight-two layers of three necklaces
+each. The exact model costs eight in total. The word $1+X^3$
+has an orbit consisting of the three opposite pairs. Its class
+contains only these pairs, so one query in any one block suffices
+for this class. For each of the other two weight-two necklaces,
+one must also account for weight-four values in its class.
+This example explains why we keep the universal and parity
+optima separate.

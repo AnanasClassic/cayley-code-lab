@@ -1,0 +1,13 @@
+sampled 19 accepted 16
+n=56 j=6 m=5 single good anchor per code. Ties by mask.
+beam t retained at depths 1..5, found by completion, average best, terminal tests full, rank1
+1 0 [16, 3, 0, 0, 0] 0 10.0 1648 3
+1 1 [16, 3, 0, 0, 0] 0 9.125 42144 3
+1 2 [16, 4, 4, 4, 4] 4 7.8125 520512 4
+4 0 [16, 10, 1, 0, 0] 0 9.75 5085 3
+4 1 [16, 6, 1, 1, 1] 1 8.6875 127680 3
+4 2 [16, 7, 7, 7, 7] 7 7.25 1545723 4
+Exact V* width 1: every best extension is optimal, so 16/16 by the prefix lemma.
+uniform failure example 2 A [3585, 1449, 9901, 14398, 4850, 15916, 240, 5921, 1459, 4543, 2609, 387, 12435, 10011] w 4 u 3329 a 0
+errors 3 16384 MSE 0.0263671875
+optimal siblings [8, 10, 11] top4 [1, 2, 3, 4]

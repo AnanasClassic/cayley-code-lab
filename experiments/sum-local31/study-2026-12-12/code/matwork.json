@@ -1,0 +1,4238 @@
+[
+  {
+    "id": "matlong00000",
+    "stage": "matlong",
+    "family": "parity4",
+    "seed": 74192735,
+    "n": 384,
+    "k": 101,
+    "r": 283,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "a9b145fc88684c9a22023e31ef8d7ed1e6312d0e5f54caa33e7dd28f96022a39",
+    "rref_sha256": "1eb34eedeaaf77be6b33cc16131c41049a3209c8ff88e38dc9424c99d46c2dea",
+    "rref": "1eb34eedeaaf77be6b33cc16131c41049a3209c8ff88e38dc9424c99d46c2dea",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong00001",
+    "stage": "matlong",
+    "family": "parity4",
+    "seed": 74192736,
+    "n": 384,
+    "k": 144,
+    "r": 240,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "104e3f111168e5adfbca5dd155f2fd66d1909f212e2ad51c65c6013a29db6ac2",
+    "rref_sha256": "ac0cb33855118d434b254afa547f923b1b59c242647087a1bb83f14416b97e2e",
+    "rref": "ac0cb33855118d434b254afa547f923b1b59c242647087a1bb83f14416b97e2e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong00002",
+    "stage": "matlong",
+    "family": "parity4",
+    "seed": 74192737,
+    "n": 384,
+    "k": 187,
+    "r": 197,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "a0ab922c7d0838492060dbe82df223ef95a385e98d1b7fa383942cbf0b9eb7d1",
+    "rref_sha256": "2fa9dd06bbfcc66a4a31c10207eee42e5345e68dc8e857d8a118f184f3acd6e6",
+    "rref": "2fa9dd06bbfcc66a4a31c10207eee42e5345e68dc8e857d8a118f184f3acd6e6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong00003",
+    "stage": "matlong",
+    "family": "parity4",
+    "seed": 74192738,
+    "n": 548,
+    "k": 144,
+    "r": 404,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "379eed408a6a8aaa6447a1148b53ebe9fb5709d1f1cb62a47bc8915746653b44",
+    "rref_sha256": "26f7e48a6824095e4fa00f6afbe14cc65e6cf8039c5c31d3035a976e17ed3e7d",
+    "rref": "26f7e48a6824095e4fa00f6afbe14cc65e6cf8039c5c31d3035a976e17ed3e7d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong00004",
+    "stage": "matlong",
+    "family": "parity4",
+    "seed": 74192739,
+    "n": 548,
+    "k": 206,
+    "r": 342,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "f485de7e312c6b7aa86600ca273e6c8c699d2e404114a15e83e0c30c84e8c1eb",
+    "rref_sha256": "d7738960dda9bad0d1114f0e03d23cecf1b0c7fe75a4ab74dcd1eaf97a8a8d33",
+    "rref": "d7738960dda9bad0d1114f0e03d23cecf1b0c7fe75a4ab74dcd1eaf97a8a8d33",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong00005",
+    "stage": "matlong",
+    "family": "parity4",
+    "seed": 74192740,
+    "n": 548,
+    "k": 267,
+    "r": 281,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "d41d3722e054b7fbb5c138e86e58858bf95694c1a3bf0aa540375f9f04119de9",
+    "rref_sha256": "76ae472de01e0f9e357313ff4c452fca64a06371c9b4df1b2401c58951c7d094",
+    "rref": "76ae472de01e0f9e357313ff4c452fca64a06371c9b4df1b2401c58951c7d094",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong01000",
+    "stage": "matlong",
+    "family": "parity5",
+    "seed": 74193735,
+    "n": 360,
+    "k": 101,
+    "r": 259,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "c3e8b22d9fe53f02a4dd1a973ed3a22671fa36110c4f436d3855bf74c4f39b17",
+    "rref_sha256": "c331f4e4f7c586e455a1499c93e4a04e5342f456b5d68c0eaa7127b745521bc9",
+    "rref": "c331f4e4f7c586e455a1499c93e4a04e5342f456b5d68c0eaa7127b745521bc9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong01001",
+    "stage": "matlong",
+    "family": "parity5",
+    "seed": 74193736,
+    "n": 360,
+    "k": 144,
+    "r": 216,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "cedcb92e24e2da44ddbfee1dc08e6184591a9f06c55b6d8b3773287bf0c80412",
+    "rref_sha256": "d40028b0bc8627dc6258b5086e94f95a454fef2a1037af06556626c7fabc27e5",
+    "rref": "d40028b0bc8627dc6258b5086e94f95a454fef2a1037af06556626c7fabc27e5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong01002",
+    "stage": "matlong",
+    "family": "parity5",
+    "seed": 74193737,
+    "n": 360,
+    "k": 187,
+    "r": 173,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "f188df31172fd79a306c46e17b1644381182ab7b250f5ef7b6f39a29a6aa4c4a",
+    "rref_sha256": "82803497e716c5a129c98ee53b9ca9f2301e13c2ccf60cd5c5d85a7e147b84e3",
+    "rref": "82803497e716c5a129c98ee53b9ca9f2301e13c2ccf60cd5c5d85a7e147b84e3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong01003",
+    "stage": "matlong",
+    "family": "parity5",
+    "seed": 74193738,
+    "n": 510,
+    "k": 143,
+    "r": 367,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "6818ed0186088909410c38b77119eb5a81bec7f57d914e236dbd954ba596b116",
+    "rref_sha256": "f0ce23b0acf5beb825d5fc9ae729f5b7d85c0907f42e693acc5edb877eb62097",
+    "rref": "f0ce23b0acf5beb825d5fc9ae729f5b7d85c0907f42e693acc5edb877eb62097",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong01004",
+    "stage": "matlong",
+    "family": "parity5",
+    "seed": 74193739,
+    "n": 510,
+    "k": 204,
+    "r": 306,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "d78b949e2d46bc553849b716808be748cb591dd7a5aadd1ebd93ef12774b4835",
+    "rref_sha256": "d8e147c2ffdf5350a68df02c79d6072a009301c50fec0decc0dc604c2dfff6cb",
+    "rref": "d8e147c2ffdf5350a68df02c79d6072a009301c50fec0decc0dc604c2dfff6cb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong01005",
+    "stage": "matlong",
+    "family": "parity5",
+    "seed": 74193740,
+    "n": 510,
+    "k": 265,
+    "r": 245,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "266fb8456f78671c870ac22be5cb079fc123911e6604c405cbd452c0a2b1ea38",
+    "rref_sha256": "f493a141a63f837c0b7501bf32421495e0230e5acf8b36eb2319e8ff8cfb71a2",
+    "rref": "f493a141a63f837c0b7501bf32421495e0230e5acf8b36eb2319e8ff8cfb71a2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong02000",
+    "stage": "matlong",
+    "family": "parity6",
+    "seed": 74194735,
+    "n": 348,
+    "k": 102,
+    "r": 246,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "69b2fba3ca97fe8500a9a98c56bcc1a1c4d1de897643b84861ba5782bc4b2bf9",
+    "rref_sha256": "b6bc673ecad8e3f7bda1a61a67ea7cf74b0840d34f03d2d2d5b22625a69e34d3",
+    "rref": "b6bc673ecad8e3f7bda1a61a67ea7cf74b0840d34f03d2d2d5b22625a69e34d3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong02001",
+    "stage": "matlong",
+    "family": "parity6",
+    "seed": 74194736,
+    "n": 348,
+    "k": 145,
+    "r": 203,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "7698b8ae087b9856276978344d880d9f78704825ed0cd5b37342cc06dc082e45",
+    "rref_sha256": "5b17d9df5798114d30cf1095d97b286b27a186f4c387bbc1ff13760aab4309ee",
+    "rref": "5b17d9df5798114d30cf1095d97b286b27a186f4c387bbc1ff13760aab4309ee",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong02002",
+    "stage": "matlong",
+    "family": "parity6",
+    "seed": 74194737,
+    "n": 348,
+    "k": 188,
+    "r": 160,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "cd912a0524dc9712fa51f2083e37b3c6ede30c3f19f669b05d36c6672bcf16f5",
+    "rref_sha256": "8d8a51ef452003ee7c997d4ad37920dcc7e9cb1c3d23968e093d05e3f30fe445",
+    "rref": "8d8a51ef452003ee7c997d4ad37920dcc7e9cb1c3d23968e093d05e3f30fe445",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong02003",
+    "stage": "matlong",
+    "family": "parity6",
+    "seed": 74194738,
+    "n": 492,
+    "k": 144,
+    "r": 348,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "ed3a467ff1368cd5d3842ba8fc9413747fced0fad0dac56dfe22650ec1b3a00d",
+    "rref_sha256": "90a19465fb5f165ae4de36d98f502df2018f14c1a6728515a851b0477d47e6b1",
+    "rref": "90a19465fb5f165ae4de36d98f502df2018f14c1a6728515a851b0477d47e6b1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong02004",
+    "stage": "matlong",
+    "family": "parity6",
+    "seed": 74194739,
+    "n": 492,
+    "k": 205,
+    "r": 287,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "0395e6eb577a45d8f0fe53bd35400c2d9dc50bd5108fb137338a58a81fa231bc",
+    "rref_sha256": "9c9695c159c4c615adf9956cf7ea052344c2809bac97a782854e21c15d98e8b4",
+    "rref": "9c9695c159c4c615adf9956cf7ea052344c2809bac97a782854e21c15d98e8b4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong02005",
+    "stage": "matlong",
+    "family": "parity6",
+    "seed": 74194740,
+    "n": 492,
+    "k": 266,
+    "r": 226,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "06f498372ff80379a903300de1646ec52b9a47c3b56e939791dc41c7c9c1ea32",
+    "rref_sha256": "9332bdb985fedc1ab5bd227d38bd1ee70cb0872460e42e3b74a44e5989385c70",
+    "rref": "9332bdb985fedc1ab5bd227d38bd1ee70cb0872460e42e3b74a44e5989385c70",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong03000",
+    "stage": "matlong",
+    "family": "H7",
+    "seed": 74195735,
+    "n": 504,
+    "k": 101,
+    "r": 403,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "3fc77ab1cbef1340fa18623cfc710f22618634b2273ba2e894e312332eeb5246",
+    "rref_sha256": "7770d99e5e52547e45cab1a15c570ca27002f269dd2a46d3612c35022dfe37ac",
+    "rref": "7770d99e5e52547e45cab1a15c570ca27002f269dd2a46d3612c35022dfe37ac",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong03001",
+    "stage": "matlong",
+    "family": "H7",
+    "seed": 74195736,
+    "n": 504,
+    "k": 144,
+    "r": 360,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "b58c70b04564a22b1a2972ef5b6e3c482f8e5b45a30a2a707a4126d2a99cefb9",
+    "rref_sha256": "c87f08631e4c0de82b7446c1588c71abf1df847ea6d4b2bf745b4d6ab0b8e8da",
+    "rref": "c87f08631e4c0de82b7446c1588c71abf1df847ea6d4b2bf745b4d6ab0b8e8da",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong03002",
+    "stage": "matlong",
+    "family": "H7",
+    "seed": 74195737,
+    "n": 504,
+    "k": 187,
+    "r": 317,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "7998bb9c241d729a3ef5df7405ad5de8ba4de8a6ee6c4d6e0f260b6bb3707993",
+    "rref_sha256": "fa13134596dc2e9a989eeef57d2156a7ab3aaa191acad01b0158025dc6deb5e3",
+    "rref": "fa13134596dc2e9a989eeef57d2156a7ab3aaa191acad01b0158025dc6deb5e3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong03003",
+    "stage": "matlong",
+    "family": "H7",
+    "seed": 74195738,
+    "n": 714,
+    "k": 143,
+    "r": 571,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "f3e576d8522d33c9a8fc7008048cc9676a0a8c8a9b86012d31013cf1eb24fbf6",
+    "rref_sha256": "b3b3a9efbfbbaa53e324152763fc842e6011c5c5b597f9bf3a53e61344e03740",
+    "rref": "b3b3a9efbfbbaa53e324152763fc842e6011c5c5b597f9bf3a53e61344e03740",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong03004",
+    "stage": "matlong",
+    "family": "H7",
+    "seed": 74195739,
+    "n": 714,
+    "k": 204,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "b9dbafee460281c775f80528a9bcc2f1c8d3f6f41cb508b8b6eba206dd90e3ab",
+    "rref_sha256": "eedd077e61907cacc4b29648d5be0b594088254cda40daad19191f3f4326f4b2",
+    "rref": "eedd077e61907cacc4b29648d5be0b594088254cda40daad19191f3f4326f4b2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong03005",
+    "stage": "matlong",
+    "family": "H7",
+    "seed": 74195740,
+    "n": 714,
+    "k": 265,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "3de3e187aef1a40e278b89127b5f92550a4fab2744aff82154765c0c57c021a0",
+    "rref_sha256": "bf31bc0d444697b4108a228499e3a9af71eb601555efa637723f89470e3b6ea5",
+    "rref": "bf31bc0d444697b4108a228499e3a9af71eb601555efa637723f89470e3b6ea5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong04000",
+    "stage": "matlong",
+    "family": "H8",
+    "seed": 74196735,
+    "n": 576,
+    "k": 101,
+    "r": 475,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "2e642a2f8295939f03fee095c1432356c630c2e5b6e45f75f80b2ef5c2fef680",
+    "rref_sha256": "e844b9c16e05ed1b30e31f316c553a304c7ccb305d9e2254f74d478eaee42e60",
+    "rref": "e844b9c16e05ed1b30e31f316c553a304c7ccb305d9e2254f74d478eaee42e60",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong04001",
+    "stage": "matlong",
+    "family": "H8",
+    "seed": 74196736,
+    "n": 576,
+    "k": 144,
+    "r": 432,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "ba42af6dbb50d0a28c7df6d21b6c02f4ecd70a81f7674a4444d0540a16e2195b",
+    "rref_sha256": "77f83f5e32bf6bd4c69ab76f32adbbdee06c18ebdb849210a5da1074f237af64",
+    "rref": "77f83f5e32bf6bd4c69ab76f32adbbdee06c18ebdb849210a5da1074f237af64",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong04002",
+    "stage": "matlong",
+    "family": "H8",
+    "seed": 74196737,
+    "n": 576,
+    "k": 187,
+    "r": 389,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          72
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "1322a2909565abc43b57a0ca03309ea371a02963d4cee1b98b56e8a3fef8bdd2",
+    "rref_sha256": "b3226ef37195d317efc0de0fca14e2461a1978e99916b3781dcb6ac8d6796665",
+    "rref": "b3226ef37195d317efc0de0fca14e2461a1978e99916b3781dcb6ac8d6796665",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong04003",
+    "stage": "matlong",
+    "family": "H8",
+    "seed": 74196738,
+    "n": 816,
+    "k": 143,
+    "r": 673,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "2f6b37c8eb5e410f7c3133632496492ef605c741f4def6c7ce5157e43e1b5ecb",
+    "rref_sha256": "a133276ff48a39e3ddae14a7a882f307d571d9e36d4698d16edec4e025c0658b",
+    "rref": "a133276ff48a39e3ddae14a7a882f307d571d9e36d4698d16edec4e025c0658b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong04004",
+    "stage": "matlong",
+    "family": "H8",
+    "seed": 74196739,
+    "n": 816,
+    "k": 204,
+    "r": 612,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "228ac06044bc528b935b7dccb6789db5fdc58d17b8978ebdb6ab27aa1e51726c",
+    "rref_sha256": "fca28354be4f74722121c0334fb8218008e908879f00ccd180984ddaa5d5250d",
+    "rref": "fca28354be4f74722121c0334fb8218008e908879f00ccd180984ddaa5d5250d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong04005",
+    "stage": "matlong",
+    "family": "H8",
+    "seed": 74196740,
+    "n": 816,
+    "k": 265,
+    "r": 551,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          102
+        ]
+      ],
+      "M": 408,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "3671fa6b66aab85243da10d8be17c2b9e29cc63f2998cc2211173e448a19fb28",
+    "rref_sha256": "bda7cf76785a774dc6873037d1579234251bba2fa4e0bc6aed90514ce1286363",
+    "rref": "bda7cf76785a774dc6873037d1579234251bba2fa4e0bc6aed90514ce1286363",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong05000",
+    "stage": "matlong",
+    "family": "short6",
+    "seed": 74197735,
+    "n": 576,
+    "k": 101,
+    "r": 475,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "98a648011e1d71acf93f70a77fbfdf89999a24989808089df7e3cfb281f748ef",
+    "rref_sha256": "7747ea6bc4356c7241028034ade52e29f981ac50a914f6496aeab54991f8ecce",
+    "rref": "7747ea6bc4356c7241028034ade52e29f981ac50a914f6496aeab54991f8ecce",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong05001",
+    "stage": "matlong",
+    "family": "short6",
+    "seed": 74197736,
+    "n": 576,
+    "k": 144,
+    "r": 432,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "90e4a6516ffd8906c4b6c0ab889bf1cdbb08b7bc9a793faba921bfefcbf5184e",
+    "rref_sha256": "ef8f7ea20794d73052dea098c111c53a68b2bf9794cc29d2e5effd1ed747dc5a",
+    "rref": "ef8f7ea20794d73052dea098c111c53a68b2bf9794cc29d2e5effd1ed747dc5a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong05002",
+    "stage": "matlong",
+    "family": "short6",
+    "seed": 74197737,
+    "n": 576,
+    "k": 187,
+    "r": 389,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "d7a3fdfce34a61295351fb22317ccbfc1655ef7058c85f13d421b46641c42aa5",
+    "rref_sha256": "c8a251ad0d2c7e1e5e50a09386a9a52fdf4b135b40c10ecc4d7e8944045d2a37",
+    "rref": "c8a251ad0d2c7e1e5e50a09386a9a52fdf4b135b40c10ecc4d7e8944045d2a37",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong05003",
+    "stage": "matlong",
+    "family": "short6",
+    "seed": 74197738,
+    "n": 822,
+    "k": 144,
+    "r": 678,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "1ba04f1cfb5d3eb36df9510f0266b92eb2e29db6ad887dc4706e42765918183e",
+    "rref_sha256": "dbab149ef252e6b5cec0545feb2dfac35aa6b5288a8447fce13a380a264baf6d",
+    "rref": "dbab149ef252e6b5cec0545feb2dfac35aa6b5288a8447fce13a380a264baf6d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong05004",
+    "stage": "matlong",
+    "family": "short6",
+    "seed": 74197739,
+    "n": 822,
+    "k": 206,
+    "r": 616,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "4719d8eebaea2911651462c4fa92f760f89f6a7d5168204ff85874dd8fdcebab",
+    "rref_sha256": "1d4870416200e70d23ae9dd19d953215a93bfa3ccd3393fe97a41275718ee890",
+    "rref": "1d4870416200e70d23ae9dd19d953215a93bfa3ccd3393fe97a41275718ee890",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong05005",
+    "stage": "matlong",
+    "family": "short6",
+    "seed": 74197740,
+    "n": 822,
+    "k": 267,
+    "r": 555,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "388d5b8d299e8dd366483d87e3763a48c4754cc91090f5652f33880b6c6a3224",
+    "rref_sha256": "831e1b3d7e2cfca19e0806d717f7627a6075d3e0ccd8a9dd0ffd65de2aee4a18",
+    "rref": "831e1b3d7e2cfca19e0806d717f7627a6075d3e0ccd8a9dd0ffd65de2aee4a18",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong06000",
+    "stage": "matlong",
+    "family": "two-triangles",
+    "seed": 74198735,
+    "n": 480,
+    "k": 101,
+    "r": 379,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "68b8d05a3ba9c91b780b695353d70deb5d011231c73cf0a3fb726dd4cf370d4a",
+    "rref_sha256": "13aba083bbc25ff514625f472b050192a7fd7b3d6100e542fb5acfe0585357fd",
+    "rref": "13aba083bbc25ff514625f472b050192a7fd7b3d6100e542fb5acfe0585357fd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong06001",
+    "stage": "matlong",
+    "family": "two-triangles",
+    "seed": 74198736,
+    "n": 480,
+    "k": 144,
+    "r": 336,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "5c39cecaf6abc08f6431db11549890ca67026ae604ead18cc6e06d78fcb12075",
+    "rref_sha256": "5c3cb514588204a42a8530abc718153ec2d05ad0f30c2135119acfc91d81b3e3",
+    "rref": "5c3cb514588204a42a8530abc718153ec2d05ad0f30c2135119acfc91d81b3e3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong06002",
+    "stage": "matlong",
+    "family": "two-triangles",
+    "seed": 74198737,
+    "n": 480,
+    "k": 187,
+    "r": 293,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          96
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "fad1c89a3685b2153ae3221d822fd5fdc043e1fe3dc67829a16eddc37e175888",
+    "rref_sha256": "56f8f1479eccdfe426e01cbe38e0362995e55a37aa27414c865c47d1e9faad1e",
+    "rref": "56f8f1479eccdfe426e01cbe38e0362995e55a37aa27414c865c47d1e9faad1e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong06003",
+    "stage": "matlong",
+    "family": "two-triangles",
+    "seed": 74198738,
+    "n": 685,
+    "k": 144,
+    "r": 541,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "a588338f33d553b938a4eb0c6d0154b70bb56b97e62d6ff7500e0225f24a3335",
+    "rref_sha256": "bf7a1920faf9cfba15f244b7e94453e8c4734fbda1c09debfcf89a3b9d2a7a5b",
+    "rref": "bf7a1920faf9cfba15f244b7e94453e8c4734fbda1c09debfcf89a3b9d2a7a5b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong06004",
+    "stage": "matlong",
+    "family": "two-triangles",
+    "seed": 74198739,
+    "n": 685,
+    "k": 206,
+    "r": 479,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "b80d147905f4225653b8dade5aa2596acd20a03785f7f3db97e1d935e734378c",
+    "rref_sha256": "aa32cde54582f43daaba2259bf914038fc01eb1b23c13424754d47f6ca5f0f21",
+    "rref": "aa32cde54582f43daaba2259bf914038fc01eb1b23c13424754d47f6ca5f0f21",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong06005",
+    "stage": "matlong",
+    "family": "two-triangles",
+    "seed": 74198740,
+    "n": 685,
+    "k": 267,
+    "r": 418,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          137
+        ]
+      ],
+      "M": 411,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "962bd7f258893201157216ddafa7ad099c927a94649e8c3720f7e8c3943b7926",
+    "rref_sha256": "047352068233f7a44adb94e021c34f9c3c901c4364f4c18dd9b5213d60e1cb6b",
+    "rref": "047352068233f7a44adb94e021c34f9c3c901c4364f4c18dd9b5213d60e1cb6b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong07000",
+    "stage": "matlong",
+    "family": "ring5",
+    "seed": 74199735,
+    "n": 580,
+    "k": 102,
+    "r": 478,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "cbb4d97c1934a2448395b5de868eeb229d72eeda02fe7d9c5212e4666f48c411",
+    "rref_sha256": "9fcada66f0cba93d82c25e95c73d0b7da95e4503f6fbc7d605b12cfa5857d01f",
+    "rref": "9fcada66f0cba93d82c25e95c73d0b7da95e4503f6fbc7d605b12cfa5857d01f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong07001",
+    "stage": "matlong",
+    "family": "ring5",
+    "seed": 74199736,
+    "n": 580,
+    "k": 145,
+    "r": 435,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "bd41c8ca89c0c9211e2c03b9402f1aa39fbe3e06ab1d6ce0bb57a741ecf9e5c0",
+    "rref_sha256": "6a029a14ac87031e105dc1ce3b561705759178e8ec0659dadf9351d0c8e5c689",
+    "rref": "6a029a14ac87031e105dc1ce3b561705759178e8ec0659dadf9351d0c8e5c689",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong07002",
+    "stage": "matlong",
+    "family": "ring5",
+    "seed": 74199737,
+    "n": 580,
+    "k": 188,
+    "r": 392,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "497c0a77ba9b00d76bd88349a537057c2f5aa1c877bfae2ae71606a66aff5229",
+    "rref_sha256": "4c73ad60cd088f339b4f13831ac484f3ce49fe8dbe2567b69548bf097f41ee39",
+    "rref": "4c73ad60cd088f339b4f13831ac484f3ce49fe8dbe2567b69548bf097f41ee39",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong07003",
+    "stage": "matlong",
+    "family": "ring5",
+    "seed": 74199738,
+    "n": 820,
+    "k": 144,
+    "r": 676,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "691008d57ad8e48d9c780c87114805f81d09a0cda5b3f6c2ae585e3329f1fe3e",
+    "rref_sha256": "17ae90f8100ba6da5086b2bf9dbff1cec214b5a90241250bf05dbff3b0bc85cb",
+    "rref": "17ae90f8100ba6da5086b2bf9dbff1cec214b5a90241250bf05dbff3b0bc85cb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong07004",
+    "stage": "matlong",
+    "family": "ring5",
+    "seed": 74199739,
+    "n": 820,
+    "k": 205,
+    "r": 615,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "0addc180b802b59fd19382acae76711f220f400f61e16db51ea75f9f04a178ca",
+    "rref_sha256": "b25c94b03cdd7432778d0688c7d8f09123982ab5eb3924a61e6548edf285a460",
+    "rref": "b25c94b03cdd7432778d0688c7d8f09123982ab5eb3924a61e6548edf285a460",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong07005",
+    "stage": "matlong",
+    "family": "ring5",
+    "seed": 74199740,
+    "n": 820,
+    "k": 266,
+    "r": 554,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "a077a83b526ed47efd7d3d93bc8da4634669133d750624ae03ba13dcf24c8354",
+    "rref_sha256": "f8b106e2f3c9f33ea101ccf54f760c1da9b4dfc0f8bca60c0b01c283048de0ab",
+    "rref": "f8b106e2f3c9f33ea101ccf54f760c1da9b4dfc0f8bca60c0b01c283048de0ab",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong08000",
+    "stage": "matlong",
+    "family": "center5",
+    "seed": 74200735,
+    "n": 522,
+    "k": 102,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "fdc068a24b7e951de1573fc6ed7d951f9d60cbb95b98dad7d1d99a369d7622de",
+    "rref_sha256": "1e5f000bd20ab3605961e9b5de78270db393ee5aa0467be2c6dd5167a7675dfb",
+    "rref": "1e5f000bd20ab3605961e9b5de78270db393ee5aa0467be2c6dd5167a7675dfb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong08001",
+    "stage": "matlong",
+    "family": "center5",
+    "seed": 74200736,
+    "n": 522,
+    "k": 145,
+    "r": 377,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "baa40f2ba38e08d6abafb6ec01b36c6e8cc2bf01d86ea9375342f8f492eacb62",
+    "rref_sha256": "41a711ba37e3af342b9616946167c16d2b99cc6029b7ddaa8738d65edd56899c",
+    "rref": "41a711ba37e3af342b9616946167c16d2b99cc6029b7ddaa8738d65edd56899c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong08002",
+    "stage": "matlong",
+    "family": "center5",
+    "seed": 74200737,
+    "n": 522,
+    "k": 188,
+    "r": 334,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          58
+        ]
+      ],
+      "M": 290,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "0e7dec37806df81bbe054d77ae5d37be153b1574e67b65931124a58ccf4996b4",
+    "rref_sha256": "1a8bbdeb348c44e3116a1651077c1c43c6de90c3a3b471a8c11e67f6169d0f00",
+    "rref": "1a8bbdeb348c44e3116a1651077c1c43c6de90c3a3b471a8c11e67f6169d0f00",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong08003",
+    "stage": "matlong",
+    "family": "center5",
+    "seed": 74200738,
+    "n": 738,
+    "k": 144,
+    "r": 594,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "a8e30470b681da067f4a3e99e0134d2852b41059c0f768bf4f99bacfd5336b3e",
+    "rref_sha256": "51cf897f720a72e3ece758f76a133f46a06b1723600336c9dbb6bda5832caa4e",
+    "rref": "51cf897f720a72e3ece758f76a133f46a06b1723600336c9dbb6bda5832caa4e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong08004",
+    "stage": "matlong",
+    "family": "center5",
+    "seed": 74200739,
+    "n": 738,
+    "k": 205,
+    "r": 533,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "7823464abdc824b472e26856eade9f554bc57a410b716ce92df79a78baddf7dc",
+    "rref_sha256": "9dd53d6a305d2f32de14e12555817c7e953271a36cff65dd298e0e056cc33a6b",
+    "rref": "9dd53d6a305d2f32de14e12555817c7e953271a36cff65dd298e0e056cc33a6b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong08005",
+    "stage": "matlong",
+    "family": "center5",
+    "seed": 74200740,
+    "n": 738,
+    "k": 266,
+    "r": 472,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          82
+        ]
+      ],
+      "M": 410,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "0ada722bf3c636e0940353bf615ff0b22bd6621bad4d281d2e0978e64a5aaa97",
+    "rref_sha256": "acabbe5f6dd9f3df830f58a9c622bda06c0705d6cfd7f50cf43d34cad04463f5",
+    "rref": "acabbe5f6dd9f3df830f58a9c622bda06c0705d6cfd7f50cf43d34cad04463f5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong09000",
+    "stage": "matlong",
+    "family": "punctured4",
+    "seed": 74201735,
+    "n": 840,
+    "k": 84,
+    "r": 756,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "fc19812043a056f4de2350aa01ec9b12b8617f90f00c53392491e9e09e2263b2",
+    "rref_sha256": "6ff411f622ab5acd33cbb279937eeb9c0d8242f03806c6e9a25f8467b26d1daf",
+    "rref": "6ff411f622ab5acd33cbb279937eeb9c0d8242f03806c6e9a25f8467b26d1daf",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong09001",
+    "stage": "matlong",
+    "family": "punctured4",
+    "seed": 74201736,
+    "n": 840,
+    "k": 120,
+    "r": 720,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "a6b1ba70d064eba481fd6ba435827a6d33f39951ef0315dd6abf83a9c03ee8b9",
+    "rref_sha256": "f3710064d0b856ac85675275e0359ee3e427084602f8f17a3b8ab73e3de2ee39",
+    "rref": "f3710064d0b856ac85675275e0359ee3e427084602f8f17a3b8ab73e3de2ee39",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong09002",
+    "stage": "matlong",
+    "family": "punctured4",
+    "seed": 74201737,
+    "n": 840,
+    "k": 156,
+    "r": 684,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "e0c6939738287531db383c59e9966fb2bc6daa7d5049d0bc1f951b4584de3789",
+    "rref_sha256": "c37579c5a7e2d112e96a932d36b95b11e08d4a91f850c536e3df2f364fcf7255",
+    "rref": "c37579c5a7e2d112e96a932d36b95b11e08d4a91f850c536e3df2f364fcf7255",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong09003",
+    "stage": "matlong",
+    "family": "punctured4",
+    "seed": 74201738,
+    "n": 952,
+    "k": 95,
+    "r": 857,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          68
+        ]
+      ],
+      "M": 272,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "ad033aaaac476d90bced2a6f84f41ebc8c09eb8a01494734f1d47dc5fb895047",
+    "rref_sha256": "4b67e4fa2f634fe0b3b2379d5d435944436c57142e6faf98fd48011c346ab639",
+    "rref": "4b67e4fa2f634fe0b3b2379d5d435944436c57142e6faf98fd48011c346ab639",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong09004",
+    "stage": "matlong",
+    "family": "punctured4",
+    "seed": 74201739,
+    "n": 952,
+    "k": 136,
+    "r": 816,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          68
+        ]
+      ],
+      "M": 272,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "74c7f2b8c4748724cde909a1bc6ace9db60955f256b3bafa08c163d78357aaa3",
+    "rref_sha256": "2221826e14ab0592d33437abbc0ade2824fe2c1bf73e5289deed70d33e158457",
+    "rref": "2221826e14ab0592d33437abbc0ade2824fe2c1bf73e5289deed70d33e158457",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong09005",
+    "stage": "matlong",
+    "family": "punctured4",
+    "seed": 74201740,
+    "n": 952,
+    "k": 177,
+    "r": 775,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          68
+        ]
+      ],
+      "M": 272,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "ce23ce3609e68ddba6099dd334f852fbe585b2d298a1ac41ebe7c2a17bd93e60",
+    "rref_sha256": "f56fc8f4b78a0ad22050a24c2c81ad35882c505ab09da92867303b14ae3f654d",
+    "rref": "f56fc8f4b78a0ad22050a24c2c81ad35882c505ab09da92867303b14ae3f654d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong10000",
+    "stage": "matlong",
+    "family": "bits-H7",
+    "seed": 74202735,
+    "n": 396,
+    "k": 101,
+    "r": 295,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          144
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "b8537f543a69238a9c8b33a62add49c8d410e89ca5c2e747bae979376781d522",
+    "rref_sha256": "2e6942bf09cea3c5491cb13977f03cacf3fe990337559bc909e4686d8e93d437",
+    "rref": "2e6942bf09cea3c5491cb13977f03cacf3fe990337559bc909e4686d8e93d437",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong10001",
+    "stage": "matlong",
+    "family": "bits-H7",
+    "seed": 74202736,
+    "n": 396,
+    "k": 144,
+    "r": 252,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          144
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "63f893fd30aa25368427cdfb2e5287f680875fa1d09aacdf4c7aa9191e606091",
+    "rref_sha256": "ab16e680978d1ec0e0f9a56ad3607ad07625bdaf3e3fe5364b6f3abd5ee7594f",
+    "rref": "ab16e680978d1ec0e0f9a56ad3607ad07625bdaf3e3fe5364b6f3abd5ee7594f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong10002",
+    "stage": "matlong",
+    "family": "bits-H7",
+    "seed": 74202737,
+    "n": 396,
+    "k": 187,
+    "r": 209,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          144
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "68332045f9b1c06c1c6bf78dfdff5b3e9dfba3862394a21c467e64e3f88e7241",
+    "rref_sha256": "afe9bdcffebf73448462752d59f59f790a03fb04d8fc6095d63b487f4aa07181",
+    "rref": "afe9bdcffebf73448462752d59f59f790a03fb04d8fc6095d63b487f4aa07181",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong10003",
+    "stage": "matlong",
+    "family": "bits-H7",
+    "seed": 74202738,
+    "n": 562,
+    "k": 143,
+    "r": 419,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          205
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          51
+        ]
+      ],
+      "M": 409,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "62afeeb6e6f3fc383631239d984cea91be40a8ba46e66b5eb49727632115c999",
+    "rref_sha256": "4de06a9c7866ef87545adbdfea32803083009f7208bbeec0ca10c7804e8a3e06",
+    "rref": "4de06a9c7866ef87545adbdfea32803083009f7208bbeec0ca10c7804e8a3e06",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong10004",
+    "stage": "matlong",
+    "family": "bits-H7",
+    "seed": 74202739,
+    "n": 562,
+    "k": 204,
+    "r": 358,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          205
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          51
+        ]
+      ],
+      "M": 409,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "7d972694f717a2b310d9f8d5c5d858774e202e5086e4e10f6cb912437c70278d",
+    "rref_sha256": "8655199dfd2b8c3117f0bc9fcfeac733305a26e37c45e4dcd9cf65ab9b02ae1b",
+    "rref": "8655199dfd2b8c3117f0bc9fcfeac733305a26e37c45e4dcd9cf65ab9b02ae1b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong10005",
+    "stage": "matlong",
+    "family": "bits-H7",
+    "seed": 74202740,
+    "n": 562,
+    "k": 266,
+    "r": 296,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          205
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          51
+        ]
+      ],
+      "M": 409,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "fbd8bfa368de2ef1ccc9ad4e13aabcf1684a4bd25b01d7e302ff2dac20d06966",
+    "rref_sha256": "128274397aed2e933c3f51fd4af0128c38a70f7693c9de1c6fb9b5725e0eaf15",
+    "rref": "128274397aed2e933c3f51fd4af0128c38a70f7693c9de1c6fb9b5725e0eaf15",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong11000",
+    "stage": "matlong",
+    "family": "parity4-H8",
+    "seed": 74203735,
+    "n": 504,
+    "k": 101,
+    "r": 403,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          45
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "5cc17e92e4ff56119c249a79c8457891762c2a01a048b166fbcef9f6720e0ed8",
+    "rref_sha256": "142ef4aecdfacb696311d4aca84a6e2c3acdf7bbeb4f55460b82a10e8c75cadc",
+    "rref": "142ef4aecdfacb696311d4aca84a6e2c3acdf7bbeb4f55460b82a10e8c75cadc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong11001",
+    "stage": "matlong",
+    "family": "parity4-H8",
+    "seed": 74203736,
+    "n": 504,
+    "k": 144,
+    "r": 360,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          45
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "880fca8029e39fe9874082e23fb702a0073ec9a3f299510e9a334c7681bad4f5",
+    "rref_sha256": "aa0ee0c38be22675ee4e56dd9a3079bb6a6f76e09185f79355c342a910e36c83",
+    "rref": "aa0ee0c38be22675ee4e56dd9a3079bb6a6f76e09185f79355c342a910e36c83",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong11002",
+    "stage": "matlong",
+    "family": "parity4-H8",
+    "seed": 74203737,
+    "n": 504,
+    "k": 187,
+    "r": 317,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          45
+        ]
+      ],
+      "M": 288,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "42df293c6ed5dacdf483ac08ee513699dbf18075e2d641969136aa4abdabbea3",
+    "rref_sha256": "0c7b4d85c0771d0fd06ebc76054d4ddaf739873cbe61a717778a85307b7b88e1",
+    "rref": "0c7b4d85c0771d0fd06ebc76054d4ddaf739873cbe61a717778a85307b7b88e1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong11003",
+    "stage": "matlong",
+    "family": "parity4-H8",
+    "seed": 74203738,
+    "n": 720,
+    "k": 144,
+    "r": 576,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          52
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          64
+        ]
+      ],
+      "M": 412,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "ec9b07d33f39cbec6966301782254169703b8b428f74a61ee5cdfffe99dbd0b8",
+    "rref_sha256": "2afa142e5885bf9b20b42ba85561aa3cf21a78d3b9237758607d683f9978661b",
+    "rref": "2afa142e5885bf9b20b42ba85561aa3cf21a78d3b9237758607d683f9978661b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong11004",
+    "stage": "matlong",
+    "family": "parity4-H8",
+    "seed": 74203739,
+    "n": 720,
+    "k": 206,
+    "r": 514,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          52
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          64
+        ]
+      ],
+      "M": 412,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "2ecdb495f0501d0f7476a48e6fcb508bf46b38608f8908e948063b4abc5062f8",
+    "rref_sha256": "7ebf748f4db86cbceb903831b174a90bbbd12846a280f8727c7e61758a902daf",
+    "rref": "7ebf748f4db86cbceb903831b174a90bbbd12846a280f8727c7e61758a902daf",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong11005",
+    "stage": "matlong",
+    "family": "parity4-H8",
+    "seed": 74203740,
+    "n": 720,
+    "k": 268,
+    "r": 452,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          52
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          64
+        ]
+      ],
+      "M": 412,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "34392a8980d3de730ecaf7d4d71f640302bacb9bb58f72cc3b150475b79f297c",
+    "rref_sha256": "57c6f1de437bd0604e79ac048bf22c355b6ce131668c1da9de68a045bc4339e7",
+    "rref": "57c6f1de437bd0604e79ac048bf22c355b6ce131668c1da9de68a045bc4339e7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong12000",
+    "stage": "matlong",
+    "family": "mixed-ranks",
+    "seed": 74204735,
+    "n": 426,
+    "k": 100,
+    "r": 326,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          86
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          14
+        ]
+      ],
+      "M": 286,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "fb09a060d20b2cf0cee56037820bc03266a5fae141d8c3e7710bd1256170252e",
+    "rref_sha256": "e93b4c614e48008597bc5c1ab9dde4d414b5c65f5bcc7a0a08273a73f5a7cfc0",
+    "rref": "e93b4c614e48008597bc5c1ab9dde4d414b5c65f5bcc7a0a08273a73f5a7cfc0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong12001",
+    "stage": "matlong",
+    "family": "mixed-ranks",
+    "seed": 74204736,
+    "n": 426,
+    "k": 143,
+    "r": 283,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          86
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          14
+        ]
+      ],
+      "M": 286,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "7df28e0b583df7cc26f3760a7cd17452496c054f2e9d65a1e0007424a3ab2d23",
+    "rref_sha256": "de8b4ad5e2587422ced051513f0e97746434b76f9cc19ada6762ed131ec47b0d",
+    "rref": "de8b4ad5e2587422ced051513f0e97746434b76f9cc19ada6762ed131ec47b0d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong12002",
+    "stage": "matlong",
+    "family": "mixed-ranks",
+    "seed": 74204737,
+    "n": 426,
+    "k": 186,
+    "r": 240,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          86
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          14
+        ]
+      ],
+      "M": 286,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "4221313aec628bf3ef9b2d6d8cf519c81ce8f08dcb0fd1f61a87b00fc7edc7b8",
+    "rref_sha256": "ad4e2d41299369b2ccf3f3dd1343c5e9c2462b2df4c873d6aac9bc0f853dbf5a",
+    "rref": "ad4e2d41299369b2ccf3f3dd1343c5e9c2462b2df4c873d6aac9bc0f853dbf5a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong12003",
+    "stage": "matlong",
+    "family": "mixed-ranks",
+    "seed": 74204738,
+    "n": 606,
+    "k": 142,
+    "r": 464,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          123
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          51
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          20
+        ]
+      ],
+      "M": 407,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "f108337380994f4ab56f697f737e8da249a4067341a8681093724715e397ceee",
+    "rref_sha256": "4608bc9ebac2521c957f9fb5693a8b1b4c6f1760d8c9d74790239719f52bf95b",
+    "rref": "4608bc9ebac2521c957f9fb5693a8b1b4c6f1760d8c9d74790239719f52bf95b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong12004",
+    "stage": "matlong",
+    "family": "mixed-ranks",
+    "seed": 74204739,
+    "n": 606,
+    "k": 204,
+    "r": 402,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          123
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          51
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          20
+        ]
+      ],
+      "M": 407,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "ac655c432c6eb8bc32936a9bcb298c4179aefb586eff318883e369fd4e887eee",
+    "rref_sha256": "f188b0b645b5e5c58633cfe7b73e49a2518577a94d7119237eaefe8bd865bd26",
+    "rref": "f188b0b645b5e5c58633cfe7b73e49a2518577a94d7119237eaefe8bd865bd26",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong12005",
+    "stage": "matlong",
+    "family": "mixed-ranks",
+    "seed": 74204740,
+    "n": 606,
+    "k": 265,
+    "r": 341,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          123
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          51
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          20
+        ]
+      ],
+      "M": 407,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "39853da000360a475cc8a785a0d0fa3ffc86d7f01add877c7801e7c58b7a634f",
+    "rref_sha256": "31782149ea6027ffcd2232859e28f4afa093bcda618a88e769a808a28bcb4a6e",
+    "rref": "31782149ea6027ffcd2232859e28f4afa093bcda618a88e769a808a28bcb4a6e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong13000",
+    "stage": "matlong",
+    "family": "mixed-shapes",
+    "seed": 74205735,
+    "n": 515,
+    "k": 101,
+    "r": 414,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          19
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          25
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          12
+        ]
+      ],
+      "M": 289,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "42d7e082a572136b9cb1e3a9367761db051c512fbd80d2c3d62d8768b70befba",
+    "rref_sha256": "f17b69e38c8ba74acf1d19282d997b59a23a0c3c5bcb1aef7fd3a48e650083df",
+    "rref": "f17b69e38c8ba74acf1d19282d997b59a23a0c3c5bcb1aef7fd3a48e650083df",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong13001",
+    "stage": "matlong",
+    "family": "mixed-shapes",
+    "seed": 74205736,
+    "n": 515,
+    "k": 144,
+    "r": 371,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          19
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          25
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          12
+        ]
+      ],
+      "M": 289,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "2768a8b035cac5d6f74d5fa2233edcb65cac01289128f60e78e88299da47050d",
+    "rref_sha256": "680020cb59e9920296e3fb8dc82a1ce866e97d8586c155b7b0dce2068a51da8d",
+    "rref": "680020cb59e9920296e3fb8dc82a1ce866e97d8586c155b7b0dce2068a51da8d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong13002",
+    "stage": "matlong",
+    "family": "mixed-shapes",
+    "seed": 74205737,
+    "n": 515,
+    "k": 188,
+    "r": 327,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          19
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          25
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          12
+        ]
+      ],
+      "M": 289,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "098ee4cd343a8646aab7115b630e7e1f91d652bc3452b5f6088785e9dc38184b",
+    "rref_sha256": "375ff4f808cb93b1de864fac2a6bb9b28416bf5e15d63c91e2f2269b804ada31",
+    "rref": "375ff4f808cb93b1de864fac2a6bb9b28416bf5e15d63c91e2f2269b804ada31",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong13003",
+    "stage": "matlong",
+    "family": "mixed-shapes",
+    "seed": 74205738,
+    "n": 724,
+    "k": 142,
+    "r": 582,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          27
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          16
+        ]
+      ],
+      "M": 407,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "db56f05baa07fa50c8a722f2646016054ab9cc798f28c8741f78c4982687e702",
+    "rref_sha256": "440dd9a4e9bbb79e2665dc339c43b94d2ec107b1e48c2f589127f3bc4fa86157",
+    "rref": "440dd9a4e9bbb79e2665dc339c43b94d2ec107b1e48c2f589127f3bc4fa86157",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong13004",
+    "stage": "matlong",
+    "family": "mixed-shapes",
+    "seed": 74205739,
+    "n": 724,
+    "k": 204,
+    "r": 520,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          27
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          16
+        ]
+      ],
+      "M": 407,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "fbf011c4d545120c23d90e91bd41fd1ee2744a471dc57235d0e4c271d281be21",
+    "rref_sha256": "c7d2e022879cb215033d10640b08412231705506a32e61c6e24837a24e675a76",
+    "rref": "c7d2e022879cb215033d10640b08412231705506a32e61c6e24837a24e675a76",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong13005",
+    "stage": "matlong",
+    "family": "mixed-shapes",
+    "seed": 74205740,
+    "n": 724,
+    "k": 265,
+    "r": 459,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          27
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          34
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          16
+        ]
+      ],
+      "M": 407,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "3a77a4e2fefcae88146f23c573643604d3acc1ad4599c08e1c2d71017b80abb4",
+    "rref_sha256": "762737187608da86fa5d69651ea7cb07755c9bcbed6a40192464d8ac89f5e37d",
+    "rref": "762737187608da86fa5d69651ea7cb07755c9bcbed6a40192464d8ac89f5e37d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong14000",
+    "stage": "matlong",
+    "family": "unequal-H7",
+    "seed": 74206735,
+    "n": 658,
+    "k": 98,
+    "r": 560,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          42
+        ],
+        [
+          [
+            1
+          ],
+          112
+        ]
+      ],
+      "M": 280,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "7fe9a21b09388f5e58b67a4ac01089e687cac923ce932c0ca2d7ab731c4fe454",
+    "rref_sha256": "a6d9def4fddc342317e669f781875cf6602a1270cf7090b88519e62151b30849",
+    "rref": "a6d9def4fddc342317e669f781875cf6602a1270cf7090b88519e62151b30849",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong14001",
+    "stage": "matlong",
+    "family": "unequal-H7",
+    "seed": 74206736,
+    "n": 658,
+    "k": 140,
+    "r": 518,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          42
+        ],
+        [
+          [
+            1
+          ],
+          112
+        ]
+      ],
+      "M": 280,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "5b061915409bb9511fee642d4d3c588907e533339c11e3022457ea902bd726ce",
+    "rref_sha256": "0f1e0abb7739da3ab10efb6802074d18c779350608ace698ba7ab00ea8aa8474",
+    "rref": "0f1e0abb7739da3ab10efb6802074d18c779350608ace698ba7ab00ea8aa8474",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong14002",
+    "stage": "matlong",
+    "family": "unequal-H7",
+    "seed": 74206737,
+    "n": 658,
+    "k": 182,
+    "r": 476,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          42
+        ],
+        [
+          [
+            1
+          ],
+          112
+        ]
+      ],
+      "M": 280,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "b4b41aa081ecd5cb379a2216ad743039c3b8783ec8f5645dad2dd922d15f57ed",
+    "rref_sha256": "2c78cd40403f647d65d8dddf8d5cefab626f05ca5a87da83ae9b1b481a6665dd",
+    "rref": "2c78cd40403f647d65d8dddf8d5cefab626f05ca5a87da83ae9b1b481a6665dd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong14003",
+    "stage": "matlong",
+    "family": "unequal-H7",
+    "seed": 74206738,
+    "n": 909,
+    "k": 135,
+    "r": 774,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          58
+        ],
+        [
+          [
+            1
+          ],
+          155
+        ]
+      ],
+      "M": 387,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "6c8caabcf1c229a0f11c7b48b8f5f79b73e81c3f84d800bf24e9c5f0e674a438",
+    "rref_sha256": "ed2100e090d536be3a74bf9cafc6b69e97694c642d48e85a4bc13951aa391b53",
+    "rref": "ed2100e090d536be3a74bf9cafc6b69e97694c642d48e85a4bc13951aa391b53",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong14004",
+    "stage": "matlong",
+    "family": "unequal-H7",
+    "seed": 74206739,
+    "n": 909,
+    "k": 194,
+    "r": 715,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          58
+        ],
+        [
+          [
+            1
+          ],
+          155
+        ]
+      ],
+      "M": 387,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "5dc419527f75f0c11a65117e1b1a6f6bdac9c8da4b7af8d185a6b636a3d82d7c",
+    "rref_sha256": "459fe7e536c0ec284c9e61aafb5aeda8750636784aa3adfb50f8077a4bf8b548",
+    "rref": "459fe7e536c0ec284c9e61aafb5aeda8750636784aa3adfb50f8077a4bf8b548",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong14005",
+    "stage": "matlong",
+    "family": "unequal-H7",
+    "seed": 74206740,
+    "n": 909,
+    "k": 252,
+    "r": 657,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          58
+        ],
+        [
+          [
+            1
+          ],
+          155
+        ]
+      ],
+      "M": 387,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "e877f1baf0a0629fe8dc4401227da53efb75e0ccc98aafa10c5d7fc9a0b6ecc4",
+    "rref_sha256": "5d6553966a94fb37d6de4a4a06ec263973412fbeb4dd92215e91b29e2c65acd9",
+    "rref": "5d6553966a94fb37d6de4a4a06ec263973412fbeb4dd92215e91b29e2c65acd9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong15000",
+    "stage": "matlong",
+    "family": "unequal-forms",
+    "seed": 74207735,
+    "n": 679,
+    "k": 95,
+    "r": 584,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          27
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          41
+        ],
+        [
+          [
+            1
+          ],
+          109
+        ]
+      ],
+      "M": 272,
+      "bound": 288,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "b34809a31ab51842d0f7ad6f3a7e1f76f072d5ea676b893ca5bc6805a59ad98f",
+    "rref_sha256": "87a2d15c1eb74e13a339b03ac995cb9f3fedf7231f14e87ce0b0972d672b48ce",
+    "rref": "87a2d15c1eb74e13a339b03ac995cb9f3fedf7231f14e87ce0b0972d672b48ce",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong15001",
+    "stage": "matlong",
+    "family": "unequal-forms",
+    "seed": 74207736,
+    "n": 679,
+    "k": 136,
+    "r": 543,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          27
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          41
+        ],
+        [
+          [
+            1
+          ],
+          109
+        ]
+      ],
+      "M": 272,
+      "bound": 288,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "dc9064a99c4daf3608a304ac53796e6c9e967df1982a51a336167bf948e2a31d",
+    "rref_sha256": "d6685f0830f4f516f338c590b4888e3e71d6e62b50a8f5c34e92c84dc8e39b27",
+    "rref": "d6685f0830f4f516f338c590b4888e3e71d6e62b50a8f5c34e92c84dc8e39b27",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong15002",
+    "stage": "matlong",
+    "family": "unequal-forms",
+    "seed": 74207737,
+    "n": 679,
+    "k": 177,
+    "r": 502,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          27
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          41
+        ],
+        [
+          [
+            1
+          ],
+          109
+        ]
+      ],
+      "M": 272,
+      "bound": 288,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "90dc8fea48a3c013b96268ff0fcfdb99836de5caff59c12a1425e0c5c76944af",
+    "rref_sha256": "37db69eeb24d27885a7f2ae0dbd9699f9acbc788f4716f36977948d1a6f0e06c",
+    "rref": "37db69eeb24d27885a7f2ae0dbd9699f9acbc788f4716f36977948d1a6f0e06c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong15003",
+    "stage": "matlong",
+    "family": "unequal-forms",
+    "seed": 74207738,
+    "n": 921,
+    "k": 129,
+    "r": 792,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          37
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          55
+        ],
+        [
+          [
+            1
+          ],
+          147
+        ]
+      ],
+      "M": 368,
+      "bound": 410,
+      "rate": 35,
+      "repeat": 0
+    },
+    "sha256": "41ec4b4395598de28d08bc69a03da4cf916c38b3902811f05bf716edfd336114",
+    "rref_sha256": "6c04302bde0b119ccd855856121e9fef42b557c384bdb628e5661a46c147e63e",
+    "rref": "6c04302bde0b119ccd855856121e9fef42b557c384bdb628e5661a46c147e63e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong15004",
+    "stage": "matlong",
+    "family": "unequal-forms",
+    "seed": 74207739,
+    "n": 921,
+    "k": 184,
+    "r": 737,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          37
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          55
+        ],
+        [
+          [
+            1
+          ],
+          147
+        ]
+      ],
+      "M": 368,
+      "bound": 410,
+      "rate": 50,
+      "repeat": 0
+    },
+    "sha256": "dcf98d77edb0ec67ecf8a21e4c84cbf836d5c820a5747b1f11dfaa3adef30014",
+    "rref_sha256": "fe4b91e0e0abcfd5a31b8b8319c0394901470e19b6c0bd76013b410bc62d8d17",
+    "rref": "fe4b91e0e0abcfd5a31b8b8319c0394901470e19b6c0bd76013b410bc62d8d17",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matlong15005",
+    "stage": "matlong",
+    "family": "unequal-forms",
+    "seed": 74207740,
+    "n": 921,
+    "k": 239,
+    "r": 682,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          37
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          55
+        ],
+        [
+          [
+            1
+          ],
+          147
+        ]
+      ],
+      "M": 368,
+      "bound": 410,
+      "rate": 65,
+      "repeat": 0
+    },
+    "sha256": "0e9b058cf2c8fc5a28cbcec28f5dcd78075a43daa14ee6d794045ad496b99940",
+    "rref_sha256": "6b77d2006ea4216cfc8e8b74f15aff02f0b3f12914e89866bc8ad6d2dd6a358d",
+    "rref": "6b77d2006ea4216cfc8e8b74f15aff02f0b3f12914e89866bc8ad6d2dd6a358d",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

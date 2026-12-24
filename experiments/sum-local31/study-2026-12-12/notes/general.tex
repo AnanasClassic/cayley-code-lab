@@ -1,0 +1,368 @@
+\section{Removing the order restriction}\label{sec:general}
+
+Two lists need not respect a common coordinate order. In this section we
+allow arbitrary interlacing of the two records. They must still be
+disjoint and together give the target set. Each joint representation
+can be chosen separately.
+
+\begin{theorem}[Disjoint unions on a uniform layer]\label{th:general}
+Fix $0<\epsilon<1/2$ and $\epsilon\le t/m\le 1-\epsilon$. Suppose
+$\mathcal A,\mathcal B\subseteq 2^{[m]}$ represent every $t$-subset as
+a disjoint union $X\sqcup Y$, with $X\in\mathcal A$, $Y\in\mathcal B$.
+Then
+\begin{equation}\label{eq:mainlower}
+ |\mathcal A|+|\mathcal B|\ge c_\epsilon\exp\{mh(t/m)/2\}.
+\end{equation}
+In particular the ordered construction attains the optimal order even
+among unordered disjoint representations.
+\end{theorem}
+
+Counting pairs gives only $2\sqrt{\binom mt}$, smaller by a factor of
+order $m^{1/4}$. We prove that a representation of a uniform random
+support must share roughly $\frac12\log m$ nats of information across
+the two records if the lists are small. Disjointness helps identify
+which part of the ground set belongs to which record. Fixed total
+weight then forces a concentration event for the number of selected
+elements in one part. The argument below quantifies this when the
+partition itself is random and depends on the data.
+
+\subsection{Variables and conventions}
+All entropies $\HH$, mutual informations $I$ and divergences $\KL$
+use natural logarithms. All variables have finite range. We write
+$C$ and $c$ for positive constants depending only on $\epsilon$ and
+allow their values to change. We may take $m$ sufficiently large.
+Let $Z$ be uniform on the $t$-subsets and fix one representation
+$(X,Y)$ deterministically for each $Z$. Identify each set with its
+indicator vector. Thus $Z_i=X_i+Y_i$ as integers. Put
+\[
+ d=t/m,\quad J=|X|=t-|Y|,\quad I_0=I(X;Y),\quad
+ \Delta=mh(d)-\HH(Z)=\tfrac12\log m+O_\epsilon(1)
+\]
+by uniform Stirling bounds. Assume $|\mathcal A|+|\mathcal B|
+\le \exp\{mh(d)/2\}$, as otherwise we are done. Then
+\begin{equation}\label{eq:smallinfo}
+ \HH(Z)+I_0=\HH(X)+\HH(Y)\le \log(|\mathcal A||\mathcal B|)
+ \le mh(d),\qquad I_0\le\Delta.
+\end{equation}
+Both records typically have linear size. Choose $\delta>0$ such that
+$2\delta<1/2$ and $h(2\delta)<h(\epsilon)/2$. The number of pairs
+with $|X|<2\delta m$ is at most $\exp\{mh(2\delta)\}|\mathcal B|$.
+The same argument for $Y$ yields
+\begin{equation}\label{eq:both}
+ \Pr(\min(J,t-J)<2\delta m)\le C e^{-cm}.
+\end{equation}
+
+\subsection{A concentration bound and a restriction bound}\label{sec:quota}
+Write $\Pi$ for the product measure of $m$ independent Bernoulli
+bits of parameter $d$. If $W$ is an auxiliary variable giving $J$
+and a set $T=T(W)$, define
+\[
+ E(Z,W)=\bigl||Z\cap T|-J\bigr|,\qquad L=1+\mathbb E E(Z,W).
+\]
+The cut $T$ can depend arbitrarily on the auxiliary variable.
+We will use the elementary change-of-measure bound
+\[
+ \KL(\mu\Vert\nu)\ge\mathbb E_\mu f-\log\mathbb E_\nu e^f ,
+\]
+which follows by taking divergence from the law proportional to
+$e^f\nu$. One can allow $f=-\infty$ outside the support of $\mu$
+by truncation.
+
+\begin{lemma}\label{lem:quota}
+For any such $W$,
+\begin{equation}\label{eq:quota}
+ I(Z;W)\ge \tfrac12\log m-\log L-C.
+\end{equation}
+If $I(Z;W)\le\Delta$, and $R$ includes each coordinate independently
+with probability $8/9$, independently of $(Z,W)$, then
+\begin{equation}\label{eq:restrict}
+ \mathbb E_{W,R}\KL\bigl({\rm Law}(Z_R\mid W,R)\Vert\Pi_R\bigr)
+ \le C+\log L .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Call $T$ balanced when $\delta m\le |T|\le(1-\delta)m$.
+By~\eqref{eq:both} and Markov's inequality, the probability of
+imbalance is at most $CL/m$. Under the independent product of the
+marginals of $Z,W$, given a balanced $T$, the point probabilities
+of $|Z\cap T|$ are at most $C/\sqrt m$. Indeed they are
+$\binom{|T|}{j}\binom{m-|T|}{t-j}/\binom mt$. The ratio of
+successive probabilities places a mode within a constant of $d|T|$,
+where the bound follows from Stirling's formula.
+The sum $\sum_{j\in\mathbb Z}e^{-|j-J|/L}$ is at most $CL$.
+Consequently the independent expectation of $e^{-E/L}$ is at most
+$CL/\sqrt m$. The change-of-measure bound with $f=-E/L$ proves
+\eqref{eq:quota}.
+
+For the second part use the conditional divergence from $\Pi$,
+\[
+ \mathbb E_W\KL\bigl({\rm Law}(Z\mid W)\Vert\Pi\bigr)
+  =\Delta+I(Z;W)\le\log m+C .
+\]
+Split this divergence at $R$ by the chain rule. To lower-bound its
+second term, retain the joint law of $(W,R,Z_R)$ and replace just
+the remaining coordinates by independent Bernoulli bits from $\Pi$.
+With probability at least $1-CL/m$, both $T$ and its complement
+have at least $\delta m/18$ coordinates outside $R$. This follows
+from balance and a binomial tail bound. Given $(W,R,Z_R)$ on this
+event, the two missing counts inside and outside $T$ are independent
+binomials with point masses at most $C/\sqrt m$. The probability of
+$|Z|=t$ and $|Z\cap T|=j$ under this replacement is at most $C/m$
+for each $j$. Thus the replacement expectation of
+$\mathbf 1_{\{|Z|=t\}}e^{-E/L}$ is at most $CL/m$. Its logarithm
+enters the change-of-measure bound, so the divergence paid on the
+remaining coordinates is at least $\log m-\log L-C$.
+Subtracting proves~\eqref{eq:restrict}.
+\end{proof}
+
+\subsection{Private predictions and resampling}
+For a deterministic description of the coordinates made separately
+on the two sides, let $A$ be obtained from $X$ and $B$ from $Y$, using
+independent private randomness. Each description includes $J$.
+Thus $A,X,Y,B$ form a Markov chain in that order. Two predictions
+$P=P(A)$ and $Q=Q(B)$ of the region belonging to $X$ incur error
+\begin{equation}\label{eq:error}
+ e=\mathbb E\bigl[|P\triangle Q|+|Y\cap P|+|X\setminus Q|\bigr].
+\end{equation}
+Either prediction alone has expected count error at most $e$, since
+$|X\setminus P|\le |X\setminus Q|+|P\triangle Q|$, and similarly
+for $Q$.
+
+\begin{lemma}\label{lem:sharing}
+For any private predictions,
+\begin{equation}\label{eq:sharing}
+ I_0-I(A;B)\le C+\log(1+e).
+\end{equation}
+There also exists $W$ giving $J$ and a set $T$ with
+$\mathbb E E(Z,W)\le 3e$, such that
+\begin{equation}\label{eq:shareaux}
+ I(Z;W)=I_0,\qquad I(X;Y\mid W)\le C+\log(1+e).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Given $B$ resample $A'$ from its conditional law, independently
+of all else. It gives the same $J$ and
+$\mathbb E |P(A')\triangle Q(B)|\le e$.
+The count error of $P(A')$ on the original $Z$ has expectation at
+most $2e$. Apply~\eqref{eq:quota} to $A'$ and use
+$I(Z;A')\le I(B;A')=I(A;B)$ together with~\eqref{eq:smallinfo}.
+
+Next draw $X'$ from the conditional law of $X$ given $Y$,
+independently of $X$ given $Y$. Take $W$ to be $X'$ with fresh
+private randomness for its prediction. For the calculation above and
+below all predictions are made with the same rules, with fresh
+randomness per vertex of each chain. Adjacent vertices have the
+original joint law, so each adjacent prediction disagreement has
+expected size at most $e$. The prediction at $X'$ has expected
+count error at most $2e$ on $Z$, by comparison with that at $Y$.
+Since $Y$ is determined by $Z$,
+\[
+ I(Z;W)=I(Y;X')=I_0,\qquad I(X;Y\mid W)=I_0-I(X;X').
+\]
+To bound the last term, start a chain with $(Y_0,X_1)$ having the
+original law, then draw $Y_2$ conditional on $X_1$ and $X_3$
+conditional on $Y_2$. The law of $(X_1,X_3)$ is the law of $(X,X')$.
+The prediction at $X_3$ has expected count error at most $3e$ on
+$Z_0=Y_0\sqcup X_1$, by comparison along the two intervening edges
+from $X_1$. Its information about $Z_0$ is at most $I(X_1;X_3)$.
+Applying~\eqref{eq:quota} gives the second bound in~\eqref{eq:shareaux}.
+\end{proof}
+
+\subsection{Noisy observations}
+Let $\widetilde X,\widetilde Y$ be formed by independently flipping
+each bit with probability $1/4$, independently of all previous
+randomness. We use two facts about such observations. First, even
+a noisy observation of the more likely side reveals some information
+about a rare selection on the opposite side. Second, the conditional
+probability of a selected position cannot repeatedly differ much
+from $d$ after noisy observations.
+
+\begin{lemma}[Information paid at a coordinate]\label{lem:pay}
+Let $F$ contain past observations and any side information, with both
+current noise bits independent of $(X,Y,F)$. Write
+$u=\Pr(X_i=1\mid F)$, $v=\Pr(Y_i=1\mid F)$ and $s=u+v$.
+Adding the two noisy bits to $F$ decreases the conditional mutual
+information between $X$ and $Y$ by at least $\frac14\mathbb E[uvs]$.
+\end{lemma}
+\begin{proof}
+Write $U=\widetilde X_i$, $V=\widetilde Y_i$. By the chain rule and
+the conditional independence of the fresh noise,
+\begin{align*}
+ I(X;Y\mid F)-I(X;Y\mid F,U,V)
+ &=I(U;Y\mid F)+I(X;V\mid F,U)\\
+ &=I(X;V\mid F)+I(U;Y\mid F,V).
+\end{align*}
+Given $F$, the success probability of $U$ is $1/4+u/2$. Conditioning
+also on $Y_i=1$ changes it to $1/4$ by disjointness. Thus
+$I(U;Y\mid F)\ge I(U;Y_i\mid F)\ge\frac12\mathbb E[vu^2]$ by
+the binary case of Pinsker's inequality. The other order gives
+$\frac12\mathbb E[uv^2]$. Average the two bounds.
+\end{proof}
+
+\begin{lemma}[Control of the union predictions]\label{lem:noise}
+If private predictions with error $e$ exist, then for any fixed ordering
+of the coordinates, with $F_i^0=(J,\widetilde X_{<i},\widetilde Y_{<i})$
+in that ordering,
+\begin{equation}\label{eq:noisy}
+ \sum_{i=1}^m\mathbb E\bigl(\Pr(Z_i=1\mid F_i^0)-d\bigr)^2
+ \le C\bigl(1+\log(1+e)\bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Take $W$ from Lemma~\ref{lem:sharing}, independent of the new noise
+given $(X,Y)$. Condition first on the larger history
+$F_i=(W,\widetilde X_{<i},\widetilde Y_{<i})$. It includes $J$.
+Use $u_i,v_i,s_i$ as in Lemma~\ref{lem:pay}, conditional on $F_i$,
+and write $r_i=\min(u_i,v_i)$. Put $B_0=1+\log(1+e)$ and
+$D=\sum_i\mathbb E(s_i-d)^2$.
+
+We compare the joint law of $W$ and the noisy transcript to a
+reference law. Keep the marginal of $W$. At step $i$, given $F_i$,
+draw a fresh independent Bernoulli bit of parameter $d$. If this
+bit is one, place it on the $X$ side when $u_i\ge v_i$, and on the
+$Y$ side otherwise. Set all other bits at that step to zero.
+Here $u_i,v_i$ are fixed functions of the history computed under
+the original law. Apply the same independent bit flips to the
+reference pair and use the resulting noisy pair in the next history.
+Denote the divergence from this reference law by $K$.
+The conditional expected sum of the two noisy bits is $1/2+s_i/2$
+under the original law and $1/2+d/2$ under the reference.
+The sum belongs to $[0,2]$, so the chain rule and Pinsker's inequality
+give $K\ge D/8$.
+
+For an upper bound realize each noise bit by the following independent
+choice. With probability $1/3$ output a fair bit, ignoring the input.
+Otherwise flip the input with probability $1/8$. The net flip
+probability is $1/4$. Let $R$ be the positions with at least one
+nonignored input, so each coordinate belongs to $R$ independently
+with probability $8/9$. Augment both laws by all choices of which
+inputs to ignore and by the values of the union bits on $R$ before
+noise. Under the reference these values are independent Bernoulli
+bits of parameter $d$. The divergence of the augmented variables
+before the transcript is charged is at most $CB_0$ by
+\eqref{eq:restrict} and~\eqref{eq:shareaux}.
+
+Now condition on these variables and the noisy past. Outside $R$
+the two output laws agree. At an active position with union bit zero
+they also agree. With union bit one, the actual output law is a
+mixture over the possible true sides. The component for the predicted
+side agrees with the reference. For the other component the divergence
+is bounded by an absolute constant $C_0$, since each channel gives
+each output probability at least $1/8$. Convexity of divergence in
+its first argument bounds this cost by $C_0$ times the conditional
+probability that the chosen side is wrong. After averaging over
+the extra conditioning, the probability of a selection on the
+wrong side at step $i$ is $\mathbb E r_i$. Dropping the extra
+variables cannot increase divergence, hence
+\[
+ D/8\le K\le CB_0+C_0\sum_i\mathbb E r_i .
+\]
+
+For any fixed $0<\eta<\epsilon/2$, on $s_i\ge\eta$ we have
+$u_iv_is_i\ge r_i\eta^2/2$. By Lemma~\ref{lem:pay}, summing the
+decreases in conditional information over the transcript gives
+\[
+ \sum_i\mathbb E[r_i\mathbf 1_{\{s_i\ge\eta\}}]
+ \le 8I(X;Y\mid W)/\eta^2\le CB_0/\eta^2.
+\]
+On $s_i<\eta$ use $r_i\le\eta\le 4\eta(s_i-d)^2/\epsilon^2$.
+Choose $\eta$ small enough that $4C_0\eta/\epsilon^2<1/16$.
+Absorption gives $D\le CB_0$. Removing $W$ while retaining $J$
+can only decrease the sum of squared prediction deviations, by
+conditional Jensen. This proves~\eqref{eq:noisy}.
+\end{proof}
+
+\subsection{Closing the information bound}
+For a fixed coordinate subset $D$, give the parties the private
+observations
+\[
+ A_D=(J,\widetilde X_D),\qquad B_D=(J,\widetilde Y_D).
+\]
+Whenever $i\notin D$, put
+\begin{align*}
+ a&=\Pr(X_i=1\mid A_D), & b&=\Pr(Y_i=1\mid B_D),\\
+ u&=\Pr(X_i=1\mid A_D,B_D), & v&=\Pr(Y_i=1\mid A_D,B_D).
+\end{align*}
+Predict membership in the $X$ region by $P_i=\mathbf1_{\{a\ge d/4\}}$
+and $Q_i=\mathbf1_{\{b<d/4\}}$, respectively. To make predictions
+on the whole ground set, at $i\in D$ use exactly these rules with
+$D\setminus\{i\}$. Thus no bit is used to predict itself.
+For $D$ uniform of size $h$, write $e_h$ for the average error in
+\eqref{eq:error}, and $e_*=\min_{0\le h\le m} e_h$.
+All information quantities with a random design $D$ below are computed
+at fixed $D$ first, then averaged. In particular there is a fixed
+design of error at most $e_*$, so Lemma~\ref{lem:noise} applies with
+$e=e_*$.
+
+Define the nonnegative potential
+\[
+ G_h=\mathbb E_{|D|=h}
+ \bigl[I_0-I(A_D;B_D)+I(X;Y\mid A_D,B_D)\bigr].
+\]
+Both summands are nonincreasing as observations are added, by data
+processing and Lemma~\ref{lem:pay}. The last term is at most the
+first by the chain rule for $A_D,X,Y,B_D$. By~\eqref{eq:sharing}
+and concavity of the logarithm,
+\begin{equation}\label{eq:potential}
+ 0\le G_h\le C+2\log(1+e_h),\qquad G_0\le 2I_0=O_\epsilon(\log m).
+\end{equation}
+For $0\le h<m$, take $D$ uniform of size $h$ and $i$ uniform outside
+$D$. Let $z_h=\mathbb E(u+v-d)^2$ with these choices. Averaging
+\eqref{eq:noisy} over a random ordering gives
+\begin{equation}\label{eq:zsum}
+ \sum_{h=0}^{m-1} z_h\le C(1+\log(1+e_*)).
+\end{equation}
+
+We claim that the expected one-coordinate error, with $i$ uniform
+outside $D$, is at most
+\begin{equation}\label{eq:oneerr}
+ C\bigl(G_h-G_{h+1}+z_h\bigr).
+\end{equation}
+Indeed, writing $U=\widetilde X_i$, $V=\widetilde Y_i$, the increase
+in $I(A_D;B_D)$ upon adding $i$ is at least
+\[
+ I(U;B_D\mid A_D)+I(A_D;V\mid B_D)
+ \ge \tfrac12\mathbb E[(a-u)^2+(b-v)^2]
+\]
+at fixed $(D,i)$. The first inequality follows by expansion and the
+second by the binary divergence bound. The decrease of the other
+information term is at least $\frac14\mathbb E[uv(u+v)]$ by
+Lemma~\ref{lem:pay}. To see that these estimates suffice, outside
+$|u+v-d|\le d/4$, $|a-u|\le d/16$, $|b-v|\le d/16$, the bounded
+error is charged to the corresponding squares. Inside these ranges
+the larger of $u,v$ is at least $3d/8$. If the smaller is at most
+$d/8$, both predictors agree on the larger side and the conditional
+error equals the smaller probability. Otherwise both probabilities
+are at least $d/8$ and the error is bounded by two. In either case
+the conditional error is at most $Cuv(u+v)$. This proves~\eqref{eq:oneerr}.
+
+The designs excluding the predicted coordinate have size $h$ or
+$h-1$, according to whether that coordinate is outside or inside $D$.
+By symmetry of the sampling and~\eqref{eq:oneerr}, for $1\le h<m$,
+\begin{equation}\label{eq:botherr}
+ e_h\le Cm(G_{h-1}-G_{h+1}+z_{h-1}+z_h).
+\end{equation}
+We finish by choosing one index $h$. Put $g(x)=x/(1+x)$ for $x\ge0$.
+The sum of $g(G_{h-1})-g(G_{h+1})$ over the interior indices is at
+most two by telescoping. The number of these indices with
+$G_{h-1}-G_{h+1}>1$ is at most $2G_0=O_\epsilon(\log m)$.
+Consequently for all sufficiently large $m$, by averaging
+\eqref{eq:zsum} and the telescoping estimate, there exists an interior
+index with
+\begin{align*}
+ G_{h-1}-G_{h+1}&\le 1, &
+ g(G_{h-1})-g(G_{h+1})&\le C/m, &
+ z_{h-1}+z_h&\le C(1+\log(1+e_*))/m.
+\end{align*}
+For this index $m(G_{h-1}-G_{h+1})\le C(1+G_h)^2$, by the exact
+difference formula for $g$. Substitute into~\eqref{eq:botherr},
+use $e_*\le e_h$, and apply~\eqref{eq:potential}. We obtain
+\[
+ e_h\le C\bigl(1+\log^2(1+e_h)\bigr).
+\]
+Hence $e_h$ is bounded by a constant depending only on $\epsilon$.
+Inequality~\eqref{eq:quota} applied as in the proof of
+Lemma~\ref{lem:sharing} gives $I_0\ge\frac12\log m-O_\epsilon(1)$.
+Combining with~\eqref{eq:smallinfo} and the arithmetic--geometric
+mean inequality proves Theorem~\ref{th:general}.
+\hfill$\square$

@@ -1,0 +1,33 @@
+\section{An exact distance algorithm}\label{sec:algorithm}
+Let $H$ have rank $r$ and length $n$. We want the smallest positive $|x|$ at $Hx=0$ over $\mathbb F_2$. Compute a full generator matrix $G$ by elimination. If the dimension is zero there is no nonzero word. A zero column of $H$ gives distance one. Otherwise two equal columns give distance two. In the remaining case start with a lower bound of three and the weight of an explicit nonzero row of a systematic generator as an upper bound. When the sum of all generator columns is zero every codeword is even.
+
+\paragraph{Verified groups.}
+A proposed nonempty set $S$ of physical positions is an even group if $\sum_{j\in S}G_j=0$ for the generator columns. This criterion is equivalent to its indicator lying in the row space of $H$. Our discovery routine changes the order of pivots, looking for short fundamental dependencies, and retains disjoint verified groups. No recovery guarantee is needed. A missed group merely leaves additional assignments in the search. With no groups the method uses all singleton sites.
+
+\paragraph{Smaller equality keys.}
+Let the groups be $S_1,\ldots,S_g$. Extend their linearly independent check rows to a basis of the row space of $H$ by $r-g$ further rows $J$. For each record $u$ define
+\[
+      K(u)=\left(Ju,\ \bigoplus_{a:\,|u\cap S_a|\ {\rm odd}}
+                                     \operatorname{bin}(a)\right),
+\]
+where the second component has $\lceil\log_2(g+1)\rceil$ bits and $\oplus$ is binary sum. Every record produced in Section~\ref{sec:paths} has at most one group of odd intersection since all groups away from its endpoint are complete. Thus its second component uniquely determines its entire vector of local parities, including the all-even value zero. For any two of these records, $K(u)=K(v)$ if and only if $H(u+v)=0$. This equivalence need not hold on unrestricted physical vectors. With only whole or pair descriptions all group parities are zero.
+
+\paragraph{Capacity and price.}
+For a layer of weight $D$ write $x_j$ for the number of prefix records at weight $j$ and $y_j$ for the number of suffix records at weight $D-j$. This time include the empty records. To process a pair of layers with lengths $x,y$ and storage of $C$ records, our basic algorithm generates
+\begin{equation}\label{eq:traffic}
+ Q_C(x,y)=\min\{x+\lceil x/C\rceil y,\ y+\lceil y/C\rceil x\}
+\end{equation}
+records in a complete pass without a hit. It takes zero when either list is empty. The formula chooses which side to divide into batches, streaming the opposite side for each batch. It is an upper bound on the traffic of more flexible schedules. For each layer we may improve the price $\sum_j Q_C(x_j,y_j)$ after the minimum-volume construction. Changing the side of state $e$ removes its old class and inserts the opposite one. With $u$ positions before its token of weight $c$, only the terms $u$ and $u+c$ can change. The implementation uses up to eight sweeps of strictly price-decreasing single changes. This preserves coverage, even when it loses closure or uniqueness. It need not find a global optimum for \eqref{eq:traffic}.
+
+\paragraph{A single representative per key.}
+Consider the current stored batch at weight $j$. For each key keep just the ordinal index of its first record, with full key equality checked. If two distinct stored records have equal keys and $2j\le D$, their sum is a nonzero word of weight at most $D$. Otherwise a streamed record of weight $D-j$ with an equal key gives such a word unless it is identical to the stored representative. Identity is possible only when $2j=D$. In that case any discarded distinct record in the same bucket would have given a hit already. Consequently keeping just the first record cannot turn a represented solution into an exclusion. The implementation recovers both supports, takes the symmetric difference, and checks its weight and the original equations. The match does not have to respect the ordering condition, because every valid nonzero sum with weight at most $D$ suffices.
+
+\begin{theorem}[Correctness of the lower bound]\label{th:correct}
+Starting at a valid lower bound, process each successive weight below the incumbent by the above method or exclude it by parity. A completed exclusion at $D$ increases the lower bound to $D+1$. A nonzero hit certifies the minimum. Stopping between or within layers leaves a valid interval between the current lower bound and the incumbent.
+\end{theorem}
+\begin{proof}
+Every possible weight-$D$ codeword obeys all verified groups and has a representation by a pair of records whose keys coincide. Each such pair is processed in some batch, subject to the valid representative reduction. Thus after a complete miss no such codeword exists. A hit has weight at most $D$, which by the induction hypothesis cannot be smaller than $D$. An incomplete pass never raises the lower bound.
+\end{proof}
+
+All computations of the reported weight use the original coordinates. The C++ implementation limits $D$ to 32, the size of one group to 14 and the key length to 1024 bits. It saturates count calculations at $2^{60}$ and rejects an unrepresentable active list or schedule rather than using a clipped count for an exclusion. The experimental limits are smaller. The compression of local groups and the interval certificate are valid for any binary $H$ within these limits. Their efficiency depends on the number, sizes and placement of groups.
+

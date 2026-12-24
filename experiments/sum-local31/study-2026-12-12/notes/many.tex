@@ -1,0 +1,763 @@
+\input{style}
+\renewcommand{\docname}{Covers with several lists}
+\renewcommand{\docsection}{Uniform layers, order and interlacing}
+\newcommand{\TC}{\operatorname{TC}}
+\newcommand{\mcost}{\mathcal C}
+\newcommand{\dif}{\triangle}
+\hypersetup{pdftitle={The polynomial price of order in covers of a uniform layer}}
+\begin{document}
+\paperhead{Extremal set theory \enspace / \enspace Information theory}
+{The polynomial price of order\\in covers of a uniform layer}
+{Full coverage by disjoint records from several lists}
+\noindent\textbf{Abstract.}
+How many records are needed so that every $t$-subset of $[m]$ is a
+disjoint union of one record from each of $r$ lists? For fixed $r$
+and densities bounded away from $0,1$ we determine the power of $m$
+multiplying the exponential term, up to logarithmic factors. In the
+ordered model, in which the records concatenate, we determine the
+order up to constants. For $r\ge3$ interlacing saves a polynomial factor
+away from the central layer. The exponent vanishes continuously as
+the density approaches $1/2$. The upper bound covers all supports,
+and the lower bound needs only a fixed positive fraction of the
+layer. We count records, with no assertion about the cost of joining
+$r$ lists in a particular arithmetic algorithm.
+
+\section{Results}
+Write $[m]=\{1,\ldots,m\}$ and
+$h(d)=-d\log d-(1-d)\log(1-d)$, with natural logarithms and
+$0\log 0=0$. Fix an integer $r\ge2$.
+A cover consists of $r$ families of nonempty subsets of $[m]$.
+To cover a set $Z$ means to express it as $X_1\sqcup\cdots\sqcup X_r$
+with one record from each family. In an \emph{ordered} cover we require
+$\max X_i<\min X_{i+1}$. On the layer $|Z|=t$, let $U_r(m,t;\eta)$
+and $V_r(m,t;\eta)$ be the minimum sums of family sizes for coverage
+of at least a fraction $\eta$ in the unrestricted and ordered models,
+respectively. We take $0<\eta\le1$ fixed and $r\le t\le m$.
+Set
+\[
+ d=t/m,\quad E=mh(d),\quad \lambda=h'(d)=\log((1-d)/d),
+ \qquad L=1+|\lambda|\sqrt m .
+\]
+\begin{theorem}\label{th:several}
+Uniformly for $\epsilon\le d\le 1-\epsilon$, for fixed
+$0<\epsilon<1/2$, we have
+\begin{align}
+ V_r(m,t;\eta)&\asymp e^{E/r} L^{(r-2)/r},\label{eq:omany}\\
+ U_r(m,t;\eta)&=e^{E/r} L^{\beta_r}(\log m)^{O(1)},\qquad
+ \beta_r=\frac{(r-1)h(1/r)}{\log r}-1 .\label{eq:umany}
+\end{align}
+In~\eqref{eq:umany} the multiplier lies between reciprocal and
+positive fixed powers of $\log m$ for sufficiently large $m$.
+The constants can depend on $r,\epsilon,\eta$.
+\end{theorem}
+\noindent
+For $r=2$, both exponents are zero. The separate two-list argument
+removes the logarithmic loss for $U_2$. For $r=3$, at any fixed
+density other than $1/2$ the polynomial powers of $m$ are
+$1/6$ in order and $h(1/3)/\log 3-1/2$ without order.
+For $r\ge3$, $0<\beta_r<(r-2)/r$ as verified below.
+
+\paragraph{Relation to previous questions.}
+Ellis and Sudakov~\cite{es} study generation of the entire Boolean
+lattice using at most $r$ disjoint members of one family. In the
+present problem we prescribe one layer and charge separate lists.
+This difference matters even at exponential scale away from the
+central layer. The entropy inequality for one colour choice used
+below is equivalent to the colouring-channel result of Gu and
+Polyanskiy~\cite[Proposition 32]{gp}. Our upper bound uses a
+second moment for balanced allocations of uniform spacings.
+Related questions about partitions of independent random integers
+with exactly equal sums are studied by Pittel~\cite{pi}. The needed
+statement here allows prescribed unequal near-central sums and
+requires equal numbers of blocks.
+
+\section{Basic estimates and a fallback construction}
+Put $h_0=h(d)$ and $\rho=-\log(1-d)$.
+The cost of a binary string of length $\ell$ and weight $j$ is
+\[
+ S(\ell,j)=\rho\ell+\lambda j=h_0\ell+\lambda(j-d\ell).
+\]
+Its Bernoulli$(d)$ probability is $e^{-S(\ell,j)}$.
+Costs add across segments. The total on the layer is $E$.
+Constants denoted by $C,c$ are positive and can change between uses.
+Stirling's inequalities give $\binom mt\asymp e^E/\sqrt m$ and,
+for $\ell\asymp m$ and $0\le j\le\ell$,
+\begin{equation}\label{eq:tiltbin}
+ \binom{\ell}{j}\le
+ \frac C{\sqrt m}\exp\left\{ S(\ell,j)-c(j-d\ell)^2/m\right\}.
+\end{equation}
+For $j/\ell$ bounded away from $0,1$ use Stirling with the relative
+entropy bound $D(u\Vert d)\ge2(u-d)^2$. Outside a slightly larger
+interval than $[\epsilon,1-\epsilon]$, the exponential tail absorbs
+the missing square-root factor. We also use the resulting point
+bound $C/\sqrt m$ for a binomial random variable.
+
+\begin{lemma}[Atypical cases]\label{lem:rare}
+Fix any polynomial number of specified coordinate subsets $A$.
+All supports violating
+\begin{equation}\label{eq:dev}
+ \bigl||Z\cap A|-d|A|\bigr|\le\sqrt{|A|}\log m
+\end{equation}
+for at least one such set can be covered in order at total cost
+$o(e^{E/r}m^{-K})$ for every fixed $K$.
+\end{lemma}
+\begin{proof}
+Fix $A$ and the exceptional count. Use independent bits with probabilities
+equal to the specified empirical densities on $A$ and its complement.
+All strings in this class have the same negative log probability $E'$.
+The identity for the two Bernoulli divergences gives
+$E-E'\ge2\log^2 m$. Coordinates of probability zero or one are
+deterministic. Each possible bit costs between $0$ and $\log m$.
+Cut an original-order string at the first crossings of
+$jE'/r$ for $j=1,\ldots,r-1$, allowing empty intervals. If $E'=0$
+use any cuts. Each interval costs at most $E'/r+\log m$, hence has
+at most $m e^{E'/r}$ possible contents for fixed endpoints.
+All choices of endpoints, $A$ and counts cost polynomial factors.
+
+For clarity about nonempty records, concatenate the nonempty pieces
+in their original order and subdivide as needed until there are $r$
+nonempty subtuples. This is possible since $t\ge r$. Provide every
+nonempty contiguous subtuple of every old record to every list. The
+additional factor is polynomial. The slack in $E'$ absorbs all such
+factors.
+\end{proof}
+\section{Ordered lower bound}
+Let $a_i$ be the size of list $i$. We may suppose their sum is
+at most $C e^{E/r}m$, or the result follows. Records of size below
+$\delta m$ can account for only a negligible fraction of the layer
+when $h(\delta)<h(\epsilon)/r$ and $\delta<\epsilon/r$. Indeed
+there are at most $e^{mh(\delta)}$ such records per list and the
+other lists have total product at most $(C m e^{E/r})^{r-1}$.
+Remove them.
+
+Label a record by the endpoints $(x,y)$ of its span, the first and
+last selected coordinates. In one list and at fixed endpoints, let
+$n(j)$ be the number of records of weight $j$ and let $n=\sum_j n(j)$.
+Write $\ell=y-x+1$ and define
+$u(j)=n(j)e^{-S(\ell,j)/2}$. We claim that
+\begin{equation}\label{eq:norms}
+ \|u\|_2\le C m^{-1/4}\sqrt n,\qquad
+ \|u\|_1\le C L^{-1/2}\sqrt n .
+\end{equation}
+The first estimate follows by multiplying
+$n(j)e^{-S(\ell,j)}\le C/\sqrt m$ by $n(j)$ and summing.
+For the second, Cauchy--Schwarz alone suffices when $L\le2$, since
+$\sum_j n(j)e^{-S(\ell,j)}\le1$. Otherwise fix a real threshold $b$.
+For $S>b$ the contribution is at most $ne^{-b/2}$. For $S\le b$
+sum $C e^{S/2}/\sqrt m$ along a progression of spacing $|\lambda|$.
+The sum is at most $Ce^{b/2}/L$. Taking $e^b=nL$ proves the claim
+when $n>0$.
+
+For fixed endpoints of all records, let $G$ count the positions
+outside their spans. All these bits are zero. For weights with sum $t$,
+the sum of span costs is $E-\rho G$. The number of representations
+using the endpoints is therefore $e^{(E-\rho G)/2}$ times the
+coefficient at $t$ of the convolution of the $u_i$.
+Use Cauchy--Schwarz for the convolution of the first and last lists
+and the $\ell_1$ bound on the others. We obtain the upper bound
+\[
+ C e^{(E-\rho G)/2}m^{-1/2}L^{-(r-2)/2}
+       \prod_{i=1}^{r}\sqrt{n_i(x_i,y_i)} .
+\]
+
+Fix the lengths of the $r+1$ gaps outside the spans, including the two
+end gaps. The first $x_1$ and the last $y_r$ are fixed. Each $x_{i+1}$
+is a fixed shift of $y_i$. The sum of the product above over feasible
+endpoints is at most $\prod_i\sqrt{a_i}$. Indeed it is an entry of a
+product of matrices with entries $\sqrt{n_i(x,y)}$ and intervening
+partial shifts. Each matrix has operator norm bounded by its
+Frobenius norm $\sqrt{a_i}$, and the partial shifts have norm at most
+one. The sum of $e^{-\rho G/2}$ over all gap vectors is bounded.
+Comparison with $\eta\binom mt-o(\binom mt)$ gives
+\[
+ \prod_i a_i\ge c e^E L^{r-2}.
+\]
+The arithmetic--geometric mean inequality yields the ordered
+lower bound.
+
+\section{Ordered upper bound}
+If $L\le 2$, use $r$ consecutive blocks of almost equal lengths and
+store all their subsets. Here $m(\log 2-h_0)=O(1)$.
+A support missing a block is covered by Lemma~\ref{lem:rare}.
+We may thus assume $L>2$. To deal also with densities near $1/2$,
+we use slightly curved thresholds for cumulative cost.
+
+Put $\gamma=(r-2)/r$ and prescribe segment costs
+\[
+ c_1=c_r=E/r+\gamma\log L,\qquad
+ c_i=E/r+(\gamma-1)\log L\quad(1<i<r).
+\]
+They sum to $E$. Define $C_j=\sum_{i\le j}c_i$, $u_j=C_j/h_0$
+and $\psi(x)=\sqrt{1+x^2}-1$. Choose a sufficiently small fixed
+$\alpha>0$. Put
+\[
+ f_j(z)=\alpha(r-j)\psi(z)\quad(1\le j<r),\qquad f_0=f_r=0.
+\]
+At each interior boundary $j$ stop at the first integer $p_j$ where
+the cumulative cost through that position is at least
+\[
+ C_j+f_j((p_j-u_j)/L).
+\]
+Set $p_0=0,p_r=m$. These crossings exist, are in order, and are
+separated by $\Omega(m)$ positions. To see this, each bit cost is
+bounded above and bounded away from zero, the slopes of the
+thresholds have absolute value at most $\alpha r/L$, and each
+perturbation of $C_j$ is at most $\alpha r m/L$. Take $\alpha$
+small using only $r,\epsilon$. The overshoots are bounded by a
+constant. A segment with no selected position can occur only for
+an atypical support in Lemma~\ref{lem:rare}, applied to all intervals.
+
+For segment $j$, let $x=(p_{j-1}-u_{j-1})/L$ and
+$y=(p_j-u_j)/L$. For fixed integer endpoints, its length is
+$\ell=c_j/h_0+L(y-x)$ and its cost is within a constant of
+$c_j+g$, where $g=f_j(y)-f_{j-1}(x)$. Thus for its weight $k$,
+\[
+ \lambda(k-d\ell)=g-h_0L(y-x)+O(1).
+\]
+There are at most $C/|\lambda|$ possible weights. We claim the
+number of possible segments is bounded by
+\begin{equation}\label{eq:costordered}
+ \frac C L e^{c_j}\exp\{-c(|x|+|y|)\}.
+\end{equation}
+Indeed, by~\eqref{eq:tiltbin} it suffices to bound
+$g-c_0(k-d\ell)^2/m$ by $C-c(|x|+|y|)$, with $c_0>0$ fixed.
+The function $\psi$ is $1$-Lipschitz and differs from $|x|$ by
+at most one. Since $x=0$ at the first segment and $y=0$ at the
+last, in all cases
+\[
+ g\le -\alpha|x|+\alpha r|y-x|+\alpha .
+\]
+When $g\le-\alpha(|x|+|y|)/4$ there is nothing to prove.
+Otherwise the last display gives $|x|+|y|\le C_r(1+|y-x|)$
+and $|g|\le C_r\alpha(1+|y-x|)$.
+For small enough $\alpha$, using $1<|\lambda|\sqrt m<L$,
+\[
+ |k-d\ell|/\sqrt m\ge c|y-x|-C .
+\]
+The negative quadratic absorbs the remaining linear terms, proving
+the claim.
+
+Sum~\eqref{eq:costordered} over endpoints, using the bound
+$O(L)$ for the sum in each free endpoint. The end segments require
+at most $Ce^{c_j}$ records each, the interior ones at most
+$CLe^{c_j}$. Both are $O(e^{E/r}L^\gamma)$. Together with the
+fallback this proves~\eqref{eq:omany}.
+\section{Entropy of a partition}
+For a vector $W=(W_1,\ldots,W_r)$ put
+$\TC(W)=\sum_j\HH(W_j)-\HH(W)$, its total correlation in nats.
+It equals the divergence from the product of its marginals.
+Consequently it cannot increase under separate deterministic
+transformations of the entries. Define
+\[
+ c_r=\frac{(r-1)\log(r/(r-1))}{\log r},
+ \qquad 1+c_r=\frac{rh(1/r)}{\log r}.
+\]
+\begin{lemma}[Colouring-channel inequality]\label{lem:color}
+For a probability vector $p$ on $r$ symbols,
+\[
+ \sum_j h(p_j)\ge(1+c_r)\HH(p).
+\]
+In particular if $W_j$ are the indicators, as binary vectors, of
+the $r$ parts of a random partition of a finite set, then
+$\TC(W)\ge c_r\HH(W)$.
+\end{lemma}
+\begin{proof}
+To see the connection with~\cite{gp}, send a symbol to a uniformly
+random different symbol. The new distribution is $(1-p_j)/(r-1)$.
+Expanding its divergence from uniform shows that the scalar claim
+is exactly the contraction bound with coefficient
+$\log(r/(r-1))/\log r$. We give an elementary proof for completeness.
+The scalar inequality is an identity for $r=2$. For $r\ge3$ we have
+$1/(r-1)<c_r<1$. Indeed the numerator is less than $1$ and
+$\log r>1$. For the lower bound,
+$(r-1)^2\log(1+1/(r-1))>(r-1)^2/r>\log r$, where the second
+inequality holds at $3$ and the difference is increasing.
+These bounds also give
+$0<\beta_r=((r-1)c_r-1)/r<(r-2)/r$.
+
+On the simplex minimize the sum of
+$f(x)=-(1-x)\log(1-x)+c_r x\log x$. A boundary minimum is a
+vertex since $f'(0+)=-\infty$ and a positive entry less than one
+admits a finite derivative. At an interior minimum all first
+derivatives agree. The second derivative $c_r/x-1/(1-x)$ changes
+sign once from positive to negative. There are at most two entry
+values, and at most one entry on the strictly concave portion.
+We need therefore only consider
+$F(x)=f(1-(r-1)x)+(r-1)f(x)$ for $0\le x\le1/r$.
+Both end values are zero. With $y=(1-(r-1)x)/x$,
+\[
+ F'(x)/(r-1)=\log((y+r-2)/(r-1))-c_r\log y .
+\]
+As a function of $y\ge1$ this starts at zero, decreases then
+increases to infinity, as seen by differentiation. Since $y$
+decreases with $x$, $F$ first increases then decreases. This proves
+nonnegativity. For the vector assertion expand entropy in coordinate
+order. In each marginal term condition further on the entire
+previous partition. Apply the scalar result to the conditional
+colour probabilities at that coordinate and sum.
+\end{proof}
+
+\section{Unrestricted lower bound}
+Here and below we use the elementary facts that entropy on a set
+of size $b$ is at most $\log b$, and that conditioning reduces
+entropy. Choose a uniform covered $Z$ and fix a single representation
+$X=(X_1,\ldots,X_r)$ of each such support. Thus
+\begin{equation}\label{eq:hmany}
+ \HH(X)=\HH(Z)=E-\tfrac12\log m+O(1).
+\end{equation}
+We can assume the largest list size $a$ is at most $e^{E/r}m$.
+Consequently $\TC(X)=O(\log m)$.
+
+\subsection{Approximate partitions from private information}
+We first show that each $X_j$ alone determines a prediction $P_j$
+of its own part of a partition, such that in expectation only
+$O(\log^2 m)$ coordinates fail. Failure at a coordinate means that
+the predicted colours are not one-hot, or that a selected coordinate
+has been assigned to the wrong colour. Unselected coordinates must
+also be assigned to exactly one colour.
+
+Expose the coordinates in order. At position $i$ let $p_j$ be the
+conditional probability of colour $j$ given the full past of all
+records, and let $q_j$ be the corresponding probability given just
+the past of record $j$. Write $s=\sum_j p_j$ and
+$u=s-\max_j p_j$. The all-zero column has probability $1-s$.
+The conditional total correlation at the position is
+\[
+ A=\sum_j h(p_j)-h(s)-s\HH(p/s).
+\]
+Set $s\HH(p/s)=0$ when $s=0$. Expanding the total correlation by
+the chain rule gives the identity
+\begin{equation}\label{eq:pasts}
+ \sum_i\mathbb E\left[A+\sum_j D(\operatorname{Ber}(p_j)
+                       \Vert\operatorname{Ber}(q_j))\right]=\TC(X).
+\end{equation}
+Each term is nonnegative. Further, $A\ge c_r' s u$ for a constant
+$c_r'>0$. Indeed under the product law of the marginals, two given
+entries can both be one with probability $p_jp_k$, whereas under
+the original law that event is impossible. By projecting onto that
+event the divergence is at least $-\log(1-p_jp_k)\ge p_jp_k$.
+Take the largest and second largest probabilities.
+
+The costs of the union satisfy
+\begin{equation}\label{eq:sanalysis}
+ R:=\sum_i\mathbb E D(\operatorname{Ber}(s)\Vert\operatorname{Ber}(d))
+    = E-\HH(X)+\sum_i\mathbb E\left[s\HH(p/s)\right].
+\end{equation}
+For $s\ge\theta$ with fixed $\theta>0$,~\eqref{eq:pasts} bounds
+the summed expected $u$ on those events by $C_\theta\log m$.
+The entropy term is at most $u\log(e(r-1)/u)$, by separating off
+the largest probability. Concavity then gives a sum
+$O_\theta(\log^2 m)$. At $s<\theta<\epsilon/2$, the entropy term
+is at most $\theta\log r$, whereas the binary divergence is at
+least $2(s-d)^2\ge\epsilon^2/2$. Choose $\theta$ small enough to
+absorb this contribution into $R/2$. We have shown
+\[
+ R=O(\log^2 m),\qquad \sum_i\mathbb E u=O(\log^2 m).
+\]
+Use the prediction $i\in P_j$ if and only if $q_j\ge d/2$.
+Outside the event $|s-d|\le d/8$, $u\le d/8$, and
+$\max_j|q_j-p_j|\le d/8$, the total expected number of positions
+is $O(\log^2 m)$ by the preceding estimates and the binary divergence
+bound. Inside this event the unique predicted colour is the most
+likely one and the conditional probability of misassignment is $u$.
+This proves the assertion. Each $P_j$ is a deterministic function
+of $X_j$.
+
+\subsection{Keeping a small random sample}
+Write $P=(P_1,\ldots,P_r)$. Take a coordinate sample $D$ by
+including each position independently with probability
+$p=(\log m)^{-5}$, independently of the records. Let $W=P|_D$.
+Quantities conditional on $D$ below average over the sample.
+The expected number of nonpartition columns sampled is
+$O((\log m)^{-3})$. Repair each such column by assigning it to colour
+one. The pattern of changes, including locations and discarded
+values, has conditional entropy $O(1)$. Indeed for expected count
+$b$ we can encode the mask with entropy at most $mh(b/m)$ by
+concavity, and the values with at most $rb\log 2$ nats. Therefore
+the conditional joint and individual entropies of the repaired
+and unrepaired samples differ by at most $O(1)$. Lemma~\ref{lem:color}
+and data processing give
+\begin{equation}\label{eq:thin}
+ \TC(X)\ge\sum_j\HH(W_j\mid D)-\HH(W\mid D)
+            \ge c_r\HH(W\mid D)-O(1).
+\end{equation}
+
+The sample predicts the entire collection $P$ with only a
+polylogarithmic expected number of errors. For completeness put
+$F(v)=\HH(P|_{D_v}\mid D_v)$ for a sample of inclusion probability
+$v$. Differentiating this finite subset sum one inclusion probability
+at a time gives
+\[
+ F'(v)=\sum_i\mathbb E_D\HH(P(i)\mid P|_{D\setminus\{i\}}),
+\]
+where $D$ on the right has inclusion probability $v$ and each
+entropy is for a fixed subset. Each term is nonincreasing by
+coupling nested samples. Thus $F'(p)\le F(p)/p=O(\log^6 m)$
+by~\eqref{eq:thin}. Predict the most likely value of each column
+given $(D,W)$. Its error probability is at most its conditional
+entropy, since $1-\max q\le-\log\max q\le\HH(q)$.
+The expected number of errors is at most $F'(p)$. Repair predicted
+nonpartition columns as above. The resulting partition
+$(T_1,\ldots,T_r)$, determined by $(D,W)$, satisfies
+\[
+ \mathbb E\sum_j |X_j\dif (Z\cap T_j)|=O(\log^6 m).
+\]
+Here a failed or incorrectly predicted column changes only a bounded
+number of indicators. All logarithmic estimates concern sufficiently
+large $m$.
+\subsection{The cost of specifying the partition}
+We prove
+\begin{equation}\label{eq:labentropy}
+ \HH(W\mid D)\ge (r-1)\log L-O(\log\log m).
+\end{equation}
+With probability $1-O(1/\log m)$ the sampled label has conditional
+probability at least $\exp(-\log^2 m)$ given the design, by
+$\HH(W\mid D)=O(\log m)$ and Markov's inequality. Also, except with
+probability $O(1/\log m)$, the sum of prediction errors in the last
+display is at most $\log^7 m$. For any fixed sample design there
+are at most $\exp(\log^2 m)$ labels under consideration.
+
+Fix such a label and its partition. In part $j$ the true restriction
+$Z\cap T_j$ of a correctly approximated support is within $\log^7 m$
+changes of one of at most $a\le me^{E/r}$ records. There are at most
+$\exp(E/r+C\log^8m)$ possible restrictions. Under the product
+Bernoulli law, the probability of one of these restrictions
+having cost exceeding $E/r+\log^9 m$ is exponentially small in
+$\log^9 m$. The uniform law on covered supports increases any such
+probability by at most $C\sqrt m$, by~\eqref{eq:hmany} and the
+common probability $e^{-E}$ on the layer. Take the union bound over
+all considered labels and parts, at each fixed design.
+We conclude that with probability $1-O(1/\log m)$ the sampled
+partition satisfies
+\[
+ |S(|T_j|,|Z\cap T_j|)-E/r|\le r\log^9 m\qquad (1\le j\le r).
+\]
+The lower sides follow by adding the costs. All parts then have
+size at least $c m$, since bit costs are bounded above.
+
+For any fixed partition with parts this large, under independent
+Bernoulli bits the first $r-1$ counts each have probability at most
+$C\log^9 m/L$ of meeting these constraints, by the binomial point
+bound and spacing $|\lambda|$ (use the trivial bound for $L\le2$).
+Given those counts, the last must give total weight $t$, an event
+of probability at most $C/\sqrt m$. By independence and the change
+of measure above, under the uniform covered law this partition
+works for at most a fraction
+\[
+ Q=C(\log^9 m/L)^{r-1}
+\]
+of supports. Let $G$ denote success of the cost constraints for the
+actual sampled partition. Since $D$ is independent of $Z$ and $W$
+is a function of $Z,D$, we have
+\[
+ \HH(W\mid D)=I(Z;W\mid D)\ge \Pr(G)\log(1/Q)-\log 2 .
+\]
+Indeed condition further on the success indicator and bound the
+conditional support size on success. This gives~\eqref{eq:labentropy}.
+By~\eqref{eq:thin} and~\eqref{eq:hmany} we now have
+\[
+ \sum_j\log a_j\ge E-\tfrac12\log m+
+                 c_r(r-1)\log L-O(\log\log m).
+\]
+When $|\lambda|$ is bounded below, this already proves the required
+lower bound. To recover the full transition near $1/2$ we next
+account for the remaining uncertainty in the counts.
+\subsection{The cost of the remaining counts}
+Let $J=(|X_1|,\ldots,|X_r|)$. Even when a change in count costs
+little, we have
+\begin{equation}\label{eq:jointcounts}
+ \HH(W,J\mid D)\ge \tfrac{r-1}2\log m-O(\log\log m).
+\end{equation}
+Use the same argument as for~\eqref{eq:labentropy}, now requiring
+also the prediction error bound $\log^7 m$. Given a fixed partition
+label and a fixed count vector, each of the first $r-1$ counts of
+$Z$ in the partition is within $\log^7 m$ of its specified value.
+The last count is determined by the others. Since all parts have
+size at least $cm$ on success, replace $Q$ by
+$C(\log^7 m/\sqrt m)^{r-1}$ in that argument. This proves the claim.
+
+Write $\TC(X\mid W,D)=\sum_j\HH(X_j\mid W,D)-\HH(X\mid W,D)$.
+Because each $W_j$ is computed from its own record and the design,
+\begin{align*}
+ \TC(X)&\ge \TC(W\mid D)+\TC(X\mid W,D)\\
+       &\ge c_r\HH(W\mid D)-O(1)+\TC(J\mid W,D).
+\end{align*}
+For the first line expand $\HH(X_j\mid D)$ through $W_j$ and
+condition further on $W$. Every $r-1$ entries of $J$ determine
+the last one. Summing the $r$ corresponding subadditivity
+inequalities gives
+$\TC(J\mid W,D)\ge\HH(J\mid W,D)/(r-1)$. It follows that
+\[
+ \TC(X)\ge
+ \left(c_r-\frac1{r-1}\right)\HH(W\mid D)
+       +\frac{\HH(W,J\mid D)}{r-1}-O(1).
+\]
+Since $c_r\ge1/(r-1)$, applying~\eqref{eq:labentropy} and
+\eqref{eq:jointcounts} and adding~\eqref{eq:hmany} gives
+\[
+ \sum_j\log a_j\ \ge\ E+\big((r-1)c_r-1\big)\log L-O(\log\log m).
+\]
+This proves the unrestricted lower bound throughout the stated range.
+\section{Balanced colourings of blocks}
+We need a small family of partitions that can distribute a prescribed
+length among the $r$ lists. The count of possible sets received
+by one list matters more than the count of full partitions.
+
+\begin{lemma}\label{lem:allocate}
+Fix $r\ge2$ and a sufficiently large integer $n$.
+Take $s$ to be the smallest multiple of $r$ with
+$s\ge (r-1)\log n/\log r$. Cut the unit interval at $s-1$
+independent uniform points. For any fixed target $a$ with
+$\sum a_j=1$ and $|a_j-1/r|\le 1/\sqrt s$, with probability
+at least $s^{-C_r}$ there is a colouring of the $s$ blocks,
+exactly $s/r$ per colour, for which the length of colour $j$
+differs from $a_j$ by at most $C_r/n$ for every $j$.
+\end{lemma}
+
+\begin{proof}
+Choose independent exponential variables $Y_i$ of mean one and
+put $S=\sum_{i=1}^sY_i$. The vector $(Y_i/S)_i$ has the required
+distribution of spacings. Indeed the change of variables to $S$
+and the first $s-1$ proportions has Jacobian $S^{s-1}$, so their
+density on the simplex is $(s-1)!$ after integration. The same
+density follows by sorting independent uniform points.
+For a balanced colouring $f:[s]\to[r]$
+write $X_j=\sum_{f(i)=j}Y_i$.
+First fix a target $a$ within $1/\sqrt s$ of the uniform vector
+in each coordinate. Say $f$ succeeds when $s/2\le S\le2s$ and
+$|X_j-a_jS|\le C_r s/n$ for all $j$, for a sufficiently
+large fixed constant. The success probability for one colouring
+is at least $c_r^*(\sqrt s/n)^{r-1}$. Indeed the $X_j$ are independent
+gamma variables of shape $q=s/r$ and unit scale. Their density
+$x^{q-1}e^{-x}/(q-1)!$ is bounded below by $c/\sqrt{s}$ throughout
+$|x-q|\le C_r'\sqrt s$ for every fixed $C_r'$, by Stirling's bounds.
+In the variables $(S,X_1,\ldots,X_{r-1})$, with Jacobian one,
+integrate over $|S-s|\le\sqrt s$ and
+$|X_j-a_jS|\le s/n$ for $j<r$. This box with moving centre
+lies in the required ranges, including the last coordinate.
+
+For two balanced colourings $f,g$, form their bipartite graph on
+$r+r$ colour vertices with an edge $f(i)g(i)$ for each block.
+Let $b$ be its number of connected components. Their simultaneous
+success probability is at most
+\begin{equation}\label{eq:jointprob}
+ C_r(s/n)^{2r-b-1}.
+\end{equation}
+To see this consider both incidence matrices stacked, with the
+appropriate $a_j$ subtracted from every entry of row $j$ in
+each half. At the uniform vector this centred matrix has rank
+$2r-b-1$. Indeed the uncentred incidence matrix has rank $2r-b$,
+by changing signs in the lower half and using the components.
+Centring multiplies on the right by projection off the constant
+vector since both colourings are balanced, and the constant vector
+belongs to the row space. At the uniform vector the nonzero minor
+of order $2r-b-1$ can be chosen with absolute determinant bounded
+away from zero in terms of $r$ alone. The bound persists for the
+given $a$ for all large $s$, since only finitely many distinct
+column types and fixed-size minors are involved. Conditional on the
+other variables the selected exponentials have joint density at
+most one. The corresponding linear forms must belong to intervals
+of length $O_r(s/n)$, proving~\eqref{eq:jointprob}.
+
+For two independent uniform balanced colourings the fraction of
+pairs with $b$ components is at most
+\begin{equation}\label{eq:components}
+ s^{C_r}\exp\left\{-s\frac{b-1}{r-1}\log r\right\}.
+\end{equation}
+Each component contains the same number $r_j$ of vertices in each
+half, by regularity. At fixed first colouring and specified
+component partition the second colouring has at most
+$\prod_{j=1}^b r_j^{s r_j/r}$ choices, even ignoring its balancing
+condition. Divide by $s!/(q!)^r\ge r^s/s^{C_r}$.
+The entropy of $(r_j/r)_{j\le b}$ is minimized at
+$(r-b+1,1,\ldots,1)/r$ by convexity of $x\log x$. This minimum
+is at least $(b-1)\log r/(r-1)$ by concavity in $b$ and its
+values at $1,r$. There are only boundedly many component partitions.
+
+Let $N$ count successful balanced colourings.
+Equations~\eqref{eq:jointprob}--\eqref{eq:components} and the
+single-colouring estimate give
+\[
+ \frac{\mathbb E N^2}{(\mathbb E N)^2}
+ \le s^{C_r}\sum_{b=1}^r
+      n^{b-1}\exp\{-s(b-1)\log r/(r-1)\}
+ \le s^{C_r'} .
+\]
+By Cauchy--Schwarz a random cut therefore works for a fixed target
+with probability at least an inverse power of $\log n$. On success divide by $S\ge s/2$ to obtain the asserted accuracy.
+\end{proof}
+\section{Unrestricted upper bound}\label{sec:fullupper}
+We convert the length allocation into a cover of \emph{every} binary
+string in the layer. The main difficulty is that the lengths to be
+allocated are sums of bit costs, and therefore depend on the support.
+A short initial interval contains all the randomness used by the
+construction. If all the chosen cuts fail, we exploit the small
+probability of that entire interval as one unit.
+
+\subsection{Three types of coordinates}
+For $L\le(\log m)^{20}$ use~\eqref{eq:omany}. Its loss compared to
+\eqref{eq:umany} is polylogarithmic. Otherwise take
+\[
+ n=\lceil L(\log m)^4\rceil,\qquad v=\lceil(\log m)^{13}\rceil .
+\]
+Reserve the first $n$ positions as $B$ and the next $v$ as $D$.
+Split the remaining positions into $r$ consecutive main blocks
+$A_j$ of almost equal lengths. Both $n$ and $v$ are $o(m)$.
+Use $s$ given by Lemma~\ref{lem:allocate} at this $n$, so
+$s=O(\log m)$. Divide $B$ into microblocks with lengths between
+$b=\lceil(\log m)^8\rceil$ and $2b$. Use Lemma~\ref{lem:rare}
+to handle any exceptional main block or microblock in~\eqref{eq:dev}.
+For an interval $A$ write $S_A=S(|A|,|A\cap Z|)$.
+
+Each main block now has many selected coordinates and
+$|S_{A_j}-h_0|A_j||\le L\log m$. The fraction of $S_B$ requested
+by colour $j$ is
+\begin{equation}\label{eq:target}
+ a_j=\frac1r+
+ \frac{\sum_i S_{A_i}/r-S_{A_j}}{S_B}.
+\end{equation}
+Since bit costs are bounded above and bounded away from zero,
+$\sum a_j=1$ and $|a_j-1/r|\le C/(\log m)^3\le1/\sqrt s$
+for large $m$. The number of possible request vectors is polynomial
+in $m$, since it suffices to give $r+1$ integer weights.
+A nonexceptional microblock $M$ satisfies
+\[
+ S_M/|M|=h_0+O((\log m)^{-3}).
+\]
+
+\subsection{A collection of cuts}
+In a random trial choose $s-1$ independent points uniformly in length
+on $B$, regarding each discrete position as a unit interval.
+Move each point to the left endpoint of its microblock and sort,
+allowing ties. These choices do not depend on $Z$. For any fixed
+nonexceptional binary pattern on $B$ and any fixed admissible
+request vector, the probability of some balanced colouring satisfying
+\[
+ |S_{B_j}-a_j S_B|\le C(\log m)^9\qquad (1\le j\le r)
+\]
+is at least $(\log m)^{-C_r}$. Here $B_j$ is the union of blocks of
+colour $j$ in this trial. Indeed, first choose the points uniformly
+in the cumulative cost on $B$ and apply Lemma~\ref{lem:allocate}.
+Before moving them, the cost error is $O(S_B/n)=O(1)$. Moving
+them changes each colour's cost by at most $O(sb)$, since each
+microblock costs $O(b)$. In the two ways of choosing the points,
+the individual microblock probabilities $S_M/S_B$ and $|M|/n$
+have ratio $1+O((\log m)^{-3})$. With $s-1=O(\log m)$ independent
+choices, the likelihood ratio of any microblock sequence stays
+bounded. The claimed probability follows.
+
+Fix a sufficiently large power of $\log m$ independent trials.
+For each fixed admissible target and nonexceptional pattern on $B$,
+the probability that every trial fails is at most
+$\exp(-3\log^2 m)$. Average over product Bernoulli$(d)$ patterns on
+$B$ and sum over all possible admissible requests. We can fix the
+trials so that the set $\mathcal E$ of nonexceptional patterns on
+$B$ for which \emph{some} such request fails in every trial has
+product probability at most $\exp(-2\log^2 m)$. There is no union
+bound over exponentially many full supports here.
+
+\subsection{Completing a successful allocation}
+For any remaining support where the request succeeds, give
+$A_j\cup B_j$ to colour $j$. By~\eqref{eq:target} its cost is
+$(E-S_D)/r+O((\log m)^9)$. The positive remaining costs needed
+to reach $E/r$ sum to $S_D$, since $S_D\ge cv$. Divide $D$ into
+consecutive intervals $D_j$ by stopping at the first crossings
+of the cumulative requested costs. Each colour's total cost is
+now at most $E/r+C$ by bounded bit costs.
+
+The possible regions $T_j=A_j\cup B_j\cup D_j$ for a given colour
+number at most
+\[
+ (\log m)^{O(1)}\binom{s}{s/r}
+ \le (\log m)^{O(1)} L^{(r-1)h(1/r)/\log r}.
+\]
+Indeed there are polynomially many choices in $\log m$ of trials
+and final endpoints. For each region of size $\ell\asymp m$ store
+all its nonempty subsets of cost at most $E/r+C$.
+There are at most $C e^{E/r}/L$ of them. This follows by summing
+\eqref{eq:tiltbin} along the cost progression of spacing $|\lambda|$,
+or directly by probability when $L$ is bounded. The lists cover
+every successful support and have the required sizes.
+
+\subsection{Completing the exceptional patterns}
+If $\mathcal E$ is nonempty, use the product law conditioned on the
+event that the first $n$ positions form a pattern in $\mathcal E$.
+Outside $B$ the bits remain independent, with parameter $d$.
+Treat the entire initial interval as a single symbol. Every full
+support in the exceptional class has the same total cost
+\[
+ E'=E+\log\Pr_{\operatorname{Ber}(d)}(\mathcal E)
+     \le E-2\log^2 m .
+\]
+Further $E'\ge E-Cn$, since any single pattern in $\mathcal E$ has
+probability at least $e^{-Cn}$. The first symbol costs at most
+$Cn=o(m)$, strictly less than $E'/r$. Thus cutting in order at
+the first crossings of $jE'/r$ never cuts inside the symbol, and
+all overshoots are bounded by the maximum ordinary bit cost.
+As in Lemma~\ref{lem:rare}, the product over this symbol and the
+ordinary bits bounds the number of records at fixed endpoints by
+$Ce^{E'/r}$. Polynomially many extra possibilities for endpoints
+and nonempty subtuples are harmless. This proves~\eqref{eq:umany}
+and completes the proof of Theorem~\ref{th:several}.\qed
+\clearpage
+\section{Implications and limitations}
+The table gives the exponent $x$ in $e^{E/r}m^{x+o(1)}$ for
+fixed density $d\ne 1/2$. In contrast, the displayed powers of $L$
+in Theorem~\ref{th:several} also apply when the density depends on
+$m$. For example, a deviation $|d-1/2|$ of order $m^{-1/4}$ halves
+all the positive exponents below.
+
+\begin{table}[H]
+\centering\sffamily\small
+\caption{Polynomial part of the list volume at a fixed noncentral density.}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+Lists & Ordered & Unrestricted & Difference\\
+\midrule
+2 & 0 & 0 & 0\\
+3 & 0.16667 & 0.07938 & 0.08729\\
+4 & 0.25000 & 0.10846 & 0.14154\\
+5 & 0.30000 & 0.12184 & 0.17816\\
+8 & 0.37500 & 0.13416 & 0.24084\\
+16 & 0.43750 & 0.13242 & 0.30508\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For each covered support in a binary layer one may add the
+corresponding matrix columns in each part and look for a zero sum of
+the $r$ labels. The theorem quantifies the size of the libraries
+required before using the linear constraints. It does not bound the
+memory of an implementation that streams some of these libraries
+or the time for a multiway sum. In particular the existence argument
+for selecting the small collection of successful cuts does not provide
+an efficient way of recognising the exceptional patterns.
+
+At $r=3$ and fixed $d\ne 1/2$ the polynomial saving in the unrestricted
+exponent is about $0.0873$. The unknown logarithmic factors can
+dominate it at practical lengths. An explicit efficient construction
+and the removal of the logarithmic terms for $r\ge3$ remain open
+in this analysis.
+
+\paragraph{Finite checks.}
+The accompanying script \texttt{manycheck.py} checks the scalar
+inequality on 873\,180 rational probability vectors, in sorted order
+including the boundary. It checks the centred rank on 397\,176
+integer contingency tables and verifies the counts of balanced
+colourings by overlap components. The choices $(r,s)$ are
+$(2,18),(3,27),(4,20),(5,15),(6,12)$. It also evaluates the entropy
+identities of the prediction argument on 200 small distributions,
+summing their atoms directly. These checks do not establish the
+asymptotic claims. The manuscript is a working draft.
+
+\begin{thebibliography}{9}
+\bibitem{es} D. Ellis and B. Sudakov.
+Generating all subsets of a finite set with disjoint unions.
+\arx{1010.4877}.
+\bibitem{gp} Y. Gu and Y. Polyanskiy.
+Non-linear log-Sobolev inequalities for the Potts semigroup and
+applications to reconstruction problems. \arx{2005.05444}.
+\bibitem{pi} B. Pittel. Perfect partitions of a random set of
+integers. \arx{2210.00656}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,154 @@
+\section{A formula in the dual lattice}
+\label{sec:formula}
+Let $M$ be any matroid on $T$ of size $m$, rank $s$ and nullity
+$b=m-s$. Write $N=M^*$ for the dual and $d(W)$ and $n(W)$ for
+the rank and cardinality of a flat $W$ of $N$. Put $x_A=\prod_{i\in A}x_i$,
+with formal commuting variables. For $0<t\le s$ set $\ell=s-t$ and
+$k_W=d(W)+\ell$. Define
+\begin{align}
+ A_W(k)&=\sum_{\substack{|A|=k\\\cl_N A=W}}x_A,\label{eq:A}\\
+ B_T&=1,\qquad
+ B_W=\sum_{V\gtrdot W}\frac{\sum_{i\in V\setminus W}x_i}{m-n(W)} B_V
+ \quad(W\ne T).\label{eq:B}
+\end{align}
+Here the sum is over covers in the dual lattice. Formula~\eqref{eq:B}
+computes the expected weight of the greedy basis still to come when
+the current span is $W$ and the remaining order outside it is uniform.
+Every point outside $W$ induces exactly one cover, namely the closure of
+its union with $W$.
+
+\begin{theorem}[Complement of a greedy prefix]\label{th:reverse}
+With the conventions above,
+\begin{equation}\label{eq:reverse}
+ \E x_{T\setminus F_t}=
+ \sum_{W:\,n(W)>k_W}
+ \frac{(n(W)-k_W) A_W(k_W) B_W}
+ {(m-k_W)\binom m{k_W}}.
+\end{equation}
+For $t=0$ the expectation is $x_T$. The formula allows loops,
+coloops and parallel elements.
+\end{theorem}
+\begin{proof}
+Scan the ordering backwards in $N$. When the next element is $e$
+and the set already encountered is $A$, put $P=T\setminus(A\cup\{e\})$.
+Duality gives
+\[
+ \rk_N(A+e)-\rk_N A=1-\bigl(\rk_M(P+e)-\rk_M P\bigr).
+\]
+Thus the elements kept by forward greedy are precisely the redundant
+arrivals in the reverse scan, in opposite order. Stop immediately
+before the $(\ell+1)$st redundant arrival. If the prefix then spans
+$W$, it has size $k_W$. It contains exactly $\ell$ redundancies.
+Its entire ground set belongs to $T\setminus F_t$, along with exactly
+the future rank increases in the reverse scan.
+
+A fixed $k_W$-subset is the initial set with probability
+$1/\binom m{k_W}$. Given that set, the next arrival is redundant
+with probability $(n(W)-k_W)/(m-k_W)$. This conditioning leaves
+the relative order outside $W$ uniform. The remaining expected weight
+therefore equals $B_W$. Each permutation has exactly one such stopping
+point. Summing over the prefix set and its closure proves the formula.
+\end{proof}
+
+\paragraph{Boundaries.}
+For a full basis $t=s$ the answer also equals $B_{\cl_N\varnothing}$,
+by reversing the complete scan. At $x_i=1$ all terms are probabilities
+of disjoint events summing to one. Assigning $x_i=z$ on $X$ and
+$x_i=1$ on $Y$ gives the probability generating function of $v-Z_t$.
+Several marked groups can receive different variables, or a coordinate
+can receive a monomial recording more than one cost.
+
+\subsection{Binary computation and a cutoff}
+
+Let the columns used by forward greedy form a binary matrix $J$.
+Let $K$ have as rows any basis of the relation space $\ker J$.
+Its $b$-bit columns represent $N$. It is convenient to use every
+subspace $W\le\FF_2^b$ and identify its ground set with
+$\{i:K_i\in W\}$. In this computation $d(W)=\dim W$ and $n(W)$
+counts the columns in $W$, with multiplicity. Formula~\eqref{eq:B}
+still works for a span reached by the algorithm, since a cover
+with no new column contributes zero. Nonspanned subspaces have
+$A_W(k)=0$ for every $k$.
+
+Put $r_W=|\{i\in X:K_i\in W\}|$. The enumerator of unrestricted
+$k$-subsets drawn from $W$ is
+\[
+ C_W(k)=\sum_{j\ge0}\binom{r_W}{j}\binom{n(W)-r_W}{k-j} z^j .
+\]
+Group these subsets according to their exact spans. Möbius inversion
+in the binary subspace lattice gives
+\begin{equation}\label{eq:mob}
+ A_W(k)=\sum_{U\le W}(-1)^h 2^{\binom h2} C_U(k),
+ \quad h=\dim W-\dim U\ \text{in each summand}.
+\end{equation}
+Indeed, expanding
+$\prod_{i=0}^{a-1}(1-2^i x)=\sum_{h=0}^a\genfrac{[}{]}{0pt}{}{a}{h}_2
+(-1)^h2^{\binom h2}x^h$ and setting $x=1$ gives zero for every
+$a>0$. Here $\genfrac{[}{]}{0pt}{}{a}{h}_2$ counts the $h$-subspaces of an $a$-space.
+The product expansion follows by induction, separating subspaces
+according to containment in a fixed hyperplane.
+
+\begin{proposition}[Small nullity]\label{prop:small}
+Let $P_b$ be the number of subspaces and $Q_b$ the number of cover
+relations of $\FF_2^b$. Given the lattice, column counts and access
+to binomial coefficients, the probabilities up to degree $a$ at a
+specified $t$ require at most
+\[
+ O\big((b+1)^2(P_b+Q_b)(a+1)+P_b(a+1)^2\big)
+\]
+arithmetic operations. Integer sizes and tabulating binomial coefficients
+are separate costs.
+\end{proposition}
+\begin{proof}
+For each possible target dimension $d$ fix $k=d+\ell$.
+For each $W$ of dimension at most $d$, compute
+$C_{W,h}=\sum_{U\le W,\,\dim U=\dim W-h} C_U(k)$.
+Start with $C_{W,0}=C_W(k)$. For $h\ge1$ add the entries
+$C_{V,h-1}$ of all hyperplanes $V<W$ and divide by $2^h-1$.
+Indeed a fixed $U$ is contained in exactly as many hyperplanes
+as there are nonzero functionals on $W/U$. This implements
+\eqref{eq:mob} with cover edges. Compute \eqref{eq:B} once, multiplying
+only by linear polynomials. In \eqref{eq:reverse} multiply two
+polynomials once per relevant subspace. Truncation modulo $z^{a+1}$
+preserves all requested coefficients.
+\end{proof}
+
+The histograms of column types cost $O(m)$ operations on $b$-bit
+labels, and subspace totals can be formed by summing those counts
+over each subspace. These latter operations depend only on $b$.
+Exact integer counts can grow as large as $m!$ in the output.
+Enumeration of all subspaces grows rapidly with $b$. The reference
+program limits a single lattice to dimension seven.
+
+\subsection{Many independent components}
+For an indeterminate $p$ tracking rank and $q$ tracking redundancy, put
+\[
+ \begin{pmatrix}D\\L\end{pmatrix}=
+ \sum_W\sum_{k=d(W)}^{n(W)}
+ A_W(k)B_W p^{d(W)}q^{k-d(W)}
+ \begin{pmatrix}1\\n(W)-k\end{pmatrix}.
+\]
+\begin{proposition}[Direct sums]\label{prop:sum}
+On a direct sum of two matroids the pair is
+\[
+        (D_1D_2,\ L_1D_2+D_1L_2).
+\]
+For $0<t\le s$, the numerator containing $A_W B_W$ summed at
+dimension $d$ in \eqref{eq:reverse} is $[p^d q^{s-t}]L$.
+Its common denominator is $(m-d-s+t)\binom m{d+s-t}$.
+\end{proposition}
+\begin{proof}
+A flat is a pair of flats. Its rank and size add. A spanning set
+is a pair of spanning sets with sizes adding to $k$. The future
+greedy decisions in each component depend only on its internal
+relative order, and these orders are independent under a uniform
+shuffle. Thus the two $B$ factors multiply. The factor $n(W)-k$
+adds, giving the second coordinate of the rule. Coefficient
+extraction now follows from Theorem~\ref{th:reverse}.
+\end{proof}
+The rule uses polynomial space and arithmetic work in $m$ times a
+function of the largest component nullity, for one colour. To count
+selected marks directly, replace a local coefficient of $z^j$ by a
+coefficient of $z^{v_i-j}$ before combining components with $v_i$
+marks. All powers are nonnegative, so a cutoff can be used in the
+convolution. The local tensors can be reused for each repeated type.

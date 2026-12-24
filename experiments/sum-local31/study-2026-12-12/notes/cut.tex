@@ -1,0 +1,138 @@
+\section{An ordered split for every support}\label{sec:cut}
+Let $2\le t\le m$. We need every increasing $t$-tuple
+$1\le a_1<\cdots<a_t\le m$. A left library contains increasing tuples and a
+right library contains increasing tuples. We represent a support by the
+concatenation of a \emph{nonempty} left record and a \emph{nonempty} right
+record, with every coordinate of the former smaller than every coordinate
+of the latter. The split rank can depend on the support. We charge one
+unit for each distinct nonempty record in each library. A library pair
+is closed if the left library is closed under nonempty prefixes and the
+right library under nonempty suffixes. Discard records that cannot occur
+in any $t$-tuple.
+
+Write $M=m-t$ and $y_j=a_j-j$. The sequence
+$0\le y_1\le\cdots\le y_t\le M$ counts the unselected coordinates before
+each selected coordinate. Define
+\[
+ A_{j,y}=\binom{j+y-1}{j-1},\qquad
+ B_{j,y}=\binom{m-j-y}{t-j}.
+\]
+A prefix of length $j$ ending at $j+y$ has $A_{j,y}$ possibilities.
+A suffix starting at the same coordinate, \emph{including} it, has
+$B_{j,y}$ possibilities. We call $(j,y)$ a state.
+
+\begin{theorem}[Minimum closed library volume]\label{th:closed}
+The smallest total size of a closed pair representing all supports is
+\begin{equation}\label{eq:mass}
+ V(m,t)=\sum_{j=1}^t\sum_{y=0}^{M}\min\{A_{j,y},B_{j,y}\}.
+\end{equation}
+An attaining pair gives a unique representation to every support.
+For positive left and right record costs $\alpha,\beta$, use
+$\min\{\alpha A_{j,y},\beta B_{j,y}\}$ in the interior ranks and
+$\alpha A_{1,y},\beta B_{t,y}$ at the endpoints.
+\end{theorem}
+
+\begin{proof}
+Fix a state. Every prefix in its class pairs with every suffix in its
+class by identifying their shared coordinate. A split after at least $j$
+selected coordinates forces the prefix into the left library by closure.
+An earlier split forces the suffix into the right library. A missing
+prefix and a missing suffix at that state would therefore leave their
+union unrepresented. One of the two classes must be present in full.
+Classes at different states are disjoint within each library.
+The first rank requires all its prefixes and the last requires all its
+suffixes. Both are already smaller sides for unit costs. This gives
+the stated lower bound.
+
+Assign the first rank to the left, the last to the right, and an interior
+state to the left precisely if $\alpha A_{j,y}\le\beta B_{j,y}$.
+At fixed $y$, $A_{j,y}=\binom{j-1+y}{y}$ is nondecreasing in $j$, while
+$B_{j,y}=\binom{t-j+M-y}{M-y}$ is nonincreasing. They have the same
+respective monotonicities in $y$ at fixed $j$. Thus the left states
+form a down-set in the product order. Insert the complete class on the
+chosen side at each state. Every shorter prefix of a stored prefix is
+stored because both its rank and its gap are no larger. The suffix
+property follows by reversing the order. The states traversed by an
+increasing tuple form a chain, beginning on the left and ending on the
+right. Its unique transition is the desired split. A concatenation is
+possible only at a transition, which proves uniqueness.
+\end{proof}
+
+\paragraph{Enumeration.}
+Let $b_j$ be the number of left states in rank $j$. Then
+$M+1=b_1\ge\cdots\ge b_t=0$. For a split after rank $j$, enumerate the
+$j$-subsets of $[1,j+b_j-1]$ and the $(t-j)$-subsets of
+$[j+1+b_{j+1},m]$. Their sizes are
+\[
+ L_j=\binom{j+b_j-1}{j},\qquad
+ R_j=\binom{m-j-b_{j+1}}{t-j}.
+\]
+Filter by $\max(\mathrm{left})<\min(\mathrm{right})$. Summing $L_j+R_j$
+over $1\le j<t$ gives~\eqref{eq:mass} at unit costs. For a parity-check
+matrix of the projected code, label each record by the XOR of its
+columns. The two labels must coincide. In each label bucket, arrange
+left records by increasing maximum. A scan for a right record stops
+at the first invalid index. Reversal permits storing either side.
+With exact label buckets, the number of records read by the scans is
+at most the number of probes plus the number of feasible supports.
+Truncated buckets in the program compare all remaining label bits before
+acceptance, and can require additional reads.
+Figure~\ref{fig:cut} shows an example.
+\input{cut-figure}
+
+\begin{proposition}[A finite bound without closure]\label{prop:anti}
+For every pair of ordered lists representing all supports and every
+antichain $\mathcal D$ of states in the product order,
+\[
+ |\mathcal L|+|\mathcal R|\ge
+ \sum_{(j,y)\in\mathcal D}\min\{A_{j,y},B_{j,y}\}.
+\]
+\end{proposition}
+\begin{proof}
+Close an arbitrary pair under prefixes and suffixes. The state
+argument still forces one complete class at each state into the closure.
+Each original record generates a chain of states in its closure, hence
+it contributes at most one record to the states of an antichain.
+\end{proof}
+
+\begin{proposition}[Arbitrary exponential budgets]\label{prop:encode}
+For $\epsilon\le t/m\le1-\epsilon$, $\delta\le\lambda\le1-\delta$
+and $t\ge2$ there is a closed ordered cover with
+\[
+ |\mathcal L|\le C_{\epsilon,\delta}\exp\{\lambda mh(d)\},
+ \qquad
+ |\mathcal R|\le C_{\epsilon,\delta}\exp\{(1-\lambda)mh(d)\},
+ \qquad d=t/m .
+\]
+In particular $V(m,t)=O_\epsilon(\exp\{mh(d)/2\})$.
+\end{proposition}
+\begin{proof}
+Give a zero cost $-\log(1-d)$ and a one cost $-\log d$ in the
+indicator string of a support. Its total cost is $E=mh(d)$.
+At state $(j,y)$ the cost through the selected coordinate equals
+$-j\log d-y\log(1-d)$. Assign an interior state to the left when
+this is at most $\lambda E$ and to the right otherwise.
+Force the first and last ranks as before. The same down-set
+argument gives a closed cover and a unique split.
+
+Each left record except forced singletons is encoded by a string of
+cost at most $\lambda E$ ending in a one, read from the left endpoint
+of the ground set. A right record, read in reverse from the other
+endpoint, costs at most $(1-\lambda)E-\log d$ as it includes the one
+at its own state. The number of finite strings of cost at most $x$
+is $O_\epsilon(e^x)$. To see this, expose an infinite sequence of
+independent Bernoulli$(d)$ bits. A given string of cost $z$ is a
+prefix with probability $e^{-z}$. Every sample path has at most
+$1+1/\min\{-\log d,-\log(1-d)\}$ prefixes in any cost interval of
+length one. Summing probabilities in successive unit intervals below
+$x$ and then summing a geometric series gives the bound. The at most
+$m$ forced singletons on either side are absorbed into the constants.
+\end{proof}
+
+\paragraph{Comparison with repeated balanced splits.}
+For even $m,t$ of these densities, rotating an equal bipartition over
+$m/2$ shifts and rebuilding both lists each time generates
+$m\binom{m/2}{t/2}=\Theta_\epsilon(\sqrt m\exp\{mh(d)/2\})$
+records with repetition. The order of the saving over \emph{this}
+implementation is $\sqrt m$. The exponential rate is unchanged.
+Incremental maintenance of a window requires its own accounting.

@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=23mm,bottom=24mm,left=26mm,right=26mm,headheight=22pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{unicode-math}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-BoldItalic,Numbers=Lining]
+\setsansfont{SourceSans3}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-RegularIt,BoldFont=*-Semibold,BoldItalicFont=*-SemiboldIt,Scale=MatchLowercase]
+\setmonofont{lmmonolt10-regular.otf}[Scale=MatchLowercase]
+\setmathfont{LibertinusMath-Regular.otf}
+\usepackage{xcolor,booktabs,tabularx,array,enumitem,graphicx,tikz,float,caption}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{titlesec,fancyhdr}
+\usepackage[unicode,colorlinks,linkcolor=deep,citecolor=deep,urlcolor=deep]{hyperref}
+\definecolor{ink}{HTML}{102733}
+\definecolor{deep}{HTML}{006E70}
+\definecolor{rust}{HTML}{9C481E}
+\definecolor{muted}{HTML}{465C67}
+\definecolor{line}{HTML}{CEDCDE}
+\definecolor{paleblue}{HTML}{CDEAE7}
+\definecolor{paleorange}{HTML}{F6E3D8}
+\newcommand{\docsection}{Combinatorics of binary supports}
+\newcommand{\docname}{Two-list covers of a uniform layer}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{deep}\docname}
+\fancyhead[R]{\sffamily\footnotesize\color{muted}\docsection}
+\fancyfoot[R]{\sffamily\small\bfseries\color{ink}\thepage}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Working paper\quad$\cdot$\quad13 December 2026}
+\renewcommand{\headrulewidth}{.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height\headrulewidth\hfill}}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\titleformat{\section}{\sffamily\LARGE\bfseries\color{ink}}{\textcolor{deep}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{ink}}{\textcolor{deep}{\thesubsection}}{.6em}{}
+\titleformat{\paragraph}[runin]{\sffamily\bfseries\color{deep}}{}{0pt}{}
+\titlespacing{\section}{0pt}{2.0ex plus 1ex minus .2ex}{.8ex}
+\titlespacing{\subsection}{0pt}{1.6ex plus .5ex}{.55ex}
+\titlespacing{\paragraph}{0pt}{1.1ex}{.6em}
+\captionsetup{font={small,sf},labelfont={bf,color=deep},labelsep=period,justification=raggedright,singlelinecheck=false}
+\setlength\columnsep{7mm}
+\setlength\parindent{1.15em}
+\setlength\parskip{.2ex plus .18ex}
+\setlist{itemsep=.25ex,topsep=.45ex,leftmargin=1.7em}
+\setlist[enumerate]{label=\textcolor{deep}{\bfseries\sffamily\arabic*.}}
+\setlength{\abovedisplayskip}{7.5pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7.5pt plus 2pt minus 3pt}
+\setlength{\textfloatsep}{12pt plus 3pt minus 4pt}
+\setlength{\intextsep}{11pt plus 2pt minus 3pt}
+\newtheoremstyle{paper}{6pt plus 1pt}{6pt plus 1pt}{\itshape}{}{\sffamily\bfseries\color{deep}}{.}{.4em}{}
+\theoremstyle{paper}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\HH}{\mathrm H}
+\newcommand{\KL}{\mathrm D}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv~#1}}
+\newcommand{\dlink}[1]{\href{https://doi.org/#1}{doi~#1}}
+\newcommand{\paperhead}[3]{%
+ \thispagestyle{first}
+ \begingroup
+ \setlength{\parindent}{0pt}
+ {\sffamily\bfseries\small\color{deep}#1\par}
+ \vspace{3mm}
+ {\fontsize{27pt}{29pt}\selectfont\bfseries\color{ink}#2\par}
+ \vspace{2mm}
+ {\large\sffamily\color{muted}#3\par}
+ \vspace{3mm}
+ {\color{deep}\hrule height 1pt}
+ \vspace{3mm}
+ \endgroup}
+\emergencystretch=1em
+\widowpenalty=8000
+\clubpenalty=8000
+\raggedbottom

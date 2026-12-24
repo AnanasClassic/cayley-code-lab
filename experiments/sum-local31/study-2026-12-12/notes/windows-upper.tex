@@ -1,0 +1,112 @@
+\section{A construction with the optimal order of growth}\label{sec:upper}
+We work with $a$ successive chunks of $h$ coordinates, so $n=ah$.
+A window contains $b$ consecutive chunks, $1\le b\le a$, so $m=bh$.
+The choice $h=1$ always applies. We use \emph{every} chunk origin.
+For a word of weight $W$, write $S_i$ for the number of ones before
+chunk $i$ and $\lambda=W/n$. Choose the last maximum of
+$S_i-\lambda hi$ over $0\le i<a$. From this origin all tested
+prefixes obey
+\begin{equation}\label{win:arc}
+    Y_{rh}\le \left\lfloor\frac{Wr-\mathbf 1_{\{i+r<a\}}}{a}
+                    \right\rfloor,\qquad 1\le r\le b .
+\end{equation}
+Indeed a later origin before the wrap has strictly smaller
+discrepancy. After the wrap the discrepancy is at most the maximum.
+This also covers all weights below $W$.
+
+\begin{theorem}[Volume of the construction]\label{win:upper}
+Let $0<\delta\le\lambda\le1/2-\delta$. The sum of the numbers of
+local patterns in~\eqref{win:arc} is
+\begin{equation}\label{win:theta}
+         \Theta_\delta\!\left(\frac{a}{b}
+                                \binom{hb}{\lfloor\lambda hb\rfloor}\right)
+\end{equation}
+uniformly in $h,b,a$. In particular the minimum price in the
+common-width prefix model, for any $n,m$, is
+\[
+  \Theta_\delta\!\left(\min\left\{2^m,\,
+                  (n/m)\binom m{\lfloor\lambda m\rfloor}\right\}\right).
+\]
+\end{theorem}
+
+\begin{proof}
+Count words of $j$ chunks whose successive chunk sums, centered
+at $\lambda h$ per chunk, are all nonpositive. Write $A_j$ for
+their number with $A_0=1$, and put
+\[
+ B_j=\sum_{t\le\lambda hj}\binom{hj}t,\qquad
+ A(z)=\sum_{j\ge0} A_jz^j.
+\]
+We use the weak version of the Sparre Andersen factorization
+\cite{sparre},
+\begin{equation}\label{win:sa}
+                A(z)=\exp\left(\sum_{j\ge1} B_j z^j/j\right).
+\end{equation}
+For a short proof, mark a chunk $y$ by $u^{a\wt(y)-W}$ and let
+$V(u)$ be the sum of its marks over all chunks. Split any walk at
+the first occurrence of its overall maximum, counting the initial
+position. Reversing the prefix gives a walk with all partial sums
+strictly positive. The suffix has all partial sums nonpositive.
+This is a bijection. Thus $(1-zV(u))^{-1}$ factors into the two
+corresponding generating series, including the empty walks.
+Take logarithms as formal series in $z$ with Laurent polynomial
+coefficients. The first log has only strictly positive powers of $u$.
+Keeping nonpositive powers and then setting $u=1$ proves~\eqref{win:sa}.
+
+Put $M=\exp(h\HH(\lambda))$ where
+$\HH(x)=-x\log x-(1-x)\log(1-x)$. By a geometric tail estimate
+and Stirling's formula, uniformly in $hj\ge1$,
+\[
+   B_j\asymp_\delta\binom{hj}{\lfloor\lambda hj\rfloor}
+               \asymp_\delta M^j/\sqrt{hj}.
+\]
+In $A(z/M)$ the coefficient of degree $j\ge1$ in the exponent is
+at most $C_\delta h^{-1/2} j^{-3/2}$. Write $v_j=j^{-3/2}$ for
+$j\ge1$ and $v_0=0$. Splitting the convolution sum at its midpoint
+gives $(v*v)_j\le K v_j$ for an absolute $K$ since $\sum v_j<\infty$.
+Consequently the degree-$b$ coefficient in the exponential is at most
+\[
+ v_b\sum_{r\ge1}\frac{(C_\delta/\sqrt h)^r K^{r-1}}{r!}
+            =O_\delta(v_b/\sqrt h).
+\]
+Summing the weak count $A_b$ over all $a$ origins gives the upper bound.
+
+For the converse count only the words whose partial sums are
+\emph{strictly} negative. The same factorization, now splitting
+at the last maximum, gives~\eqref{win:sa} with $t<\lambda hj$.
+The degree-$b$ term of its exponent alone contributes
+$b^{-1}\sum_{t<\lambda hb}\binom{hb}t$. This is within a factor
+depending only on $\delta$ of $B_b/b$, even at an integral threshold.
+It applies at every origin. This proves~\eqref{win:theta}.
+For the final assertion take $h=1$, allow a full window as an
+alternative, and apply Corollary~\ref{win:asylow}.
+\end{proof}
+
+\paragraph{Exact charge with ties.}
+Let $P_j$ count the strictly negative walks, $P_0=1$, and put
+$E_j=\binom{hj}{\lambda hj}$ if $\lambda hj$ is integral and
+$E_j=0$ otherwise. Then the charge across all origins is exactly
+\begin{equation}\label{win:tie}
+                   aP_b+\sum_{j=1}^b E_j P_{b-j}.
+\end{equation}
+Indeed let $U_j$ count weak walks whose first positive-time
+return to zero is at their endpoint $j$. For the corresponding
+ordinary generating functions $A=P+UA$. A weak word with first
+return at $j$ is accepted exactly at origins with $a-i\le j$,
+of which there are $j$. A strict word is accepted everywhere.
+The charge is therefore the degree-$b$ coefficient of
+$aP+zU'A$. Now $U'A=P(\log(A/P))'$ and the two factorizations
+give $\log(A/P)=\sum E_jz^j/j$. This argument works with an
+additional variable marking total weight. In the top layer
+$t=\lambda hb$ when integral, the only contribution comes from
+$j=b$, exactly $\binom{hb}t$ patterns over all origins.
+
+\paragraph{Scope.}
+The basic schedule testing only the total window weight at all
+$a$ origins costs $aB_b$. Thus the saving in the number of patterns
+is a factor of order $b$. With $h=1$ and $m$ proportional to $n$
+this factor is linear in $n$. An improvement over that particular
+schedule need not imply a benefit over a disjoint cover or a
+different choice of projection lengths. Theorems~\ref{win:trans}
+and~\ref{win:lb} explicitly allow such competitors at the same
+common width.

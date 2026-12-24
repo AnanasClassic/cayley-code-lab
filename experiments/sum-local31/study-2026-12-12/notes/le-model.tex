@@ -1,0 +1,138 @@
+\section{Model and result}\label{sec:model}
+Fix a finite list of injective binary linear encoders
+$L_i:V_i=\FF_2^{p_i}\to\FF_2^{n_i}$, with positive $p_i$.
+Write $W_i(x)=\wt(L_i x)$. For size parameter $B$ take $B_i$ blocks
+of type $i$, where $B_i/B\to\alpha_i>0$. We do not require the
+$\alpha_i$ to sum to one. Write
+\[
+ V=\bigoplus_i V_i^{B_i},\quad M=\sum_i p_i B_i,\quad
+ n=\sum_i n_i B_i,\quad
+ m=\lim M/B,\quad \ell=\lim n/B.
+\]
+Let $\Cc$ be a uniformly random $K$-dimensional binary subspace of
+$V$, with $(M-K)/B\to r\in(0,m)$. The physical code is its image
+under the product encoder, with any fixed permutation of positions.
+Its distance $d$ is the minimum of the sum $W$ of local weights on
+$\Cc\setminus\{0\}$. Throughout, entropy and logs use base two.
+A typical-code statement holds with probability tending to one
+over the single draw of $\Cc$ as $B\to\infty$.
+
+\paragraph{Predictions.}
+A plan specifies, for each round, a rank-$K$ map $U:V\to\FF_2^K$
+and a list of $\subexp$ possible values, with the bound uniform in
+the rounds. Only words whose evaluation is on that list can be
+credited to the round. The plan, including all randomization used
+to specify its maps and lists, is independent of $\Cc$. We allow
+arbitrary computation on $\Cc$ to find or discard words covered by
+the plan. Thus the converse also applies when the plan just gives
+a necessary condition for a hit. For example, exchanging $o(B)$
+positions and then testing combinations of $o(B)$ rows in systematic
+form only requires a Hamming ball of radius $o(B)$ on the
+\emph{initial} measurements. In the constructions a square system
+is solved only when nonsingular, except for a first round using rank
+repair.
+
+In model $\Ph$ the forms are physical coordinate functions.
+In model $\Ll$ they can be arbitrary binary linear forms on $V$.
+The corresponding local action sets $\Aa_i$ consist of all
+nonempty fibers in $V_i$ of a subset of physical coordinate forms
+in $\Ph$, and all nonempty affine subspaces of $V_i$ in $\Ll$.
+Both include the full space and all singletons. A fiber is the set
+of vectors giving one prescribed output. The empty set of forms
+imposes no condition.
+
+\paragraph{Optimization.}
+For each $i$ choose a joint law $Q_i$ of $(X_i,A_i)$ with
+$X_i\in A_i\in\Aa_i$. Let $P_i$ denote the $X_i$ marginal.
+Define the following continuous functions on the product of these
+finite probability simplices,
+\begin{align*}
+ F(P)&=\sum_i\alpha_i\HH(X_i),&
+ G(Q)&=\sum_i\alpha_i\HH(X_i\mid A_i),\\
+ J(Q)&=\sum_i\alpha_i\Exp\dim A_i,&
+ D(P)&=\sum_i\alpha_i\Exp W_i(X_i).
+\end{align*}
+For fixed marginals the quantity $F-G$ is a sum of mutual
+informations. The constraint on $J$ charges for the total dimension
+left after conditioning. The cost of reaching a weight $u$ per unit
+$B$ and the weight possible at budget exponent $\tau$ are
+\begin{align}
+ \cost(u)&=r-\max\{G(Q): J(Q)=r,\ F(P)\ge r,\ D(P)\le u\},
+ \label{eq:time}\\
+ \DD(\tau)&=\min\{D(P): J(Q)=r,\ F(P)\ge r,\ G(Q)\ge r-\tau\}.
+ \label{eq:weight}
+\end{align}
+Here and below a maximum over the empty set is $-\infty$.
+Since $G\le J$, the time exponent is nonnegative. Both are convex
+optimization problems, using concavity of conditional entropy in
+the joint law. A subscript on $\cost$ or $\DD$ specifies the model.
+Divide costs and weights by $\ell$ to normalize by physical length.
+
+\begin{theorem}[Budget and first hit]\label{th:main}
+In either model the following statements hold.
+\begin{enumerate}
+\item Choose $\lambda>0$ so that $F(\nu)=r$, where
+\begin{equation}\label{eq:nu}
+ \nu_i(x)=2^{-\lambda W_i(x)}/Z_i,\qquad
+ Z_i=\sum_{y\in V_i}2^{-\lambda W_i(y)}.
+\end{equation}
+Then $d/B\to u_*:=D(\nu)$ in probability. With high probability
+all minimum words have empirical distributions approaching $\nu$.
+\item With $T_B=2^{\tau B+o(B)}\ge1$ rounds, no plan attains weight
+below $B[\DD(\tau)-\epsilon]$ with probability bounded away from
+zero for any fixed $\epsilon>0$. A single sequence of random rounds
+attains best weight divided by $B$ tending in probability to
+$\DD(\tau)$ at each such budget.
+\item The optimal exponent for hitting an actual minimum is
+\begin{equation}\label{eq:exact}
+ E_*=\cost(u_*)=r-\max_{J(Q)=r,\ P=\nu}G(Q).
+\end{equation}
+Below this exponent the probability of a hit tends to zero.
+For an attaining sequence the expected waiting time, conditional
+on a typical fixed code, is $2^{B(E_*+o(1))}$. Equivalently, the
+logarithm of this conditional expectation divided by $B$ converges
+in probability to $E_*$. At $\tau=E_*$ an exact hit is not implied
+by convergence of the relative weight.
+\item The subexponential endpoint is the same in both models.
+Let $d_{i,t}$ be the minimum support size of a $t$-dimensional
+subcode of the inner code, including $d_{i,0}=0$. Then
+\begin{equation}\label{eq:ghw}
+ \DD(0)=\tfrac12\min_{\rho}\sum_{i,t}\alpha_i \rho_{it} d_{i,t},
+ \qquad
+ \rho_{it}\ge0,\quad\sum_{t=0}^{p_i}\rho_{it}=1,\quad
+ \sum_{i,t}\alpha_i \rho_{it}t=r .
+\end{equation}
+A single systematic sweep suffices in this limit.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Recovering local structure.}
+The converse grants knowledge of the encoders. For attainment
+suppose only a parity-check matrix is available and the local
+dimensions have a fixed known upper bound $p$. Take a generator by
+elimination. Its columns are the physical forms restricted to $\Cc$.
+For any nonzero ambient form the probability of vanishing on
+$\Cc$ is at most $2^{-K}$. A union bound over polynomially many
+sums of at most $p+1$ columns shows that all dependencies of that
+size are recovered exactly, except on an exponentially unlikely
+event. Zero columns can be set aside and counted in $n$. Every
+minimal dependent set lies in one inner block and has size at most
+$p+1$. Joining the columns of each such set recovers the connected
+components of the column matroid. Their spans are in direct sum,
+since a relation across components would contain a circuit and
+could be reduced by it. The components, including isolated columns,
+are bounded in size. Choosing a local basis by coordinate order
+and comparing the resulting finite descriptions recovers their
+encoders up to changes of basis and coordinate order.
+
+If an encoder is reducible, take the component decomposition for
+the algorithm. Such a refinement leaves the ambient space, code
+law, weight and the two classes of allowed maps unchanged. The
+theorem applied with the coarser grouping and with the refinement
+therefore gives identical values. Isomorphic components can be
+oriented consistently by a deterministic finite search. On the
+recovery event the description depends only on the ambient code.
+Coupling to the ideal plan handles the exceptional event without
+conditioning the outer law on successful recovery. The cost of this
+general recovery procedure is polynomial for a fixed library, with
+a potentially large degree.

@@ -1,0 +1,142 @@
+\section{Attainment by coordinate information sets}
+We first record a concentration estimate. Write
+$c_d=\prod_{j=1}^d(1-2^{-j})$ and
+$\rc=\lim_d c_d=0.288788\ldots$.
+
+\begin{lemma}[Rank on a restricted set of measurements]\label{lem:slice}
+Fix $x\ne0$ in $V$ and condition on $x\in\Cc$. Take a probability
+distribution, independent of the remaining code randomness, on
+$K$-dimensional subspaces $U\subset V^*$ with $U\not\subseteq x^\perp$.
+Suppose that, for two independent draws $U,U'$ and some constant
+$\gamma>0$,
+\[
+ \Prob\{\dim(U\cap U')>K-\gamma B\}\le 2^{-\gamma B}.
+\]
+With probability $1-2^{-\Omega(B)}$ over the conditional code,
+the mass of $U$ giving an invertible restriction to $\Cc$ is
+$c_{K-1}+O(2^{-\Omega(B)})$.
+\end{lemma}
+\begin{proof}
+Use generator rows consisting of $x$ and $K-1$ independent uniform
+vectors in $V$. Their joint failure of full row rank has probability
+$O(2^{K-M})$. Conditioning on full rank yields a uniform subspace
+containing $x$. Before conditioning, restriction is invertible
+precisely when the last $K-1$ rows induce an isomorphism on
+$T=U\cap x^\perp$, of dimension $d=K-1$. This has probability $c_d$.
+For $T,T'$ with intersection of dimension $j$ the joint probability is
+\begin{equation}\label{eq:joint}
+             \frac{c_d^2}{\prod_{a=0}^{j-1}(1-2^{a-d})}.
+\end{equation}
+First the images of a common basis must be independent. Conditional
+on these images, the two completions have independent uniform
+additional columns. This gives \eqref{eq:joint}. For
+$j\le d-\gamma B+1$ it differs from $c_d^2$ by $2^{-\Omega(B)}$.
+The remaining pairs have exponentially small mass. The variance
+of the fraction of invertible restrictions is thus exponentially
+small. Chebyshev's inequality gives the result, also after
+conditioning on full row rank.
+\end{proof}
+
+\paragraph{Transfer to actual minimum words.}
+Suppose this lemma applies uniformly to each fixed $x$ in the
+neighbourhood of Lemma~\ref{lem:typical}, with a distribution which
+may depend on $x$ for purposes of analysis. The expected number
+of exceptional such $x$ in $\Cc$ is at most
+$2^{o(B)}2^{-\Omega(B)}=o(1)$. Thus with high probability every
+minimum word obeys the required rank estimate. This step avoids
+assuming that a known weight alone makes a support independent of
+the parity constraints.
+
+\begin{theorem}[Attaining the exponent]\label{th:attain}
+Choose approximately $(\alpha_i-b_i)B$ blocks of each type uniformly
+without replacement. From each selected block take a uniform ordered
+basis of its distinct physical forms. Adjust the last block as
+necessary to get $K$ measurements. Greedily repair any rank loss
+and test all $K$ singleton rows of the systematic generator.
+On a typical fixed code the success probability of one such round is
+$2^{-B(\eopt+o(1))}$. The expected number of independent rounds for
+the first hit is $2^{B(\eopt+o(1))}$.
+\end{theorem}
+
+\begin{proof}
+For rounding, apply \eqref{eq:gibbs} and \eqref{eq:allocation} with
+the actual finite proportions and rate, take the floors of the
+numbers of selected blocks, and complete greedily with at most a
+bounded number of blocks. At most one needs a strict subset of its
+basis. The limiting allocations are unchanged by continuity. Draw
+a random order within each type for both the whole and extra
+blocks. The algorithm can be implemented with logarithmic precision
+and an $o(B)$ rounding tolerance.
+
+Fix a typical minimum word $x$. Some type has
+$0<\alpha_i-b_i<\alpha_i-u_i$ because $\kappa>0$ and all $b_i>u_i$.
+Require exactly one of its selected whole blocks to be nonzero in
+$x$, and all other selected and extra blocks to be zero. In the
+one nonzero block, the uniform basis gives an evaluation of weight
+one with probability $p_i/(q_i-1)$. The hypergeometric probability
+of the required event, including this constant, has exponent
+\begin{align*}
+ \sum_i \bigg[\alpha_i h\left(\frac{\alpha_i-b_i}{\alpha_i}\right)
+ -(\alpha_i-u_i)h\left(\frac{\alpha_i-b_i}{\alpha_i-u_i}\right)\bigg]
+ =\eopt .
+\end{align*}
+This follows by counting disjoint selections, since a single
+specified intersection or a bounded number of extra zeros changes
+the log count by $o(B)$. The identity also follows by interchanging
+the roles of the support and of the selected positions.
+
+Conditional on this event, in the identified type the selected zero
+blocks still form a uniform subset of linear size with linear slack.
+Two independent such subsets differ on linearly many blocks with
+exponentially high probability. Indeed a ball of radius $\epsilon B$
+contains at most $\sum_{j\le\epsilon B}\binom Bj^2$ subsets, whose
+exponent tends to zero as $\epsilon\downarrow0$, while the whole
+slice has positive exponent. The measurement spans are direct
+sums across blocks, so they satisfy Lemma~\ref{lem:slice}. With
+constant probability over a round the rank is already full given
+the event, on a typical code. The required singleton is tested.
+This proves the upper bound on the hitting exponent.
+
+For the converse, a locally independent set of $K$ physical forms
+may lose rank on the outer code. For a fixed such set, use $K$
+independent random generator rows before conditioning on full
+rank. The evaluation matrix is a fair $K\times K$ binary matrix.
+The probability of deficiency at least $t$ is at most
+$\rc^{-1}2^{-t^2}$, by summing $2^{-Kt}$ over the at most
+$\rc^{-1}2^{t(K-t)}$ possible $t$-dimensional kernels contained in
+its nullspace. There are at most $2^n$ physical subsets.
+Taking $t$ a sufficiently large constant times $\sqrt B$ gives
+a simultaneous bound, with exponentially small failure probability.
+Thus repair exchanges only $o(B)$ positions, and
+Theorem~\ref{th:bound} applies. Independence of the restarts
+gives the geometric waiting time on each typical fixed code.
+\end{proof}
+
+\paragraph{A universal alternative.}
+Choose uniformly among all feasible vectors of integer counts of
+whole blocks and the optional last partial block. Duplicate
+descriptions can be removed or retained. The number of choices
+is at most polynomial in $B$ for a fixed set of types. This
+mixture includes the attaining choice with probability
+$2^{-o(B)}$, hence has the same exponent. For repeated bits this
+argument applies to \emph{every} distribution on initial sets
+invariant under within-class permutations. Conditional on the
+counts all the sets are uniform. Averaging the conditional success
+probabilities uniformly over counts loses at most the number of
+count vectors compared with the best mixture, provided the
+subsequent rule given the initial set is the same. With $a$ classes
+there are at most $\binom{K+a}{a}$ choices, still subexponential
+if $a=o(B)$. This comparison does not account for a change of
+the rank-repair rule based on additional ordering information.
+
+\paragraph{Coverage at fixed length.}
+A deterministic quota can miss every optimum on an atypical code.
+Reserve a fixed positive fraction of rounds for an independent
+uniform shuffle of all physical columns with a singleton sweep.
+This gives full support at any fixed length, with no change in
+the optimal exponent by Theorem~\ref{th:bound}. Conversely, a
+rule forcing all representatives of a type with $u_i>0$ into the
+initial information positions, up to $o(B)$ exceptions, cannot
+find a typical minimum word from $o(B)$ rows in such rounds.
+These statements concern the specified rounds. A separate
+initialization or fallback may search other positions.

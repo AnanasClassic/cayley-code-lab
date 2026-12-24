@@ -1,0 +1,40 @@
+\section{A shared table for exact minimum distance}
+We now turn to finite instances. Given a binary matrix $H$, seek the minimum nonzero Hamming weight in $\ker H$. A witness proves an upper bound. Exclusion of every smaller positive weight proves equality. If the nullity is zero, report an empty feasible set.
+
+\subsection{Local constraints inferred from the input}
+Use elimination to construct a generator of $\ker H$ with columns $g_j$. Every set of coordinates $Q$ with $\sum_{j\in Q}g_j=0$ gives an even-parity constraint on the unknown word. To find such sets, scan the columns in a specified order, adding independent columns to a basis. For every dependent column, record its relation to the earlier pivots if the fundamental circuit has size at most nine. In the first scan join positions belonging to the same recorded relation. In the second scan give priority to components with fewer pivots, retaining input order for ties. Isolated positions receive priority zero. Sort the accumulated distinct circuits by size and then lexicographically, and keep disjoint groups of size at least two greedily. Check each constraint again. All uncovered positions are free. The argument works for any such collection, even an empty one.
+
+For $g$ disjoint groups, replace each check column $H_j$ in a group by $H_j+H_{j_0}$ for its first position $j_0$. This leaves the image of every locally admissible record unchanged. Restricting $H$ to the subspace obeying all $g$ checks gives rank $\operatorname{rank} H-g$ by rank-nullity since its kernel is still $\ker H$. The shifted columns span this image. Encode them in a basis of that span, so equality of compressed labels for admissible records is equivalent to equality under $H$. Hashing indexes a table and full keys decide equality.
+
+\subsection{Profile schedules}
+Divide the groups into colors and the free positions into separate colors. In a group color store the number of selected pairs. Each group admits all even subwords. In a free color store the number of selected positions. Prices add with units two and one respectively. For a profile $v$ let $p(v)$ be this weight and let $c(v)$ count the records. The counts are products of coefficients, using
+\[
+ \prod_{Q\ {\rm in\ color}\ i}
+  \Big(\sum_{j=0}^{\floor{|Q|/2}}\binom{|Q|}{2j}t^j\Big)
+ \quad\text{or}\quad (1+t)^{n_i}
+\]
+in a group color or a free color, respectively.
+
+\begin{proposition}[Coverage test]\label{prop:test}
+Let $U_D$ be the feasible profiles of weight at most $D$, including zero. A set of profiles $S$ gives a disjoint cover of all locally admissible records through $D$ if and only if $U_D\subseteq S+S$, with ordinary integer addition. For the zero target the convention is to include zero in the library.
+\end{proposition}
+\begin{proof}
+A disjoint split adds profiles. Conversely, pair up the occupied positions inside each group in an arbitrary order. A profile split prescribes just how many of these pairs to assign to each side, across each color. Do the same for the free singletons. Both resulting records satisfy all selected parity checks and have the desired profiles.
+\end{proof}
+
+Given the profiles already listed, each stage tries to minimize the extra cost $\sum c(v)$ of covering the next weight using complete classes. For an uncovered profile, enumerate every unordered split and the additional classes it would require, counting an identical pair once. Branch on the profile with largest minimum remaining cost. Any valid extension must include at least one of its possible splits. A greedy completion supplies a feasible upper bound. Prune extensions no cheaper than that bound and remember visited sets. When limited to 500 branch nodes the optimum for the stage may be missed, but the incumbent must always cover the layer. The best stage extension need not be part of an optimal global schedule. The code checks the earliest uncovered weight as it inserts each new profile. In the experiments all methods start from a common upper bound given by the least weight of the rows of a systematic generator.
+
+\subsection{Why one table entry per label suffices}
+Enumerate the records of each new complete class exactly once, using coefficient tables to reconstruct a record from its ordinal. Let $U$ be the best weight already exhibited. On reading record $x$, look up its compressed label, and if a previous record $y$ with this label has $\wt(x)+\wt(y)<U$, decode the two ordinals and check their binary sum. The two distinct records give a nonzero codeword whose weight is at most that sum of weights. Keep the lighter record for the label. An insertion may be skipped if its weight plus the minimum price of any remaining record, including the rest of the present class, is at least $U$.
+
+\begin{proposition}[Certificate after a prefix]\label{prop:table}
+Let $D_0$ be the smallest weight of a feasible profile through the planned maximum $D$ not in the sum of the completed classes' profiles, or $D+1$ if there is none. Upon interruption the true distance belongs to $[\min(D_0,U),U]$.
+\end{proposition}
+\begin{proof}
+Suppose a nonzero word of weight $q<\min(D_0,U)$ exists. Proposition~\ref{prop:test} splits it into disjoint records of total price $q$ from completed classes. The two records have equal labels. When the second was processed, the table must have held the first or a record at least as light. Indeed, the second is a future partner witnessing that the first could not have been skipped under the minimum-price rule, since the incumbent can only decrease. Any later replacement preserves this inequality. The table record differs from the second because enumeration has no duplicates. Their collision would have produced a nonzero word of weight at most $q$. This contradicts the final value of $U$. The upper endpoint is an actual witness.
+\end{proof}
+
+This argument does not require checking every overlapping pair whose XOR would be an improvement. It does require a disjoint representation for the hypothetical smaller word. A partly read class can improve the incumbent but cannot increase the covered prefix. No claim is made past the last certified lower bound if the table fills.
+
+\paragraph{Implementation limits.}
+The reference program supports compressed residual ranks up to 1024, profile weights through 24 and groups of size at most 14. It requires the caller to stay within its limits on record indices and number of classes. The proofs of Sections 1--5 have no such machine limits. Their freely growing color counts are not implemented by this fixed-dimension planner.

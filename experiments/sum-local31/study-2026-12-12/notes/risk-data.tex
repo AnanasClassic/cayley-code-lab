@@ -1,0 +1,220 @@
+\section{Experiments at known cutoffs}
+\label{sec:data}
+The experiments ask three distinct questions. Does using the
+observed rank gain save work relative to using the dimension?
+Can correlated masks improve time at the same target risk?
+Does skipping homogeneous lists help when many low-weight
+words lie in a known subspace? The last question concerns
+span recovery only.
+
+\subsection{Construction with a known answer}
+After a development panel of 36 matrices we fixed 360 new
+matrices. There are six families, 12 base configurations per
+family and five independently generated instances per configuration.
+The lengths vary from 346 to 824. In the table $r$ denotes
+$\dim C$ for the task being tested. The length in each cell is
+$n=n_0+4i$ for $0\le i<5$, and $r$ is the nearest integer to
+$n$ times the indicated rate.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrrrrrrr@{}}
+\toprule
+$n_0$&364&428&568&632&346&448&578&790&658&696&532&808\\
+$r/n$ target&.38&.45&.50&.52&.57&.61&.63&.49&.36&.56&.47&.535\\
+$D$&8&9&10&8&9&10&11&12&12&6&8&11\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We need an auxiliary code with no nonzero words through $D$.
+Choose distinct nonzero finite-field elements $b_j$ for its
+coordinates and impose the binary BCH checks
+$\sum_j v_j b_j^l=0$ for every odd $l$ through $D$.
+Squaring supplies the missing even powers. A support of size
+$t\le D$ would give a nontrivial dependence of $t$ columns of
+the matrix of powers $1,\ldots,t$, impossible by the Vandermonde
+determinant and $b_j\ne0$. Taking any subcode preserves this
+property. Every sampled auxiliary generator is checked for its
+rank and the field equations.
+
+For the first four families present $C$ as the kernel of $H$.
+It has a generator of the form
+$\left(\begin{smallmatrix}Z&0\\A&Q\end{smallmatrix}\right)$.
+The rows of $Q$ are independent in such an auxiliary code.
+The block $A$ is random. A nonzero combination involving the
+bottom rows has weight greater than $D$ on the right alone.
+The first family has no rows in $Z$. Two more use respectively
+one or six disjoint supports of size $D$. The fourth has ten
+rows of weight $D$ with a common part of size
+$\lfloor D/2\rfloor$ and disjoint private parts.
+Any combination involving two or more of these rows has weight
+at least $D$ on the private parts alone. Thus $s=0,1,6,10$,
+respectively. The minimum exceeds $D$ in the first family and
+equals $D$ in the other three.
+
+The remaining two families present $C$ by rows. In the
+\emph{mixed} family take $r$ independent weight-$D$ rows.
+In the \emph{blocks} family let $m=n/2$ and
+$s=\min(\mathrm{round}(.405n),r-\mathrm{round}(.08n))$.
+Use $s$ independent rows $(v,v)$ with $\wt(v)=\lfloor D/2\rfloor$.
+Add rows $(y,y+q)$ with random $y$ and independent $q$ from
+the auxiliary code of length $m$. The linear map $(x,z)\mapsto x+z$
+cannot increase weight, and the image of the added rows has
+minimum greater than $D$. The only short directions are
+therefore in the span of the initial $s$ rows. All $s$ generators
+are short. This construction establishes the rank without
+assigning a value to the minimum. In all six families we permute
+the coordinates and mix the supplied rows by invertible operations.
+
+\subsection{Protocol}
+Each arm receives only the input matrix, the task including $D$,
+its own settings and the time budget. Inputs, method order, seeds,
+test statistics and eight comparisons were frozen locally before
+the test, without external registration. On each matrix we use
+three seeds. An entire block of arms with one input and seed runs
+in random order on one pinned CPU thread on an AMD EPYC 9554.
+The C++17 programs were compiled with GCC 11.5.0,
+\texttt{-O3 -march=native}. The driver uses Python 3.12.
+The cap of 1.6 seconds includes reading the matrix, choosing the
+mask family, starting the C++ process, pilots, checks on returned
+witnesses, evaluating the stopping rule and teardown. A false,
+late or missing result costs the entire cap. We report the mean
+of this capped time and completion counts. Test-case generation
+and independent post-hoc verification are separate.
+
+The nominal risk per run is $10^{-5}$ and $\lambda=.99$.
+The theoretical guarantee assumes fresh conditionally uniform
+permutations. For reproducible experiments we used
+\texttt{mt19937\_64} with recorded seeds. These deterministic
+runs neither implement ideal independent randomness literally
+nor test a $10^{-5}$ guarantee to statistical precision. The
+standalone driver can draw from \texttt{std::random\_device},
+whose quality depends on the platform.
+
+The main order is four and $m=\min(n,r+22)$. The solver
+limits a mask to two million lift visits and a run to 4\,000
+masks. A fiber too large to examine, a time interruption or an
+exhausted work counter prevents full credit. An unfinished final
+batch gives no new claim. The following policies are compared.
+\begin{itemize}
+\item \emph{One} draws a fresh uniform mask. \emph{Dimension}
+continues the same search up to the test with initial upper
+bound $r-R_0$ on the deficit. Both stop deterministically when
+the full rank is reached.
+\item \emph{Two} minimizes overlap. \emph{Three} uses the most
+balanced feasible $z_i$ of Theorem~\ref{th:three}, or the
+disjoint construction in the outer ranges. \emph{Best3} minimizes
+the number of misses at $D$ exactly over triples.
+\item \emph{Pick} minimizes $(F_D/\binom nD)^{1/b}$ among
+One, Two and Three. We compare sixth powers of these values in
+rational arithmetic. The rule ignores possible cost differences
+between shapes. In the minimum experiment \emph{Min1} and
+\emph{MinPick} use Theorem~\ref{th:min} with One and Pick.
+\item \emph{Pilot} adds 96 preliminary passes with sums of up to
+four systematic rows to Pick. \emph{Records} also tests individual
+quotient labels. \emph{Chains} further enables the homogeneous
+bucket test. The pilot has early stopping on empty discoveries.
+Pilot hits count toward the initial span, and its time is charged.
+\end{itemize}
+
+Compute paired differences after averaging the three starts
+on each matrix. Intervals are individual 95\% stratified
+bootstrap intervals with 20\,000 resamples of matrices within
+family and configuration, conditional on this choice of
+configurations. Two-sided sign-flip tests use 200\,000 draws
+and a common Holm adjustment for eight comparisons. The
+sign-flip calculation assumes exchangeability under the null.
+We report the adjusted values separately from the marginal
+intervals. Other comparisons are descriptive.
+
+\begin{table}[H]
+\centering\small
+\caption{Prespecified paired comparisons in milliseconds.
+A negative difference favors the first arm. The first five rows
+measure span recovery on all 360 matrices, the next two use 60
+block matrices, and the final row concerns the 240 kernels.}
+\begin{tabular}{@{}lrrrcr@{}}
+\toprule
+Pair & First & Other & Difference & 95\% interval & Holm $p$\\
+\midrule
+One / Dimension &276.41&294.74&$-18.33$&$[-18.48,-18.18]$&$<.001$\\
+Two / One &253.44&276.41&$-22.97$&$[-31.06,-14.83]$&$<.001$\\
+Pick / One &250.52&276.41&$-25.89$&$[-34.18,-17.62]$&$<.001$\\
+Best3 / Three &267.75&266.17&$+1.58$&$[-4.27,8.00]$&.812\\
+Chains / Pilot &215.99&282.65&$-66.67$&$[-77.02,-56.45]$&$<.001$\\
+\midrule
+Chains / Pilot &512.37&1029.85&$-517.47$&$[-579.46,-456.75]$&$<.001$\\
+Chains / Records &512.37&911.62&$-399.25$&$[-424.57,-375.07]$&$<.001$\\
+\midrule
+MinPick / Min1 &47.33&53.50&$-6.17$&$[-6.29,-6.05]$&$<.001$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Minimum distance.}
+Both methods returned the correct thresholded result in all
+720 runs each. On 180 matrices they found weight $D$ and ruled
+out smaller weights. On the other 60 they excluded weights
+through $D$, without determining the exact minimum.
+MinPick used 35.04 masks on average versus 42.00 for Min1.
+It was faster on 234 of the 240 matrices. Of its 720 results,
+177 followed by deterministic coverage, including 135 exact
+minima and 42 lower bounds. The remaining 543 required a
+probabilistic stopping rule. None of the Min1 results reached
+a deterministic stopping criterion. These tests are confined
+to small cutoffs. The probability in~\eqref{eq:hyp} can be
+extremely low when $d$ grows with $n$ at constant rate.
+
+\begin{table}[H]
+\centering\small
+\caption{Span recovery with the same cap. Entries give the number
+of successful runs followed by mean capped time in ms.
+The kernel column measures span recovery, a stronger requirement
+than finding a minimum word.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Kernels (720) & Mixed (180) & Blocks (180)\\
+\midrule
+One &720 / 83.53 &166 / 195.75&64 / 1128.60\\
+Pick &720 / 74.73 &167 / 186.81&77 / 1017.38\\
+Pilot &720 / 132.19&180 / 137.31&77 / 1029.85\\
+Records &720 / 153.37&180 / 144.94&119 / 911.62\\
+Chains &720 / 159.13&180 / 147.05&152 / 512.37\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Rank recovery and failure modes.}
+The adaptive rank rule reduced the mean number of attempted
+masks from 94.16 to 77.49, with 950 completions out of 1\,080
+under each rule. We checked 67\,067 matched complete masks
+on common prefixes. Pick reduced the number to 68.46 and
+completed 964 times. Exact optimization over triples saved
+2.64 masks on average compared with Three, but after charging
+the optimization cost it was slower on 293 of 360 matrices.
+Its mean time advantage is unsubstantiated.
+
+The quotient test is effective on repeated blocks.
+Across all families Chains completed 1\,052 times and Pilot
+977 times, yet Chains was slower on 263 of 360 matrices,
+faster on 91 and tied on six. The reduction in mean capped
+cost is concentrated on difficult block cases. On the two
+other groups, label construction adds overhead. Even on
+Blocks, Pilot and Chains reached the correct span in 157 of
+180 runs each. The difference in declared completions comes
+primarily from the cost of checking for missing directions.
+On 49\,247 common fully enumerated masks for Pilot, Records
+and Chains the final ranks agreed.
+
+\paragraph{Reproducibility and open issues.}
+The archive contains input generators, original matrices,
+frozen protocol, sources, timing logs with rank changes and
+all 14\,400 runs. The verifier regenerates the designs and
+checks 1\,041\,610 recorded changes with witnesses against the
+given spaces. There were no false completion claims in these
+experiments. Neither the distribution of an unobserved short
+word nor the response of an arbitrary input to the heuristic
+pilot was estimated from that fact. Stronger practical controls
+for exact lower bounds, irregular families with comparable
+multiplicities, and automatic selection of when to pay for
+quotient labels remain important.

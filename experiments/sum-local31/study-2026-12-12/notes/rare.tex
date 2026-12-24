@@ -1,0 +1,92 @@
+\input{style}
+\renewcommand{\docname}{First hits in a random linear code}
+\renewcommand{\docsection}{Sparse messages and finite lists}
+\hypersetup{pdftitle={First hits in a random linear code with capped lists}}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace PROBABILITY AND CODING}
+{First hits in a random linear code\\with capped lists}
+{Sparse messages, individual acceptance sets and the cost of overflow}
+
+\noindent\textbf{Abstract.}
+A uniform binary linear map sends distinct sparse input vectors
+to pairwise independent images. Give each input its own set of
+accepted images. If the largest individual probability is $\epsilon$
+and input weights are $o(\log(1/\epsilon))$, we obtain a Poisson
+law for bounded total mean and a normal law for diverging mean.
+The proof counts dependent tuples with nonuniform weights.
+For a list indexed by $B$ linear addresses with $K$ slots per
+address, the mean square scale of the occupancy error relative
+to the independent prediction is $o(1/\sqrt K)$ after division
+by the maximum possible occupancy. At saturation the lost fraction
+is asymptotic to $1/\sqrt{2\pi K}$ for sparse lists and to
+$1/(2K)$ for optimal unrestricted lists at powers of two.
+We apply the limit laws to a single capped table searching for
+a nonzero word of small Hamming weight. Under a rare-event condition
+the cheapest-record rule is asymptotically optimal for finding
+at least one such word among fixed choices of lists.
+
+\paragraph{Motivation.}
+Given a binary parity-check matrix $H$, take a systematic generator
+$[I_k\mid A]$ of its kernel. A message $u$ gives a word of weight
+$\wt(u)+\wt(uA)$. A common search strategy splits the information
+coordinates, builds short lists on both sides and joins records
+with compatible residuals. The dependence among many residuals
+makes an independent occupancy model a substantive assumption.
+We analyze a fresh uniform $A$. The focus is the distinction between
+how many hits a search returns on average and how often it returns
+one or more. The analysis does not assume that successive tables
+on a fixed input have independent random entries.
+
+\paragraph{Prior work.}
+Random subspace intersections and random inclusions have an
+extensive Poisson limit theory \cite{mikhailov,inclusions,inc2}.
+For graph edges with uniform random vertex colors, the Poisson
+and normal limits for monochromatic edge counts are due to
+Bhattacharya, Diaconis and Mukherjee~\cite{bdm}. Their model is
+the weight-two, zero-target case of the setting below. In simple
+tabulation the coordinates form disjoint alphabets. Occupied bins
+were studied by Aamand and Thorup~\cite{aamand}, and moment bounds
+by Houen and Thorup~\cite{houen}. Linial and Mosheiff~\cite{lm}
+analyze moments for layers of weight growing linearly with block
+length. Here sparsity is measured relative to the logarithm of
+the inverse maximum target probability. The argument allows
+overlapping supports, different target sets for every message,
+and a separate stage that conditions on a capped address table.
+
+\input{hit-laws}
+\input{capped}
+\input{hit-opt}
+\input{rare-data}
+
+\begin{thebibliography}{11}
+\small
+\bibitem{aamand} A. Aamand and M. Thorup.
+Non-empty bins with simple tabulation hashing. \arx{1810.13187}.
+\bibitem{bdm} B. B. Bhattacharya, P. Diaconis and S. Mukherjee.
+Universal limit theorems in graph coloring problems with connections
+to extremal combinatorics. \arx{1310.2336}.
+\bibitem{shearer} F. R. K. Chung, R. L. Graham, P. Frankl and J. B. Shearer.
+Some intersection theorems for ordered sets and graphs.
+\emph{J. Combin. Theory A} 43 (1986). \dlink{10.1016/0097-3165(86)90019-1}.
+\bibitem{houen} J. B. T. Houen and M. Thorup.
+Understanding the moments of tabulation hashing via chaoses.
+\arx{2205.01453}.
+\bibitem{inclusions} V. A. Kopyttsev and V. G. Mikhailov.
+Poisson type theorems for the number of solutions of random inclusions.
+2010. \dlink{10.4213/mvk21}.
+\bibitem{inc2} V. A. Kopytcev and V. G. Mikhailov.
+Conditions of convergence to the Poisson distribution for the number
+of solutions of random inclusions. 2012. \dlink{10.4213/mvk60}.
+\bibitem{lm} N. Linial and J. Mosheiff.
+On the weight distribution of random binary linear codes.
+\arx{1806.08392}.
+\bibitem{mikhailov} V. G. Mikhailov.
+Limit theorems for the number of points of a given set covered by
+a random linear subspace. \emph{Discrete Math. Appl.} 13 (2003).
+\dlink{10.1515/156939203322109131}.
+\bibitem{sokal} A. D. Sokal.
+The multivariate Tutte polynomial (alias Potts model) for graphs
+and matroids. \arx{math/0503607}.
+\end{thebibliography}
+\end{document}

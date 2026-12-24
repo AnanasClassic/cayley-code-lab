@@ -1,0 +1,74 @@
+\section{Information required for adaptive plans}
+Let $\ZZ$ be a plan of $2^{\tau B+o(B)}$ rounds, now allowed to
+depend arbitrarily on $\Cc$. Record the initial maps and the lists
+of possible evaluations. Leave solve outcomes, rank tests and
+stopping decisions out of $\ZZ$. For a procedure that stops early,
+pad to the budget with empty lists. More generally one may charge
+for \emph{any} plan covering its possible successful outputs on
+that run. The same definition covers a plan that just specifies
+necessary conditions for the outputs.
+
+\begin{theorem}[Information in the plan]\label{th:advice}
+Fix $u\ge u_*$ and $0\le p\le1$. If the limiting inferior probability
+of producing a nonzero word of weight at most $B[u+o(1)]$ is at
+least $p$, then
+\begin{equation}\label{eq:advice}
+ \liminf_{B\to\infty}\frac{\MI(\Cc;\ZZ)}{B}
+ \ \ge\ p\,(\cost(u)-\tau)_+ .
+\end{equation}
+For an exact hit the same formula holds with $\cost(u)=E_*$.
+Both bounds are tight if an oracle may select a batch of rounds
+without being charged for computing the index. In the weight
+statement, attainment allows a suitably chosen vanishing positive
+weight tolerance.
+\end{theorem}
+\begin{proof}
+Let $\mathsf P$ be the joint law of $(\Cc,\ZZ)$ and $\mathsf Q$
+the product of its marginals. Let $A$ be the event that the plan
+covers a suitable nonzero word and the code obeys the corresponding
+typical-type condition used for \eqref{eq:product}. This event is
+defined for any pair, including pairs that would never occur
+under the procedure. We have $\mathsf P(A)\ge p-o(1)$. Under
+$\mathsf Q$ equation~\eqref{eq:product} applies since the plan is
+independent of the code. Applying the log-sum inequality to $A$
+and its complement gives
+\[
+ \MI(\Cc;\ZZ)=\KL(\mathsf P\Vert\mathsf Q)
+ \ \ge\ \mathsf P(A)\lgt\!\frac1{\mathsf Q(A)}-1.
+\]
+Division by $B$ proves the bound.
+
+For tightness, generate independently of $\Cc$ a random library
+of $2^{B[(\cost(u)-\tau)_++o(1)]}$ batches of $2^{\tau B+o(B)}$
+rounds each. Use the universal sequence of Theorem~\ref{th:main}
+split into consecutive batches. By choosing the sublinear terms
+sufficiently large, the whole library succeeds with probability
+tending to one. For weight this follows from
+$\DD(\cost(u))\le u$, with a slowly shrinking tolerance. For an
+exact hit it follows from the conditional waiting time bound,
+first for each fixed positive excess exponent and then by a
+diagonal choice of vanishing excess. Batches can have exactly
+$\max(1,\lfloor 2^{\tau B}\rfloor)$ rounds by assigning all
+rounding and slack to the number of batches.
+
+With probability $p$ independently of the input, use an oracle to
+give the index of a successful batch if one exists, defaulting to
+the first batch on failure. Otherwise use an empty plan. Conditional
+on the library and this coin, the selected index reveals at most
+the log of the number of batches on the active branch. Both the
+library and the coin are independent of $\Cc$. Data processing
+gives the matching upper bound on the information in the selected
+plan.
+\end{proof}
+
+\paragraph{Implications for learned policies.}
+An offline model with independent training data can still obtain
+information about a new code through its inference inputs. A small
+parameter count places no useful bound on this channel by itself.
+If the only input beyond the recovered inner description is an
+$o(B)$-bit message about the outer code and all other randomness is
+independent, data processing bounds the plan information by
+$o(B)$. Such a policy has the same first-order lower bound as
+preplanned search. A policy that reads the entire evolving basis
+can violate this information restriction. The oracle construction
+gives no efficient way to decide which batch to run.

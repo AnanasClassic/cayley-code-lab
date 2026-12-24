@@ -1,0 +1,105 @@
+\section{Structure near the middle bound}\label{sec:stability}
+The proof of the information inequality gives more than counting.
+For an ordered split, one cut of the coordinates separates the two
+records. It is natural to ask if a small collection of approximate
+partitions remains possible when the elements may interlace arbitrarily.
+
+\begin{lemma}[Near equality]\label{lem:neareq}
+With the hypotheses of Theorem~\ref{th:info}, assume
+$\Delta+I_0\le\log m+A$ for fixed $A\ge0$. There is an auxiliary
+variable $W$ specifying $J$ and a set $T=T(W)$ for which
+\[
+ I(Z;W)\le I_0,\qquad
+ \mathbb E\bigl[|X\setminus T|+|Y\cap T|\bigr]+I(X;Y\mid W)
+ \le C_{\epsilon,A}.
+\]
+\end{lemma}
+\begin{proof}
+Repeat the proof of Theorem~\ref{th:info} with the additive constant
+$A$ in~\eqref{eq:smallinfo}. Its only effect is to increase constants
+in~\eqref{eq:restrict}, \eqref{eq:sharing}, \eqref{eq:shareaux} and
+the subsequent bounds. In particular there are private predictions
+with $e=O_{\epsilon,A}(1)$. Use the resampled $X'$ and its prediction
+as in Lemma~\ref{lem:sharing}. The misassigned mass using $Q(B)$
+is at most $e$ in expectation by~\eqref{eq:error}. The expected
+disagreement between $Q(B)$ and the prediction at $X'$ is at most
+$e$, giving the result.
+\end{proof}
+
+\begin{theorem}[A small set of approximate partitions]\label{th:dictionary}
+Suppose $M$ distinct $t$-sets are given with one specified representation
+$Z=X\sqcup Y$ each. The two record families have sizes at most $a,b$.
+Assume $|X|,|Y|\ge\epsilon m$, $d=t/m\le1-\epsilon$ and
+\[
+ M\ge \kappa\,B\sqrt{ab}/\sqrt m
+\]
+for a fixed $\kappa>0$. Put $D=mM/B^2$. For any fixed $0<\xi<1$
+there is a collection of at most $C D$ pairs $(T,j)$, $T\subseteq[m]$,
+such that for at least $(1-\xi)M$ of the specified representations
+some pair satisfies
+\[
+ |X|=j,\qquad |X\setminus T|+|Y\cap T|\le C .
+\]
+Here $C$ depends only on $\epsilon,\kappa,\xi$. Conversely, for any
+constant bound on the misassigned mass, a collection describing this
+many representations needs $\Omega(D)$ pairs.
+\end{theorem}
+
+\begin{proof}
+Use a uniform random represented support. We have
+$I_0\le\log(ab/M)\le\log D-2\log\kappa$ and
+$\Delta+I_0\le\log m-2\log\kappa$. Take $W$ from
+Lemma~\ref{lem:neareq}. Require all pairs returned by $W$ to have
+$\epsilon m\le j\le t-\epsilon m$. Let $P$ be the joint law of
+$(Z,W)$, $Q$ the product of its marginals, and $r=P/Q$ on the support
+of $P$. Write $U=|X\setminus T|+|Y\cap T|$ and
+$V=\bigl||Z\cap T|-j\bigr|\le U$. The quantities are well-defined
+under $Q$ since $X,Y$ are fixed functions of $Z$.
+
+For any fixed output $(T,j)$, the sum of $e^{-V}$ over the whole
+$t$-layer is $O_\epsilon(B^2/m)$. Indeed multiply by the common
+Bernoulli$(d)$ probability $B^{-2}$ of each word. When both sides
+of the partition have size at least $\epsilon m/2$, two independent
+binomial point bounds and the geometric sum suffice, as in
+Lemma~\ref{lem:quota}. Otherwise $V\ge\epsilon m/2$ on the
+layer. We conclude that
+\[
+ \mathbb E_Q e^{-V}\le C/D,\qquad
+ \mathbb E_P \exp\{\log D-\log r-V\}\le C .
+\]
+The second inequality uses $P/r=Q$ on the support of $P$.
+Consequently
+$\mathbb E_P(\log D-\log r)_+\le C+\mathbb E_P V=O(1)$,
+using $x_+\le e^x$. As $\mathbb E_P\log r=I(Z;W)\le\log D+O(1)$,
+we also have $\mathbb E_P(\log r-\log D)_+=O(1)$.
+For a sufficiently large constant $K$, the event
+$U\le K$ and $r\le K D$ thus has $P$-probability at least $1-\xi/4$.
+It also satisfies $|X|=j$ almost surely under $P$.
+
+Except for a fraction at most $\xi/2$ of the supports, the conditional
+probability of this event with the correct $j$ is at least $1/2$.
+For any such support an independent draw from the marginal of $W$
+has probability at least $1/(2KD)$ of giving a qualifying pair,
+by the likelihood-ratio bound. Draw $\lceil 2KD\log(2/\xi)\rceil$
+such pairs independently. The expected uncovered fraction is at
+most $\xi$, which proves existence. The ceiling costs only a constant
+factor because $ab\ge M$ and the hypothesis imply $D\ge\kappa^2$.
+For the converse each pair accounts for $O(B^2/m)$ supports by
+the same estimate on $e^{-V}$, since $U$ is required to be bounded.
+\end{proof}
+
+\begin{corollary}\label{cor:dictionary}
+For a cover of a constant fraction of the full layer by two lists
+of total size $O_\epsilon(B)$, any fixed choice of one representation
+per covered support can, up to an arbitrarily small fixed exceptional
+fraction, be described in the sense of Theorem~\ref{th:dictionary}
+by $\Theta(\sqrt m)$ labelled partitions with bounded error.
+\end{corollary}
+\begin{proof}
+Remove the exponentially small fraction with one short record as
+in Theorem~\ref{th:frontier}, using a sufficiently small new density
+parameter. The hypotheses then hold with $M$ of order $B^2/\sqrt m$,
+and $D$ of order $\sqrt m$. The label includes the size of the first
+record. The assertion gives no lower bound on the number of unlabelled
+partitions required.
+\end{proof}

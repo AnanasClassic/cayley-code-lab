@@ -1,0 +1,63 @@
+\input{style}
+\renewcommand{\docname}{Stopping rules for low-weight search}
+\renewcommand{\docsection}{Binary linear codes}
+\hypersetup{pdftitle={Stopping rules for low-weight search in a fixed binary code}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\Ind}{\mathbf{1}}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace CODING THEORY AND SEQUENTIAL INFERENCE}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+Stopping rules for low-weight search\\in a fixed binary code}
+{Rank recovery, interrupted enumeration and the choice of coordinate projections}
+
+\noindent\textbf{Abstract.}
+Let $C$ be a fixed binary linear code and $V_D$ the span of its
+words of weight at most $D$. Suppose a search sees every particular
+short word with conditional probability at least $p_t$ in a fully
+executed round. We give an observable stopping rule for having
+recovered $V_D$, even when its dimension is unknown. Its multiplicity
+factor is one plus the observed rank gain since a pilot search.
+A unit-vector family attains the bound. A predictable discount
+allows a round to be interrupted for reasons correlated with its
+hits. For the minimum distance itself a separate confidence bound
+needs no multiplicity factor. We optimize the hit probability of
+two and three jointly randomized coordinate projections, and give
+an exact way to skip entire lists of redundant lifts in the span
+problem. In tests on 240 constructed kernels, coordinated
+projections reduced the mean time to determine the minimum up to a
+cutoff from 53.50 to 47.33 ms. The cutoffs were 6 to 12.
+We distinguish deterministic conclusions from randomized ones.
+
+\paragraph{Scope.}
+The input to a minimum-distance solver is a binary matrix $H$ and
+$C=\ker H$ with $\dim C>0$. Every nonzero word gives a verifiable
+upper bound on the distance $d(C)$. Here we also study
+$C=\operatorname{row}(H)$. A basis of its low-weight span
+can supply sparse parity checks even when the displayed matrix
+is dense. Its recovery does not give the distance of $\ker H$.
+Even for a single space, a basis selected only to span $V_D$ can
+miss a light word obtainable by summing basis elements.
+
+\paragraph{Relation to other work.}
+Randomized information sets and list matching are established ways
+to look for small words~\cite{stern,dkp}. A simple convergence
+argument puts a minimum support at favorable positions of a
+permutation~\cite{qdr}. Exact minimum-distance procedures can use
+several information sets and partial information sets~\cite{bz}.
+Our bounds below concern a specified fixed code. Only the search
+draws are random. We use the crossing inequality for nonnegative
+supermartingales~\cite{howard}. The unknown rank, mask-dependent
+interruptions and the finite optimization of small projection
+families are the focus of the analysis.
+
+\input{risk-rule}
+\input{risk-geometry}
+\input{risk-algorithm}
+\input{risk-data}
+\input{risk-greedy}
+\input{risk-refs}
+\end{document}

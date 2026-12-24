@@ -1,0 +1,20 @@
+{
+  "H8": {
+    "basis_entries": 248,
+    "block_size": 8,
+    "blocks": 62,
+    "equations": 15087,
+    "nullity": 1,
+    "rank": 991,
+    "relations": 141,
+    "variables": 992
+  },
+  "exclusions": {
+    "Gram bound": 1,
+    "block actions": 1,
+    "dual RM bound": 1,
+    "hull column orbits": 26,
+    "parity or interval": 12,
+    "projection": 16
+  }
+}

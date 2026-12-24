@@ -1,0 +1,230 @@
+\section{How many fixed orders suffice?}\label{sec:orders}
+Here the local group is a fixed connected list $C$ of length
+$N$ and rank $p$, repeated $B$ times. The $s=\floor{\sigma B}$
+global constraints and $L=\floor{\beta B}$ global positions
+are i.i.d.\ uniform vectors of $\V$. The physical positions are
+uniformly relabelled, independently of these vectors. Write
+$\alpha=\sigma+\beta$ and $h$ for binary entropy in bits.
+It suffices throughout this section to assume
+\begin{equation}\label{eq:union}
+0<\alpha<1-2^{-p},\qquad
+h(\alpha)+\alpha\lgm(2^p-1)+\alpha<p.
+\end{equation}
+The probability of failure of \eqref{eq:spread} or independence
+is exponentially small at any fixed $P\ge p$. Indeed the union
+bound for all nontrivial combinations of the $c$ vectors and
+all supports of size at most $c$ is
+\[
+  (2^c-1)2^{-pB}\sum_{j=0}^c\binom Bj(2^p-1)^j.
+\]
+It includes the zero vector. By continuity we can increase
+the support cutoff to $(\alpha+\varepsilon)B$ for some
+$\varepsilon>0$. No rank test is included in the sampling law.
+
+\paragraph{Rate and distance.}
+The rate tends to $(p-\sigma)/(N+\beta)$. These ensembles also
+have positive relative distance with high probability. For a
+nonzero input functional supported on $j$ local groups, the
+local cost is at least $j$. Its probability of annihilating the
+constraints is $2^{-s}$, independently of the $L$ uniform
+additional bits. A union bound for total cost at most $\delta B$
+gives
+\[
+ 2^{-c}
+ \left(\sum_{j=1}^{\floor{\delta B}}\binom Bj(2^p-1)^j\right)
+ \left(\sum_{\ell=0}^{\min(L,\floor{\delta B})}
+                          \binom L\ell\right).
+\]
+Its exponential rate is strictly negative for sufficiently
+small fixed $\delta>0$.
+
+\subsection{Rank saturation in one order}
+Assign each position a uniform clock in $[0,1]$ and process in
+increasing order. Let $A_x$ contain the positions of one copy
+of $C$ whose clocks are at most $x$. Define
+\begin{equation}\label{eq:saturation}
+ D(x)=p-\Exp\,\rk(A_x),\qquad D(x_*)=\sigma+\beta x_* .
+\end{equation}
+There is a unique $x_*\in(0,1)$. Indeed $D(0)=p$, $D(1)=0$
+and $D$ decreases strictly, with negative derivative inside
+the interval. Differentiating the finite product measure
+expresses the derivative of the expected rank as a sum of
+expected one-position rank increments. The empty configuration
+of the other positions alone gives a strictly positive term.
+
+Let $\cl(A)$ be all positions in $C$ lying in the span of $A$.
+Form the partition $J(A)$ by the matroid components of
+$\cl(A)$, and singleton positions outside this closure.
+It coarsens monotonically as $A$ grows. Using the closure is
+essential because a late column can belong to a short circuit
+even after the basis is complete.
+
+\begin{lemma}[Bounds at two clock levels]\label{lem:clock}
+With probability tending to one, simultaneously for
+$O(\log B)$ uniform orders, the retained partition on every
+group lies between
+$J(A_{x_-})$ and $J(A_{x_+})$ in refinement order,
+where $x_\pm=x_*\pm B^{-1/3}$. The orders need only have
+uniform marginals and be independent of the global vectors.
+\end{lemma}
+\begin{proof}
+At a cutoff $x$, let $U_x$ be the direct sum of the local
+prefix spans. Its codimension is a sum of $B$ independent
+bounded variables of mean $D(x)$. The number of available
+global vectors, including all of $S$, has mean
+$(\sigma+\beta x)B+O(1)$. At $x_-$ the codimension exceeds
+this count by $\Omega(B^{2/3})$ except with probability
+$\exp(-\Omega(B^{1/3}))$, by bounded-sum concentration.
+At $x_+$ the opposite difference has the same order.
+
+Conditional on the clocks, the global vectors are uniform
+modulo $U_x$. At $x_-$ they are independent in the quotient
+except with probability at most two to the negative dimension
+gap, by counting nontrivial combinations. At $x_+$ they span
+the quotient with the same bound, by counting annihilating
+linear functionals. These bounds allow the stated union over
+orders. For a uniformly random permutation one can supply the
+ordered clock values separately as uniform order statistics.
+
+Consequently all early local pivots up to $x_-$ are taken just
+as in the isolated local lists. The whole basis is complete
+by $x_+$. In a local group let $D_0$ denote the actual set of
+accepted local positions. The retained local circuits are
+precisely the fundamental circuits of $\cl(D_0)$ relative to
+$D_0$. Every member of that closure has a unique expansion in
+these pivots, and any retained circuit has to be entirely local
+by the spread condition. The rank cutoff retains all such
+circuits. Since
+$\cl(A_{x_-})\subseteq\cl(D_0)\subseteq\cl(A_{x_+})$,
+the claim follows.
+\end{proof}
+
+\subsection{Independent random orders}
+For a nontrivial bipartition $D$ of the $N$ labels, let
+$F_D$ be the event that no part of $J(A)$ meets both sides.
+At $x_*$ put
+\[
+  r=\max_D\Prb(F_D),\qquad
+  a_0=\#\{\text{distinct maximizing events }F_D\}.
+\]
+Events agreeing as collections of subsets $A$ are counted
+only once. Every event contains the empty prefix and excludes
+the full prefix. Hence $0<r<1$.
+
+\begin{theorem}[Independent orders]\label{th:poisson}
+With $t$ independent random orders satisfying
+$t=\log B/\log(1/r)+O(1)$, the number of incompletely
+recovered groups has total variation distance $o(1)$ from
+a Poisson random variable of mean $a_0 B r^t$. The assertion
+also holds in probability for the conditional law given
+the generated code and the hidden groups. Thus complete
+recovery has probability $\exp(-a_0 B r^t)+o(1)$.
+A diverging additive increase or decrease around this window
+gives limiting probability one or zero respectively.
+\end{theorem}
+\begin{proof}
+At the deterministic level $x_*$ the union fails on a
+particular group exactly when one common cut is intact in all
+orders. Inclusion-exclusion over the finitely many cuts gives
+failure probability $a_0 r^t+O(\rho^t)$ for some $\rho<r$.
+Distinct maximizing events intersect with strictly smaller
+probability since every subset has positive probability.
+Different groups in this ideal clock model are independent.
+A binomial variable with these parameters is within $o(1)$
+in total variation of the claimed Poisson law by the usual
+sum of squared success probabilities bound, followed by
+coupling the difference of the means.
+
+The expected difference between the two ideal failure counts
+at $x_-$ and $x_+$ is $o(1)$. Indeed a common cut lost between
+levels contributes at most
+$O(t B^{-1/3})(r+O(B^{-1/3}))^{t-1}$ per group, by the
+polynomial dependence of each cut probability on $x$.
+Sum over cuts and groups. By Lemma~\ref{lem:clock} the
+probability of any discrepancy in the counts is $o(1)$.
+The ideal counts use only clocks and fixed labelled local
+groups. The conditional coupling error converges to zero in
+probability by Markov's inequality. Finally use monotonicity
+in $t$ and arbitrarily large constant shifts.
+\end{proof}
+
+\subsection{Best preassigned orders for a single parity check}
+Suppose $N=p+1$, $p\ge2$, and the $N$ local columns form a
+single circuit. We call this the SPC case. The ideal
+partition connects all positions precisely when at least
+$p$ positions occur by the cutoff. Otherwise no edge appears.
+In this case
+\begin{equation}\label{eq:spc}
+ D(x)=p-Nx+x^N,\qquad
+ r=1-Nx_*^{N-1}+(N-1)x_*^N,\qquad a_0=1 .
+\end{equation}
+In particular $r\le D(x_*)\le\alpha$. Write $a=1-x_*$.
+A preassigned plan chooses $t$ permutations before seeing
+the code or the relabelling. The permutations may be arbitrarily
+dependent. We assess only what their retained circuits connect.
+
+\begin{theorem}[Optimal overlap]\label{th:overlap}
+Fix $t$ with $ta\le1$. For any preassigned plan, with
+probability tending to one the fraction of missed groups is
+at least $\gamma_t-o(1)$, where
+\begin{align}
+  \gamma_t&=\Prb(Y_1\ge2,\ldots,Y_t\ge2),\label{eq:gamma}\\
+  (Y_1,\ldots,Y_t,Y_0)&\sim
+                \operatorname{Multinomial}(N;a,\ldots,a,1-ta).
+ \nonumber
+\end{align}
+Equally spaced cyclic shifts of one order attain
+$\gamma_t+o(1)$. If $t_*=\floor{N/2}+1$ and $t_*a<1$, exactly
+$t_*$ preassigned passes are necessary and sufficient for
+complete recovery with probability tending to one.
+\end{theorem}
+\begin{proof}
+Condition on the plan. Call the last $\floor{an}$ positions
+of order $i$ late for $i$, where $n=NB+L$. Their membership
+vectors have a joint empirical law on $\{0,1\}^t$. A given
+block samples $N$ such vectors without replacement, within
+$O(N^2/n)$ in total variation of sampling them independently.
+The miss event requires at least two late positions in
+every order. Replacing the nominal cutoffs by the clock
+cutoffs in Lemma~\ref{lem:clock} affects only $o(B)$ groups
+with high probability by concentration of the cutoff indices.
+
+For independent draws, fix all draws except one. If any late
+count still needs two positions, this draw alone cannot
+ensure a miss. If no count needs another position, a miss
+is certain. If exactly one count needs one position, the
+conditional probability is its fixed marginal. If two or
+more counts each need one, a draw with disjoint late
+memberships makes this probability zero. Thus replacing one
+draw by the distribution supported on the unit vectors and
+zero, with unchanged marginals, can only decrease the
+probability. Such a law exists since $ta\le1$. Replace all
+draws in turn to obtain \eqref{eq:gamma}, up to the rounding
+of the marginals. Disjoint suffixes realize the bound.
+The fraction concentrates about its expectation since one
+transposition in the labelling changes at most two group
+indicators. Equivalently expose the random labels in sequence
+and couple any two choices by a transposition in the remainder.
+
+For $2t\le N$ the lower bound is positive because $a>0$.
+For $t=t_*$, use disjoint suffixes of length
+$\ceil{(a+\epsilon)n}$ with $t_*(a+\epsilon)<1$. All local
+pivots available outside such a suffix enter as in an isolated
+group whenever independent locally, by the early half of
+Lemma~\ref{lem:clock}. For every block at least one of the
+suffixes contains at most one of its positions, proving
+simultaneous recovery with high probability.
+\end{proof}
+
+\paragraph{Size of the separation.}
+For $\alpha=1/4$ and every fixed $p\ge2$,
+\eqref{eq:union} holds and $t_*a<1$. To check the second
+claim, evaluate $D(1-1/t_*)$ as
+$N/t_*-1+(1-1/t_*)^N>1/4$.
+This exceeds the right side of \eqref{eq:saturation}
+there. Thus for large fixed $p$ there is an arbitrarily large
+ratio of required pass counts. Two adaptive bases suffice by
+Theorem~\ref{th:two}. This statement takes $B$ to infinity for
+each $p$, and is confined to the specified evidence.
+For $t=2$ reversal of the first order is also optimal when
+$2a\le1$.

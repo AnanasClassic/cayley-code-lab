@@ -1,0 +1,87 @@
+\section{A lower bound that allows cancellation}
+A small complete-class library forces the entropy in each color to go almost entirely to one summand. We need a linear estimate for the cost of violating this requirement.
+
+\begin{lemma}[Stability of a split]\label{lem:stability}
+Let $X=Y+Z$ in $G$ and let $\min_a\Pr(X=a)\ge\tau>0$. Put
+\[
+ a=f(\E w(Y)),\quad b=f(\E w(Z)),\quad
+ g=a+b-\HH(X).
+\]
+Then $g\ge0$ and $\min(a,b)\le C_\tau g$.
+\end{lemma}
+\begin{proof}
+We have
+\[
+ \HH(X)\le \HH(Y,Z)\le \HH(Y)+\HH(Z)\le a+b.
+\]
+At equality the summands are independent, their laws maximize entropy at their means, and addition is injective on the product of their supports. If both entropies are positive and one mean is interior, one support is the entire group and injectivity is impossible. The endpoint of cost zero gives zero entropy. If both means are maximal, both supports are the same set of maximal-cost symbols. Two distinct such symbols can be interchanged, again contradicting injectivity.
+
+To make this quantitative, suppose $a\le b$ and $a$ tends to zero. Then $Y$ concentrates on some $y$ with probability $1-e$ where $e\to0$, and $a\ge\HH(Y)\ge h_2(e)$. The law of $Z$ is within total variation $e$ of the translate $X-y$ by the given coupling. Its entropy is at least $\HH(X)-C_\tau' e$ since entropy has bounded derivative on the simplex with probabilities at least $\tau/2$. Consequently $g\ge a-C_\tau'e\ge a/2$ once $a$ is small enough. If both $a,b$ are bounded away from zero, compactness and the equality analysis give the result. Interchange the summands when needed.
+\end{proof}
+
+Set $\beta_i=n_i/B$, and use the weighted average $\overline v=\sum_i\beta_i v_i$ and inner product $\langle u,v\rangle=\sum_i\beta_i u_i v_i$. Write $\|\cdot\|$ for the associated norm. For a real vector $x$ of local mean costs let
+\[
+ J_i=L+\lambda x_i,\qquad
+ \Delta(x)=\min_{s_i\in\{-1,1\}}|\langle s,J\rangle|,
+ \qquad
+ R_0=\sum_i\log(n_i+1).
+\]
+In this section $x$ is centered at $d$ in the sense $\overline x=d$, and each $x_i$ is in a fixed small closed interval about $d$ contained in $(0,M)$.
+
+\begin{lemma}[Reduction to signed sums]\label{lem:discrep}
+There are positive constants $c_1,C_1$ such that
+\begin{equation}
+ R(\mathbf n)\ge c_1 B\Delta(x)
+   -C_1 B\|x-d\mathbf 1\|^2-C_1R_0.
+ \label{eq:reduce}
+\end{equation}
+\end{lemma}
+\begin{proof}
+In color $i$ round $n_iP_{x_i}$ down except at zero, placing the entire remainder there. Choose a target of these empirical symbol laws $X_i$. Its cost is at most $dB$. Write $H_i=\HH(X_i)$ and $T=\lgm V(\mathbf n)/B$. Any representation in an optimal library defines empirical joint laws of the local triples with entropies bounded by $a_i=f(\E w(Y_i))$ and $b_i=f(\E w(Z_i))$ for the summands. Lemma~\ref{lem:round} gives
+\[
+  \overline a,\overline b\le T+C R_0/B,\qquad
+  0\le \overline g=\overline a+\overline b-\overline H
+        \le 2T-\overline H+2C R_0/B .
+\]
+The tangent bound and Taylor expansion of $f$, and continuity under the rounding above, give
+\begin{equation}
+ \sum_i\beta_i |J_i-H_i|
+       \le C\big(\|x-d\mathbf1\|^2+R_0/B\big)=:E .
+ \label{eq:loss}
+\end{equation}
+In all colors of size at least a fixed constant the rounded laws have uniformly positive probabilities. Smaller colors contribute $O(R_0/B)$ to any weighted sum of bounded quantities. Take $s_i=1$ if $a_i\ge b_i$ and $-1$ otherwise. By Lemma~\ref{lem:stability},
+\[
+ |s_i H_i-(a_i-b_i)|\le g_i+2\min(a_i,b_i).
+\]
+The weighted sum of the right side is at most $C\overline g+O(R_0/B)$. Also
+$|\overline a-\overline b|\le2T+2C R_0/B-\overline H$
+since $\overline a+\overline b\ge\overline H$.
+Putting these inequalities together, $\Delta(x)$ is at most a constant times $2T-F+E+O(R_0/B)$, using $\overline J=F$. Rearrangement gives \eqref{eq:reduce}.
+\end{proof}
+
+\subsection{Free part sizes}
+Let $N=2^m$. For each sign vector $s$ with $|\overline s|\le1/2$ put $v_s=s-\overline s\,\mathbf1$. These vectors have squared norm at least $3/4$. We include both $s$ and $-s$. Take $\eta=a/N^2$ for a sufficiently small fixed $a>0$. Among sign choices $\eps_s=\pm1$ maximize
+\[
+ \|H\|^2+2\sum_s\eps_s\,\frac{F\overline s}{\lambda\eta},
+ \qquad H=\sum_s\eps_s v_s .
+\]
+For each included sign vector, flipping $\eps_s$ cannot improve the objective. Expanding the change gives
+\[
+ \eps_s\left(\langle v_s,H\rangle+
+                   \frac{F\overline s}{\lambda\eta}\right)\ge\|v_s\|^2 .
+\]
+Now $x=d\mathbf1+\eta H$ has mean $d$, coordinate deviations at most $2a/N$, and squared deviation at most $a^2/N^2$. For included signs,
+$|\langle s,J\rangle|\ge3\lambda\eta/4$.
+Every remaining sign gives at least $F/2-\lambda a/N$. This is valid also when the first set of signs is empty. Choose $a$ small enough for \eqref{eq:reduce} to give a positive net term of order $B/N^2$. Jensen's inequality gives $R_0\le m\log(1+B/m)$. This proves the first lower bound.
+
+\subsection{Equal part sizes up to rounding}
+Suppose $m\ge2$ and let the first color be one of the smallest. Take
+\[
+ x_1=d+a,\qquad x_j=d-a\beta_1/(1-\beta_1)\quad(j>1).
+\]
+Here $1/(2m)\le\beta_1\le 1/m$, and the squared deviation is at most $2a^2/m$. For $t=\overline s$,
+\[
+ \langle s,J\rangle=Ft+
+      \lambda a\frac{\beta_1}{1-\beta_1}(s_1-t).
+\]
+If $\sum_i s_i=0$ then $|t|\le m/B$, so the absolute value is at least $\lambda a/(2m)-O(m/B)$. Otherwise $|t|\ge1/m-m/B$ and the perturbation is at most $4\lambda a/m$. Hence $\Delta(x)\ge c a/m-O(m/B)$ for sufficiently small $a$. Insert this in \eqref{eq:reduce} and decrease $a$ once more to absorb the quadratic term. The error $O(m)$ is absorbed by $O(R_0)$. For $m=1$ use the previous bound. This completes the lower bounds.

@@ -1,0 +1,80 @@
+\input{style}
+\renewcommand{\docname}{Local affine sets in minimum-weight search}
+\renewcommand{\docsection}{Binary linear codes}
+\hypersetup{pdftitle={Local affine sets and the cost of finding minimum-weight codewords}}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Cc}{\mathcal C}
+\newcommand{\Aa}{\mathcal A}
+\newcommand{\VV}{\mathcal V}
+\newcommand{\Ll}{\mathsf L}
+\newcommand{\Ph}{\mathsf P}
+\newcommand{\ZZ}{\mathsf Z}
+\newcommand{\lgt}{\log_2}
+\newcommand{\DD}{\mathsf D}
+\newcommand{\MI}{\mathrm I}
+\newcommand{\diff}{\,\mathrm d}
+\newcommand{\cost}{\mathsf E}
+\newcommand{\subexp}{2^{o(B)}}
+\newcommand{\rc}{c_\infty}
+\newcommand{\thalf}{\tfrac12}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace COMBINATORIAL OPTIMIZATION}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+Local affine sets and the cost of finding\\minimum-weight codewords}
+{Sharp trade-offs for random subcodes with small inner codes}
+
+\noindent\textbf{Abstract.}
+A binary linear code is given by a parity-check matrix. Consider a
+random subcode of a product of bounded-size binary linear codes. A
+round of search predicts the values of $K$ independent linear forms,
+where $K$ is the subcode dimension. Its predictions and forms are
+chosen independently of the random subcode, and the round may try
+$2^{o(n)}$ patterns. We characterize the best relative weight as a
+function of the exponential budget, and the exponent of the time to
+hit an actual minimum. The optimization has a fixed number of
+variables as the block count grows. The converse allows forms mixing
+all blocks, while products of local affine sets attain it on a
+typical fixed subcode. The small-budget endpoint depends only on
+the generalized Hamming weights of the inner codes. At the opposite
+endpoint an explicit binary family admits a strict exponent gain
+from predicting parities of two coordinates. A second construction
+retains the gain with distinct columns in the generator. We also
+quantify the information an adaptive choice of the whole search plan
+must reveal about the random subcode to beat the bound.
+
+\paragraph{Scope.}
+The results concern producing a word of a given weight or hitting
+a true minimum. They do not certify its minimality on a given
+input. We charge a polynomial amount per round in the constructions.
+Algorithms with exponentially many trials per measurement set, or
+with unrestricted dependence on the outer code, require separate
+analysis. An information bound below concerns the choice of
+predictions, not the size or training time of a neural network.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Best $w/n$ at $\log T=o(n)$ & $d/n$ & $\log T_{\rm hit}/n$ \\
+\midrule
+Physical coordinates & $0.2451807$ & $0.2143351$ & $0.0093378894$\\
+Arbitrary linear forms & $0.2451807$ & $0.2143351$ & $0.0093310718$\\
+\bottomrule
+\end{tabular}
+\caption{Illustrative family of Section~\ref{sec:gap}, before the
+optional extension. Limits are in probability and logs are binary.
+The small but strict difference in the last column settles a
+comparison between two search models. It is not a measured speedup.}
+\end{table}
+
+\input{le-model}
+\input{le-count}
+\input{le-achieve}
+\input{le-advice}
+\input{le-dual}
+\input{le-example}
+\input{le-context}
+\end{document}

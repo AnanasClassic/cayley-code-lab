@@ -1,0 +1,6356 @@
+[
+  {
+    "id": "matfit00000",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342291,
+    "n": 320,
+    "k": 91,
+    "r": 229,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "15fed204e90ebd3c03d7ec22d45587e737af5e998bc511817e240ed8e2df651f",
+    "rref_sha256": "21079389ba2e4263d7baee8b290f13242b6dd64da9365203888fa8bc2efc1fee",
+    "rref": "21079389ba2e4263d7baee8b290f13242b6dd64da9365203888fa8bc2efc1fee",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00001",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342292,
+    "n": 320,
+    "k": 127,
+    "r": 193,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "56a81374174a2785934a27849090445b94443891fcb10efa4bbbffe4fe1d0da8",
+    "rref_sha256": "5983e4305b254766df20729b060aed26b9ee61a2d5d4fcac7ce5d1e0324dc488",
+    "rref": "5983e4305b254766df20729b060aed26b9ee61a2d5d4fcac7ce5d1e0324dc488",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00002",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342293,
+    "n": 320,
+    "k": 154,
+    "r": 166,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "0a8a65ec4cf1f856ca1b8b72a66400a6fbf7f5cc7104040220d099b72d43a1bf",
+    "rref_sha256": "3b41517ed9b1d3a62384d2bd58a399227ec5e9dc5f1c692c866652e156b666e4",
+    "rref": "3b41517ed9b1d3a62384d2bd58a399227ec5e9dc5f1c692c866652e156b666e4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00003",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342294,
+    "n": 440,
+    "k": 125,
+    "r": 315,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "3135f289a617378e3503de68edf82b0c765039e54ab0fcf6f1e6c7c4fb8e7c41",
+    "rref_sha256": "43e00247bc658bbed9a265c860c853cf0f55e279d953966309b1622f4ab2aff8",
+    "rref": "43e00247bc658bbed9a265c860c853cf0f55e279d953966309b1622f4ab2aff8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00004",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342295,
+    "n": 440,
+    "k": 175,
+    "r": 265,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "ed7cfabc8e7a60d4f84a8d4d732451a021b84d2b92aaf4b76ede88a1b7b8eb22",
+    "rref_sha256": "c6a008e8e180a6b8939b445bbf5e40c39360dcc0145bcfda818dc300ec6ee221",
+    "rref": "c6a008e8e180a6b8939b445bbf5e40c39360dcc0145bcfda818dc300ec6ee221",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00005",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342296,
+    "n": 440,
+    "k": 211,
+    "r": 229,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "ec7a98161cf6bc0734e47ec2e470f7ce63b6cfe9ca729bbbb584aca4196d909f",
+    "rref_sha256": "a41680686fca557ef1707cdff93702bc48ba2a0d3244d5638a625aef3619d6ab",
+    "rref": "a41680686fca557ef1707cdff93702bc48ba2a0d3244d5638a625aef3619d6ab",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00006",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342297,
+    "n": 556,
+    "k": 158,
+    "r": 398,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "19a0cc99351f15bb42bd6834fa845a7d3a0de34c5d9c1a10da8febdcb5745147",
+    "rref_sha256": "7e9db3298b5f773f0b70193e24b7ed6f52582ed6deb4649136436c7022a7c159",
+    "rref": "7e9db3298b5f773f0b70193e24b7ed6f52582ed6deb4649136436c7022a7c159",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00007",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342298,
+    "n": 556,
+    "k": 221,
+    "r": 335,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "41445e1cbc82487e5d8a16e4aa59907dfe708b5c8545d9af04f80e6f123db4e7",
+    "rref_sha256": "75667beabe264e10adf4e18fb45bc25333385380b979d5b77c7bcccdf6a9c399",
+    "rref": "75667beabe264e10adf4e18fb45bc25333385380b979d5b77c7bcccdf6a9c399",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit00008",
+    "stage": "matfit",
+    "family": "parity4",
+    "seed": 159342299,
+    "n": 556,
+    "k": 267,
+    "r": 289,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "258c0717b087c73bac031579fce5ace00cf62ac15fd3fd7c2f531a8735596a6b",
+    "rref_sha256": "a1733a92ddc38e82fe6a0e5b70f7a27ce6668fa575000ad8f1be029cc3ecb369",
+    "rref": "a1733a92ddc38e82fe6a0e5b70f7a27ce6668fa575000ad8f1be029cc3ecb369",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01000",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343291,
+    "n": 300,
+    "k": 91,
+    "r": 209,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "a686cc0d07a8b77cbf58ca266609c0f06c6cc1d8ed9e4be5beadffa0ad3a741b",
+    "rref_sha256": "4049818ab3ee99fbfd9393b2d811a8e0e4bd01929c116383528767f78d725297",
+    "rref": "4049818ab3ee99fbfd9393b2d811a8e0e4bd01929c116383528767f78d725297",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01001",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343292,
+    "n": 300,
+    "k": 127,
+    "r": 173,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "dace976489c9b87bb1597899be8e704f2dc090d0aee3ebb0b9af7bf49c5a5e07",
+    "rref_sha256": "1f588b6fc0e0952841f9fd3cf265c5f51099c0cc8ce5f548fa95c51013f85a82",
+    "rref": "1f588b6fc0e0952841f9fd3cf265c5f51099c0cc8ce5f548fa95c51013f85a82",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01002",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343293,
+    "n": 300,
+    "k": 154,
+    "r": 146,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "b970999838dd000d8be9a7572e44d35071bda27dc16c861a2fe1bb93c9b6e8b9",
+    "rref_sha256": "5a23d3d2b1ee1a0964864b224f336eeb2942ca194cc129c31001cc373e949027",
+    "rref": "5a23d3d2b1ee1a0964864b224f336eeb2942ca194cc129c31001cc373e949027",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01003",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343294,
+    "n": 410,
+    "k": 125,
+    "r": 285,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "a67848c12ef5afe9efe7bb51d50541a5a764be6509092b943bf086328509d292",
+    "rref_sha256": "7134876fd5e4627574e1eaba3fd8227c023d4983d244d0d258ee274c58c93242",
+    "rref": "7134876fd5e4627574e1eaba3fd8227c023d4983d244d0d258ee274c58c93242",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01004",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343295,
+    "n": 410,
+    "k": 174,
+    "r": 236,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "018f24164091287183b9605f3aed1f050a2b1c69f2ae32f415e7df7d04622b16",
+    "rref_sha256": "2f091df3a7ec2f9dab95d22bd28455fdcfe80e68007de7479abb3bddf8d1d2ac",
+    "rref": "2f091df3a7ec2f9dab95d22bd28455fdcfe80e68007de7479abb3bddf8d1d2ac",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01005",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343296,
+    "n": 410,
+    "k": 210,
+    "r": 200,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "3c3856394845f9d6977faca35b80c30590baf3ba0f08958ed09e1aa1b3a2544d",
+    "rref_sha256": "19619b3d12ac8354632f78447215975aefa5a8673dedd5babfae1204c0fb21ad",
+    "rref": "19619b3d12ac8354632f78447215975aefa5a8673dedd5babfae1204c0fb21ad",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01006",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343297,
+    "n": 520,
+    "k": 158,
+    "r": 362,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "1f7167f5031cbf1dbd538b28370196eb423831de98c006ab1d4938c36d5a37dd",
+    "rref_sha256": "94a138f56985218bbe74df5e0d36af5d55d44eb8c80ab23c0d9116362291b5d6",
+    "rref": "94a138f56985218bbe74df5e0d36af5d55d44eb8c80ab23c0d9116362291b5d6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01007",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343298,
+    "n": 520,
+    "k": 220,
+    "r": 300,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "f63f18e98cebb4e49856996b08aeef938e8059379050f0334eb712b7aef98649",
+    "rref_sha256": "5da040c5ac5a198eba20191c068dfa46be74cc319e723a630effff3bf3ab6f97",
+    "rref": "5da040c5ac5a198eba20191c068dfa46be74cc319e723a630effff3bf3ab6f97",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit01008",
+    "stage": "matfit",
+    "family": "parity5",
+    "seed": 159343299,
+    "n": 520,
+    "k": 266,
+    "r": 254,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            15
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "0e2f7b9451b874be07c8a931792c9369c6d265d522fa5a3a2cdf0896fe359795",
+    "rref_sha256": "a290632cc9670f5e0fa2d3e0b5b83be17fe5df4446442b215b5b7c3648f36389",
+    "rref": "a290632cc9670f5e0fa2d3e0b5b83be17fe5df4446442b215b5b7c3648f36389",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02000",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344291,
+    "n": 288,
+    "k": 91,
+    "r": 197,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "cb55c782eff4176ac828214b81af66173f04f1aa1d8c9b238db9df28f277f881",
+    "rref_sha256": "eba2b586356ed0091f53c4ff73af257ea206bde644ade6961f06236e71a8f108",
+    "rref": "eba2b586356ed0091f53c4ff73af257ea206bde644ade6961f06236e71a8f108",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02001",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344292,
+    "n": 288,
+    "k": 127,
+    "r": 161,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "6fed99e77f5462b365a03f4492b1cf9208a56e51bdf57bbf629a900da19356b8",
+    "rref_sha256": "83ccbcd3657f4fb2c27514377911633d40d4b16038e17b6739bb707c698cf7fe",
+    "rref": "83ccbcd3657f4fb2c27514377911633d40d4b16038e17b6739bb707c698cf7fe",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02002",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344293,
+    "n": 288,
+    "k": 154,
+    "r": 134,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "101db88569a15a0df003bf22772a87ebe91d3ee51690f2e58f43d3c3abfe742f",
+    "rref_sha256": "cf92173346dfdd8216d2a1cbabcddeb15f6606704259c3c8705c36958681475a",
+    "rref": "cf92173346dfdd8216d2a1cbabcddeb15f6606704259c3c8705c36958681475a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02003",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344294,
+    "n": 396,
+    "k": 125,
+    "r": 271,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "e323d3720ffbdfecf4d0d2121d8e7363aa79659aaaa57700d9fe46d7d7893fca",
+    "rref_sha256": "5d57ec55a89d0c93d47832d85de807efe47a67e68fc67c387a3920229b2b234a",
+    "rref": "5d57ec55a89d0c93d47832d85de807efe47a67e68fc67c387a3920229b2b234a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02004",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344295,
+    "n": 396,
+    "k": 175,
+    "r": 221,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "f60b068a134845b3d6f163b66eaaa4e0dc386a205a8850d99ed4cd7f5f2e5794",
+    "rref_sha256": "4f4601dac76fb4dc7ca5269a3926ed06cd308591f2c2696b146acbf906ed18a8",
+    "rref": "4f4601dac76fb4dc7ca5269a3926ed06cd308591f2c2696b146acbf906ed18a8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02005",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344296,
+    "n": 396,
+    "k": 211,
+    "r": 185,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "b66a4313789622e026a0b121b4752bb00581039e35473fa4f042951fb2c82a45",
+    "rref_sha256": "69744293b0c4cc06fa6c0265426fa29bce1405b106ae09bf8643f7d3c10229a3",
+    "rref": "69744293b0c4cc06fa6c0265426fa29bce1405b106ae09bf8643f7d3c10229a3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02006",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344297,
+    "n": 498,
+    "k": 158,
+    "r": 340,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "0e1f31ec70bb0c3d42fb0d67a15c3915ca2166278f683e9221a9a273cafc23b6",
+    "rref_sha256": "2aec545044cfe98098006c06c04d21b29c36b7604b2bed8a5c8b79710d185616",
+    "rref": "2aec545044cfe98098006c06c04d21b29c36b7604b2bed8a5c8b79710d185616",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02007",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344298,
+    "n": 498,
+    "k": 220,
+    "r": 278,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "312c5e662cd820a34c7b791e3660cc7572203ac445f224b91fe5f5520d8390b3",
+    "rref_sha256": "85f4e18076cb683fadf2a76ada1dde141b0bf82ddd198d5598b81f7c9e64ad3a",
+    "rref": "85f4e18076cb683fadf2a76ada1dde141b0bf82ddd198d5598b81f7c9e64ad3a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit02008",
+    "stage": "matfit",
+    "family": "parity6",
+    "seed": 159344299,
+    "n": 498,
+    "k": 266,
+    "r": 232,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "e469b80db5e52ac6247ecd7984107871d691f6bceb2d64a85feaef4031221392",
+    "rref_sha256": "ed1f20060dbdca8256f67ba0446731888c540d7707594ce9d8dd26cc55f2de49",
+    "rref": "ed1f20060dbdca8256f67ba0446731888c540d7707594ce9d8dd26cc55f2de49",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03000",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345291,
+    "n": 420,
+    "k": 91,
+    "r": 329,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "bc39ba99e9a962f0bcf9b4465dd5a8ddcba9ce7f382ea71325c1d08b2ae98896",
+    "rref_sha256": "9ca868e053699addaa590773ba2efd9249a034efa9ced3c690b9b449a847baf1",
+    "rref": "9ca868e053699addaa590773ba2efd9249a034efa9ced3c690b9b449a847baf1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03001",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345292,
+    "n": 420,
+    "k": 127,
+    "r": 293,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "81ed3e43f36ec87c399a359ed9d916a3d825c79dcdf2b6eb76fb51a412713d5b",
+    "rref_sha256": "861ab9b5a2b5f78caa127964db8542bb8a7288044a39e86407f1ca889d64b84f",
+    "rref": "861ab9b5a2b5f78caa127964db8542bb8a7288044a39e86407f1ca889d64b84f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03002",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345293,
+    "n": 420,
+    "k": 154,
+    "r": 266,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "73530d9f2cc890c2112978657a4da808d62b4a86e17a57a58ce317900d4dc91f",
+    "rref_sha256": "11fb4b5b8f0cd8bf3881b27f76b33d3712c4aaa15893a1fdee1d30f08112d8c0",
+    "rref": "11fb4b5b8f0cd8bf3881b27f76b33d3712c4aaa15893a1fdee1d30f08112d8c0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03003",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345294,
+    "n": 574,
+    "k": 125,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "7b736d4823530ee3375e65ae1fabcf1ab4aaece9668096c9d70de277910eb5fd",
+    "rref_sha256": "64ddfd7b9a9c65ab7ef2241658b7575176423b52ae6df90361db17d6d30bbae9",
+    "rref": "64ddfd7b9a9c65ab7ef2241658b7575176423b52ae6df90361db17d6d30bbae9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03004",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345295,
+    "n": 574,
+    "k": 174,
+    "r": 400,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "a048d4bdacebfc56a13df44cfaf02feb57d65d1d13feca33aadf09f184a22ed2",
+    "rref_sha256": "9c77ca27c03b33781004f606bdeb7444a5e61a827d5affa27630497e6f54f779",
+    "rref": "9c77ca27c03b33781004f606bdeb7444a5e61a827d5affa27630497e6f54f779",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03005",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345296,
+    "n": 574,
+    "k": 210,
+    "r": 364,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "d723daa7a15d610ba626df07221f5406bfe377876926f22893f524bb1587e381",
+    "rref_sha256": "cbc05f4bbfd6e00384c595306d7e5fb1b63cd3baf11d6fbe78fafa377332c3c1",
+    "rref": "cbc05f4bbfd6e00384c595306d7e5fb1b63cd3baf11d6fbe78fafa377332c3c1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03006",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345297,
+    "n": 728,
+    "k": 158,
+    "r": 570,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "86a4fb073dcc017d6f071829baf356044db0fff54247bdc3938c1ca710db84d0",
+    "rref_sha256": "53ca04b98aa099958c8da4a1dbffc8a50c912fa13e5ad55b8036d3702ef643a3",
+    "rref": "53ca04b98aa099958c8da4a1dbffc8a50c912fa13e5ad55b8036d3702ef643a3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03007",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345298,
+    "n": 728,
+    "k": 220,
+    "r": 508,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "0d32c7b14791e68578d52cbe72c7380177515b8d92c2ddb0d45f95194930ee92",
+    "rref_sha256": "14bc455b92fecff7608f947d159696fada165e35cbb1651283d0ae61edf7d951",
+    "rref": "14bc455b92fecff7608f947d159696fada165e35cbb1651283d0ae61edf7d951",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit03008",
+    "stage": "matfit",
+    "family": "H7",
+    "seed": 159345299,
+    "n": 728,
+    "k": 266,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "98bfe4262e80aa056e2d19131950d1c46246fe68a0ec0af1f74c5631c7efe048",
+    "rref_sha256": "53bc76d8e917690bd1cfea197f2eec1d24768a95155a7053297d47ddd871a044",
+    "rref": "53bc76d8e917690bd1cfea197f2eec1d24768a95155a7053297d47ddd871a044",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04000",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346291,
+    "n": 480,
+    "k": 91,
+    "r": 389,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "28f1c5105f8fa86548a4ea4fbbdd151c0d6e12a393d820fbfb2ff125bf4f33cb",
+    "rref_sha256": "73d7a1c701988662793a1608ed964869692c62842cca52dbd9b384f38c6b5222",
+    "rref": "73d7a1c701988662793a1608ed964869692c62842cca52dbd9b384f38c6b5222",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04001",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346292,
+    "n": 480,
+    "k": 127,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "b85d620d26518f63f8dce212e683ec38cbad78fd8a7d0f3f009eb5b2f1451d1d",
+    "rref_sha256": "e6e2310e032c018f66c8a41b07ebe98b17679ae6142343a1d0acfc84a2527732",
+    "rref": "e6e2310e032c018f66c8a41b07ebe98b17679ae6142343a1d0acfc84a2527732",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04002",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346293,
+    "n": 480,
+    "k": 154,
+    "r": 326,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          60
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "df0e911fb75c425eb70aed14d77f67e8f52faa230e38892a9776fcb011062486",
+    "rref_sha256": "ed82379c2a99acd3cb9e3688a8ecf2655207bf16cda8fd46de11b6eee02b8ce0",
+    "rref": "ed82379c2a99acd3cb9e3688a8ecf2655207bf16cda8fd46de11b6eee02b8ce0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04003",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346294,
+    "n": 656,
+    "k": 125,
+    "r": 531,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "517a53eb7aaf94b9be85afb8c8cd7245155c45fe3c82b6c9724bb3b9152602a3",
+    "rref_sha256": "99e8a7842e3a8efa401ee9b559eab23a5f82f78cad14c88f1005dd881b92d3ad",
+    "rref": "99e8a7842e3a8efa401ee9b559eab23a5f82f78cad14c88f1005dd881b92d3ad",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04004",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346295,
+    "n": 656,
+    "k": 174,
+    "r": 482,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "18a5fdd04971495e0836f0dd4d527db9d8f5dfa9f6377fa8bc8097a6740488d4",
+    "rref_sha256": "72ac6efe30a442206c79dc96e86833647a7af58f597d10e3c3de159bd6baee37",
+    "rref": "72ac6efe30a442206c79dc96e86833647a7af58f597d10e3c3de159bd6baee37",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04005",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346296,
+    "n": 656,
+    "k": 210,
+    "r": 446,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          82
+        ]
+      ],
+      "M": 328,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "7a51f352412319e993b5d28ebfa4421622f7f4ebed88931ace430158316e09c6",
+    "rref_sha256": "70a1d0e3d0b16ec6d3d10715359150bb131b78f3c447374b7ecfd363902b4a77",
+    "rref": "70a1d0e3d0b16ec6d3d10715359150bb131b78f3c447374b7ecfd363902b4a77",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04006",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346297,
+    "n": 832,
+    "k": 158,
+    "r": 674,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "3e3000f0d73e2597292c3c9c105b1b6740c5289d08ebad20db8ec3b297de3509",
+    "rref_sha256": "7631bc7cbd440073630fc5f0539d08e104347423564a6ffb73279b2e2eaf20b3",
+    "rref": "7631bc7cbd440073630fc5f0539d08e104347423564a6ffb73279b2e2eaf20b3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04007",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346298,
+    "n": 832,
+    "k": 220,
+    "r": 612,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "c53161d6fda2032acedf0af8fe5a825ad04cb02b8737747c471704f713150447",
+    "rref_sha256": "68b13e1fa78d8e5140a428883082d2e5450dacf7f908caa46b9601e18360a05e",
+    "rref": "68b13e1fa78d8e5140a428883082d2e5450dacf7f908caa46b9601e18360a05e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit04008",
+    "stage": "matfit",
+    "family": "H8",
+    "seed": 159346299,
+    "n": 832,
+    "k": 266,
+    "r": 566,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          104
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "c880e22694f51f120702b8263da063dcdeecdd02ba590d28f59319d5adf5fcf4",
+    "rref_sha256": "0da105d29c2adc3061c8f8e59977378eb015f1a76692d947aef3197493ff22b6",
+    "rref": "0da105d29c2adc3061c8f8e59977378eb015f1a76692d947aef3197493ff22b6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05000",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347291,
+    "n": 480,
+    "k": 91,
+    "r": 389,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "6e81f12a8ee3371fda0acb2eb1cd6f05c844be380c8aefda959356723abffef4",
+    "rref_sha256": "d9fc32ad5cc24adb4dd6220344b8bc3e12e658cf5a60d206a8de9751361f9c45",
+    "rref": "d9fc32ad5cc24adb4dd6220344b8bc3e12e658cf5a60d206a8de9751361f9c45",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05001",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347292,
+    "n": 480,
+    "k": 127,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "e683f0def9e8e0a1dc3bcfb75ff390e96c9f403fe1cf0329e60da187a7b4d517",
+    "rref_sha256": "2b7c53c8443318dab837729c86646bf4e21b884a34e03aff0db18eeeb9bbb4ed",
+    "rref": "2b7c53c8443318dab837729c86646bf4e21b884a34e03aff0db18eeeb9bbb4ed",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05002",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347293,
+    "n": 480,
+    "k": 154,
+    "r": 326,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "f7fa33954bacb80a1af6f6d60d177741018b8e5f2a15ff9c830a4e94b3e39ac3",
+    "rref_sha256": "8426cb1d44da3aa50eaff1a24e0c057dea3d3a942a47d7512fa0d4673beca5bc",
+    "rref": "8426cb1d44da3aa50eaff1a24e0c057dea3d3a942a47d7512fa0d4673beca5bc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05003",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347294,
+    "n": 660,
+    "k": 125,
+    "r": 535,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "4bc3472359684a49817e7cfbf116c0cf814f9f7db8e682ebecd5606a26e1900f",
+    "rref_sha256": "bcbb238942a3ab0cf7c782c274f70fd68a88f4a60f8bcf255110e835e869f7a6",
+    "rref": "bcbb238942a3ab0cf7c782c274f70fd68a88f4a60f8bcf255110e835e869f7a6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05004",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347295,
+    "n": 660,
+    "k": 175,
+    "r": 485,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "bf2aae82c99231d363c37932f2b19f7ead60fa6eaf906cf31d727082161528ca",
+    "rref_sha256": "136e41993d44ba841c4d792afc72e8c88efb23e8952904fc66c8b40ce5654f3e",
+    "rref": "136e41993d44ba841c4d792afc72e8c88efb23e8952904fc66c8b40ce5654f3e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05005",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347296,
+    "n": 660,
+    "k": 211,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "0623eb870036ff242e80d752f65bd08b51d5556540d725bf28ebf705684f85e7",
+    "rref_sha256": "a66cc048d9242f1948e874bfb2baafbd5d29ea08e0e8d9c8f49b6723d8cdf293",
+    "rref": "a66cc048d9242f1948e874bfb2baafbd5d29ea08e0e8d9c8f49b6723d8cdf293",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05006",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347297,
+    "n": 834,
+    "k": 158,
+    "r": 676,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "d32ecdc8b281ef116df3c65fe5657a0a2a11becb19f52c0e47f072cdd7f9e3a8",
+    "rref_sha256": "9689ff7bae1b62e95f9ed96362d59eda4000e50d9f14e8d6fd05bed5112cdd56",
+    "rref": "9689ff7bae1b62e95f9ed96362d59eda4000e50d9f14e8d6fd05bed5112cdd56",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05007",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347298,
+    "n": 834,
+    "k": 221,
+    "r": 613,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "e1f90b57d2b80b71d12eab55576ea787637c9ba14a53f8020c9f1e050021bf11",
+    "rref_sha256": "0c2d904ba5dea42f7bc4b7233d121f5216b4ad962016d0e5ceba81c78030f39f",
+    "rref": "0c2d904ba5dea42f7bc4b7233d121f5216b4ad962016d0e5ceba81c78030f39f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit05008",
+    "stage": "matfit",
+    "family": "short6",
+    "seed": 159347299,
+    "n": 834,
+    "k": 267,
+    "r": 567,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "ba08462f0f5cd68d4171a0fbf755b2323ff847b6bee820400d7e7eed4e19b576",
+    "rref_sha256": "0f4d94347195d3ff40acc16702037d2d886e57094312d7ad7122477df02a4d1e",
+    "rref": "0f4d94347195d3ff40acc16702037d2d886e57094312d7ad7122477df02a4d1e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06000",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348291,
+    "n": 400,
+    "k": 91,
+    "r": 309,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "2fb7ef05864ec999a28c5aa082b19b6126744761a526d6b2628473f49225e116",
+    "rref_sha256": "aa792d47b1f3828ed48bbfdfe990cea801969cad30a64a3f3096501ed4cafde9",
+    "rref": "aa792d47b1f3828ed48bbfdfe990cea801969cad30a64a3f3096501ed4cafde9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06001",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348292,
+    "n": 400,
+    "k": 127,
+    "r": 273,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "e757e5d8e302f06133b76685cb00d0672ba4ff48e0fa95b16cb1817379a7148b",
+    "rref_sha256": "e48f5c664def537dc0a0e9e700f9e29034be685649781ce0d26c860f67e3a493",
+    "rref": "e48f5c664def537dc0a0e9e700f9e29034be685649781ce0d26c860f67e3a493",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06002",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348293,
+    "n": 400,
+    "k": 154,
+    "r": 246,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          80
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "82316cde95a859afd70fdbd20babd938bd99aa6edb8dde8226727fcb19c21e42",
+    "rref_sha256": "243642aeec26111d39c0e1beddf4d9d579133b22fc87db4c333f3e48629e61d8",
+    "rref": "243642aeec26111d39c0e1beddf4d9d579133b22fc87db4c333f3e48629e61d8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06003",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348294,
+    "n": 550,
+    "k": 125,
+    "r": 425,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "5593e6705c1e8bd34ca7ff041ac22ca98272d9c617ed60a22908a4e914d07dbe",
+    "rref_sha256": "8082debd354b202e1a6c042562b0e569130e77b90108ca2ec5e5f391d12c799e",
+    "rref": "8082debd354b202e1a6c042562b0e569130e77b90108ca2ec5e5f391d12c799e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06004",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348295,
+    "n": 550,
+    "k": 175,
+    "r": 375,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "083da4975a1fce5801eeccaf5ca3b9d0d451ba3196d8ef529807dc26e12509d9",
+    "rref_sha256": "c8fd572f300dcfaaa1fd212e943f06446c64268c10c54c85f3609a0f981cfdc8",
+    "rref": "c8fd572f300dcfaaa1fd212e943f06446c64268c10c54c85f3609a0f981cfdc8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06005",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348296,
+    "n": 550,
+    "k": 211,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          110
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "d8cc94d2a047dd123b9b7630a8d34afbbd5fd4fa0a3ac0f346ae52c69fe7bc0d",
+    "rref_sha256": "8e5950d96e05561ee581611019ded506a6b3ab4ef3cdc21c8e9a4b0277fda60f",
+    "rref": "8e5950d96e05561ee581611019ded506a6b3ab4ef3cdc21c8e9a4b0277fda60f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06006",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348297,
+    "n": 695,
+    "k": 158,
+    "r": 537,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "6c1bf88a1f5ddeaf24bfb680b49f97c71552b398607666451f20607c8fda3e3e",
+    "rref_sha256": "eb304c20f14ea8fb45d66bbca20ba9258145942e35783895d263ab6fc10e8769",
+    "rref": "eb304c20f14ea8fb45d66bbca20ba9258145942e35783895d263ab6fc10e8769",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06007",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348298,
+    "n": 695,
+    "k": 221,
+    "r": 474,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "e1e98ee24cecd71f3e2340347fe16ae11de8401f1665be6de8bfc6d9ea37f5c3",
+    "rref_sha256": "e4ed4ae8aff24bf868e588b9b2926e8afa8cfaf7624d5407dcdac4b3a0f79f16",
+    "rref": "e4ed4ae8aff24bf868e588b9b2926e8afa8cfaf7624d5407dcdac4b3a0f79f16",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit06008",
+    "stage": "matfit",
+    "family": "two-triangles",
+    "seed": 159348299,
+    "n": 695,
+    "k": 267,
+    "r": 428,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          139
+        ]
+      ],
+      "M": 417,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "7ff699c11ffe90a68ba14c00c5a89d45b5531ccfa8fe4a89e966bc9a3f0068c7",
+    "rref_sha256": "94f3e5b3b08dd7307f916f6c8063b4831fd63f986ca0aa0a7fd5aee60a7f968b",
+    "rref": "94f3e5b3b08dd7307f916f6c8063b4831fd63f986ca0aa0a7fd5aee60a7f968b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07000",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349291,
+    "n": 480,
+    "k": 91,
+    "r": 389,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "96935e32cf54bfafbf2c2e02a6791fe4ee79ec9280f12e9ad6d2aaeddbb4201d",
+    "rref_sha256": "1da900471e2e3514b1a8374a0552fb00ebdc5e9a47d1854cd740e7cc3e50ab3d",
+    "rref": "1da900471e2e3514b1a8374a0552fb00ebdc5e9a47d1854cd740e7cc3e50ab3d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07001",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349292,
+    "n": 480,
+    "k": 127,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "cabb7ae697b4ce70118a847031beb859eb1ac7e238b072e5823351de1688b464",
+    "rref_sha256": "c803d5cbf00b94fdb999bf0d353d854414bc4a482839688a2c0d40efaf28dc37",
+    "rref": "c803d5cbf00b94fdb999bf0d353d854414bc4a482839688a2c0d40efaf28dc37",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07002",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349293,
+    "n": 480,
+    "k": 154,
+    "r": 326,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "77f4bdc79b433fa2589403b4f30cda25148e76cdad061580b93d53b6da945a6a",
+    "rref_sha256": "ac520567b48a8f67c2294aacff8b91998b1a8690f4dd43a21e7fd26f9485c1ab",
+    "rref": "ac520567b48a8f67c2294aacff8b91998b1a8690f4dd43a21e7fd26f9485c1ab",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07003",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349294,
+    "n": 660,
+    "k": 125,
+    "r": 535,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "e5a9906e2763df224b0a898d9760ebfa938de99705e2572de6aaca643ee79c9b",
+    "rref_sha256": "9b5b783fcb78e7219a66eaaa8a9032e7674b74914b9b4a6fec7ccf5428b9af54",
+    "rref": "9b5b783fcb78e7219a66eaaa8a9032e7674b74914b9b4a6fec7ccf5428b9af54",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07004",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349295,
+    "n": 660,
+    "k": 175,
+    "r": 485,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "a385c347ddff3d918eab1fb42293b26c34355dcedbe2a584c17724e35c03fc44",
+    "rref_sha256": "52ac2132d3792f425815efd923f0799c2b248d74069ad2180cbf21d9f80a7064",
+    "rref": "52ac2132d3792f425815efd923f0799c2b248d74069ad2180cbf21d9f80a7064",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07005",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349296,
+    "n": 660,
+    "k": 211,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "389e53637f2fff870a96ec5c1b062bdf19f865d5698a194346d6930b70cd0b5f",
+    "rref_sha256": "d9d16cc47189d126a864814e2f7ba0660ff4f1dd3d36231f4efda4724410c321",
+    "rref": "d9d16cc47189d126a864814e2f7ba0660ff4f1dd3d36231f4efda4724410c321",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07006",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349297,
+    "n": 830,
+    "k": 158,
+    "r": 672,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "c605d7f853f457612c2050f61a2744b0da6ae93832da5359a8f6c558452d3433",
+    "rref_sha256": "96bf45906ad0eac4dcc89ffcd3e71a93af5f96e63675d10e56b04f9c63292c70",
+    "rref": "96bf45906ad0eac4dcc89ffcd3e71a93af5f96e63675d10e56b04f9c63292c70",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07007",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349298,
+    "n": 830,
+    "k": 220,
+    "r": 610,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "5d04028f867975cb71921364bafc41420cfa7041fd49da25d92f95b05a942a63",
+    "rref_sha256": "983d2e17cdf7a2f4bf57927cf8ba20602ceb574c69b659c5e9901eb7281e5de2",
+    "rref": "983d2e17cdf7a2f4bf57927cf8ba20602ceb574c69b659c5e9901eb7281e5de2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit07008",
+    "stage": "matfit",
+    "family": "ring5",
+    "seed": 159349299,
+    "n": 830,
+    "k": 266,
+    "r": 564,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "078016428f8f66ed0e730f2bb69f854bb24c8a42b4547b0c5c1c4e84b8bc1a61",
+    "rref_sha256": "0da07b7a3083e7ed46cca17432ac273e582d6fcc8815ec5e7f70661d20718fdd",
+    "rref": "0da07b7a3083e7ed46cca17432ac273e582d6fcc8815ec5e7f70661d20718fdd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08000",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350291,
+    "n": 432,
+    "k": 91,
+    "r": 341,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "084dff2e4d6d567f26d0acfe5fdc5111d3f3630a169471b10ff02c8b1dfd6328",
+    "rref_sha256": "078fbea632e2aee29d2b8222ab7e714c29a1c1ecc7dc5e2ba15525e982e76900",
+    "rref": "078fbea632e2aee29d2b8222ab7e714c29a1c1ecc7dc5e2ba15525e982e76900",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08001",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350292,
+    "n": 432,
+    "k": 127,
+    "r": 305,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "05eebf23c99a333928211fcaac01bb226da82a090745ccfc226bb36b43d5cb45",
+    "rref_sha256": "15522dedfa934730989bda89c6ea4176a9302a5b745587d06fed9d754f6fc827",
+    "rref": "15522dedfa934730989bda89c6ea4176a9302a5b745587d06fed9d754f6fc827",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08002",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350293,
+    "n": 432,
+    "k": 154,
+    "r": 278,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          48
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "ea9edd119d8eef6ac4dda22f878fc992cf87bbe4188b0b56225a86d3a76a646b",
+    "rref_sha256": "005457e4f2951f41a3178df918877f7f0f2c538d57d3d5326f56daed818804a3",
+    "rref": "005457e4f2951f41a3178df918877f7f0f2c538d57d3d5326f56daed818804a3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08003",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350294,
+    "n": 594,
+    "k": 125,
+    "r": 469,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "1f071281071631cca4dce9220c2000ffc4cb192f8c12bc3e805eeabeca37e28d",
+    "rref_sha256": "5cc57f5b632256b59f78533d94f01dd11d37bff142c49a3ca04dcdc5ca60ff06",
+    "rref": "5cc57f5b632256b59f78533d94f01dd11d37bff142c49a3ca04dcdc5ca60ff06",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08004",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350295,
+    "n": 594,
+    "k": 175,
+    "r": 419,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "44bba7d41562d0298d36b371712666193be6ceec044ddc1a86b41ed492b245b2",
+    "rref_sha256": "5e8a09920c98205cd4d2ec875c79f321f420ebd8e485c9f086be8aa50dee2621",
+    "rref": "5e8a09920c98205cd4d2ec875c79f321f420ebd8e485c9f086be8aa50dee2621",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08005",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350296,
+    "n": 594,
+    "k": 211,
+    "r": 383,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          66
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "1d0d8954e0a6e1353d4778df63cd2a7a721a3ee8f27f78d65417a1991e0ca33d",
+    "rref_sha256": "6a717f18a933cc0bd15b9422dff0581b4688d527f1f19db1188b246567e3ca8d",
+    "rref": "6a717f18a933cc0bd15b9422dff0581b4688d527f1f19db1188b246567e3ca8d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08006",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350297,
+    "n": 747,
+    "k": 158,
+    "r": 589,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "d5d4775f93b33086b1ce980f433e5718749e6507c881fb42abb5f8a35a8c396c",
+    "rref_sha256": "4559e9383f8670d6707ba6ce0962bac97bd0da0f74d1a4d91a7c06d592f80a1f",
+    "rref": "4559e9383f8670d6707ba6ce0962bac97bd0da0f74d1a4d91a7c06d592f80a1f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08007",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350298,
+    "n": 747,
+    "k": 220,
+    "r": 527,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "94485184fbbdbb98e64dbd5b029cfae28af2fc16be18cafded22a9be46ff313e",
+    "rref_sha256": "4eb97c87a950973718839c2c0b76f1041a40dcc4b7775acecac4157e4a4f0990",
+    "rref": "4eb97c87a950973718839c2c0b76f1041a40dcc4b7775acecac4157e4a4f0990",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit08008",
+    "stage": "matfit",
+    "family": "center5",
+    "seed": 159350299,
+    "n": 747,
+    "k": 266,
+    "r": 481,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            5,
+            9,
+            17
+          ],
+          83
+        ]
+      ],
+      "M": 415,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "a69f4d7b7233c720621854adf6cd596aa24de45a5aee19d2cb6441d255b2c149",
+    "rref_sha256": "a2c9af737fac8682b04e898dc2f4d2c63870c8a66dbd0501ab599cf78668f65c",
+    "rref": "a2c9af737fac8682b04e898dc2f4d2c63870c8a66dbd0501ab599cf78668f65c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09000",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351291,
+    "n": 784,
+    "k": 85,
+    "r": 699,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          56
+        ]
+      ],
+      "M": 224,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "0e1b76987afe84adffdb14dc19a2d3d2f3998e71375c57a0c383f391aa039734",
+    "rref_sha256": "252417f7cdbccd2f994c8de07f99a111b89a073e66590006cfddd51575c57be2",
+    "rref": "252417f7cdbccd2f994c8de07f99a111b89a073e66590006cfddd51575c57be2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09001",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351292,
+    "n": 784,
+    "k": 119,
+    "r": 665,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          56
+        ]
+      ],
+      "M": 224,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "95fec32b6f0662a05af3669d2aba74102d8757419c7f3622b9a59b78b69a3b44",
+    "rref_sha256": "1046ced88f52f460b91ef8398118e4f5e4cd7ddd086b9e2050b525d92617f57a",
+    "rref": "1046ced88f52f460b91ef8398118e4f5e4cd7ddd086b9e2050b525d92617f57a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09002",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351293,
+    "n": 784,
+    "k": 143,
+    "r": 641,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          56
+        ]
+      ],
+      "M": 224,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "fde620dfb9e0c7ba92627090ae3f0a5ab7e42753510a6f0493c42a18b1828615",
+    "rref_sha256": "6c1dabb7a23dfd6023e609f3b7fb5bba2de17d70ba40182c3757a547789666b0",
+    "rref": "6c1dabb7a23dfd6023e609f3b7fb5bba2de17d70ba40182c3757a547789666b0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09003",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351294,
+    "n": 868,
+    "k": 94,
+    "r": 774,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          62
+        ]
+      ],
+      "M": 248,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "5f8093a8a0b0feabf7d245e46abc69c1894b274ad7154ab5080acf0a33ce6393",
+    "rref_sha256": "9848598da81f023f9555a0b87f1f054723d7a51d72adcd75cdaabac783458e9a",
+    "rref": "9848598da81f023f9555a0b87f1f054723d7a51d72adcd75cdaabac783458e9a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09004",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351295,
+    "n": 868,
+    "k": 131,
+    "r": 737,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          62
+        ]
+      ],
+      "M": 248,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "3b648c904fab7b0a45564ccec7ebf22f6b0d23997de71014baf34c320977ade1",
+    "rref_sha256": "7820b09018a057bc02434e3863251b3f4a9ce9840226bbbb5609c7b9bbb18075",
+    "rref": "7820b09018a057bc02434e3863251b3f4a9ce9840226bbbb5609c7b9bbb18075",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09005",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351296,
+    "n": 868,
+    "k": 159,
+    "r": 709,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          62
+        ]
+      ],
+      "M": 248,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "84877f628f0ba365c387ec1bb8e6ebd420bed7eb303c889a7926df94b04c2a26",
+    "rref_sha256": "87aa39f729de4f43c6b2eee693bddfd33ad4d5795f9f2f707ee92236613a224e",
+    "rref": "87aa39f729de4f43c6b2eee693bddfd33ad4d5795f9f2f707ee92236613a224e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09006",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351297,
+    "n": 952,
+    "k": 103,
+    "r": 849,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          68
+        ]
+      ],
+      "M": 272,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "bebb6a708371acf5a975152d9bb796d72d617ae6e2377680d1e5063b0b3668e1",
+    "rref_sha256": "3aa48ff2b92d12345a1c37f2897e356b7e8fc45e020adb7dfb8fcc99c49270cf",
+    "rref": "3aa48ff2b92d12345a1c37f2897e356b7e8fc45e020adb7dfb8fcc99c49270cf",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09007",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351298,
+    "n": 952,
+    "k": 144,
+    "r": 808,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          68
+        ]
+      ],
+      "M": 272,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "be58af0649ff5fb2df516238f4bc4a07b757fc8e487fbbf8906ec32710becae9",
+    "rref_sha256": "1879f8cf249721cc21f2ed4c301373303e0c66813e4d3418fc27dcfd4acd7d07",
+    "rref": "1879f8cf249721cc21f2ed4c301373303e0c66813e4d3418fc27dcfd4acd7d07",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit09008",
+    "stage": "matfit",
+    "family": "punctured4",
+    "seed": 159351299,
+    "n": 952,
+    "k": 174,
+    "r": 778,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          68
+        ]
+      ],
+      "M": 272,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "17e48e1e9595f470fc76a767dc5e730940f3c493478ab1a2be33bffb012b5308",
+    "rref_sha256": "7e23a8e90773f40261247775777fd944383a56793b0545e0c9345e63fd6afd32",
+    "rref": "7e23a8e90773f40261247775777fd944383a56793b0545e0c9345e63fd6afd32",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10000",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352291,
+    "n": 330,
+    "k": 91,
+    "r": 239,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          120
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          30
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "9cab6701ca76489a6e37dd84800e39547e6e5e38ac254eca88c94c2f530f6481",
+    "rref_sha256": "3e770748928aeeaad4feb080b640185ce88e07726b8624ed030f36ad42eb6b2a",
+    "rref": "3e770748928aeeaad4feb080b640185ce88e07726b8624ed030f36ad42eb6b2a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10001",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352292,
+    "n": 330,
+    "k": 127,
+    "r": 203,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          120
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          30
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "64843eddba2db811286c32e77ba7fb24ded090d2ad5416467ecbaad7a1cdd4c5",
+    "rref_sha256": "dc02cbd76ee7be2c321b0df002959c3488f9d558ce9fcd29da4d9501843e76af",
+    "rref": "dc02cbd76ee7be2c321b0df002959c3488f9d558ce9fcd29da4d9501843e76af",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10002",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352293,
+    "n": 330,
+    "k": 154,
+    "r": 176,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          120
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          30
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "b775e1ee15a7dfce06061a74c22a11942f7b62e958b32752b0a9cfc2b868fbfe",
+    "rref_sha256": "2b5f7fd99cd09631ae98dcb88dd029c9963ba91e224a94c73bf7a87beb9a6e3a",
+    "rref": "2b5f7fd99cd09631ae98dcb88dd029c9963ba91e224a94c73bf7a87beb9a6e3a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10003",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352294,
+    "n": 452,
+    "k": 125,
+    "r": 327,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          165
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          41
+        ]
+      ],
+      "M": 329,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "101d464d64e1700d107dde81827407dbb8437b05c8a587a0beb13d95d800300d",
+    "rref_sha256": "d91ac045a5ea8bba294087bf85074c72511b9a9526ea1ecb4c12e53b56d1ec30",
+    "rref": "d91ac045a5ea8bba294087bf85074c72511b9a9526ea1ecb4c12e53b56d1ec30",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10004",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352295,
+    "n": 452,
+    "k": 174,
+    "r": 278,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          165
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          41
+        ]
+      ],
+      "M": 329,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "3c6aae851ad095333b8670eab30e8a8ddc3070311951a4cae86f4ab398887489",
+    "rref_sha256": "144a4d4292f7dcf7d179c087e9f8246554378d74d4be7cffcffe18b837ca5dae",
+    "rref": "144a4d4292f7dcf7d179c087e9f8246554378d74d4be7cffcffe18b837ca5dae",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10005",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352296,
+    "n": 452,
+    "k": 211,
+    "r": 241,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          165
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          41
+        ]
+      ],
+      "M": 329,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "5f88ca5ccb606eed85ec22bd9636a3adfed4f8c8a48ca447ba989ca1ecbfec72",
+    "rref_sha256": "45bb1ebe157ef7bdba872971ade284866610fcc196075fe131a83936f6bbd562",
+    "rref": "45bb1ebe157ef7bdba872971ade284866610fcc196075fe131a83936f6bbd562",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10006",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352297,
+    "n": 572,
+    "k": 158,
+    "r": 414,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          208
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          52
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "861527ebdb6e4de019edfc5420108e819fad246c5eabe04b7ce9957fde9e308a",
+    "rref_sha256": "7c487a3fb9ddfda0214ee7b73883fb7ac660ae7530768cf6622fe8320ec97554",
+    "rref": "7c487a3fb9ddfda0214ee7b73883fb7ac660ae7530768cf6622fe8320ec97554",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10007",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352298,
+    "n": 572,
+    "k": 220,
+    "r": 352,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          208
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          52
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "623d3ce75187791b30618174e903174662cb4a2d7eb3e2c6c18521adfdecc38c",
+    "rref_sha256": "67ea7b64a75f3d825d112ad9d9ab5390095f09d8e19e0a7976542e2da1901665",
+    "rref": "67ea7b64a75f3d825d112ad9d9ab5390095f09d8e19e0a7976542e2da1901665",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit10008",
+    "stage": "matfit",
+    "family": "bits-H7",
+    "seed": 159352299,
+    "n": 572,
+    "k": 266,
+    "r": 306,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          208
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          52
+        ]
+      ],
+      "M": 416,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "11a384d80677096ec5dd05c6eedf47b4b4683443a118d09e8d598c7867436506",
+    "rref_sha256": "52f999da4b384ac3f70ab5edb4fae62d500ddfcb69a4fa7d20c9fbcf46c71ad4",
+    "rref": "52f999da4b384ac3f70ab5edb4fae62d500ddfcb69a4fa7d20c9fbcf46c71ad4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11000",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353291,
+    "n": 416,
+    "k": 90,
+    "r": 326,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          37
+        ]
+      ],
+      "M": 238,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "aea58140f01dcc7b5349f8a86ccd62cf54c340559daf21776e1c4441ee3fe137",
+    "rref_sha256": "5cd62f1b7bd5f3f249142876dadc5a37ee913237ba440247e2e2d06d432fd041",
+    "rref": "5cd62f1b7bd5f3f249142876dadc5a37ee913237ba440247e2e2d06d432fd041",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11001",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353292,
+    "n": 416,
+    "k": 126,
+    "r": 290,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          37
+        ]
+      ],
+      "M": 238,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "a87b4728b45a020384c231785bd98dfb5f0f55ac75476cc704c6d3e39b4651ef",
+    "rref_sha256": "e3bc1f9c09f171e78a44c9f35b0fe49126e0d4f7a11fc5a018cfdfac63e70f1e",
+    "rref": "e3bc1f9c09f171e78a44c9f35b0fe49126e0d4f7a11fc5a018cfdfac63e70f1e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11002",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353293,
+    "n": 416,
+    "k": 152,
+    "r": 264,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          37
+        ]
+      ],
+      "M": 238,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "db01f37bcb4ea41ba9465e8f1783e8f3cc6e182b584b23c574b42565076d2971",
+    "rref_sha256": "6e5b1fb9dee55bc6f59dd42aedf4c5529006ed2d8aadc3e664fa9caf63163f11",
+    "rref": "6e5b1fb9dee55bc6f59dd42aedf4c5529006ed2d8aadc3e664fa9caf63163f11",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11003",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353294,
+    "n": 576,
+    "k": 125,
+    "r": 451,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          42
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          51
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "8cff449cb5b0a28f1402d47684e4070cab337675882b01dc2508765c6472daec",
+    "rref_sha256": "21699efb47b9f17eeeb4bef7da8796bf02c69d242935d3254bd113a0b71f836f",
+    "rref": "21699efb47b9f17eeeb4bef7da8796bf02c69d242935d3254bd113a0b71f836f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11004",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353295,
+    "n": 576,
+    "k": 175,
+    "r": 401,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          42
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          51
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "5e7e8506953d55ac699bd30da1f3d2934918502a01ab2a91f349d57d7cbf6b6b",
+    "rref_sha256": "21dee76fa42a9076e838b0c8fcd20c05f1f0978e8222308ccb8891ccf247854f",
+    "rref": "21dee76fa42a9076e838b0c8fcd20c05f1f0978e8222308ccb8891ccf247854f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11005",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353296,
+    "n": 576,
+    "k": 211,
+    "r": 365,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          42
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          51
+        ]
+      ],
+      "M": 330,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "35cc8233aa04f590a265dc70b863a6579a9182498e8e469ccc0f1b0203b6a07e",
+    "rref_sha256": "9a488cda5dab561a5b5c0fac148b50d6c5dbc5b885d98a4ad238c127431f046c",
+    "rref": "9a488cda5dab561a5b5c0fac148b50d6c5dbc5b885d98a4ad238c127431f046c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11006",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353297,
+    "n": 732,
+    "k": 159,
+    "r": 573,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          53
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          65
+        ]
+      ],
+      "M": 419,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "e0446540f91f4311eda6b69e3fc97569ab85ac2604f8930c80241e12241c77af",
+    "rref_sha256": "6022782ab1a385ae9538d71cbcdbb2579bb44734be27ca82c4c1f0f692f21767",
+    "rref": "6022782ab1a385ae9538d71cbcdbb2579bb44734be27ca82c4c1f0f692f21767",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11007",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353298,
+    "n": 732,
+    "k": 222,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          53
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          65
+        ]
+      ],
+      "M": 419,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "fad0915573b0045bab3f35c5f20e7830c60a6be4e35ba177ba9189650cbb6139",
+    "rref_sha256": "4b466092ea36792d3864d714f6a9ae07156e527857e110092e0478d461148d75",
+    "rref": "4b466092ea36792d3864d714f6a9ae07156e527857e110092e0478d461148d75",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit11008",
+    "stage": "matfit",
+    "family": "parity4-H8",
+    "seed": 159353299,
+    "n": 732,
+    "k": 268,
+    "r": 464,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          53
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            14
+          ],
+          65
+        ]
+      ],
+      "M": 419,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "28b30a24de7009eca487b3cce61ed1ea3547a99b9d4841ada80d2a6b5df350ad",
+    "rref_sha256": "4849d53ad4f2e70338fd33baabba8569722e72d852e6ab8b8150e3fdcdd9e3ed",
+    "rref": "4849d53ad4f2e70338fd33baabba8569722e72d852e6ab8b8150e3fdcdd9e3ed",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12000",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354291,
+    "n": 358,
+    "k": 91,
+    "r": 267,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          72
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          20
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          12
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "ad47f1dfabe7619db778f3e4b3097bcbe35f9ddd81e8ba9061bdbab7f66bdaf8",
+    "rref_sha256": "d92e66b372c65c47227910b501e0d3aec4a1cfccdd3dfe1a543b484e0cdec678",
+    "rref": "d92e66b372c65c47227910b501e0d3aec4a1cfccdd3dfe1a543b484e0cdec678",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12001",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354292,
+    "n": 358,
+    "k": 127,
+    "r": 231,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          72
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          20
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          12
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "722e4ddda11cbfc537e2a2af6f5bc87e6b7d67091ebcd5a32abd6206f28be50a",
+    "rref_sha256": "7059ee0e13aa54056b214474cf5cbc64fbc372f9273f7d47b8787acf88d1a365",
+    "rref": "7059ee0e13aa54056b214474cf5cbc64fbc372f9273f7d47b8787acf88d1a365",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12002",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354293,
+    "n": 358,
+    "k": 154,
+    "r": 204,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          72
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          20
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          12
+        ]
+      ],
+      "M": 240,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "1a4553b8ab65df7846b369b7fadf18481123146850acd897113f0fbb0bce028e",
+    "rref_sha256": "a4221842b57f67a767ed0e6e91c051a02beae3ce9968990af965540efef0d59d",
+    "rref": "a4221842b57f67a767ed0e6e91c051a02beae3ce9968990af965540efef0d59d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12003",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354294,
+    "n": 490,
+    "k": 125,
+    "r": 365,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          99
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          41
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          16
+        ]
+      ],
+      "M": 329,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "8257f00171465a04cdaf99f4839576c3620996e98e8794d810add8c76c1ea4d5",
+    "rref_sha256": "2d9f6ca604e43b82b1cb593171838c58fc3e85f56620642e04cc99d991d0191d",
+    "rref": "2d9f6ca604e43b82b1cb593171838c58fc3e85f56620642e04cc99d991d0191d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12004",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354295,
+    "n": 490,
+    "k": 174,
+    "r": 316,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          99
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          41
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          16
+        ]
+      ],
+      "M": 329,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "27b7eedee953472329c92471781ed68b185e8e9462f07904b0eb66a6dd10c4ec",
+    "rref_sha256": "5015c6ffca02a1b1ee8d8cdc0053e3c1d05f74e60233a3e23e6dffb7dd5f2b0f",
+    "rref": "5015c6ffca02a1b1ee8d8cdc0053e3c1d05f74e60233a3e23e6dffb7dd5f2b0f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12005",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354296,
+    "n": 490,
+    "k": 211,
+    "r": 279,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          99
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          41
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          16
+        ]
+      ],
+      "M": 329,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "5cd3c2b83388ce5db37a6b89be5e3107d5bf5af2fdc9480475bfa932e643b6b4",
+    "rref_sha256": "234c1837de608614eb62fd4573cdf7c94efba1a20a15324703ce8abcac5883d5",
+    "rref": "234c1837de608614eb62fd4573cdf7c94efba1a20a15324703ce8abcac5883d5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12006",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354297,
+    "n": 624,
+    "k": 159,
+    "r": 465,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          125
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          52
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          21
+        ]
+      ],
+      "M": 418,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "200bfab32ac14001963bb0eb3cc12a367902c32deb3a5b7f91057570a11c0590",
+    "rref_sha256": "a6bdce39004b276231f41a2ab0bf196fdd7784d297aa643830ac55350b513bb7",
+    "rref": "a6bdce39004b276231f41a2ab0bf196fdd7784d297aa643830ac55350b513bb7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12007",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354298,
+    "n": 624,
+    "k": 222,
+    "r": 402,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          125
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          52
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          21
+        ]
+      ],
+      "M": 418,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "4e3ed46194eda3681ead021e342638ac8205249b582b05cc531cda7adf289a2f",
+    "rref_sha256": "6562bf2b171a7231beed4389cac12eae0c79d1e5bc11f11bfef8410b2373ac78",
+    "rref": "6562bf2b171a7231beed4389cac12eae0c79d1e5bc11f11bfef8410b2373ac78",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit12008",
+    "stage": "matfit",
+    "family": "mixed-ranks",
+    "seed": 159354299,
+    "n": 624,
+    "k": 268,
+    "r": 356,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1
+          ],
+          125
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          52
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            3,
+            6,
+            12,
+            9
+          ],
+          21
+        ]
+      ],
+      "M": 418,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "3a84132e5c2adb10e1d56608fed287a0087b080bfc36aab834de276fbc0e927d",
+    "rref_sha256": "9b61f883e66991bfbceb143bd52c929ff05863bad699d490faa649e36d0caf92",
+    "rref": "9b61f883e66991bfbceb143bd52c929ff05863bad699d490faa649e36d0caf92",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13000",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355291,
+    "n": 431,
+    "k": 92,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          16
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          21
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          20
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          10
+        ]
+      ],
+      "M": 242,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "f433d8f0dea49f8944b2860c2123d3e4dcf3e0b9fff3c4bdbb8a9520e5e858e6",
+    "rref_sha256": "b20c4b0bb59774c246941a93df6d04aa1cd4436be44312cdc31e9d292cfd196e",
+    "rref": "b20c4b0bb59774c246941a93df6d04aa1cd4436be44312cdc31e9d292cfd196e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13001",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355292,
+    "n": 431,
+    "k": 128,
+    "r": 303,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          16
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          21
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          20
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          10
+        ]
+      ],
+      "M": 242,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "b974f5f4e82891b264f0d433b662d330ced9b73c0772d09d7819e82ccd13d7ec",
+    "rref_sha256": "160516aad63bebda760b1e22ee690075529c01784042aa66103dfa83ac1022e7",
+    "rref": "160516aad63bebda760b1e22ee690075529c01784042aa66103dfa83ac1022e7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13002",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355293,
+    "n": 431,
+    "k": 155,
+    "r": 276,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          16
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          21
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          20
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          10
+        ]
+      ],
+      "M": 242,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "17e10a3bf33d2b5d3354ac2d708726347c1242f8ea02013f59eef2fc12bbdf8d",
+    "rref_sha256": "c649fa9ae79f1a6cad1161e8d62a7ec0e4e93664d89dd41941c98d18faa0a882",
+    "rref": "c649fa9ae79f1a6cad1161e8d62a7ec0e4e93664d89dd41941c98d18faa0a882",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13003",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355294,
+    "n": 589,
+    "k": 126,
+    "r": 463,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          29
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          13
+        ]
+      ],
+      "M": 331,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "8af9b2a64dc08c20213b52b2212b062c161b031cf2e461f49128a95072a3d53a",
+    "rref_sha256": "cf8352fe1021c39156e57e6f815b179cf5613b6bc265fe7dc4c20d936ed0bf49",
+    "rref": "cf8352fe1021c39156e57e6f815b179cf5613b6bc265fe7dc4c20d936ed0bf49",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13004",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355295,
+    "n": 589,
+    "k": 175,
+    "r": 414,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          29
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          13
+        ]
+      ],
+      "M": 331,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "1383ec4e5ef8205ab73dd5653984ea8f66e811d2074bcfadc42bdfb6c9c07c44",
+    "rref_sha256": "e6ba025691f1322f5ce8976fa0b76e5183276c57b050d1b3ed727402c4981f5a",
+    "rref": "e6ba025691f1322f5ce8976fa0b76e5183276c57b050d1b3ed727402c4981f5a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13005",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355296,
+    "n": 589,
+    "k": 212,
+    "r": 377,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          22
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          29
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          13
+        ]
+      ],
+      "M": 331,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "ec7416517d65b2b485f0489e9c312f9c6c43cd4358d3466f368ba16852a4b89c",
+    "rref_sha256": "8423b23e72c953e4ccc269dbacc61949ba6b8699edf4d9f05a73591e70f3644b",
+    "rref": "8423b23e72c953e4ccc269dbacc61949ba6b8699edf4d9f05a73591e70f3644b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13006",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355297,
+    "n": 744,
+    "k": 159,
+    "r": 585,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          17
+        ]
+      ],
+      "M": 418,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "804e86a91fdaef6569104b00b1d8cc974a1049f41493c6f954f57f6ef47a8138",
+    "rref_sha256": "d1f46114f1cf7c8c2b6d15a7ffd8ff788db78a20c860de649b068db4a677f829",
+    "rref": "d1f46114f1cf7c8c2b6d15a7ffd8ff788db78a20c860de649b068db4a677f829",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13007",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355298,
+    "n": 744,
+    "k": 222,
+    "r": 522,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          17
+        ]
+      ],
+      "M": 418,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "94d83850f042d888476cfdad671413baff3f65abf257d8d3db650e22989c58b7",
+    "rref_sha256": "b39177f22f9991f5e157c66769d56d9ba0b409119e93c9239cdcb1db490917b5",
+    "rref": "b39177f22f9991f5e157c66769d56d9ba0b409119e93c9239cdcb1db490917b5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit13008",
+    "stage": "matfit",
+    "family": "mixed-shapes",
+    "seed": 159355299,
+    "n": 744,
+    "k": 268,
+    "r": 476,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            7
+          ],
+          28
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13
+          ],
+          36
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          35
+        ],
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            16,
+            3,
+            6,
+            12,
+            24,
+            17
+          ],
+          17
+        ]
+      ],
+      "M": 418,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "f167dcc8d85525ccca57b7e8e0484314a55fac3cdd93fc071492eb281c045a1c",
+    "rref_sha256": "a26535a2ec868530577fea9f422a9fdd19fc0b86c412ada4edd68c3519269ee1",
+    "rref": "a26535a2ec868530577fea9f422a9fdd19fc0b86c412ada4edd68c3519269ee1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14000",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356291,
+    "n": 563,
+    "k": 91,
+    "r": 472,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          36
+        ],
+        [
+          [
+            1
+          ],
+          95
+        ]
+      ],
+      "M": 239,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "0c509b4c1da5238dabbcc6e3fe6581c269a9ca71ed73d8fb6325a2edbae151fb",
+    "rref_sha256": "ba270ddd0adff4b11571b7ab3b91135fd376517f8c48c415e6aaf862e4018370",
+    "rref": "ba270ddd0adff4b11571b7ab3b91135fd376517f8c48c415e6aaf862e4018370",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14001",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356292,
+    "n": 563,
+    "k": 127,
+    "r": 436,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          36
+        ],
+        [
+          [
+            1
+          ],
+          95
+        ]
+      ],
+      "M": 239,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "097f2dd9e0db172ea73b35f0e4a46230ca1a357db8dd2f1b8d06493075800c6b",
+    "rref_sha256": "ecc22b9019f1295d397d5bd42e3be53a2841980d2e9c5536bef50aae5a994685",
+    "rref": "ecc22b9019f1295d397d5bd42e3be53a2841980d2e9c5536bef50aae5a994685",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14002",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356293,
+    "n": 563,
+    "k": 153,
+    "r": 410,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          36
+        ],
+        [
+          [
+            1
+          ],
+          95
+        ]
+      ],
+      "M": 239,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "26e006ca595c618cda8c29b7a2909f9123cc410ccaedfb9498b6919e4d0f30a7",
+    "rref_sha256": "8ae2a140e34822099c0ce0d08a3013fc8430545e6d95c339c7f3124d973141c6",
+    "rref": "8ae2a140e34822099c0ce0d08a3013fc8430545e6d95c339c7f3124d973141c6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14003",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356294,
+    "n": 751,
+    "k": 121,
+    "r": 630,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          48
+        ],
+        [
+          [
+            1
+          ],
+          127
+        ]
+      ],
+      "M": 319,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "fc6c94fa704239bbd09fb31bdd163ef055b14157d2e1e992ab698e92408f78de",
+    "rref_sha256": "0f3ba8109623e41317ec3c88e0d09c293b04cbf226d82db3e0a4398e5c6c6891",
+    "rref": "0f3ba8109623e41317ec3c88e0d09c293b04cbf226d82db3e0a4398e5c6c6891",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14004",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356295,
+    "n": 751,
+    "k": 169,
+    "r": 582,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          48
+        ],
+        [
+          [
+            1
+          ],
+          127
+        ]
+      ],
+      "M": 319,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "3edac5442d3bc18c3807f65a6509c04c1cca6a899fab6a2a5765ffdacc95ffde",
+    "rref_sha256": "6c9ff682dd703324d013df18511d4e9b638d69c393536fca3ad6170f1301dccf",
+    "rref": "6c9ff682dd703324d013df18511d4e9b638d69c393536fca3ad6170f1301dccf",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14005",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356296,
+    "n": 751,
+    "k": 204,
+    "r": 547,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          48
+        ],
+        [
+          [
+            1
+          ],
+          127
+        ]
+      ],
+      "M": 319,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "5c0caf3576ed2885de777a3934e650fc1b550247f25318828a409d15dad651e9",
+    "rref_sha256": "cdbec2f3c2955578954dea7337942170eb1ab713c067baafa0c0b684279f5e64",
+    "rref": "cdbec2f3c2955578954dea7337942170eb1ab713c067baafa0c0b684279f5e64",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14006",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356297,
+    "n": 925,
+    "k": 150,
+    "r": 775,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          59
+        ],
+        [
+          [
+            1
+          ],
+          158
+        ]
+      ],
+      "M": 394,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "832a9bedf9de1a9bc8670eccbd00dfcb59882867f8a72bd18a64309cc8502cdb",
+    "rref_sha256": "614737cc0306195d88eec1acaddaf318d0d070249c54a702d05761fb0a4789d5",
+    "rref": "614737cc0306195d88eec1acaddaf318d0d070249c54a702d05761fb0a4789d5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14007",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356298,
+    "n": 925,
+    "k": 209,
+    "r": 716,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          59
+        ],
+        [
+          [
+            1
+          ],
+          158
+        ]
+      ],
+      "M": 394,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "38553f56bc737170d92fec1f81050a073b9f8fc9d9433c41244477e4cba6a240",
+    "rref_sha256": "3f2ed13376c2aff4e19141fa4bacdd6b9a02ae1b02563443187a2c5b9ad76c16",
+    "rref": "3f2ed13376c2aff4e19141fa4bacdd6b9a02ae1b02563443187a2c5b9ad76c16",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit14008",
+    "stage": "matfit",
+    "family": "unequal-H7",
+    "seed": 159356299,
+    "n": 925,
+    "k": 252,
+    "r": 673,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            8,
+            7,
+            11,
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          59
+        ],
+        [
+          [
+            1
+          ],
+          158
+        ]
+      ],
+      "M": 394,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "471e75ff72b45a9365542499fbfd81c80d498da1a8596509fd5fbf9bbcfe7679",
+    "rref_sha256": "1a1adb96fbec37581164be5c838797da811eb8a7ce9e73a347c7982a877bd364",
+    "rref": "1a1adb96fbec37581164be5c838797da811eb8a7ce9e73a347c7982a877bd364",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15000",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357291,
+    "n": 592,
+    "k": 90,
+    "r": 502,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          35
+        ],
+        [
+          [
+            1
+          ],
+          94
+        ]
+      ],
+      "M": 236,
+      "bound": 240,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "a909b54139e468829b37e5b554b329a142a610fe96a662dbb19a722b2dcc185d",
+    "rref_sha256": "a18c421185530cfb0a065a65e1a2d00b006a2ffdd46dd6c502e3791f323d1d3d",
+    "rref": "a18c421185530cfb0a065a65e1a2d00b006a2ffdd46dd6c502e3791f323d1d3d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15001",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357292,
+    "n": 592,
+    "k": 125,
+    "r": 467,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          35
+        ],
+        [
+          [
+            1
+          ],
+          94
+        ]
+      ],
+      "M": 236,
+      "bound": 240,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "89918ba2a9e6db57712d48ea4af708dad5440b7de47e330de3b9ea7f4e80077b",
+    "rref_sha256": "9e6ae16a349cd9e0f3121d67f5826baa663c088d937d054579ac50d954038380",
+    "rref": "9e6ae16a349cd9e0f3121d67f5826baa663c088d937d054579ac50d954038380",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15002",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357293,
+    "n": 592,
+    "k": 151,
+    "r": 441,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          24
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          35
+        ],
+        [
+          [
+            1
+          ],
+          94
+        ]
+      ],
+      "M": 236,
+      "bound": 240,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "620bfa6d79c05d20bc15fb8c2edd113f1da7fb817f2f89c1a604eddc28be3ae0",
+    "rref_sha256": "93622e228ae2886504702d0bb077d525143464765e6204c96b7a4cbefabcc8c4",
+    "rref": "93622e228ae2886504702d0bb077d525143464765e6204c96b7a4cbefabcc8c4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15003",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357294,
+    "n": 758,
+    "k": 116,
+    "r": 642,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          46
+        ],
+        [
+          [
+            1
+          ],
+          122
+        ]
+      ],
+      "M": 304,
+      "bound": 330,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "3f7ec592a740e4a02eef349834f2dbcfdafcea19f8b869985392b91cf4d3ad83",
+    "rref_sha256": "e10979ad43d1f10fb1512844d17c4c8063c484015f0645edd3c0dc4c06e14c3f",
+    "rref": "e10979ad43d1f10fb1512844d17c4c8063c484015f0645edd3c0dc4c06e14c3f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15004",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357295,
+    "n": 758,
+    "k": 161,
+    "r": 597,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          46
+        ],
+        [
+          [
+            1
+          ],
+          122
+        ]
+      ],
+      "M": 304,
+      "bound": 330,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "6f1d55494b9313c7646cc96f935d1c9202409ca01a9e855e2b0b2a22a3071da7",
+    "rref_sha256": "8dd667968ae28efbfac6158b0ba8b2a626e9ec10f8666182beb93b5f237f3562",
+    "rref": "8dd667968ae28efbfac6158b0ba8b2a626e9ec10f8666182beb93b5f237f3562",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15005",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357296,
+    "n": 758,
+    "k": 195,
+    "r": 563,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          30
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          46
+        ],
+        [
+          [
+            1
+          ],
+          122
+        ]
+      ],
+      "M": 304,
+      "bound": 330,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "4c4a87a166c446999d152d8bbe8f6d383b8b595463b67ea33aa36f0ee8cfe9ae",
+    "rref_sha256": "03c42ae794196b3d754a5e510b12d9fb2b7883a7f2623ba2f3173c6e569f9231",
+    "rref": "03c42ae794196b3d754a5e510b12d9fb2b7883a7f2623ba2f3173c6e569f9231",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15006",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357297,
+    "n": 929,
+    "k": 141,
+    "r": 788,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          37
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          56
+        ],
+        [
+          [
+            1
+          ],
+          149
+        ]
+      ],
+      "M": 372,
+      "bound": 417,
+      "rate": 38,
+      "repeat": 0
+    },
+    "sha256": "cfafa1f2c135bd48151f008f47562af2f21d193b1d21b6d6b0434d09f33c0f5a",
+    "rref_sha256": "323c71fa49f844a5d1a44b269d3fecd21f1058ca82d073ebc71025538ec4a3fd",
+    "rref": "323c71fa49f844a5d1a44b269d3fecd21f1058ca82d073ebc71025538ec4a3fd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15007",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357298,
+    "n": 929,
+    "k": 197,
+    "r": 732,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          37
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          56
+        ],
+        [
+          [
+            1
+          ],
+          149
+        ]
+      ],
+      "M": 372,
+      "bound": 417,
+      "rate": 53,
+      "repeat": 0
+    },
+    "sha256": "d43f494b1244a2178885f3431b7f11eb470990ab9d100310041442014a57c92d",
+    "rref_sha256": "01722f24d1025d4ca5d0ffc86c1f97a5457162add7114f9eafd3f026bbecdb18",
+    "rref": "01722f24d1025d4ca5d0ffc86c1f97a5457162add7114f9eafd3f026bbecdb18",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "matfit15008",
+    "stage": "matfit",
+    "family": "unequal-forms",
+    "seed": 159357299,
+    "n": 929,
+    "k": 238,
+    "r": 691,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "classes": [
+        [
+          [
+            1,
+            2,
+            4,
+            3,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          37
+        ],
+        [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            2
+          ],
+          56
+        ],
+        [
+          [
+            1
+          ],
+          149
+        ]
+      ],
+      "M": 372,
+      "bound": 417,
+      "rate": 64,
+      "repeat": 0
+    },
+    "sha256": "bea0304d97547aa8684069b6d51d6309488b04f89403aef9cf5ea42a4053b2eb",
+    "rref_sha256": "fc7cf0d79c7ff3bd0bd1ac78ff14231b232baf4c902fd276388ecdfc012c584e",
+    "rref": "fc7cf0d79c7ff3bd0bd1ac78ff14231b232baf4c902fd276388ecdfc012c584e",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

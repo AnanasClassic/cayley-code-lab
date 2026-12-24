@@ -1,0 +1,6722 @@
+[
+  {
+    "id": "pointhold00001",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891722,
+    "n": 360,
+    "k": 84,
+    "r": 276,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          120
+        ]
+      ]
+    },
+    "sha256": "003bd528dde0bde31b6a105384ff0c382a9ce1e91a612ebe08c774de6973f208",
+    "rref_sha256": "cdb412e511deb095acaecee0e1bfc45e2e92b6ccdfe6ef0d7bca1f0f3e0e18ca",
+    "rref": "cdb412e511deb095acaecee0e1bfc45e2e92b6ccdfe6ef0d7bca1f0f3e0e18ca",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00011",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891732,
+    "n": 360,
+    "k": 120,
+    "r": 240,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          120
+        ]
+      ]
+    },
+    "sha256": "2b106365c9a8a1db0940315be4d19e9a124fbc1941a6dc5512d38b400380d5cb",
+    "rref_sha256": "939aca9e6412695d42e49732846bb8e20b48a94b3296e68fda4ba4cbf442cb75",
+    "rref": "939aca9e6412695d42e49732846bb8e20b48a94b3296e68fda4ba4cbf442cb75",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00021",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891742,
+    "n": 360,
+    "k": 156,
+    "r": 204,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          120
+        ]
+      ]
+    },
+    "sha256": "759acf0b32eed5c26dd36a67431a2c65da079f618608e0d039197ca55f7437ed",
+    "rref_sha256": "353d68e3cbdbb8608bdf08bc804a2e2f0a8b6f9b8aaa89b7a7544c3ba1d86233",
+    "rref": "353d68e3cbdbb8608bdf08bc804a2e2f0a8b6f9b8aaa89b7a7544c3ba1d86233",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00101",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891822,
+    "n": 450,
+    "k": 105,
+    "r": 345,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          150
+        ]
+      ]
+    },
+    "sha256": "ac09d754c81c2fa26165fc5033ce5a09346dec4c310667105e2194d82a058d92",
+    "rref_sha256": "bb2c61a305a8fc8e47ab164ac41c245707c29a625c824c68b2a280bd8474cc6a",
+    "rref": "bb2c61a305a8fc8e47ab164ac41c245707c29a625c824c68b2a280bd8474cc6a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00110",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891831,
+    "n": 450,
+    "k": 150,
+    "r": 300,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          150
+        ]
+      ]
+    },
+    "sha256": "b179fcfbc931fc83729bf3d743662a5c2749ba4f37dcc104a17ba9da33d1ee78",
+    "rref_sha256": "47b7f679ce6e9a5f58e19bedb939858a56a028c4f5366701d22e8f1e0f636d1b",
+    "rref": "47b7f679ce6e9a5f58e19bedb939858a56a028c4f5366701d22e8f1e0f636d1b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00121",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891842,
+    "n": 450,
+    "k": 195,
+    "r": 255,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          150
+        ]
+      ]
+    },
+    "sha256": "fc83cf206e1138d3189844ad7d090eddd25a7b3ae1de9e8503ca64227e6eb838",
+    "rref_sha256": "618685ccf89b31c880e7b278286d62dc89ce168e2ad6f043fad4dadfeeb417c0",
+    "rref": "618685ccf89b31c880e7b278286d62dc89ce168e2ad6f043fad4dadfeeb417c0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00200",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891921,
+    "n": 540,
+    "k": 126,
+    "r": 414,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          180
+        ]
+      ]
+    },
+    "sha256": "6c5c6a517884ad8b30783555b6d4e9d98fad483de68561af52395451deafdc26",
+    "rref_sha256": "10ae8d638236483ef12dc7ba9d96acebd3a55194139a62382d9e99d4c709edf7",
+    "rref": "10ae8d638236483ef12dc7ba9d96acebd3a55194139a62382d9e99d4c709edf7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00210",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891931,
+    "n": 540,
+    "k": 180,
+    "r": 360,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          180
+        ]
+      ]
+    },
+    "sha256": "c2f7e3c461bc6217d33091c9f507bda8243924ffb7d7403fc39f1a341ae0782b",
+    "rref_sha256": "a9c4cf88b9125709de90b3986dd2667db3a13eb563a0e0f369421b1e2c7c5810",
+    "rref": "a9c4cf88b9125709de90b3986dd2667db3a13eb563a0e0f369421b1e2c7c5810",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00220",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535891941,
+    "n": 540,
+    "k": 234,
+    "r": 306,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          180
+        ]
+      ]
+    },
+    "sha256": "71a8c1a44a649c17c3328156284c3845b82e13b5f21abec114769b95dfe8d262",
+    "rref_sha256": "4037ed891836268e48d23fa7f64e9354441921aa8fb5ec1af970f7159a0375b0",
+    "rref": "4037ed891836268e48d23fa7f64e9354441921aa8fb5ec1af970f7159a0375b0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00300",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535892021,
+    "n": 630,
+    "k": 147,
+    "r": 483,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          210
+        ]
+      ]
+    },
+    "sha256": "65c08207bf553f5734e85a81b4e78e0af5acd4fa3aea387eba68408391e5ff09",
+    "rref_sha256": "47c70b6f5c947f1bfe2af98e89cbab2fdc9fabbf1e6862ddf151792de7491ca2",
+    "rref": "47c70b6f5c947f1bfe2af98e89cbab2fdc9fabbf1e6862ddf151792de7491ca2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00311",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535892032,
+    "n": 630,
+    "k": 210,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          210
+        ]
+      ]
+    },
+    "sha256": "453f08b665c767d174c7b858246fca3ad485f0c2aff9f48c9fd7e0998a3e7ca9",
+    "rref_sha256": "9223d7e244a2c8bba64ee0d5e2d0405555f2afebcf9a4253f1e7b9a527212697",
+    "rref": "9223d7e244a2c8bba64ee0d5e2d0405555f2afebcf9a4253f1e7b9a527212697",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold00321",
+    "stage": "pointhold",
+    "family": "S2",
+    "source": 535892042,
+    "n": 630,
+    "k": 273,
+    "r": 357,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          210
+        ]
+      ]
+    },
+    "sha256": "d85a9c9edb71a2e19965a547bb2aa49a78595a90b0b3acb54b1e7d054eccf1df",
+    "rref_sha256": "2b44dde8757020e7f5549804b75caa23fb865d88023676914fa86016ac534681",
+    "rref": "2b44dde8757020e7f5549804b75caa23fb865d88023676914fa86016ac534681",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01000",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892721,
+    "n": 560,
+    "k": 84,
+    "r": 476,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          80
+        ]
+      ]
+    },
+    "sha256": "d7f2ecf2b155b65644706452460c289198c4805651b7f1a209fb86c7db49df39",
+    "rref_sha256": "5d15e79fd1a2807d24fc71ecc8a0bc8d0fc45a51c6746af24dc7531c5ec077fb",
+    "rref": "5d15e79fd1a2807d24fc71ecc8a0bc8d0fc45a51c6746af24dc7531c5ec077fb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01010",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892731,
+    "n": 560,
+    "k": 120,
+    "r": 440,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          80
+        ]
+      ]
+    },
+    "sha256": "5eec04adb579d02fd65c85961fedfee553ba3f13ce659e8d3d20c8ba1b0a50db",
+    "rref_sha256": "6f2df8975f2a0022e0741225f0a59d3579a68f030b0c4fbdb72a74a3c43b117c",
+    "rref": "6f2df8975f2a0022e0741225f0a59d3579a68f030b0c4fbdb72a74a3c43b117c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01021",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892742,
+    "n": 560,
+    "k": 156,
+    "r": 404,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          3,
+          1,
+          80
+        ]
+      ]
+    },
+    "sha256": "e628d1b70423701cd83af7d0e46341a2bf0afbd0b792573a366512bf885d2651",
+    "rref_sha256": "374f02eee635a7f53c01210aa858bd2af7ed47fdfabb5675fda5f122725064a7",
+    "rref": "374f02eee635a7f53c01210aa858bd2af7ed47fdfabb5675fda5f122725064a7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01101",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892822,
+    "n": 700,
+    "k": 105,
+    "r": 595,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          3,
+          1,
+          100
+        ]
+      ]
+    },
+    "sha256": "e979358bbeec222cf1926ec29246876eb37ff7ce59eec3d973168492e50d402a",
+    "rref_sha256": "ab7cb4efd15d73d08ca0b6036962ceea0dc1edd8cacbe62bea005e455f44b0ce",
+    "rref": "ab7cb4efd15d73d08ca0b6036962ceea0dc1edd8cacbe62bea005e455f44b0ce",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01110",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892831,
+    "n": 700,
+    "k": 150,
+    "r": 550,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          100
+        ]
+      ]
+    },
+    "sha256": "7624a929d9ca746deb0f09897fc68708b67e42820a9fe653798dbd0cf5f5a231",
+    "rref_sha256": "7f9c026c949c16cefbc2448e77c6715b4bc90b5c50d6a6c53ce694a8c3bfcb4e",
+    "rref": "7f9c026c949c16cefbc2448e77c6715b4bc90b5c50d6a6c53ce694a8c3bfcb4e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01120",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892841,
+    "n": 700,
+    "k": 195,
+    "r": 505,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          100
+        ]
+      ]
+    },
+    "sha256": "245ed7a85bf7e641bec1afd73379df99fce8fd4f8daaa6ef79fcf10b6e82d5ae",
+    "rref_sha256": "afd91360fa925e7bb1195278cbc8097edbc4232d539208bd95bddf75de879cca",
+    "rref": "afd91360fa925e7bb1195278cbc8097edbc4232d539208bd95bddf75de879cca",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01201",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892922,
+    "n": 840,
+    "k": 126,
+    "r": 714,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          3,
+          1,
+          120
+        ]
+      ]
+    },
+    "sha256": "27f8fb748e42235d1209f1e5b67e5930b7b3b7f235181790c3513e5239cb31f4",
+    "rref_sha256": "3a98a18cb86f0dd91a297703f234aac58dac09f8e3bcab2e4d623dac9d016a6f",
+    "rref": "3a98a18cb86f0dd91a297703f234aac58dac09f8e3bcab2e4d623dac9d016a6f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01210",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892931,
+    "n": 840,
+    "k": 180,
+    "r": 660,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          120
+        ]
+      ]
+    },
+    "sha256": "a2106980a2a3a59a90ade4821b843e0f02a8a7d80fba0cd587613b03cf569854",
+    "rref_sha256": "c7064ea221f57ece6d8ee779a8b3a98a7ddd9d6f359c2fcac9e807bc68b722f9",
+    "rref": "c7064ea221f57ece6d8ee779a8b3a98a7ddd9d6f359c2fcac9e807bc68b722f9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01220",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535892941,
+    "n": 840,
+    "k": 234,
+    "r": 606,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          120
+        ]
+      ]
+    },
+    "sha256": "1f9f21bc19c998876fcf6ab5f4a85c9ed7a520bb56a0bb354a01dbe87396cc0a",
+    "rref_sha256": "798b03ba5d588c4cea905f3c6a88dc79dcad71c347a25e6a7022accc5f44d36d",
+    "rref": "798b03ba5d588c4cea905f3c6a88dc79dcad71c347a25e6a7022accc5f44d36d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01301",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535893022,
+    "n": 980,
+    "k": 147,
+    "r": 833,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          3,
+          1,
+          140
+        ]
+      ]
+    },
+    "sha256": "261bafb4fccce160a0b0337d998d7a808db9f0a7aa87a2241ffb71005b4bfdbe",
+    "rref_sha256": "1cdd5481bc6f9a8980d97004a5aa9bc840f836e70373162da81e9bbebacf7087",
+    "rref": "1cdd5481bc6f9a8980d97004a5aa9bc840f836e70373162da81e9bbebacf7087",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01310",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535893031,
+    "n": 980,
+    "k": 210,
+    "r": 770,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          140
+        ]
+      ]
+    },
+    "sha256": "e883bd9af2d07857ac6dd44f779d682faa123a1655726e99ee65534aaaa5526c",
+    "rref_sha256": "7b8fc8614d439b02d37eb9b91f5f1eec1dcab004a8f752a2fc162b6a7ba965f7",
+    "rref": "7b8fc8614d439b02d37eb9b91f5f1eec1dcab004a8f752a2fc162b6a7ba965f7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold01320",
+    "stage": "pointhold",
+    "family": "S3",
+    "source": 535893041,
+    "n": 980,
+    "k": 273,
+    "r": 707,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          3,
+          1,
+          140
+        ]
+      ]
+    },
+    "sha256": "c469f3dd1a085fbcc7b26161ae233d1d9693030c3b1dd1a592e136f3ec874911",
+    "rref_sha256": "60adb995abd871dd03d91d5aecf397fd47b25f3eb8ebbf93b2b1939e5fe8e1f7",
+    "rref": "60adb995abd871dd03d91d5aecf397fd47b25f3eb8ebbf93b2b1939e5fe8e1f7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02000",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893721,
+    "n": 900,
+    "k": 84,
+    "r": 816,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "393ae06498b235e3660de9d30d40c18b402ecf84344cfc33e0c54152bd4ba34c",
+    "rref_sha256": "a621b4618a70ea844d5945b8a5631007862e50b9e95d37d0dcbe07efdbb22a6d",
+    "rref": "a621b4618a70ea844d5945b8a5631007862e50b9e95d37d0dcbe07efdbb22a6d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02011",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893732,
+    "n": 900,
+    "k": 120,
+    "r": 780,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "716cc557495b3f5c13534e927f9357f1db3ecd2730e06a89c91989c9134c1694",
+    "rref_sha256": "9a9963e1c2106cb9d9d1387d6307c1809d218cba46576f765bdbf2515e3ba822",
+    "rref": "9a9963e1c2106cb9d9d1387d6307c1809d218cba46576f765bdbf2515e3ba822",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02021",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893742,
+    "n": 900,
+    "k": 156,
+    "r": 744,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "aa689667a36ae246348e1b2e539c57b6c1ef19e6bd85a6c8a927e02217bd284d",
+    "rref_sha256": "e64a57d7c6a7a27dc242336fa8c8e1376e04a5e7a4f2928b85a86deebc9131b5",
+    "rref": "e64a57d7c6a7a27dc242336fa8c8e1376e04a5e7a4f2928b85a86deebc9131b5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02101",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893822,
+    "n": 930,
+    "k": 87,
+    "r": 843,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 248,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          62
+        ]
+      ]
+    },
+    "sha256": "1aee298b4cbc73c0c850099043662572e39845afbc897a1b909395a197071def",
+    "rref_sha256": "5fac4187c0cf8fb4a50dd00e0ffb477cf1e355215346160ea709c63896b85f69",
+    "rref": "5fac4187c0cf8fb4a50dd00e0ffb477cf1e355215346160ea709c63896b85f69",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02111",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893832,
+    "n": 930,
+    "k": 124,
+    "r": 806,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 248,
+      "range": 300,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          62
+        ]
+      ]
+    },
+    "sha256": "d493707a8ec906dd2447831bd55c409c5c7201684c56d15fdcce8869bbad4b19",
+    "rref_sha256": "8380f8b190cfba02955a632a2166c54d12a6d32c04c2d0108d97ee4e8cadad9e",
+    "rref": "8380f8b190cfba02955a632a2166c54d12a6d32c04c2d0108d97ee4e8cadad9e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02120",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893841,
+    "n": 930,
+    "k": 161,
+    "r": 769,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 248,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          62
+        ]
+      ]
+    },
+    "sha256": "f2c88676c2821b1e5d536a4f2a880437f71919c68666520bac58de8a50ac6bcf",
+    "rref_sha256": "8abcca48f0f8d8eacb4a3029c351b50a3fa79f49672b4d13e69cb8ceb281a5c5",
+    "rref": "8abcca48f0f8d8eacb4a3029c351b50a3fa79f49672b4d13e69cb8ceb281a5c5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02201",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893922,
+    "n": 960,
+    "k": 90,
+    "r": 870,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 256,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          64
+        ]
+      ]
+    },
+    "sha256": "2b14e24ba265580a43fa4def58180e0244ad4b3b6af478a1e6f74b8b537d2090",
+    "rref_sha256": "046623e674764a25d64998f4db76e9983691d04ae32f88d015b8d89065d36c9b",
+    "rref": "046623e674764a25d64998f4db76e9983691d04ae32f88d015b8d89065d36c9b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02211",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893932,
+    "n": 960,
+    "k": 128,
+    "r": 832,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 256,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          64
+        ]
+      ]
+    },
+    "sha256": "c06556dcce7fb5e4f3aa789e87f01b2d297bf62049656b1949fe94f7e87610d7",
+    "rref_sha256": "df1c87812d865c87f95b47e2e0a06aaf5ce580f2a0a49a3f5716f1729f39468b",
+    "rref": "df1c87812d865c87f95b47e2e0a06aaf5ce580f2a0a49a3f5716f1729f39468b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02220",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535893941,
+    "n": 960,
+    "k": 166,
+    "r": 794,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 256,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          64
+        ]
+      ]
+    },
+    "sha256": "24b3b8d5a69b29781c89d0dd831ae230116048c70cf3164392921af869a074b7",
+    "rref_sha256": "ca40bd80578176030edc861fcd0bc5b27db920dd024d0d6ad04132fce8a60240",
+    "rref": "ca40bd80578176030edc861fcd0bc5b27db920dd024d0d6ad04132fce8a60240",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02301",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535894022,
+    "n": 990,
+    "k": 92,
+    "r": 898,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 264,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          4,
+          1,
+          66
+        ]
+      ]
+    },
+    "sha256": "2eff661cc46dc769acb776a4bd49c5d8be1634f4de837d218ac5c0b99375b55d",
+    "rref_sha256": "aae8eb7bce4ac9b2710251dbc7dd56be28828fabfd6e78ebdc8bfdfa33eb5eb6",
+    "rref": "aae8eb7bce4ac9b2710251dbc7dd56be28828fabfd6e78ebdc8bfdfa33eb5eb6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02310",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535894031,
+    "n": 990,
+    "k": 132,
+    "r": 858,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 264,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          66
+        ]
+      ]
+    },
+    "sha256": "580c3b07f921859b600e83b482743cbd5ef0af297336067ccf423b2255db2fc9",
+    "rref_sha256": "dccc835130ec66a40be97cce7b36c4b11b12240a6f2e845e6daef8cb37fb36da",
+    "rref": "dccc835130ec66a40be97cce7b36c4b11b12240a6f2e845e6daef8cb37fb36da",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold02320",
+    "stage": "pointhold",
+    "family": "S4",
+    "source": 535894041,
+    "n": 990,
+    "k": 172,
+    "r": 818,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 264,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          4,
+          1,
+          66
+        ]
+      ]
+    },
+    "sha256": "1e2d7c561566283ef65ac73bc9fa4c94aa3a525d0600b7f81544d7407627ae64",
+    "rref_sha256": "abd7abe88a5f022e458da9ab795380c12312af7c6fbfd9acae73ba5dd119a46d",
+    "rref": "abd7abe88a5f022e458da9ab795380c12312af7c6fbfd9acae73ba5dd119a46d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03001",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894722,
+    "n": 282,
+    "k": 84,
+    "r": 198,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          156
+        ],
+        [
+          2,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "4301dd8ea76333ab929c26e3d6b829da421acf149aa257c51ac98deb1f29b312",
+    "rref_sha256": "88a752b8cf2d560e92506ee2e4774c3837a7bea3bb09c48b888f1ced43c01228",
+    "rref": "88a752b8cf2d560e92506ee2e4774c3837a7bea3bb09c48b888f1ced43c01228",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03010",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894731,
+    "n": 282,
+    "k": 120,
+    "r": 162,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          156
+        ],
+        [
+          2,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "e7319829e8e33b0e7bd86ce515be300a02485f5e892f2b328882204935a1e6e7",
+    "rref_sha256": "4491e10fda431f8af62ac9bfca061f1bee512f3801ac9d23d22c8f54b93540ec",
+    "rref": "4491e10fda431f8af62ac9bfca061f1bee512f3801ac9d23d22c8f54b93540ec",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03020",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894741,
+    "n": 282,
+    "k": 156,
+    "r": 126,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          156
+        ],
+        [
+          2,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "95acf40f60b75a07e843a0459164c4439a776ce56d225692d28e5bd06671687d",
+    "rref_sha256": "1d15547d56958fc07dbe3511f172c940bf76913d6f71809a7b4fff9364e386b9",
+    "rref": "1d15547d56958fc07dbe3511f172c940bf76913d6f71809a7b4fff9364e386b9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03101",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894822,
+    "n": 351,
+    "k": 105,
+    "r": 246,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 299,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          195
+        ],
+        [
+          2,
+          1,
+          52
+        ]
+      ]
+    },
+    "sha256": "39d8edd349733b4efbb9efd766a5f2122cb74b4cd824b4867261f8fc5e1ac54c",
+    "rref_sha256": "78161990104bad54cd804eae963f8c966683164f6f78907f060f65782702521e",
+    "rref": "78161990104bad54cd804eae963f8c966683164f6f78907f060f65782702521e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03110",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894831,
+    "n": 351,
+    "k": 150,
+    "r": 201,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 299,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          195
+        ],
+        [
+          2,
+          1,
+          52
+        ]
+      ]
+    },
+    "sha256": "9300dc873a80ac5d87f7f86c06ca149f7dc061dd0c9ea4de4f92a4aaa4699ff7",
+    "rref_sha256": "a16cf0b3157ff7fd0085161ffcff464d9110d30257d024f05a726588b557ae65",
+    "rref": "a16cf0b3157ff7fd0085161ffcff464d9110d30257d024f05a726588b557ae65",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03121",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894842,
+    "n": 351,
+    "k": 194,
+    "r": 157,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 299,
+      "range": 300,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          195
+        ],
+        [
+          2,
+          1,
+          52
+        ]
+      ]
+    },
+    "sha256": "137e65f46682a1375e93b4e5ab9b9bab7cfcfc3fc88f67e13e7b6f9f51880fa8",
+    "rref_sha256": "fd4175c778f219b67b9e9b5c4b78177abb3a19fa39d9f73483d791e7ae530688",
+    "rref": "fd4175c778f219b67b9e9b5c4b78177abb3a19fa39d9f73483d791e7ae530688",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03200",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894921,
+    "n": 423,
+    "k": 126,
+    "r": 297,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          234
+        ],
+        [
+          2,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "cab877dcaf598ec480c6991656382a0e4ba74e935c793f5422b7fdb894ec534a",
+    "rref_sha256": "b774c658557e624a1e983283098d36103d28708b45dca8bd90600c2171da8f44",
+    "rref": "b774c658557e624a1e983283098d36103d28708b45dca8bd90600c2171da8f44",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03211",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894932,
+    "n": 423,
+    "k": 180,
+    "r": 243,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          234
+        ],
+        [
+          2,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "7a8e01b55e3649b5a68a41e34b6856bb6d79c665d03f32a928dee1cfece8c969",
+    "rref_sha256": "afbb51544665e97b94942bd3725f9f1d0f3facc2eb3e21410a3dc87e49209c71",
+    "rref": "afbb51544665e97b94942bd3725f9f1d0f3facc2eb3e21410a3dc87e49209c71",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03220",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535894941,
+    "n": 423,
+    "k": 234,
+    "r": 189,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          234
+        ],
+        [
+          2,
+          1,
+          63
+        ]
+      ]
+    },
+    "sha256": "5ffe45ca7d2a5d9ecfe78ac19b774c1d4636091d7aee78d396eee926b5da00f3",
+    "rref_sha256": "946d25545fdf119061e7220a97386efb4e371ec1af7cd7c80a735b796c46ba7a",
+    "rref": "946d25545fdf119061e7220a97386efb4e371ec1af7cd7c80a735b796c46ba7a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03301",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535895022,
+    "n": 495,
+    "k": 147,
+    "r": 348,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          273
+        ],
+        [
+          2,
+          1,
+          74
+        ]
+      ]
+    },
+    "sha256": "f706a7825d6f3c7cc37ce3128f3bc9f8aacc9184352e4f0941383f7ed4d41240",
+    "rref_sha256": "4a79fe975de483f410ea6b41c7358191d37e34547f883f3b3b92b10ac93cd6ad",
+    "rref": "4a79fe975de483f410ea6b41c7358191d37e34547f883f3b3b92b10ac93cd6ad",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03311",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535895032,
+    "n": 495,
+    "k": 210,
+    "r": 285,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          273
+        ],
+        [
+          2,
+          1,
+          74
+        ]
+      ]
+    },
+    "sha256": "da970ab71ba3b7a64a6815f5bbaa2d7800065cb3243262136d0133c0e5cdd2fc",
+    "rref_sha256": "eb7836479bc248c5800d837071dc6790906d3db106c969d21f5c66dfafe1fa91",
+    "rref": "eb7836479bc248c5800d837071dc6790906d3db106c969d21f5c66dfafe1fa91",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold03321",
+    "stage": "pointhold",
+    "family": "bit-S2",
+    "source": 535895042,
+    "n": 495,
+    "k": 274,
+    "r": 221,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          273
+        ],
+        [
+          2,
+          1,
+          74
+        ]
+      ]
+    },
+    "sha256": "795fb15518b78d6190e1ddfe5709baa5d8ab361b7c6d75b388f14f5d6c3e1a96",
+    "rref_sha256": "2f2838d7a07130b3896ed3d77c8d843a4e5682c3833cba119ac3a592223b8e82",
+    "rref": "2f2838d7a07130b3896ed3d77c8d843a4e5682c3833cba119ac3a592223b8e82",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04000",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895721,
+    "n": 331,
+    "k": 84,
+    "r": 247,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          58
+        ],
+        [
+          2,
+          1,
+          91
+        ]
+      ]
+    },
+    "sha256": "447235f54f9f9dcb377a983d4f4530206f6bd531d709f59a8904111da4985eb2",
+    "rref_sha256": "c83c7ac19e13a4a5ec446906943e7e11a7e1e63e6cc8edde395bb89c8688d24a",
+    "rref": "c83c7ac19e13a4a5ec446906943e7e11a7e1e63e6cc8edde395bb89c8688d24a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04011",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895732,
+    "n": 331,
+    "k": 120,
+    "r": 211,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          58
+        ],
+        [
+          2,
+          1,
+          91
+        ]
+      ]
+    },
+    "sha256": "1a9ee5086bed446f6fd5989fba4152dba412f6956ca066ba70b0b5ad9d27b912",
+    "rref_sha256": "fa20e933ca48467568d7b7deb9ba81439e41043d9e29628e9b55ece8c6a2d0d8",
+    "rref": "fa20e933ca48467568d7b7deb9ba81439e41043d9e29628e9b55ece8c6a2d0d8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04021",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895742,
+    "n": 331,
+    "k": 156,
+    "r": 175,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          58
+        ],
+        [
+          2,
+          1,
+          91
+        ]
+      ]
+    },
+    "sha256": "9d91c429de3cb512e5bcf0f510b26e1f19b3c40cb8a7a67f0d25f76dfdc08034",
+    "rref_sha256": "1129cce858b05879e779a3ff65489acbd99ba9a0f6f1a54a6baa28455b441eb0",
+    "rref": "1129cce858b05879e779a3ff65489acbd99ba9a0f6f1a54a6baa28455b441eb0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04101",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895822,
+    "n": 414,
+    "k": 105,
+    "r": 309,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          72
+        ],
+        [
+          2,
+          1,
+          114
+        ]
+      ]
+    },
+    "sha256": "41e9e6565a0289845ae85138514617237056d1d5c8ebae4ed4babc4ea763366b",
+    "rref_sha256": "cd6c723321a95f992f2ede6a984fbb519d6bc600b220f6e882be1f8083b801d7",
+    "rref": "cd6c723321a95f992f2ede6a984fbb519d6bc600b220f6e882be1f8083b801d7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04111",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895832,
+    "n": 414,
+    "k": 150,
+    "r": 264,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          72
+        ],
+        [
+          2,
+          1,
+          114
+        ]
+      ]
+    },
+    "sha256": "93875a9340c860eb77eb4ad32c1c63fd1b8ab45e1d49b73099d6c3ec3e3e1e8c",
+    "rref_sha256": "632f59bd6c1a52f41340f95964d1c145ae25dc276bcf843f284b3456db10c6bc",
+    "rref": "632f59bd6c1a52f41340f95964d1c145ae25dc276bcf843f284b3456db10c6bc",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04120",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895841,
+    "n": 414,
+    "k": 195,
+    "r": 219,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          72
+        ],
+        [
+          2,
+          1,
+          114
+        ]
+      ]
+    },
+    "sha256": "b6aaca515c53997a99747c27fe2c784eb0b823489dbb6e03d7c116ac61ff5d6c",
+    "rref_sha256": "5ccbde39ceac45b611af3b4ebb279fc9c44387f19f801debd1a7b19c4c8e3615",
+    "rref": "5ccbde39ceac45b611af3b4ebb279fc9c44387f19f801debd1a7b19c4c8e3615",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04201",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895922,
+    "n": 497,
+    "k": 126,
+    "r": 371,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          86
+        ],
+        [
+          2,
+          1,
+          137
+        ]
+      ]
+    },
+    "sha256": "0caadf36b8bb171fbc7b55768de8ca67720896bbb1a4ae47df42de1085514495",
+    "rref_sha256": "1d2891df62777e24b062825ee6364018831e4c95203b9b2417c96959578fa55f",
+    "rref": "1d2891df62777e24b062825ee6364018831e4c95203b9b2417c96959578fa55f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04210",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895931,
+    "n": 497,
+    "k": 180,
+    "r": 317,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          86
+        ],
+        [
+          2,
+          1,
+          137
+        ]
+      ]
+    },
+    "sha256": "cb882eb7b012391d5b21f044e99e4f705e295772f12cd863359f41e52f694fa7",
+    "rref_sha256": "a50ac5484a57e91edec1dd5fee9a82bc258c4df2c6207d5bedfc97fae11730a5",
+    "rref": "a50ac5484a57e91edec1dd5fee9a82bc258c4df2c6207d5bedfc97fae11730a5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04221",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535895942,
+    "n": 497,
+    "k": 234,
+    "r": 263,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          86
+        ],
+        [
+          2,
+          1,
+          137
+        ]
+      ]
+    },
+    "sha256": "e996ee732f4bb506c097e06cc2475dcb70d8922d125a5596a7fc45ebc5544d7f",
+    "rref_sha256": "474e2400f77a23e20acf099f6b7989eb73cde0e9ddba3f0755673e890830d6d1",
+    "rref": "474e2400f77a23e20acf099f6b7989eb73cde0e9ddba3f0755673e890830d6d1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04300",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535896021,
+    "n": 581,
+    "k": 147,
+    "r": 434,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          101
+        ],
+        [
+          2,
+          1,
+          160
+        ]
+      ]
+    },
+    "sha256": "c98390c3a0c0a42f37f9360e61e04de412f59dea5bed7bf617e896c83ceb8bdc",
+    "rref_sha256": "8d83b75f43f14ff2e650f6882b238cf7ac362675a583827f3f09b9a624f4f5d1",
+    "rref": "8d83b75f43f14ff2e650f6882b238cf7ac362675a583827f3f09b9a624f4f5d1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04311",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535896032,
+    "n": 581,
+    "k": 210,
+    "r": 371,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          101
+        ],
+        [
+          2,
+          1,
+          160
+        ]
+      ]
+    },
+    "sha256": "0173bf04a3f4237a3ed98ba3721da0a86737f68d70b9fbde6aa7ed4ddd41ef3e",
+    "rref_sha256": "3ac9841f1fa43c74f069dd81303f02ac2ab18b60fa98042c138cd88dc5eee9e2",
+    "rref": "3ac9841f1fa43c74f069dd81303f02ac2ab18b60fa98042c138cd88dc5eee9e2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold04321",
+    "stage": "pointhold",
+    "family": "S2-bit",
+    "source": 535896042,
+    "n": 581,
+    "k": 274,
+    "r": 307,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          101
+        ],
+        [
+          2,
+          1,
+          160
+        ]
+      ]
+    },
+    "sha256": "08dea934fa73df5ee8dd2bcb378f57809fd3584937d4a17828d264f835e4139c",
+    "rref_sha256": "f9e03719c74ae1d069dbc81bbb49f373b408b61303973eb9b5da6862c195673c",
+    "rref": "f9e03719c74ae1d069dbc81bbb49f373b408b61303973eb9b5da6862c195673c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05000",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896721,
+    "n": 400,
+    "k": 84,
+    "r": 316,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          3,
+          1,
+          40
+        ]
+      ]
+    },
+    "sha256": "923297c6427c07b87f3e42bf13ed48ad32661c791ad9790227ddf9f7e87915cd",
+    "rref_sha256": "fa7cea363e39bfb131c98bc668750b1216fb02326c7a5e9114c09a625a05cf07",
+    "rref": "fa7cea363e39bfb131c98bc668750b1216fb02326c7a5e9114c09a625a05cf07",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05011",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896732,
+    "n": 400,
+    "k": 120,
+    "r": 280,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          3,
+          1,
+          40
+        ]
+      ]
+    },
+    "sha256": "084cb2a792a0ab7cf9fff2d1e8268b88a0a4d042f645c161bfe2185848a2a7c2",
+    "rref_sha256": "4ca856e54ec2e59da00dde269ea8edc22fa1a6fdbf4f8c84383600f3a689ea7b",
+    "rref": "4ca856e54ec2e59da00dde269ea8edc22fa1a6fdbf4f8c84383600f3a689ea7b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05021",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896742,
+    "n": 400,
+    "k": 156,
+    "r": 244,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          3,
+          1,
+          40
+        ]
+      ]
+    },
+    "sha256": "e2ace42995f446174204fcad3f2d3f0abb71f7b527c44c7d95b663fc0ca0943e",
+    "rref_sha256": "3f0633715d66492a8e49f966c4333501be7955a32fa4151375f224e8ebf471c1",
+    "rref": "3f0633715d66492a8e49f966c4333501be7955a32fa4151375f224e8ebf471c1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05101",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896822,
+    "n": 500,
+    "k": 105,
+    "r": 395,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          3,
+          1,
+          50
+        ]
+      ]
+    },
+    "sha256": "bb5cdd40497a24b05f8aa70c5104faf0db9d7234bec03e05e1088f02763cb402",
+    "rref_sha256": "61da7dd4baab41d5d44161dbdcb45de252b387bc309263e2d82e65d8703bc4af",
+    "rref": "61da7dd4baab41d5d44161dbdcb45de252b387bc309263e2d82e65d8703bc4af",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05110",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896831,
+    "n": 500,
+    "k": 150,
+    "r": 350,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          3,
+          1,
+          50
+        ]
+      ]
+    },
+    "sha256": "da6d6afaf85c3428ee59ce550ad21294ee487713d06e62ad3b262c5645798650",
+    "rref_sha256": "f4626f73ac911a2074476abc091af98a56287db00b34be83d6e79ea651c72c79",
+    "rref": "f4626f73ac911a2074476abc091af98a56287db00b34be83d6e79ea651c72c79",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05121",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896842,
+    "n": 500,
+    "k": 195,
+    "r": 305,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          3,
+          1,
+          50
+        ]
+      ]
+    },
+    "sha256": "143906a76082ddd5191277fedd5aac08786436c8bed3d1ff587f97c92614977c",
+    "rref_sha256": "5becd4ccc87f4065b10e370b76e5d6932bbd99129d9532de9f77e3419a6b0162",
+    "rref": "5becd4ccc87f4065b10e370b76e5d6932bbd99129d9532de9f77e3419a6b0162",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05201",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896922,
+    "n": 600,
+    "k": 126,
+    "r": 474,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          3,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "d74141cd5edb8de59a8740becf0222ac587dc95669078c48c9b22accdd02b6c5",
+    "rref_sha256": "ac26ac7cf11436683a1710e16e0dbe56b2d9aa89d92c0098c6f073f055b95a09",
+    "rref": "ac26ac7cf11436683a1710e16e0dbe56b2d9aa89d92c0098c6f073f055b95a09",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05211",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896932,
+    "n": 600,
+    "k": 180,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          3,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "d133193f7a7fe7393ea4b81ed9d04ee238e242a946368134ffc957bc33126b67",
+    "rref_sha256": "f9fdf165adf1ff47953afd8a8c0da29cd9c2f9b5f0f066a82a096fe3930fae45",
+    "rref": "f9fdf165adf1ff47953afd8a8c0da29cd9c2f9b5f0f066a82a096fe3930fae45",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05220",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535896941,
+    "n": 600,
+    "k": 234,
+    "r": 366,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          3,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "2c0a90d6a76933918eb65300eced8350a4434cc14548bc882dff4cdb8da5084e",
+    "rref_sha256": "20d232bebd1854bab9512e5193f8f0fc55d897377af7f6158e675fbf34176277",
+    "rref": "20d232bebd1854bab9512e5193f8f0fc55d897377af7f6158e675fbf34176277",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05301",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535897022,
+    "n": 700,
+    "k": 147,
+    "r": 553,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          3,
+          1,
+          70
+        ]
+      ]
+    },
+    "sha256": "e74d4fa62ea3b41974dd2ab3191dae01379117fe7dcbfbe3d2c96324573026c1",
+    "rref_sha256": "05d29248119cef682d40086170e37989ff4caed534239b272be1373eecc59723",
+    "rref": "05d29248119cef682d40086170e37989ff4caed534239b272be1373eecc59723",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05310",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535897031,
+    "n": 700,
+    "k": 210,
+    "r": 490,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          3,
+          1,
+          70
+        ]
+      ]
+    },
+    "sha256": "d6ebe0cdf8b47cdeee408a7660ebfddcf2b0a76847d5f5cf23f5f36b83e1142c",
+    "rref_sha256": "29f94c29535c96c78a6b071e164148b2f58ed1d52ad3bcda04b50bc6fe0dabc3",
+    "rref": "29f94c29535c96c78a6b071e164148b2f58ed1d52ad3bcda04b50bc6fe0dabc3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold05320",
+    "stage": "pointhold",
+    "family": "bit-S3",
+    "source": 535897041,
+    "n": 700,
+    "k": 273,
+    "r": 427,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          3,
+          1,
+          70
+        ]
+      ]
+    },
+    "sha256": "c6e86b6f2c1ba1fcfa4e7bc21de39b705007619b374e22cbe07e793474c77bed",
+    "rref_sha256": "5195b8e39e2103407baa1b505a74503a8e8f21c04456e35a30c202b98c2f2785",
+    "rref": "5195b8e39e2103407baa1b505a74503a8e8f21c04456e35a30c202b98c2f2785",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06001",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897722,
+    "n": 460,
+    "k": 84,
+    "r": 376,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          60
+        ],
+        [
+          3,
+          1,
+          40
+        ]
+      ]
+    },
+    "sha256": "74c477df04842fda9fce4ae2317d1f346a0538e28cf64112cba78c609ed14b0f",
+    "rref_sha256": "d8fecb9a5ba4b6aa430dff996e6efc8c141952cf3c8a91dac9b99e440ba99f13",
+    "rref": "d8fecb9a5ba4b6aa430dff996e6efc8c141952cf3c8a91dac9b99e440ba99f13",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06010",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897731,
+    "n": 460,
+    "k": 120,
+    "r": 340,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          60
+        ],
+        [
+          3,
+          1,
+          40
+        ]
+      ]
+    },
+    "sha256": "71d21b846a61cc7ba79ef7694cc65b1b0044b80a9bb4108498c0f1710f5267b1",
+    "rref_sha256": "b75434541a14744bc0774448371be30f55ae082eb73ce4a73b30df2f81ec9a15",
+    "rref": "b75434541a14744bc0774448371be30f55ae082eb73ce4a73b30df2f81ec9a15",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06021",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897742,
+    "n": 460,
+    "k": 156,
+    "r": 304,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          60
+        ],
+        [
+          3,
+          1,
+          40
+        ]
+      ]
+    },
+    "sha256": "fc6e56c3a04dd423f5fce8e3686828168d5b2e3b0daadcf17bb15ea8756470c2",
+    "rref_sha256": "9e4dc5c45d3c46de8987120b3b89f096d080611caf58e43682d3334a1541af8c",
+    "rref": "9e4dc5c45d3c46de8987120b3b89f096d080611caf58e43682d3334a1541af8c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06100",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897821,
+    "n": 575,
+    "k": 105,
+    "r": 470,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          75
+        ],
+        [
+          3,
+          1,
+          50
+        ]
+      ]
+    },
+    "sha256": "32b8a5b0e9bfcad8d4e0108611aa95fed216c761142ceae6ccc3bf9dc9430078",
+    "rref_sha256": "e2baeca0bf7dc746f7c9bdb014989e5c93a9b87c2bcddd2e983504a745df0dc8",
+    "rref": "e2baeca0bf7dc746f7c9bdb014989e5c93a9b87c2bcddd2e983504a745df0dc8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06110",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897831,
+    "n": 575,
+    "k": 150,
+    "r": 425,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          75
+        ],
+        [
+          3,
+          1,
+          50
+        ]
+      ]
+    },
+    "sha256": "a809203900921400d3fb875fb97d52aa3b6bfcd061f0886c0522196bef24d648",
+    "rref_sha256": "02109437b8412b75f8b0a32eed5c74bfddc961dac610d4bd24d6e0779ae56f93",
+    "rref": "02109437b8412b75f8b0a32eed5c74bfddc961dac610d4bd24d6e0779ae56f93",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06120",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897841,
+    "n": 575,
+    "k": 195,
+    "r": 380,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          75
+        ],
+        [
+          3,
+          1,
+          50
+        ]
+      ]
+    },
+    "sha256": "eec92c73c307413366a37e2d601cafed5709fdd67fc4c6e5abb792ab1b4aa18b",
+    "rref_sha256": "8460363efb1b6ef2a576ba4597cdc078937343b4629219c5d8d5aa2519956cee",
+    "rref": "8460363efb1b6ef2a576ba4597cdc078937343b4629219c5d8d5aa2519956cee",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06201",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897922,
+    "n": 690,
+    "k": 126,
+    "r": 564,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          90
+        ],
+        [
+          3,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "c2014ee07abddc1f877759d3426287624a5b61794f797544910c9ba64986a9d2",
+    "rref_sha256": "44ed94b3d75e5aa3f48f5299679d485474ebf33aac108696e530dc1a080695a7",
+    "rref": "44ed94b3d75e5aa3f48f5299679d485474ebf33aac108696e530dc1a080695a7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06211",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897932,
+    "n": 690,
+    "k": 180,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          90
+        ],
+        [
+          3,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "e84feec03fdb2c12a5a9c5d04aa26e22d314cf9d1156ba90a650db5b160e5fdb",
+    "rref_sha256": "e8aa864f437bdbd3be6ef7bcf0643d6128e2810b199f25e7d750f30e1333ce96",
+    "rref": "e8aa864f437bdbd3be6ef7bcf0643d6128e2810b199f25e7d750f30e1333ce96",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06220",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535897941,
+    "n": 690,
+    "k": 234,
+    "r": 456,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          90
+        ],
+        [
+          3,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "5e36f8fd418782e2c5279ea14694d50fe7e7499144e095c18b5b5c113e9d6602",
+    "rref_sha256": "49f3f06ba8dc43cf5ecd28f4885f2b9215e31f723764ffc07c9d902c63d6df05",
+    "rref": "49f3f06ba8dc43cf5ecd28f4885f2b9215e31f723764ffc07c9d902c63d6df05",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06301",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535898022,
+    "n": 805,
+    "k": 147,
+    "r": 658,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          105
+        ],
+        [
+          3,
+          1,
+          70
+        ]
+      ]
+    },
+    "sha256": "4b319d79a8dd83e699f7d044de252176ba90d65210923a194ae1fbd189f2f8ce",
+    "rref_sha256": "8dc8208a290f715a28f8af94506efc1aa44241d9d1d5db351db055a307a5be95",
+    "rref": "8dc8208a290f715a28f8af94506efc1aa44241d9d1d5db351db055a307a5be95",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06311",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535898032,
+    "n": 805,
+    "k": 210,
+    "r": 595,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          105
+        ],
+        [
+          3,
+          1,
+          70
+        ]
+      ]
+    },
+    "sha256": "5cd190f82dbdd73768fb22cd3448c577552e8bd7e718f84a6479574a6b2ab4e3",
+    "rref_sha256": "2078f2edb0d73cfe9c21d3218db46277f303ff57195b76287a333a51856afbad",
+    "rref": "2078f2edb0d73cfe9c21d3218db46277f303ff57195b76287a333a51856afbad",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold06321",
+    "stage": "pointhold",
+    "family": "S2-S3",
+    "source": 535898042,
+    "n": 805,
+    "k": 273,
+    "r": 532,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          105
+        ],
+        [
+          3,
+          1,
+          70
+        ]
+      ]
+    },
+    "sha256": "8e7cf1551fb899379a9dfe81b5d8f2218a22a4a552e7467772eda0580cb5df53",
+    "rref_sha256": "0186d6cff4520e00b21f77900dbed87ff8a3d968009986d3cdcdf49726e8fce6",
+    "rref": "0186d6cff4520e00b21f77900dbed87ff8a3d968009986d3cdcdf49726e8fce6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07001",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898722,
+    "n": 495,
+    "k": 84,
+    "r": 411,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          90
+        ],
+        [
+          4,
+          1,
+          15
+        ]
+      ]
+    },
+    "sha256": "0ffeffe3c83fdb33c8fa3b4d88a0cd5766fe8aa4f72c657ff4a2eff0018ca2b4",
+    "rref_sha256": "d6b741681427b3752c9f0eb3a2d00e555febc545102377e625c11bb42fd2d460",
+    "rref": "d6b741681427b3752c9f0eb3a2d00e555febc545102377e625c11bb42fd2d460",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07011",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898732,
+    "n": 495,
+    "k": 120,
+    "r": 375,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          90
+        ],
+        [
+          4,
+          1,
+          15
+        ]
+      ]
+    },
+    "sha256": "ec1c33f80fa99622a17cd80dcc515928958de6baf4b2c8f3ad1d69fc4e4ff629",
+    "rref_sha256": "dc1e01f64ddcc49dc766d37b14bb57ad08dda4a237403e5471ac57f9844a12c4",
+    "rref": "dc1e01f64ddcc49dc766d37b14bb57ad08dda4a237403e5471ac57f9844a12c4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07021",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898742,
+    "n": 495,
+    "k": 156,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          90
+        ],
+        [
+          4,
+          1,
+          15
+        ]
+      ]
+    },
+    "sha256": "89c65588be4590ac5c99a8625ddbd57c625093f8dd4e4d424ca56dd5f149e38b",
+    "rref_sha256": "ffe5c674747e62428a5b26b334d70e0dffc1eb8497760b5b389049b05e816c13",
+    "rref": "ffe5c674747e62428a5b26b334d70e0dffc1eb8497760b5b389049b05e816c13",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07101",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898822,
+    "n": 621,
+    "k": 105,
+    "r": 516,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          112
+        ],
+        [
+          4,
+          1,
+          19
+        ]
+      ]
+    },
+    "sha256": "0c6f43642634c380a1bb170e21c26cb2b8e358b784bd29c3ff7530ad1d665655",
+    "rref_sha256": "0c9dc97342fac67b6eb05f421b46e456d7215861421c4054ae6ba91c4178d5d8",
+    "rref": "0c9dc97342fac67b6eb05f421b46e456d7215861421c4054ae6ba91c4178d5d8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07111",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898832,
+    "n": 621,
+    "k": 150,
+    "r": 471,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          112
+        ],
+        [
+          4,
+          1,
+          19
+        ]
+      ]
+    },
+    "sha256": "7094192147ec9d9486d1d5de9e69bfc0967cc78f94cb1e85fe3cdad5b33fbad6",
+    "rref_sha256": "b35c8d1c3b8d85efb285ceaa46cb2259ba70552c58cc4dbb9703f587fa1f46a3",
+    "rref": "b35c8d1c3b8d85efb285ceaa46cb2259ba70552c58cc4dbb9703f587fa1f46a3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07120",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898841,
+    "n": 621,
+    "k": 195,
+    "r": 426,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          112
+        ],
+        [
+          4,
+          1,
+          19
+        ]
+      ]
+    },
+    "sha256": "905fad3aebae5eb5d4d1466db76f1b57279116f85132292d0c775da0b8e41dd4",
+    "rref_sha256": "9837a374e713eeadd2566f06ff4904d0c5133f44cb2cb615117c430ac10527a4",
+    "rref": "9837a374e713eeadd2566f06ff4904d0c5133f44cb2cb615117c430ac10527a4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07201",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898922,
+    "n": 735,
+    "k": 125,
+    "r": 610,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 358,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          135
+        ],
+        [
+          4,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "c023aaa3ab3d3c50265a1bd4c6d3ffa7c3bd75af920571de45415a5cf3a1bd64",
+    "rref_sha256": "9bb1b86625ec488576175a3cb217aab60a8b762392c1c0f478f6c69b99302936",
+    "rref": "9bb1b86625ec488576175a3cb217aab60a8b762392c1c0f478f6c69b99302936",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07211",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898932,
+    "n": 735,
+    "k": 179,
+    "r": 556,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 358,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          135
+        ],
+        [
+          4,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "bf78d3c74f4750be1a247c6c472e49f76e7b59b9f2ab6ebf6094b36ead4f46ec",
+    "rref_sha256": "644b8d4c89580cf3d373a0a13f4568148332c78a751f252e52fa1ff1750df9c5",
+    "rref": "644b8d4c89580cf3d373a0a13f4568148332c78a751f252e52fa1ff1750df9c5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07220",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535898941,
+    "n": 735,
+    "k": 233,
+    "r": 502,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 358,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          135
+        ],
+        [
+          4,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "3a0fa9cf71e9c0085620e9ca052f64e471fe331a2e7f55efe8351bad33c83c20",
+    "rref_sha256": "acacb0393f40d10743f69bf3263f93051fb867592cf072e090afd7cbbd630292",
+    "rref": "acacb0393f40d10743f69bf3263f93051fb867592cf072e090afd7cbbd630292",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07300",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535899021,
+    "n": 864,
+    "k": 147,
+    "r": 717,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          158
+        ],
+        [
+          4,
+          1,
+          26
+        ]
+      ]
+    },
+    "sha256": "fdb2f3db12867c93356d892dbaea1bc283a9e0231974d1771afe90a79b6d6bdd",
+    "rref_sha256": "060c5bbc9d763a29c0c4358d24da2b8bf5c509e056f670f60df9cb46a48b55cb",
+    "rref": "060c5bbc9d763a29c0c4358d24da2b8bf5c509e056f670f60df9cb46a48b55cb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07310",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535899031,
+    "n": 864,
+    "k": 210,
+    "r": 654,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          158
+        ],
+        [
+          4,
+          1,
+          26
+        ]
+      ]
+    },
+    "sha256": "671ad83269b708cb3df41c13b82aba5ca5ec09d3216ba88f4bc705335b556791",
+    "rref_sha256": "c6cf01290fc2a66a6c501de4c7735074067539cb0668d44c540b00357598ee82",
+    "rref": "c6cf01290fc2a66a6c501de4c7735074067539cb0668d44c540b00357598ee82",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold07321",
+    "stage": "pointhold",
+    "family": "S2-S4",
+    "source": 535899042,
+    "n": 864,
+    "k": 273,
+    "r": 591,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          158
+        ],
+        [
+          4,
+          1,
+          26
+        ]
+      ]
+    },
+    "sha256": "7b0918366955ac125ba6657fd606d42396d318808c0c4baf75176b2aa79f427c",
+    "rref_sha256": "6e71fa4f2ead2e38b52a327da51e2b4edce0aa601a04a65e820717cf5f1547b4",
+    "rref": "6e71fa4f2ead2e38b52a327da51e2b4edce0aa601a04a65e820717cf5f1547b4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08001",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899722,
+    "n": 360,
+    "k": 85,
+    "r": 275,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 242,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          96
+        ],
+        [
+          2,
+          1,
+          46
+        ],
+        [
+          3,
+          1,
+          18
+        ]
+      ]
+    },
+    "sha256": "04deb6253da5d0c125baf3aa7d524187e63818715b9d4669ce5f10cb5f476d46",
+    "rref_sha256": "7d32a2e8c2d6bfc2111a8bc79ed91bd3cf0fbc7ce60a7f61c4c8132790aa8120",
+    "rref": "7d32a2e8c2d6bfc2111a8bc79ed91bd3cf0fbc7ce60a7f61c4c8132790aa8120",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08011",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899732,
+    "n": 360,
+    "k": 121,
+    "r": 239,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 242,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          96
+        ],
+        [
+          2,
+          1,
+          46
+        ],
+        [
+          3,
+          1,
+          18
+        ]
+      ]
+    },
+    "sha256": "92b0bc0038bdb16b54782f0d24b82993cf6bd86dfce3064ee6e1efdf9950e687",
+    "rref_sha256": "2be84930f258f6a0c6a7fc965373a31a7a70b5c2b9f29d230879666fc4bed769",
+    "rref": "2be84930f258f6a0c6a7fc965373a31a7a70b5c2b9f29d230879666fc4bed769",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08021",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899742,
+    "n": 360,
+    "k": 157,
+    "r": 203,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 242,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          96
+        ],
+        [
+          2,
+          1,
+          46
+        ],
+        [
+          3,
+          1,
+          18
+        ]
+      ]
+    },
+    "sha256": "f83620b8e7490464628b481e4059ee0f465e660d735cd29742bfdad7e21678b9",
+    "rref_sha256": "ee5493fd469b403dd799189a936473ba9ea065452ac83ffef470c63da333eddb",
+    "rref": "ee5493fd469b403dd799189a936473ba9ea065452ac83ffef470c63da333eddb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08100",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899821,
+    "n": 445,
+    "k": 105,
+    "r": 340,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          3,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "99493e9a8dd1dcf6c8ba0a024dc146522187edc38b7bb31a4deef3083600a893",
+    "rref_sha256": "ce929aa87d6dfdd673c62a6a7092b8223ca2dab0f7e684138ed9702f90afe1c5",
+    "rref": "ce929aa87d6dfdd673c62a6a7092b8223ca2dab0f7e684138ed9702f90afe1c5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08110",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899831,
+    "n": 445,
+    "k": 150,
+    "r": 295,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          3,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "bb729ca93c9b9429bc6577895b9a022e0bdbb57cccbb7408b23ce2716c5e4b0c",
+    "rref_sha256": "f73622e977c583f7eaeb60af358c6a42f851dc9435af784ba237f09f00692405",
+    "rref": "f73622e977c583f7eaeb60af358c6a42f851dc9435af784ba237f09f00692405",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08121",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899842,
+    "n": 445,
+    "k": 195,
+    "r": 250,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          3,
+          1,
+          22
+        ]
+      ]
+    },
+    "sha256": "93d2a0f3a6071396050431d80b3e816c24a755834b9f1ca94b56518b90115575",
+    "rref_sha256": "08fc712175381c70b13cbcd8dd14936344363234d488c0280de72f8328215af5",
+    "rref": "08fc712175381c70b13cbcd8dd14936344363234d488c0280de72f8328215af5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08201",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899922,
+    "n": 530,
+    "k": 125,
+    "r": 405,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 358,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          144
+        ],
+        [
+          2,
+          1,
+          68
+        ],
+        [
+          3,
+          1,
+          26
+        ]
+      ]
+    },
+    "sha256": "72bdb4f349552ec0503675bf4527362db5c877eee120719cee4265b4f58eacf0",
+    "rref_sha256": "7ba22f893f3912efa825825d626a4398892b1a43593136ab4360f2262bbb8539",
+    "rref": "7ba22f893f3912efa825825d626a4398892b1a43593136ab4360f2262bbb8539",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08210",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899931,
+    "n": 530,
+    "k": 179,
+    "r": 351,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 358,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          144
+        ],
+        [
+          2,
+          1,
+          68
+        ],
+        [
+          3,
+          1,
+          26
+        ]
+      ]
+    },
+    "sha256": "ec3dfeffaa932fa945f9610760a48843d409302d32f52e06c0e3a4b134f8b9b9",
+    "rref_sha256": "6dd7e76461846763e1d569addc5fe578bf437acbe7240baf79f2ddb22fc63da5",
+    "rref": "6dd7e76461846763e1d569addc5fe578bf437acbe7240baf79f2ddb22fc63da5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08220",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535899941,
+    "n": 530,
+    "k": 233,
+    "r": 297,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 358,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          144
+        ],
+        [
+          2,
+          1,
+          68
+        ],
+        [
+          3,
+          1,
+          26
+        ]
+      ]
+    },
+    "sha256": "090bc39570df230094af88ba86d454e0f5b6edfb4779756f96e7dfb8d1ee91b7",
+    "rref_sha256": "4b8d30e152467c3823c9ba9552e8f9b76c67080939f1daa6d48b6a70d6f5fc9a",
+    "rref": "4b8d30e152467c3823c9ba9552e8f9b76c67080939f1daa6d48b6a70d6f5fc9a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08301",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535900022,
+    "n": 625,
+    "k": 147,
+    "r": 478,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          168
+        ],
+        [
+          2,
+          1,
+          80
+        ],
+        [
+          3,
+          1,
+          31
+        ]
+      ]
+    },
+    "sha256": "40284155ac9cf7036cd57b652400cd4ae29de6ea270f1cc5e7aae6c68c21185c",
+    "rref_sha256": "de1f6cfb84e413c797e83d609232df716b5736946870e3d7de1daebb91c91939",
+    "rref": "de1f6cfb84e413c797e83d609232df716b5736946870e3d7de1daebb91c91939",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08310",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535900031,
+    "n": 625,
+    "k": 210,
+    "r": 415,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          168
+        ],
+        [
+          2,
+          1,
+          80
+        ],
+        [
+          3,
+          1,
+          31
+        ]
+      ]
+    },
+    "sha256": "c430e2abaf3c5fd588f45d5f8014ff470a70a503c8bff817a1577075b1cba82a",
+    "rref_sha256": "0d5417d722fc5f6d78fde650364c1916236f84c20d92f28f90171b9a4b2c534d",
+    "rref": "0d5417d722fc5f6d78fde650364c1916236f84c20d92f28f90171b9a4b2c534d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold08320",
+    "stage": "pointhold",
+    "family": "bits-S2-S3",
+    "source": 535900041,
+    "n": 625,
+    "k": 274,
+    "r": 351,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          168
+        ],
+        [
+          2,
+          1,
+          80
+        ],
+        [
+          3,
+          1,
+          31
+        ]
+      ]
+    },
+    "sha256": "043f7144289429a223c9f3ace74a2682d644670f069d12fbd6199cf29cbfb941",
+    "rref_sha256": "4998a024768db508146d1b514e80ae4e9b4c592862e759ae366adc36f253c793",
+    "rref": "4998a024768db508146d1b514e80ae4e9b4c592862e759ae366adc36f253c793",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09000",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900721,
+    "n": 720,
+    "k": 84,
+    "r": 636,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          120
+        ]
+      ]
+    },
+    "sha256": "984b802c44137f6550448212ab2d3fc413a61b75fd942f48f3db288cff905c91",
+    "rref_sha256": "64eb4c453670194c7b88935cfc6df6f08683a1ab7251b18a59c96d61864eb6c2",
+    "rref": "64eb4c453670194c7b88935cfc6df6f08683a1ab7251b18a59c96d61864eb6c2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09011",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900732,
+    "n": 720,
+    "k": 120,
+    "r": 600,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          2,
+          120
+        ]
+      ]
+    },
+    "sha256": "37e7b7cee9ae373796216d661789352d3fb41081454c0df17d3f5c8f731e0015",
+    "rref_sha256": "8b263aa58bd474f1b210091d898a54cd627f79b31240d716891c6fd54a77b413",
+    "rref": "8b263aa58bd474f1b210091d898a54cd627f79b31240d716891c6fd54a77b413",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09020",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900741,
+    "n": 720,
+    "k": 156,
+    "r": 564,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          120
+        ]
+      ]
+    },
+    "sha256": "0765a8c2606271baeba90e2ab0de06a27404f658c2c03b0a0b3190bd27412013",
+    "rref_sha256": "19a5332c7b4304d379e56ea983752d9588a60bdfee00d744bac4dbfe653a67df",
+    "rref": "19a5332c7b4304d379e56ea983752d9588a60bdfee00d744bac4dbfe653a67df",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09100",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900821,
+    "n": 900,
+    "k": 105,
+    "r": 795,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          150
+        ]
+      ]
+    },
+    "sha256": "b5c69e6935082a4c4dbf1f7f6bdbe1b329d7adfcd3c722ecf2bc0b83b26e9ce0",
+    "rref_sha256": "0f565dc6ad136c0c45c75fcecde1e4bf408fcd62dd950f1720934287976c9e3c",
+    "rref": "0f565dc6ad136c0c45c75fcecde1e4bf408fcd62dd950f1720934287976c9e3c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09110",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900831,
+    "n": 900,
+    "k": 150,
+    "r": 750,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          150
+        ]
+      ]
+    },
+    "sha256": "904c1454ecca6e7fe4422c68d3c112f442020d39977fc9baad5ea296b747d9ce",
+    "rref_sha256": "480c27a8c84a79d59195505a312eaec8e872e6c12799da578cff1a9bd45eec40",
+    "rref": "480c27a8c84a79d59195505a312eaec8e872e6c12799da578cff1a9bd45eec40",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09121",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900842,
+    "n": 900,
+    "k": 195,
+    "r": 705,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          2,
+          150
+        ]
+      ]
+    },
+    "sha256": "3c7d2558709b36cd17c40093cfbbf70ac02dcaf100c5363fd66e9ec6994aa1a9",
+    "rref_sha256": "8d86c1b390242c946e7678caa99ce9d0e2967f153c38e63582d748687492dbac",
+    "rref": "8d86c1b390242c946e7678caa99ce9d0e2967f153c38e63582d748687492dbac",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09201",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900922,
+    "n": 894,
+    "k": 104,
+    "r": 790,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 298,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          2,
+          149
+        ]
+      ]
+    },
+    "sha256": "7aaba7472109203e4479efc717a6c12ec6848f7218bd67e0b3e4691decee9c70",
+    "rref_sha256": "510357cdb03176e74bc01eb10d59dc50d31dc1746cc4b9bbd4153797fd4d25b5",
+    "rref": "510357cdb03176e74bc01eb10d59dc50d31dc1746cc4b9bbd4153797fd4d25b5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09211",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900932,
+    "n": 894,
+    "k": 149,
+    "r": 745,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 298,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          2,
+          149
+        ]
+      ]
+    },
+    "sha256": "30ae8117043ecd292e4bc5d6fd8b549fe7c5f7ff692f86f7605f0c898a37a82b",
+    "rref_sha256": "6612eea46e2bfdef065cbad92d25c7d7d21bd55a81e66181126b7d6f88805fbd",
+    "rref": "6612eea46e2bfdef065cbad92d25c7d7d21bd55a81e66181126b7d6f88805fbd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09220",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535900941,
+    "n": 894,
+    "k": 194,
+    "r": 700,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 298,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          149
+        ]
+      ]
+    },
+    "sha256": "72e93f4fea1ea58d9f9297ec08fc4f0bed9fe038fae9e4e2d1907a937fbc69e9",
+    "rref_sha256": "68d88446013e295dc810d570f13e743dd9762a5b726323bc202affbb14c7439f",
+    "rref": "68d88446013e295dc810d570f13e743dd9762a5b726323bc202affbb14c7439f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09301",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535901022,
+    "n": 984,
+    "k": 115,
+    "r": 869,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 328,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          2,
+          164
+        ]
+      ]
+    },
+    "sha256": "cb08512c604829845fa5bc8f574e73c7e8b33e5eec705b1b41ccb68bc815d514",
+    "rref_sha256": "a31f251af81257e6329a857af8584e125232abbaf154eedf553c36019a790fe9",
+    "rref": "a31f251af81257e6329a857af8584e125232abbaf154eedf553c36019a790fe9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09310",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535901031,
+    "n": 984,
+    "k": 164,
+    "r": 820,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 328,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          164
+        ]
+      ]
+    },
+    "sha256": "725b083c8bcb419b152bfcedc166c08eda532c257957f96b6173dbfbd5e9aceb",
+    "rref_sha256": "36cdf7e875c0c1a24ec6309ca79003c587cbf87499d8378a97486dcdb2c6fcf1",
+    "rref": "36cdf7e875c0c1a24ec6309ca79003c587cbf87499d8378a97486dcdb2c6fcf1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold09320",
+    "stage": "pointhold",
+    "family": "S2-doubled",
+    "source": 535901041,
+    "n": 984,
+    "k": 213,
+    "r": 771,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 328,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          2,
+          164
+        ]
+      ]
+    },
+    "sha256": "82d90191879805b420c30e40c2179e58e3ea855c2f84b3ed9f1788bed08ad269",
+    "rref_sha256": "51083fde40e1ca49e113438706e76cd9c09fa37a3f5beb93ec5bc4fe6727ed70",
+    "rref": "51083fde40e1ca49e113438706e76cd9c09fa37a3f5beb93ec5bc4fe6727ed70",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10001",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901722,
+    "n": 468,
+    "k": 84,
+    "r": 384,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          84
+        ],
+        [
+          2,
+          2,
+          36
+        ]
+      ]
+    },
+    "sha256": "4850408484dea008d9d0487f553d7005a8e06c0f77cc8c537f5ec69e7b8bb14e",
+    "rref_sha256": "a59a2d36dd6a52709f3761771f46ab627c1f69f6fb766a7240e1196623b1742f",
+    "rref": "a59a2d36dd6a52709f3761771f46ab627c1f69f6fb766a7240e1196623b1742f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10010",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901731,
+    "n": 468,
+    "k": 120,
+    "r": 348,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          84
+        ],
+        [
+          2,
+          2,
+          36
+        ]
+      ]
+    },
+    "sha256": "db337ebc726f23f810ad67c7e442bd480041da520d6b97c4f281402359e74708",
+    "rref_sha256": "a2b8ec121126aea4c4ea478d3a18d3391e0668049f538d7ac285c5ea8ee55741",
+    "rref": "a2b8ec121126aea4c4ea478d3a18d3391e0668049f538d7ac285c5ea8ee55741",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10021",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901742,
+    "n": 468,
+    "k": 156,
+    "r": 312,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          84
+        ],
+        [
+          2,
+          2,
+          36
+        ]
+      ]
+    },
+    "sha256": "521040f860576367232b87af2148ccad34a239ef028bf5a0069b2f84131cde99",
+    "rref_sha256": "8283afc181d592c1bc071652afe572234426acd364f45067a1f17d8d7d7ad328",
+    "rref": "8283afc181d592c1bc071652afe572234426acd364f45067a1f17d8d7d7ad328",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10100",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901821,
+    "n": 585,
+    "k": 105,
+    "r": 480,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          105
+        ],
+        [
+          2,
+          2,
+          45
+        ]
+      ]
+    },
+    "sha256": "f27fec3d02328ab5180e16ce8060b56418131f68c98eca596107d772442f1209",
+    "rref_sha256": "a6b0f57907b86546f8162d7d79d39b5d2050ed3a7d85e523396eec1418115c94",
+    "rref": "a6b0f57907b86546f8162d7d79d39b5d2050ed3a7d85e523396eec1418115c94",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10111",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901832,
+    "n": 585,
+    "k": 150,
+    "r": 435,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          105
+        ],
+        [
+          2,
+          2,
+          45
+        ]
+      ]
+    },
+    "sha256": "3225f9e870a3170a5f7db3e6eaa0aad84dca6748751fea573136f7e1b1f6b433",
+    "rref_sha256": "d15b0b505fd3cabd4a5520e445587f9bb43877fd73da443f2771445e70074bb9",
+    "rref": "d15b0b505fd3cabd4a5520e445587f9bb43877fd73da443f2771445e70074bb9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10120",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901841,
+    "n": 585,
+    "k": 195,
+    "r": 390,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          105
+        ],
+        [
+          2,
+          2,
+          45
+        ]
+      ]
+    },
+    "sha256": "3e6a03e9778065cf12f3be283ee052ed039e7c4bea526697eb2d6595091c9d2a",
+    "rref_sha256": "3af3714d361cba21b808c277be4194da969aa0273a53f5ad24b569524a09ff07",
+    "rref": "3af3714d361cba21b808c277be4194da969aa0273a53f5ad24b569524a09ff07",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10200",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901921,
+    "n": 702,
+    "k": 126,
+    "r": 576,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          126
+        ],
+        [
+          2,
+          2,
+          54
+        ]
+      ]
+    },
+    "sha256": "b6e2a894df26ee030efd8ace2dc6dc507d1df14b298533bba1c5486f3a28b171",
+    "rref_sha256": "c32e15561e1b3554d462b958c2b48b5c2a45d49aa0d215889a1a2cc6477646b0",
+    "rref": "c32e15561e1b3554d462b958c2b48b5c2a45d49aa0d215889a1a2cc6477646b0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10210",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901931,
+    "n": 702,
+    "k": 180,
+    "r": 522,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          126
+        ],
+        [
+          2,
+          2,
+          54
+        ]
+      ]
+    },
+    "sha256": "ff5a57bc7b3c875156f7dc0eb97603585b4610976fc7b1016df7a28e792337a9",
+    "rref_sha256": "eda7b4ca395fffa7c0f25cf82f35d4abc746573e2a7a0f944158d24f29d4442a",
+    "rref": "eda7b4ca395fffa7c0f25cf82f35d4abc746573e2a7a0f944158d24f29d4442a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10221",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535901942,
+    "n": 702,
+    "k": 234,
+    "r": 468,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          126
+        ],
+        [
+          2,
+          2,
+          54
+        ]
+      ]
+    },
+    "sha256": "d7e658f7bd63586fc0c2503b1a6914366dafa39f3d7e00b4607c910824fc975d",
+    "rref_sha256": "2aa0755f57ee792bc14b1399db0ab1c00c16d0d7606646d6a301345e6c6a45b9",
+    "rref": "2aa0755f57ee792bc14b1399db0ab1c00c16d0d7606646d6a301345e6c6a45b9",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10300",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535902021,
+    "n": 819,
+    "k": 147,
+    "r": 672,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          147
+        ],
+        [
+          2,
+          2,
+          63
+        ]
+      ]
+    },
+    "sha256": "aed1cfd66da07eb46412b6da451ad57838cb67c7cf6b85165bc72bbd4f2c469d",
+    "rref_sha256": "ad4a81a7b5d8deaeedcd15a72b103661c3ba283a84f61419ca75e360b00cbe27",
+    "rref": "ad4a81a7b5d8deaeedcd15a72b103661c3ba283a84f61419ca75e360b00cbe27",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10310",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535902031,
+    "n": 819,
+    "k": 210,
+    "r": 609,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          2,
+          1,
+          147
+        ],
+        [
+          2,
+          2,
+          63
+        ]
+      ]
+    },
+    "sha256": "0951e21895ada7c00698cc8ca450248813eec3cbb9e32be5680e117eca149864",
+    "rref_sha256": "3fb9956131aabb237fc73a9688adf643197e9efc56ff917a45c9b8412f100afb",
+    "rref": "3fb9956131aabb237fc73a9688adf643197e9efc56ff917a45c9b8412f100afb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold10321",
+    "stage": "pointhold",
+    "family": "S2-and-doubled",
+    "source": 535902042,
+    "n": 819,
+    "k": 273,
+    "r": 546,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          2,
+          1,
+          147
+        ],
+        [
+          2,
+          2,
+          63
+        ]
+      ]
+    },
+    "sha256": "416945757202d7a225accef17c0494db90d29a9dd834ae3c48d994862078179b",
+    "rref_sha256": "c5ef189ec7b13b376fc7b0a33bd6519fade0308de9bdc7158758446df87e2c59",
+    "rref": "c5ef189ec7b13b376fc7b0a33bd6519fade0308de9bdc7158758446df87e2c59",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11001",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902722,
+    "n": 420,
+    "k": 84,
+    "r": 336,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          120
+        ],
+        [
+          2,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "77c089a9534509813926f57786421547b6edae9412d0af2ba5207d2a1a23d52a",
+    "rref_sha256": "04efc917320f22b488dba779aadcf05feb4ff8c3c8f27058dbf36e361878d9d6",
+    "rref": "04efc917320f22b488dba779aadcf05feb4ff8c3c8f27058dbf36e361878d9d6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11011",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902732,
+    "n": 420,
+    "k": 120,
+    "r": 300,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          120
+        ],
+        [
+          2,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "9e572683b155fe8c479e2b3c98e1f68bb6f7ae321cd45acd68329756d3a194b1",
+    "rref_sha256": "568b1752b891eddbea7fd2c9e77f55da6c8b088c627c276d7aeb407b44ed6c37",
+    "rref": "568b1752b891eddbea7fd2c9e77f55da6c8b088c627c276d7aeb407b44ed6c37",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11020",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902741,
+    "n": 420,
+    "k": 156,
+    "r": 264,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          120
+        ],
+        [
+          2,
+          1,
+          60
+        ]
+      ]
+    },
+    "sha256": "0b96ab36aa873ba927c94b89ff4a1acd0f82678d37d082ceb526debdc9fb72a6",
+    "rref_sha256": "10f1b51b9e570cbe99b74886aa9670ae0d5fe6f7f164e43bbbef41047dbc1c5d",
+    "rref": "10f1b51b9e570cbe99b74886aa9670ae0d5fe6f7f164e43bbbef41047dbc1c5d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11100",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902821,
+    "n": 525,
+    "k": 105,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          150
+        ],
+        [
+          2,
+          1,
+          75
+        ]
+      ]
+    },
+    "sha256": "76da35c330c28126d073c0ce2bfdd2dfeb344ce32768f5769f1530b427991daa",
+    "rref_sha256": "5f97c06970d6c541f16af647a697dc159f882f428df1c98057a4a6f3e41e7855",
+    "rref": "5f97c06970d6c541f16af647a697dc159f882f428df1c98057a4a6f3e41e7855",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11110",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902831,
+    "n": 525,
+    "k": 150,
+    "r": 375,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          150
+        ],
+        [
+          2,
+          1,
+          75
+        ]
+      ]
+    },
+    "sha256": "8f7e564f806a9fcd48699ae7292353a61b82e7d5254aa308e30e56a9472e2046",
+    "rref_sha256": "e4df19b31f011ab6c119ed502c33cd34448b798eb7aae581fe4d00f5457f5156",
+    "rref": "e4df19b31f011ab6c119ed502c33cd34448b798eb7aae581fe4d00f5457f5156",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11120",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902841,
+    "n": 525,
+    "k": 195,
+    "r": 330,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          2,
+          150
+        ],
+        [
+          2,
+          1,
+          75
+        ]
+      ]
+    },
+    "sha256": "093e8de49ffe68ab7714d23d9710c7771488e288c1fe76595649c6c1d3ae73c0",
+    "rref_sha256": "5d405a4efe41e5110b04dea60eabe43853b6fb5eb7f6ccbfa5f4cdc71b61d3f6",
+    "rref": "5d405a4efe41e5110b04dea60eabe43853b6fb5eb7f6ccbfa5f4cdc71b61d3f6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11201",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902922,
+    "n": 630,
+    "k": 126,
+    "r": 504,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          180
+        ],
+        [
+          2,
+          1,
+          90
+        ]
+      ]
+    },
+    "sha256": "ff048d7da77e091f11402931ae6d1d6c3e0c931b5a730985b37170bd3eb44e9a",
+    "rref_sha256": "2aa67cdb8db28e2ee421cc0f624ff09dcc5ea682509e82b8a3978943453c2df2",
+    "rref": "2aa67cdb8db28e2ee421cc0f624ff09dcc5ea682509e82b8a3978943453c2df2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11211",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902932,
+    "n": 630,
+    "k": 180,
+    "r": 450,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          180
+        ],
+        [
+          2,
+          1,
+          90
+        ]
+      ]
+    },
+    "sha256": "95770aa827e7a0dea873354eb1690caf9011beb0a8d0d715c4145fb194b7701a",
+    "rref_sha256": "5c667bdb545432f19e6a17fe96bb355b1e8b56eb12cd8d9d6c69c93545eb1ba0",
+    "rref": "5c667bdb545432f19e6a17fe96bb355b1e8b56eb12cd8d9d6c69c93545eb1ba0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11221",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535902942,
+    "n": 630,
+    "k": 234,
+    "r": 396,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          180
+        ],
+        [
+          2,
+          1,
+          90
+        ]
+      ]
+    },
+    "sha256": "d5add655b8340540cb31fd6a902a3bfbf55a435320a98b2917871b6c812fea7e",
+    "rref_sha256": "48595759673d36c3bebcb78f912cce26a1c8e9acdba4df6eadad97993d2ead6a",
+    "rref": "48595759673d36c3bebcb78f912cce26a1c8e9acdba4df6eadad97993d2ead6a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11301",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535903022,
+    "n": 735,
+    "k": 147,
+    "r": 588,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          210
+        ],
+        [
+          2,
+          1,
+          105
+        ]
+      ]
+    },
+    "sha256": "037baf3e6c1004420412954ef6fdbbc3d23106245180f7931ab6063d1593deec",
+    "rref_sha256": "a88a1f35d1975c47f91ce234050bfe3f77bfca1b70fc182fc89d94ae3e790784",
+    "rref": "a88a1f35d1975c47f91ce234050bfe3f77bfca1b70fc182fc89d94ae3e790784",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11311",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535903032,
+    "n": 735,
+    "k": 210,
+    "r": 525,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          210
+        ],
+        [
+          2,
+          1,
+          105
+        ]
+      ]
+    },
+    "sha256": "fed9ff0438f42e1344031efa11ce893e19dbe4bb5a1b98c6d9459f608a6a26f7",
+    "rref_sha256": "ceb0dbe169b551d21490ef3071b5204adc11818913620b14a91f5108f7305a73",
+    "rref": "ceb0dbe169b551d21490ef3071b5204adc11818913620b14a91f5108f7305a73",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold11321",
+    "stage": "pointhold",
+    "family": "doubles-S2",
+    "source": 535903042,
+    "n": 735,
+    "k": 273,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          2,
+          210
+        ],
+        [
+          2,
+          1,
+          105
+        ]
+      ]
+    },
+    "sha256": "e839e4d8de14d5a597308d78e7626d58fb5942e328e78b7f0130f1ca3e025691",
+    "rref_sha256": "34e72a1d1f55bd93bce520af724b8f14054c881057f31866ed42fa430d575335",
+    "rref": "34e72a1d1f55bd93bce520af724b8f14054c881057f31866ed42fa430d575335",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12000",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903721,
+    "n": 609,
+    "k": 84,
+    "r": 525,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 239,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          77
+        ],
+        [
+          3,
+          1,
+          54
+        ]
+      ]
+    },
+    "sha256": "722bbe6fbbc6738aee95a5e41c7bca44b480f140f05c48edd32f4a05f1b80ba4",
+    "rref_sha256": "019ad8c22bb94a0fbad16c3f6d9caf7b40602f63371c2c8edc06c9e26599ede1",
+    "rref": "019ad8c22bb94a0fbad16c3f6d9caf7b40602f63371c2c8edc06c9e26599ede1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12011",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903732,
+    "n": 609,
+    "k": 120,
+    "r": 489,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 239,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          3,
+          77
+        ],
+        [
+          3,
+          1,
+          54
+        ]
+      ]
+    },
+    "sha256": "b8ddb10a9b875684fcaf4852914e109e58dd00a60db8035480d33c533ac962ee",
+    "rref_sha256": "bbb0795541111a50cc6e33ebc44dbf59c9acefe71327b608bf9093539bbaf6c3",
+    "rref": "bbb0795541111a50cc6e33ebc44dbf59c9acefe71327b608bf9093539bbaf6c3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12021",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903742,
+    "n": 609,
+    "k": 155,
+    "r": 454,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 239,
+      "range": 240,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          3,
+          77
+        ],
+        [
+          3,
+          1,
+          54
+        ]
+      ]
+    },
+    "sha256": "30d9dc79b032c910da8f27c084f61fdbef9e54818a78f2ed2363a641ddcaded4",
+    "rref_sha256": "213e6370706b99bb9ec4c232e2002adec62d0eb5bcae7db601282f88bc9507b7",
+    "rref": "213e6370706b99bb9ec4c232e2002adec62d0eb5bcae7db601282f88bc9507b7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12100",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903821,
+    "n": 764,
+    "k": 105,
+    "r": 659,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          96
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "94ffdbac50d46394207fe9de66d227c332df3bd8b8b470b5e4c9852bb722e150",
+    "rref_sha256": "780235cb0388231f9f2b6a7e17c9d4810f66b1bae8d8fd20a597f74483da2830",
+    "rref": "780235cb0388231f9f2b6a7e17c9d4810f66b1bae8d8fd20a597f74483da2830",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12110",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903831,
+    "n": 764,
+    "k": 150,
+    "r": 614,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          96
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "bfb0a1e46e3b62284a265eaf2d5411a92f8dd4dc32a4bc0bfbbe2811d476ec96",
+    "rref_sha256": "ab4029554a11f7c7121824095024f2470afc0e4426158f7cc7a479f0a9b0678e",
+    "rref": "ab4029554a11f7c7121824095024f2470afc0e4426158f7cc7a479f0a9b0678e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12120",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903841,
+    "n": 764,
+    "k": 195,
+    "r": 569,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          96
+        ],
+        [
+          3,
+          1,
+          68
+        ]
+      ]
+    },
+    "sha256": "1ec48f98d9517f9dc534fd15611b3c773c7ebea66b15e25d91c85a80f63a9896",
+    "rref_sha256": "5e99252fd1a6b72ab52cf7a96d3cf56e9c557dcaf0d49bc4995422db8b555060",
+    "rref": "5e99252fd1a6b72ab52cf7a96d3cf56e9c557dcaf0d49bc4995422db8b555060",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12201",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903922,
+    "n": 919,
+    "k": 126,
+    "r": 793,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 361,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          3,
+          115
+        ],
+        [
+          3,
+          1,
+          82
+        ]
+      ]
+    },
+    "sha256": "dd4ceb113d298093bb424e641370591d6e8dc6e5934347b1472b622402baef8a",
+    "rref_sha256": "77710b77985c04cde4a82707ae73bf6fdc5f6d300a728705bef476c1f936c11f",
+    "rref": "77710b77985c04cde4a82707ae73bf6fdc5f6d300a728705bef476c1f936c11f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12211",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903932,
+    "n": 919,
+    "k": 180,
+    "r": 739,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 361,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          3,
+          115
+        ],
+        [
+          3,
+          1,
+          82
+        ]
+      ]
+    },
+    "sha256": "492d4d36e1b5eb3414caa171d5698ed5b971e1365fa7fa9a447d6752bf0d8d45",
+    "rref_sha256": "c3d234c6f6ba74f2653662fa8ac1bee44d7b9bb5fced2f6d733a03e72e05e640",
+    "rref": "c3d234c6f6ba74f2653662fa8ac1bee44d7b9bb5fced2f6d733a03e72e05e640",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12220",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535903941,
+    "n": 919,
+    "k": 235,
+    "r": 684,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 361,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          115
+        ],
+        [
+          3,
+          1,
+          82
+        ]
+      ]
+    },
+    "sha256": "296427c3b40d962d8a8ad2d313040d216ebe42af278bea071f2ee5952209ae37",
+    "rref_sha256": "60ee64714825caa5937ee9acd66094c521e0416cc84e915c4b0c604e1a1e50cb",
+    "rref": "60ee64714825caa5937ee9acd66094c521e0416cc84e915c4b0c604e1a1e50cb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12301",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535904022,
+    "n": 978,
+    "k": 134,
+    "r": 844,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 384,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          3,
+          123
+        ],
+        [
+          3,
+          1,
+          87
+        ]
+      ]
+    },
+    "sha256": "48906a808629a2e80d0dc65ba73ed2f5e588c5b534c820a1467e99e5e4409f89",
+    "rref_sha256": "6cebc0dd7a660bd50138d42ebd656e6ce542f1efb2e79adcbde8450d3cb09f60",
+    "rref": "6cebc0dd7a660bd50138d42ebd656e6ce542f1efb2e79adcbde8450d3cb09f60",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12311",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535904032,
+    "n": 978,
+    "k": 192,
+    "r": 786,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 384,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          3,
+          123
+        ],
+        [
+          3,
+          1,
+          87
+        ]
+      ]
+    },
+    "sha256": "db403fc65e7b9bade433f831ecd9fe8b89138f20863abcb4846cafa0a1c388ef",
+    "rref_sha256": "1b757f1fd9bc00084f17976b8b1851a3e71714a1ce6931550d2360c85a077fb7",
+    "rref": "1b757f1fd9bc00084f17976b8b1851a3e71714a1ce6931550d2360c85a077fb7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold12320",
+    "stage": "pointhold",
+    "family": "tripled-S3",
+    "source": 535904041,
+    "n": 978,
+    "k": 250,
+    "r": 728,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 384,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          3,
+          123
+        ],
+        [
+          3,
+          1,
+          87
+        ]
+      ]
+    },
+    "sha256": "d1676af846892a0a1a1dba917be94554ea5595b285c73929d964a551511d6fc6",
+    "rref_sha256": "76507eb8cc1e813fc2cf10eb8d2c561e3d5cc2d16bc8079269352c6f69870ea1",
+    "rref": "76507eb8cc1e813fc2cf10eb8d2c561e3d5cc2d16bc8079269352c6f69870ea1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13000",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904721,
+    "n": 453,
+    "k": 84,
+    "r": 369,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 239,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          3,
+          43
+        ],
+        [
+          2,
+          1,
+          32
+        ],
+        [
+          3,
+          1,
+          24
+        ]
+      ]
+    },
+    "sha256": "67d89613347b8b92990960bc62f998364922b8c3510b843a40d307244792fa23",
+    "rref_sha256": "32d7ac50b4058b03e6eda7e83b1d4fd6e080ce86d3667ff7c2bb5376d18ef1b1",
+    "rref": "32d7ac50b4058b03e6eda7e83b1d4fd6e080ce86d3667ff7c2bb5376d18ef1b1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13011",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904732,
+    "n": 453,
+    "k": 120,
+    "r": 333,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 239,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          3,
+          43
+        ],
+        [
+          2,
+          1,
+          32
+        ],
+        [
+          3,
+          1,
+          24
+        ]
+      ]
+    },
+    "sha256": "5710f873d38f1d4f7bdba4afba8a8226cd25d7954730f2e818b40229417b770a",
+    "rref_sha256": "a144414dd693626bbe961a67a541696142134d6f79f4d07b4a614e48a8d4f00a",
+    "rref": "a144414dd693626bbe961a67a541696142134d6f79f4d07b4a614e48a8d4f00a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13020",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904741,
+    "n": 453,
+    "k": 155,
+    "r": 298,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 239,
+      "range": 240,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          3,
+          43
+        ],
+        [
+          2,
+          1,
+          32
+        ],
+        [
+          3,
+          1,
+          24
+        ]
+      ]
+    },
+    "sha256": "92ebe5f103efdc027dd49a91d1feada88b5a34ad06d55690c9b626346e0a7d6a",
+    "rref_sha256": "b0c3b46332f25e12ec01984c26944f20d06717a3ebabf998574a4d39bab0ffe4",
+    "rref": "b0c3b46332f25e12ec01984c26944f20d06717a3ebabf998574a4d39bab0ffe4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13101",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904822,
+    "n": 567,
+    "k": 105,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 299,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          75
+        ],
+        [
+          1,
+          3,
+          54
+        ],
+        [
+          2,
+          1,
+          40
+        ],
+        [
+          3,
+          1,
+          30
+        ]
+      ]
+    },
+    "sha256": "48c332f40ad4a225543bfbcb697425cbc325123908645b3469d9ad545b2a85dc",
+    "rref_sha256": "4a007a8c01adbbdb4e12690acf389f807f8f571c8cc7b4403f40bbde99074c16",
+    "rref": "4a007a8c01adbbdb4e12690acf389f807f8f571c8cc7b4403f40bbde99074c16",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13111",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904832,
+    "n": 567,
+    "k": 150,
+    "r": 417,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 299,
+      "range": 300,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          75
+        ],
+        [
+          1,
+          3,
+          54
+        ],
+        [
+          2,
+          1,
+          40
+        ],
+        [
+          3,
+          1,
+          30
+        ]
+      ]
+    },
+    "sha256": "820a2b8800f28350ba596cb054076f732399a0bdd9e2ee5ff4541d226ee44739",
+    "rref_sha256": "8f1067ceb469f9949b411e33e28f1502f8416f7dea8a6d9343c0b1c3b01e9388",
+    "rref": "8f1067ceb469f9949b411e33e28f1502f8416f7dea8a6d9343c0b1c3b01e9388",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13120",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904841,
+    "n": 567,
+    "k": 194,
+    "r": 373,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 299,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          75
+        ],
+        [
+          1,
+          3,
+          54
+        ],
+        [
+          2,
+          1,
+          40
+        ],
+        [
+          3,
+          1,
+          30
+        ]
+      ]
+    },
+    "sha256": "253731a03b6d7fdbbbea4bb10b0e23b256b3cbbd75031a66fb8f7a00ec33556f",
+    "rref_sha256": "b65627d16e4763d07694e71f1d1c0023f2989586f2e162b7bef93b466b819a98",
+    "rref": "b65627d16e4763d07694e71f1d1c0023f2989586f2e162b7bef93b466b819a98",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13201",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904922,
+    "n": 684,
+    "k": 126,
+    "r": 558,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 361,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          90
+        ],
+        [
+          1,
+          3,
+          65
+        ],
+        [
+          2,
+          1,
+          49
+        ],
+        [
+          3,
+          1,
+          36
+        ]
+      ]
+    },
+    "sha256": "5f356f0cfd523e8046475594a915a15b96838dc960d3e2b16139cd6054807f28",
+    "rref_sha256": "603adf26547527770248034aaa05ef61ad990ec77b74fcb35c7d32593f7addfd",
+    "rref": "603adf26547527770248034aaa05ef61ad990ec77b74fcb35c7d32593f7addfd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13211",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904932,
+    "n": 684,
+    "k": 180,
+    "r": 504,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 361,
+      "range": 360,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          90
+        ],
+        [
+          1,
+          3,
+          65
+        ],
+        [
+          2,
+          1,
+          49
+        ],
+        [
+          3,
+          1,
+          36
+        ]
+      ]
+    },
+    "sha256": "d069b74591d7786008d8fce5dd604d30b1558a52b35dbbc6405bcdb196e4ed53",
+    "rref_sha256": "f4b2ed29f8f497f41f192ae76f97231147f6e51d2a1d240e4ece5e9b5c7a9187",
+    "rref": "f4b2ed29f8f497f41f192ae76f97231147f6e51d2a1d240e4ece5e9b5c7a9187",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13220",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535904941,
+    "n": 684,
+    "k": 235,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 361,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          90
+        ],
+        [
+          1,
+          3,
+          65
+        ],
+        [
+          2,
+          1,
+          49
+        ],
+        [
+          3,
+          1,
+          36
+        ]
+      ]
+    },
+    "sha256": "40fd7f2fe2b0eac0f997374452e479b84d4fad707b7f3f28822dfef20c01fc20",
+    "rref_sha256": "ba1785c05f18e52ec6b0f9f6b79e565e4765f8b6079de7f1d9e8faefaf83f5c5",
+    "rref": "ba1785c05f18e52ec6b0f9f6b79e565e4765f8b6079de7f1d9e8faefaf83f5c5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13301",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535905022,
+    "n": 798,
+    "k": 147,
+    "r": 651,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          105
+        ],
+        [
+          1,
+          3,
+          76
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "bbbbbd2af38eafadb39ac8bfe53c2b9f56c06735d193201643a992c4067309e1",
+    "rref_sha256": "25a644c2c85f27e05c12b01f364959017b872e8486a66a548eb3ea13bfafca80",
+    "rref": "25a644c2c85f27e05c12b01f364959017b872e8486a66a548eb3ea13bfafca80",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13311",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535905032,
+    "n": 798,
+    "k": 210,
+    "r": 588,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          105
+        ],
+        [
+          1,
+          3,
+          76
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "bf474e94d024a50db652fe7ee763be2d303252a988a6f7b84cea6ab128d8fa24",
+    "rref_sha256": "2e0c0974a70e1bc5f0c25fa8a57285db477e8a859cd325052c79205ffad6e9c3",
+    "rref": "2e0c0974a70e1bc5f0c25fa8a57285db477e8a859cd325052c79205ffad6e9c3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold13320",
+    "stage": "pointhold",
+    "family": "combined",
+    "source": 535905041,
+    "n": 798,
+    "k": 274,
+    "r": 524,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 421,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          105
+        ],
+        [
+          1,
+          3,
+          76
+        ],
+        [
+          2,
+          1,
+          57
+        ],
+        [
+          3,
+          1,
+          42
+        ]
+      ]
+    },
+    "sha256": "e76d11ca636a0735a1c14a7a92a4b08cbe8efbad36fb0706186d3d2456f88c9c",
+    "rref_sha256": "892c66dad9246d73c29d40f6465c9da624d50dd67030cc927fd1bfa8167e2e6f",
+    "rref": "892c66dad9246d73c29d40f6465c9da624d50dd67030cc927fd1bfa8167e2e6f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14000",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905721,
+    "n": 360,
+    "k": 84,
+    "r": 276,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ]
+    },
+    "sha256": "34a625351fd66f44c46f54e13e4240cc4afbace2627f04467f400d3f30d44709",
+    "rref_sha256": "dfa7f252ada98466fc7c4c5cce2e1dcb26bc39258dfd3e5c1a7a6e6a10caa4ed",
+    "rref": "dfa7f252ada98466fc7c4c5cce2e1dcb26bc39258dfd3e5c1a7a6e6a10caa4ed",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14011",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905732,
+    "n": 360,
+    "k": 120,
+    "r": 240,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ]
+    },
+    "sha256": "8580f858aa1a247eb228fa81a5b0b08ffa85afb39671f5063f3564461cc934d8",
+    "rref_sha256": "c4885ddb2699713a26b79c8691cc9d7fc40584eb4efe4295a543ff06aa70028f",
+    "rref": "c4885ddb2699713a26b79c8691cc9d7fc40584eb4efe4295a543ff06aa70028f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14020",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905741,
+    "n": 360,
+    "k": 156,
+    "r": 204,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          1,
+          2,
+          120
+        ]
+      ]
+    },
+    "sha256": "9250b186054ee1d1a48cf8be4113de477164ab40e63e7b80e7242741e3ddcf23",
+    "rref_sha256": "6b7f38e377c39148475998167a75d7c5cdc624f4ddc7bd7a68d9dcb1f9fe67f8",
+    "rref": "6b7f38e377c39148475998167a75d7c5cdc624f4ddc7bd7a68d9dcb1f9fe67f8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14100",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905821,
+    "n": 450,
+    "k": 105,
+    "r": 345,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          1,
+          2,
+          150
+        ]
+      ]
+    },
+    "sha256": "2406c10e7a6e8911ae99ff4f5a09e7ccc51a19a23aa173774896436616cb469a",
+    "rref_sha256": "15f4422ba0e6a060ebd4cb91bf3381e5fe9813d9f73dd3e397edf9611f7a7c5e",
+    "rref": "15f4422ba0e6a060ebd4cb91bf3381e5fe9813d9f73dd3e397edf9611f7a7c5e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14110",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905831,
+    "n": 450,
+    "k": 150,
+    "r": 300,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          1,
+          2,
+          150
+        ]
+      ]
+    },
+    "sha256": "b74907768895bcd5005d9e9cc5e5173f4562e9d1015154801c8fdf8b5d463e8f",
+    "rref_sha256": "85ed272847467ef872a58d590da7e9543417ba605b1591e577cb1d411b6a7608",
+    "rref": "85ed272847467ef872a58d590da7e9543417ba605b1591e577cb1d411b6a7608",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14120",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905841,
+    "n": 450,
+    "k": 195,
+    "r": 255,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          1,
+          2,
+          150
+        ]
+      ]
+    },
+    "sha256": "a424b281774eb859aa3342be858623d863e3ddbaeefcdb4b8e6bf957a31045f9",
+    "rref_sha256": "4b694644501879f45558f35c387d75ea88f2c73b54ac48fd823cec0c49cbd201",
+    "rref": "4b694644501879f45558f35c387d75ea88f2c73b54ac48fd823cec0c49cbd201",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14201",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905922,
+    "n": 540,
+    "k": 126,
+    "r": 414,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          1,
+          2,
+          180
+        ]
+      ]
+    },
+    "sha256": "4020ce333b2824bdb9a97d61aa14c576679e17b7af221b02904a8ef002325647",
+    "rref_sha256": "70f722b4f309f116d150cc25e712bb33a4acb0289ac0010dbee3b3cae9867fdb",
+    "rref": "70f722b4f309f116d150cc25e712bb33a4acb0289ac0010dbee3b3cae9867fdb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14210",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905931,
+    "n": 540,
+    "k": 180,
+    "r": 360,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          1,
+          2,
+          180
+        ]
+      ]
+    },
+    "sha256": "765f0f494265c7589a9a355bfaef9b75fa86b5ee4feecef500ba1698acb812b6",
+    "rref_sha256": "671760aba54c9e2146167a3b40fa9fb0581782e4cdaa244dd02662b7668d3313",
+    "rref": "671760aba54c9e2146167a3b40fa9fb0581782e4cdaa244dd02662b7668d3313",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14220",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535905941,
+    "n": 540,
+    "k": 234,
+    "r": 306,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          1,
+          2,
+          180
+        ]
+      ]
+    },
+    "sha256": "11282d63cbc572db55ab1cf3ada237680faae481d84e1ddf0ea7ce6f97b96bac",
+    "rref_sha256": "b4dce61110a67b6154f5f5ecb60d7e8c28559828a9765817a472552e64804ece",
+    "rref": "b4dce61110a67b6154f5f5ecb60d7e8c28559828a9765817a472552e64804ece",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14300",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535906021,
+    "n": 630,
+    "k": 147,
+    "r": 483,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          1,
+          2,
+          210
+        ]
+      ]
+    },
+    "sha256": "0248a797b506e426c9f0a4b9247660b8bf5d593e8245cb3d8af11210e7f4ce28",
+    "rref_sha256": "d725ecedc08856a86b83b579fc7c8644b29ad01bf8d629cfd1beee7bffd4edf1",
+    "rref": "d725ecedc08856a86b83b579fc7c8644b29ad01bf8d629cfd1beee7bffd4edf1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14311",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535906032,
+    "n": 630,
+    "k": 210,
+    "r": 420,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          1,
+          2,
+          210
+        ]
+      ]
+    },
+    "sha256": "e749f90319c6eea1486d4fa90e82fe7fada3c9f157c29e9fd7db5de5d4f3fdb9",
+    "rref_sha256": "4bf041bf6601697832116bce1e309bd390ccb29f76d834599a25feb691777715",
+    "rref": "4bf041bf6601697832116bce1e309bd390ccb29f76d834599a25feb691777715",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold14320",
+    "stage": "pointhold",
+    "family": "twice-and-once",
+    "source": 535906041,
+    "n": 630,
+    "k": 273,
+    "r": 357,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          1,
+          2,
+          210
+        ]
+      ]
+    },
+    "sha256": "5134a96aebf22ba5bd05eccd029c3cd04aa165f7269a3e44d773532fd44bc24b",
+    "rref_sha256": "a3c9cf132c321d6c4d24fc2fee758a116c6fdf2f34235dedcbb4c5dd7a0962ad",
+    "rref": "a3c9cf132c321d6c4d24fc2fee758a116c6fdf2f34235dedcbb4c5dd7a0962ad",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15001",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906722,
+    "n": 470,
+    "k": 84,
+    "r": 386,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          1,
+          2,
+          65
+        ],
+        [
+          1,
+          4,
+          55
+        ]
+      ]
+    },
+    "sha256": "57d27c1beba81f76697698881cc5ae141c741f721e3398dc7f93cb3814f75466",
+    "rref_sha256": "9f33b8ec42e341f9cd44d058f25ecd95ef26b87ec2d77dc38f2cae1c61027307",
+    "rref": "9f33b8ec42e341f9cd44d058f25ecd95ef26b87ec2d77dc38f2cae1c61027307",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15011",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906732,
+    "n": 470,
+    "k": 120,
+    "r": 350,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          1,
+          2,
+          65
+        ],
+        [
+          1,
+          4,
+          55
+        ]
+      ]
+    },
+    "sha256": "65bce8af92aca185ccda29ba207c35cb31da986efdf6273a8da84692f68101cd",
+    "rref_sha256": "4d85ce80b425ca40f23a70858e583340368e25071bceb68054c29084ce62192c",
+    "rref": "4d85ce80b425ca40f23a70858e583340368e25071bceb68054c29084ce62192c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15020",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906741,
+    "n": 470,
+    "k": 156,
+    "r": 314,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 240,
+      "range": 240,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          120
+        ],
+        [
+          1,
+          2,
+          65
+        ],
+        [
+          1,
+          4,
+          55
+        ]
+      ]
+    },
+    "sha256": "e7fb9f6ab338f1e08fdd64a7e43a897a622774c9aa2a5934d91915c58437bf17",
+    "rref_sha256": "0fbb630721f37a8c3aa480314f76d4b43089fe82163d0a535fa47c0aa2dcbbe5",
+    "rref": "0fbb630721f37a8c3aa480314f76d4b43089fe82163d0a535fa47c0aa2dcbbe5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15101",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906822,
+    "n": 588,
+    "k": 105,
+    "r": 483,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          1,
+          2,
+          81
+        ],
+        [
+          1,
+          4,
+          69
+        ]
+      ]
+    },
+    "sha256": "6e429e2132787eb22eb412418d2b3ca5f1716d077897e36fcf49e5772d76c8a6",
+    "rref_sha256": "2526bab3675abddee998f7e356c56fde349381ef28db43a77f9cb0280d355019",
+    "rref": "2526bab3675abddee998f7e356c56fde349381ef28db43a77f9cb0280d355019",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15110",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906831,
+    "n": 588,
+    "k": 150,
+    "r": 438,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          1,
+          2,
+          81
+        ],
+        [
+          1,
+          4,
+          69
+        ]
+      ]
+    },
+    "sha256": "873f4ae70b6abbbc94b76a5eef9b38ec618183dcff8f6009df0414deb7e120dc",
+    "rref_sha256": "c6d2d44805bb3b808c1f434b8817f8a1bafb53d66e914634ce505b8dc7531657",
+    "rref": "c6d2d44805bb3b808c1f434b8817f8a1bafb53d66e914634ce505b8dc7531657",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15120",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906841,
+    "n": 588,
+    "k": 195,
+    "r": 393,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 300,
+      "range": 300,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          150
+        ],
+        [
+          1,
+          2,
+          81
+        ],
+        [
+          1,
+          4,
+          69
+        ]
+      ]
+    },
+    "sha256": "bfa6cf99d3c19e53ca88aa9811a18b628b814a86153dd8fd0e3620137e9d97d3",
+    "rref_sha256": "fb1c74df933f1cdade7f6e044496f2a281545bd6b9e9dcb02e3919fc8bbdab6f",
+    "rref": "fb1c74df933f1cdade7f6e044496f2a281545bd6b9e9dcb02e3919fc8bbdab6f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15201",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906922,
+    "n": 706,
+    "k": 126,
+    "r": 580,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          1,
+          2,
+          97
+        ],
+        [
+          1,
+          4,
+          83
+        ]
+      ]
+    },
+    "sha256": "291ded438756db17c0390686d8d86cabf26fdecd6fa2478fec1f123194326805",
+    "rref_sha256": "da0b3bd80aa4c05b1385d24638a06ce8428a0acad72dc489e59de9a3362567c1",
+    "rref": "da0b3bd80aa4c05b1385d24638a06ce8428a0acad72dc489e59de9a3362567c1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15210",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906931,
+    "n": 706,
+    "k": 180,
+    "r": 526,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 50,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          1,
+          2,
+          97
+        ],
+        [
+          1,
+          4,
+          83
+        ]
+      ]
+    },
+    "sha256": "2a74d5ab0d2611584c5c0e7e989419967e0562b87048c0b552cb9d41443500fe",
+    "rref_sha256": "a9e25fa29111419c8d3d0c1a08994c6f9769b37be2b288e90ab3fdb382842aec",
+    "rref": "a9e25fa29111419c8d3d0c1a08994c6f9769b37be2b288e90ab3fdb382842aec",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15220",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535906941,
+    "n": 706,
+    "k": 234,
+    "r": 472,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 360,
+      "range": 360,
+      "rate": 65,
+      "repeat": 0,
+      "kinds": [
+        [
+          1,
+          1,
+          180
+        ],
+        [
+          1,
+          2,
+          97
+        ],
+        [
+          1,
+          4,
+          83
+        ]
+      ]
+    },
+    "sha256": "b7b93f8f635b7ad022c42e410e10e38da954fe61198de5356a1eade641a1965b",
+    "rref_sha256": "b6cbbc398b774d1ce439e7a0af1f2023d4063030d2acfa11d0757ae21fe9a798",
+    "rref": "b6cbbc398b774d1ce439e7a0af1f2023d4063030d2acfa11d0757ae21fe9a798",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15301",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535907022,
+    "n": 824,
+    "k": 147,
+    "r": 677,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 35,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          1,
+          2,
+          113
+        ],
+        [
+          1,
+          4,
+          97
+        ]
+      ]
+    },
+    "sha256": "67c2d71de1fbb7e527c8dffb207b279eee9c23001cd4ba5063df8bbdf865048c",
+    "rref_sha256": "a7b6af0bf1d23896ef09efdf5b3b7efcbe11f3cc471d1b21ebee823c5a43539c",
+    "rref": "a7b6af0bf1d23896ef09efdf5b3b7efcbe11f3cc471d1b21ebee823c5a43539c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15311",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535907032,
+    "n": 824,
+    "k": 210,
+    "r": 614,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 50,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          1,
+          2,
+          113
+        ],
+        [
+          1,
+          4,
+          97
+        ]
+      ]
+    },
+    "sha256": "ea5fce4c03bc28a1fd6cf576bff57fcc528c448afd10c33f030602a7bc4c4d8d",
+    "rref_sha256": "f00b4edf6b09e8c2e4190877df9c32c6f75c1631bd5e777526de2ce6c7ef4173",
+    "rref": "f00b4edf6b09e8c2e4190877df9c32c6f75c1631bd5e777526de2ce6c7ef4173",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "pointhold15321",
+    "stage": "pointhold",
+    "family": "bit-costs",
+    "source": 535907042,
+    "n": 824,
+    "k": 273,
+    "r": 551,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 420,
+      "range": 420,
+      "rate": 65,
+      "repeat": 1,
+      "kinds": [
+        [
+          1,
+          1,
+          210
+        ],
+        [
+          1,
+          2,
+          113
+        ],
+        [
+          1,
+          4,
+          97
+        ]
+      ]
+    },
+    "sha256": "4b27237c1577a25576a1cb637f0abfbe5f0b03bf0dfc1c0f333a999cfbe16024",
+    "rref_sha256": "48c432cc7a5b99fcf8e682d78351a93bd179a84cebe57951348b9a53ac862a40",
+    "rref": "48c432cc7a5b99fcf8e682d78351a93bd179a84cebe57951348b9a53ac862a40",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

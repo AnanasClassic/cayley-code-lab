@@ -1,0 +1,1266 @@
+{
+ "blocks": [
+  {
+   "cpus": {
+    "SUM": 0,
+    "Sisyphus": 2,
+    "area": 3,
+    "local31": 4,
+    "model": 1
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-720-01",
+    "k": 720,
+    "n": 1200,
+    "rng": 16442851383102041069,
+    "sha": "37bca2dbaacc235a8d429deb1852815d09b0c0b79185dab525a8a3376cb06bbf"
+   },
+   "lane": 0,
+   "seed": 151226091,
+   "wave": 0
+  },
+  {
+   "cpus": {
+    "SUM": 6,
+    "Sisyphus": 9,
+    "area": 7,
+    "local31": 5,
+    "model": 8
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-300-01",
+    "k": 300,
+    "n": 600,
+    "rng": 10118416657785427024,
+    "sha": "1e31961656c6ebfad2436e633c68a35fdac22b00e422261755e8f8431af13be8"
+   },
+   "lane": 1,
+   "seed": 151226091,
+   "wave": 0
+  },
+  {
+   "cpus": {
+    "SUM": 12,
+    "Sisyphus": 10,
+    "area": 14,
+    "local31": 13,
+    "model": 11
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1600-01",
+    "k": 1600,
+    "n": 2400,
+    "rng": 2492044506162714925,
+    "sha": "71fb6dc7bccb1d63c61eb1e1afd6216f6fad7fb56289b879f35114821e90ddb5"
+   },
+   "lane": 2,
+   "seed": 151226091,
+   "wave": 0
+  },
+  {
+   "cpus": {
+    "SUM": 18,
+    "Sisyphus": 16,
+    "area": 17,
+    "local31": 15,
+    "model": 19
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2040-02",
+    "k": 2040,
+    "n": 4080,
+    "rng": 5636499954503769585,
+    "sha": "8f15602610e7d0010c6bc7a9eb2f34a446886235dc847b9e7fe980beb1634826"
+   },
+   "lane": 3,
+   "seed": 151226091,
+   "wave": 0
+  },
+  {
+   "cpus": {
+    "SUM": 22,
+    "Sisyphus": 21,
+    "area": 24,
+    "local31": 23,
+    "model": 20
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-480-00",
+    "k": 480,
+    "n": 1200,
+    "rng": 17842621959184374503,
+    "sha": "c3a71a422fe36b0ee965d37b3c3354a7ba8296d382bb6ef6d49ccc813c7c3f03"
+   },
+   "lane": 4,
+   "seed": 151226091,
+   "wave": 0
+  },
+  {
+   "cpus": {
+    "SUM": 28,
+    "Sisyphus": 25,
+    "area": 29,
+    "local31": 27,
+    "model": 26
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1200-00",
+    "k": 1200,
+    "n": 2400,
+    "rng": 11209982865543398907,
+    "sha": "e4ca11bdada4bcc4888121941fd356c5496de1674218e9efa6d78a0ffb26e976"
+   },
+   "lane": 5,
+   "seed": 151226091,
+   "wave": 0
+  },
+  {
+   "cpus": {
+    "SUM": 4,
+    "Sisyphus": 1,
+    "area": 2,
+    "local31": 3,
+    "model": 0
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-200-02",
+    "k": 200,
+    "n": 600,
+    "rng": 16605858668400923158,
+    "sha": "7746eee6f68ce9db281c9d8b6d29c74b788c9946227ef748161097267384e70b"
+   },
+   "lane": 0,
+   "seed": 151226091,
+   "wave": 1
+  },
+  {
+   "cpus": {
+    "SUM": 5,
+    "Sisyphus": 8,
+    "area": 6,
+    "local31": 9,
+    "model": 7
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-600-00",
+    "k": 600,
+    "n": 1200,
+    "rng": 15056076294659786995,
+    "sha": "05de082a57a84cd23aa060ee2b03e2988825571babb285fb8eac3aca7fee851d"
+   },
+   "lane": 1,
+   "seed": 151226091,
+   "wave": 1
+  },
+  {
+   "cpus": {
+    "SUM": 11,
+    "Sisyphus": 14,
+    "area": 13,
+    "local31": 12,
+    "model": 10
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-800-01",
+    "k": 800,
+    "n": 2400,
+    "rng": 15622768673269108140,
+    "sha": "aae9374b2d1c2f9da4d35f498141a6bf468ef5d63da08718d99e0f20de3cf138"
+   },
+   "lane": 2,
+   "seed": 151226091,
+   "wave": 1
+  },
+  {
+   "cpus": {
+    "SUM": 17,
+    "Sisyphus": 15,
+    "area": 16,
+    "local31": 19,
+    "model": 18
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-1632-01",
+    "k": 1632,
+    "n": 4080,
+    "rng": 11070625454190163030,
+    "sha": "acdf1a1af994261b1ebc632042eb43aefbf366b90320c8707654d9d188f4c90f"
+   },
+   "lane": 3,
+   "seed": 151226091,
+   "wave": 1
+  },
+  {
+   "cpus": {
+    "SUM": 21,
+    "Sisyphus": 20,
+    "area": 23,
+    "local31": 22,
+    "model": 24
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-240-00",
+    "k": 240,
+    "n": 600,
+    "rng": 5319409943931646118,
+    "sha": "8df0befba14e65816e3a9e33c7f558105070c8c846ef5d7f3917c79fb65014c5"
+   },
+   "lane": 4,
+   "seed": 151226091,
+   "wave": 1
+  },
+  {
+   "cpus": {
+    "SUM": 27,
+    "Sisyphus": 29,
+    "area": 28,
+    "local31": 26,
+    "model": 25
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1440-00",
+    "k": 1440,
+    "n": 2400,
+    "rng": 16450964857691618732,
+    "sha": "bbadb024f635ed6c09b38466d29c4354efc8f9a2bd2a337ac5ecc86115c39e77"
+   },
+   "lane": 5,
+   "seed": 151226091,
+   "wave": 1
+  },
+  {
+   "cpus": {
+    "SUM": 3,
+    "Sisyphus": 0,
+    "area": 1,
+    "local31": 2,
+    "model": 4
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-400-01",
+    "k": 400,
+    "n": 600,
+    "rng": 17642825084599242521,
+    "sha": "8cb5bca179115724c7b862fdc459ff1efd70d7e23f222e0be18068d3a6b0e12d"
+   },
+   "lane": 0,
+   "seed": 151226091,
+   "wave": 2
+  },
+  {
+   "cpus": {
+    "SUM": 9,
+    "Sisyphus": 7,
+    "area": 5,
+    "local31": 8,
+    "model": 6
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-1360-00",
+    "k": 1360,
+    "n": 4080,
+    "rng": 1236367345079836763,
+    "sha": "1ce8f8ad80abf866574485c2e57d59a101b094fb803705edc909c7f3ebeb7f29"
+   },
+   "lane": 1,
+   "seed": 151226091,
+   "wave": 2
+  },
+  {
+   "cpus": {
+    "SUM": 10,
+    "Sisyphus": 13,
+    "area": 12,
+    "local31": 11,
+    "model": 14
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-300-00",
+    "k": 300,
+    "n": 600,
+    "rng": 15966407634469374409,
+    "sha": "21de27040e7515965a6724fa1f18630cde88e15a198d5876b639b7ecdb028fda"
+   },
+   "lane": 2,
+   "seed": 151226091,
+   "wave": 2
+  },
+  {
+   "cpus": {
+    "SUM": 16,
+    "Sisyphus": 19,
+    "area": 15,
+    "local31": 18,
+    "model": 17
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-240-02",
+    "k": 240,
+    "n": 600,
+    "rng": 283503101950135187,
+    "sha": "ff95fdc60431643411a7c500cd2ed3872be39baba1a2023af5aeb2ad0515388a"
+   },
+   "lane": 3,
+   "seed": 151226091,
+   "wave": 2
+  },
+  {
+   "cpus": {
+    "SUM": 20,
+    "Sisyphus": 24,
+    "area": 22,
+    "local31": 21,
+    "model": 23
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1440-02",
+    "k": 1440,
+    "n": 2400,
+    "rng": 4766457953361518946,
+    "sha": "c865ab31c0556f9e9bfe26ca50972042d2037ef31d3cdf90a91b219d15304f2a"
+   },
+   "lane": 4,
+   "seed": 151226091,
+   "wave": 2
+  },
+  {
+   "cpus": {
+    "SUM": 26,
+    "Sisyphus": 28,
+    "area": 27,
+    "local31": 25,
+    "model": 29
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2720-02",
+    "k": 2720,
+    "n": 4080,
+    "rng": 4741601914561302253,
+    "sha": "84577445cef689e2fc0212170502c361821394ffaa4faddefa71325a739b4474"
+   },
+   "lane": 5,
+   "seed": 151226091,
+   "wave": 2
+  },
+  {
+   "cpus": {
+    "SUM": 2,
+    "Sisyphus": 4,
+    "area": 0,
+    "local31": 1,
+    "model": 3
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-1360-02",
+    "k": 1360,
+    "n": 4080,
+    "rng": 3641119870081655025,
+    "sha": "a219ec8c674f588ec25e3affd16eee3f7407a61776db5a98abae42e719588d9a"
+   },
+   "lane": 0,
+   "seed": 151226091,
+   "wave": 3
+  },
+  {
+   "cpus": {
+    "SUM": 8,
+    "Sisyphus": 6,
+    "area": 9,
+    "local31": 7,
+    "model": 5
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1600-02",
+    "k": 1600,
+    "n": 2400,
+    "rng": 14468651387557537688,
+    "sha": "5b5536ce0322672f314090571664dd7318cbfdb28701ce114ea82d6821ac46b2"
+   },
+   "lane": 1,
+   "seed": 151226091,
+   "wave": 3
+  },
+  {
+   "cpus": {
+    "SUM": 14,
+    "Sisyphus": 12,
+    "area": 11,
+    "local31": 10,
+    "model": 13
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-360-00",
+    "k": 360,
+    "n": 600,
+    "rng": 13887163379198610701,
+    "sha": "a81f3091cd52cc1e1c6d1847b8f88d378a2df3a6ebc9fef6a370fe6beebad02c"
+   },
+   "lane": 2,
+   "seed": 151226091,
+   "wave": 3
+  },
+  {
+   "cpus": {
+    "SUM": 15,
+    "Sisyphus": 18,
+    "area": 19,
+    "local31": 17,
+    "model": 16
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2448-01",
+    "k": 2448,
+    "n": 4080,
+    "rng": 3000348796426414616,
+    "sha": "9786f2583c89bc57108432080ef0b998cb6b898a3a38989c5ece60ca430c3afa"
+   },
+   "lane": 3,
+   "seed": 151226091,
+   "wave": 3
+  },
+  {
+   "cpus": {
+    "SUM": 24,
+    "Sisyphus": 23,
+    "area": 21,
+    "local31": 20,
+    "model": 22
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1200-01",
+    "k": 1200,
+    "n": 2400,
+    "rng": 16538816101977512956,
+    "sha": "dfc5cbbc712e9dea5abb90024b57f062e95dc90fec47bb4bb8a6b26e30ab7b67"
+   },
+   "lane": 4,
+   "seed": 151226091,
+   "wave": 3
+  },
+  {
+   "cpus": {
+    "SUM": 25,
+    "Sisyphus": 27,
+    "area": 26,
+    "local31": 29,
+    "model": 28
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-200-01",
+    "k": 200,
+    "n": 600,
+    "rng": 16108055786266870223,
+    "sha": "8d46fd49068458db30b9771ffe08cda46f7b6cb094f33d546fe7fa059a6b3d3c"
+   },
+   "lane": 5,
+   "seed": 151226091,
+   "wave": 3
+  },
+  {
+   "cpus": {
+    "SUM": 1,
+    "Sisyphus": 3,
+    "area": 4,
+    "local31": 0,
+    "model": 2
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1440-01",
+    "k": 1440,
+    "n": 2400,
+    "rng": 1736974744390659309,
+    "sha": "3bfa80c08a46eb9574f246faf5cdc1c48cbd5a81addd25e43c59e97762cf76cb"
+   },
+   "lane": 0,
+   "seed": 151226091,
+   "wave": 4
+  },
+  {
+   "cpus": {
+    "SUM": 7,
+    "Sisyphus": 5,
+    "area": 8,
+    "local31": 6,
+    "model": 9
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-800-02",
+    "k": 800,
+    "n": 1200,
+    "rng": 9634420394627588484,
+    "sha": "1d7771486f8109e9fe4c5a64ad9c5e65431e214df74260632b5308b66f6652ff"
+   },
+   "lane": 1,
+   "seed": 151226091,
+   "wave": 4
+  },
+  {
+   "cpus": {
+    "SUM": 13,
+    "Sisyphus": 11,
+    "area": 10,
+    "local31": 14,
+    "model": 12
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2040-00",
+    "k": 2040,
+    "n": 4080,
+    "rng": 2465820162896263738,
+    "sha": "cc38fe5d56559f73665c6ab2cebd66715228c175f156006d31669740d1f6a11e"
+   },
+   "lane": 2,
+   "seed": 151226091,
+   "wave": 4
+  },
+  {
+   "cpus": {
+    "SUM": 19,
+    "Sisyphus": 17,
+    "area": 18,
+    "local31": 16,
+    "model": 15
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-360-02",
+    "k": 360,
+    "n": 600,
+    "rng": 4452246693475501435,
+    "sha": "9f882795a62114e8d312f07563265634db3ca7cf3ee1ab2f9f4d4021de606c59"
+   },
+   "lane": 3,
+   "seed": 151226091,
+   "wave": 4
+  },
+  {
+   "cpus": {
+    "SUM": 23,
+    "Sisyphus": 22,
+    "area": 20,
+    "local31": 24,
+    "model": 21
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-800-02",
+    "k": 800,
+    "n": 2400,
+    "rng": 74331004359416188,
+    "sha": "8083e419fa388e85c42cb120e366e7a131c0e289dbbcfada3a01200f36355411"
+   },
+   "lane": 4,
+   "seed": 151226091,
+   "wave": 4
+  },
+  {
+   "cpus": {
+    "SUM": 29,
+    "Sisyphus": 26,
+    "area": 25,
+    "local31": 28,
+    "model": 27
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2720-01",
+    "k": 2720,
+    "n": 4080,
+    "rng": 6147426709248106063,
+    "sha": "052e381046f013ed8e687a8f8032a03ca1a3cff42a53b20a8db7e9910fc89942"
+   },
+   "lane": 5,
+   "seed": 151226091,
+   "wave": 4
+  },
+  {
+   "cpus": {
+    "SUM": 0,
+    "Sisyphus": 2,
+    "area": 3,
+    "local31": 4,
+    "model": 1
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-200-00",
+    "k": 200,
+    "n": 600,
+    "rng": 4819565675725628053,
+    "sha": "0b4a443ab8d2a58b3c2478ffa6cd98ed3ce8c591b4af7712525dfa8854e27b95"
+   },
+   "lane": 0,
+   "seed": 151226127,
+   "wave": 5
+  },
+  {
+   "cpus": {
+    "SUM": 6,
+    "Sisyphus": 9,
+    "area": 7,
+    "local31": 5,
+    "model": 8
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-400-02",
+    "k": 400,
+    "n": 1200,
+    "rng": 6098976975207703376,
+    "sha": "3580505e6f2c38dd34f28c4526be1113b012f9defb39814427593056ac320c73"
+   },
+   "lane": 1,
+   "seed": 151226127,
+   "wave": 5
+  },
+  {
+   "cpus": {
+    "SUM": 12,
+    "Sisyphus": 10,
+    "area": 14,
+    "local31": 13,
+    "model": 11
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-960-02",
+    "k": 960,
+    "n": 2400,
+    "rng": 1862688375791910846,
+    "sha": "9efe1ab2aa401ac9d7d6814755f7be38412c78e1a2c3b24de8bf9bf1b3b2f9b9"
+   },
+   "lane": 2,
+   "seed": 151226127,
+   "wave": 5
+  },
+  {
+   "cpus": {
+    "SUM": 18,
+    "Sisyphus": 16,
+    "area": 17,
+    "local31": 15,
+    "model": 19
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-400-02",
+    "k": 400,
+    "n": 600,
+    "rng": 12692672574080248620,
+    "sha": "f0ff45ddbc4904e9f582acbb2c4820e42d082074603d20bb2a1180769090b1bd"
+   },
+   "lane": 3,
+   "seed": 151226127,
+   "wave": 5
+  },
+  {
+   "cpus": {
+    "SUM": 22,
+    "Sisyphus": 21,
+    "area": 24,
+    "local31": 23,
+    "model": 20
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2448-00",
+    "k": 2448,
+    "n": 4080,
+    "rng": 12490297189727818370,
+    "sha": "39870096677e06049de285738d5487a58335d004ed890f4dfd9d1e5762150d3f"
+   },
+   "lane": 4,
+   "seed": 151226127,
+   "wave": 5
+  },
+  {
+   "cpus": {
+    "SUM": 28,
+    "Sisyphus": 25,
+    "area": 29,
+    "local31": 27,
+    "model": 26
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-1360-01",
+    "k": 1360,
+    "n": 4080,
+    "rng": 1742654039729797263,
+    "sha": "da692f12ed09c94782d208fe75c229bdef583b4d380e068aa284c6c688576566"
+   },
+   "lane": 5,
+   "seed": 151226127,
+   "wave": 5
+  },
+  {
+   "cpus": {
+    "SUM": 4,
+    "Sisyphus": 1,
+    "area": 2,
+    "local31": 3,
+    "model": 0
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-360-01",
+    "k": 360,
+    "n": 600,
+    "rng": 2519519351088239638,
+    "sha": "7e4eef868aae6c179cd6f2289f588db53064acaa2250187710de4f8a1196cc68"
+   },
+   "lane": 0,
+   "seed": 151226127,
+   "wave": 6
+  },
+  {
+   "cpus": {
+    "SUM": 5,
+    "Sisyphus": 8,
+    "area": 6,
+    "local31": 9,
+    "model": 7
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-800-01",
+    "k": 800,
+    "n": 1200,
+    "rng": 6824992536233823948,
+    "sha": "47c915a2c69a403abcab4b4eb7323f1b0a3ef82744d14f4779b0ed2450bf2114"
+   },
+   "lane": 1,
+   "seed": 151226127,
+   "wave": 6
+  },
+  {
+   "cpus": {
+    "SUM": 11,
+    "Sisyphus": 14,
+    "area": 13,
+    "local31": 12,
+    "model": 10
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1200-02",
+    "k": 1200,
+    "n": 2400,
+    "rng": 12947886181061688359,
+    "sha": "c91b35f436af272b25d96826293b23e5dbd2803160494f63d52ac9f3a5ace91f"
+   },
+   "lane": 2,
+   "seed": 151226127,
+   "wave": 6
+  },
+  {
+   "cpus": {
+    "SUM": 17,
+    "Sisyphus": 15,
+    "area": 16,
+    "local31": 19,
+    "model": 18
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-480-02",
+    "k": 480,
+    "n": 1200,
+    "rng": 17091397334097696075,
+    "sha": "a7fe7baa081a2ec2741ad6c7f91eb846736cc79c36253386810384965c7a1418"
+   },
+   "lane": 3,
+   "seed": 151226127,
+   "wave": 6
+  },
+  {
+   "cpus": {
+    "SUM": 21,
+    "Sisyphus": 20,
+    "area": 23,
+    "local31": 22,
+    "model": 24
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2720-00",
+    "k": 2720,
+    "n": 4080,
+    "rng": 9226665487920325640,
+    "sha": "a7d00527afcdc1a84eaad168d5f6b1590ea7f0e0eb2d844bf354bbf85d5b72f4"
+   },
+   "lane": 4,
+   "seed": 151226127,
+   "wave": 6
+  },
+  {
+   "cpus": {
+    "SUM": 27,
+    "Sisyphus": 29,
+    "area": 28,
+    "local31": 26,
+    "model": 25
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2448-02",
+    "k": 2448,
+    "n": 4080,
+    "rng": 1336092958997471152,
+    "sha": "6c53efb43af6b54e3183031abde6704c35d19d67bba288b9a7b867e50a42adea"
+   },
+   "lane": 5,
+   "seed": 151226127,
+   "wave": 6
+  },
+  {
+   "cpus": {
+    "SUM": 3,
+    "Sisyphus": 0,
+    "area": 1,
+    "local31": 2,
+    "model": 4
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-1600-00",
+    "k": 1600,
+    "n": 2400,
+    "rng": 2497376345492791847,
+    "sha": "a88520156d242ac3381d311685fbb10fdcc285b2a2bac06783ee2ee6ad702fd4"
+   },
+   "lane": 0,
+   "seed": 151226127,
+   "wave": 7
+  },
+  {
+   "cpus": {
+    "SUM": 9,
+    "Sisyphus": 7,
+    "area": 5,
+    "local31": 8,
+    "model": 6
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-720-00",
+    "k": 720,
+    "n": 1200,
+    "rng": 4233134525231966801,
+    "sha": "901db4c40132028725e487820f7b7b908bb2e02261a66c65181d318f554ae1a1"
+   },
+   "lane": 1,
+   "seed": 151226127,
+   "wave": 7
+  },
+  {
+   "cpus": {
+    "SUM": 10,
+    "Sisyphus": 13,
+    "area": 12,
+    "local31": 11,
+    "model": 14
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-400-01",
+    "k": 400,
+    "n": 1200,
+    "rng": 13867228219655683590,
+    "sha": "4c58dbad8af88ae42741b3f65718f8da3e450d7970b716ae98376b7e9577708d"
+   },
+   "lane": 2,
+   "seed": 151226127,
+   "wave": 7
+  },
+  {
+   "cpus": {
+    "SUM": 16,
+    "Sisyphus": 19,
+    "area": 15,
+    "local31": 18,
+    "model": 17
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-600-02",
+    "k": 600,
+    "n": 1200,
+    "rng": 8522394526697698791,
+    "sha": "982dfae318538e83d6de7f58907c042765dbb4776ce1aab6c21f7ecf65c41ba2"
+   },
+   "lane": 3,
+   "seed": 151226127,
+   "wave": 7
+  },
+  {
+   "cpus": {
+    "SUM": 20,
+    "Sisyphus": 24,
+    "area": 22,
+    "local31": 21,
+    "model": 23
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-960-01",
+    "k": 960,
+    "n": 2400,
+    "rng": 2743753335873893568,
+    "sha": "cff9fd0743b25bcc9d24329f2df08582023d580231675831b909036d361813de"
+   },
+   "lane": 4,
+   "seed": 151226127,
+   "wave": 7
+  },
+  {
+   "cpus": {
+    "SUM": 26,
+    "Sisyphus": 28,
+    "area": 27,
+    "local31": 25,
+    "model": 29
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-2040-01",
+    "k": 2040,
+    "n": 4080,
+    "rng": 1366987947117862037,
+    "sha": "ac5075b87144563ccbe667d330e44a6b7be3b830544828818e73d280982925df"
+   },
+   "lane": 5,
+   "seed": 151226127,
+   "wave": 7
+  },
+  {
+   "cpus": {
+    "SUM": 2,
+    "Sisyphus": 4,
+    "area": 0,
+    "local31": 1,
+    "model": 3
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-800-00",
+    "k": 800,
+    "n": 2400,
+    "rng": 868681443940499060,
+    "sha": "1580bcf44a91b6e3c3dd05e49ced4dfa9972e782f131ea9dc61b9200c8d69c3e"
+   },
+   "lane": 0,
+   "seed": 151226127,
+   "wave": 8
+  },
+  {
+   "cpus": {
+    "SUM": 8,
+    "Sisyphus": 6,
+    "area": 9,
+    "local31": 7,
+    "model": 5
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-480-01",
+    "k": 480,
+    "n": 1200,
+    "rng": 12059215393024599964,
+    "sha": "d1c094fe4f8586a93b83c9e1aa26406b0e5039d37b629c2a2aa21ec816573ee1"
+   },
+   "lane": 1,
+   "seed": 151226127,
+   "wave": 8
+  },
+  {
+   "cpus": {
+    "SUM": 14,
+    "Sisyphus": 12,
+    "area": 11,
+    "local31": 10,
+    "model": 13
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-720-02",
+    "k": 720,
+    "n": 1200,
+    "rng": 13377057622185718131,
+    "sha": "11f4eb13a82112bda4fb6a76a5cefdeafd4f648722a8e3b5ddcf452c6d612584"
+   },
+   "lane": 2,
+   "seed": 151226127,
+   "wave": 8
+  },
+  {
+   "cpus": {
+    "SUM": 15,
+    "Sisyphus": 18,
+    "area": 19,
+    "local31": 17,
+    "model": 16
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-800-00",
+    "k": 800,
+    "n": 1200,
+    "rng": 6798855625707978781,
+    "sha": "bc07e4804f9a38fb1b2725eede48889bd27912f82b478481c88f7d158d28019d"
+   },
+   "lane": 3,
+   "seed": 151226127,
+   "wave": 8
+  },
+  {
+   "cpus": {
+    "SUM": 24,
+    "Sisyphus": 23,
+    "area": 21,
+    "local31": 20,
+    "model": 22
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-300-02",
+    "k": 300,
+    "n": 600,
+    "rng": 2448906430754117469,
+    "sha": "b4babf1e6c498939c4ca3675c67e9b845e379a36bcf64b27ba72a2201e7f88d6"
+   },
+   "lane": 4,
+   "seed": 151226127,
+   "wave": 8
+  },
+  {
+   "cpus": {
+    "SUM": 25,
+    "Sisyphus": 27,
+    "area": 26,
+    "local31": 29,
+    "model": 28
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-1632-00",
+    "k": 1632,
+    "n": 4080,
+    "rng": 9408580760538088860,
+    "sha": "bd73ab0e9e0a6a294c23aed942cf785a6a4bc352262846b909c4dcc148c39c24"
+   },
+   "lane": 5,
+   "seed": 151226127,
+   "wave": 8
+  },
+  {
+   "cpus": {
+    "SUM": 1,
+    "Sisyphus": 3,
+    "area": 4,
+    "local31": 0,
+    "model": 2
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-2400-960-00",
+    "k": 960,
+    "n": 2400,
+    "rng": 1695627628083334432,
+    "sha": "dd2ed4be628d2e4b98e60e96938ede27a78e1c4775aa684bd77c550377a82250"
+   },
+   "lane": 0,
+   "seed": 151226127,
+   "wave": 9
+  },
+  {
+   "cpus": {
+    "SUM": 7,
+    "Sisyphus": 5,
+    "area": 8,
+    "local31": 6,
+    "model": 9
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-400-00",
+    "k": 400,
+    "n": 600,
+    "rng": 14055237756160845645,
+    "sha": "82ef56eb4d62df3d5c03cdf3761f781e11f017d0fe0b87de7d858bc74842aa4e"
+   },
+   "lane": 1,
+   "seed": 151226127,
+   "wave": 9
+  },
+  {
+   "cpus": {
+    "SUM": 13,
+    "Sisyphus": 11,
+    "area": 10,
+    "local31": 14,
+    "model": 12
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-4080-1632-02",
+    "k": 1632,
+    "n": 4080,
+    "rng": 3175317535700517831,
+    "sha": "51db15b220d3d225d85ee7798fdc6dcf2697e5ba96a1aaabde353181d9ce63c2"
+   },
+   "lane": 2,
+   "seed": 151226127,
+   "wave": 9
+  },
+  {
+   "cpus": {
+    "SUM": 19,
+    "Sisyphus": 17,
+    "area": 18,
+    "local31": 16,
+    "model": 15
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-600-240-01",
+    "k": 240,
+    "n": 600,
+    "rng": 11773965023028608349,
+    "sha": "fab6ef6fdb274319d21a3bafad93c49dad31c8c305cac11101ae1c3cc5c17541"
+   },
+   "lane": 3,
+   "seed": 151226127,
+   "wave": 9
+  },
+  {
+   "cpus": {
+    "SUM": 23,
+    "Sisyphus": 22,
+    "area": 20,
+    "local31": 24,
+    "model": 21
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-600-01",
+    "k": 600,
+    "n": 1200,
+    "rng": 13905905153318437321,
+    "sha": "6a5f08d6b89ccd1b4b1ff91acf2fbe490cb2dddad1b9ffa9c4e12d5b56527804"
+   },
+   "lane": 4,
+   "seed": 151226127,
+   "wave": 9
+  },
+  {
+   "cpus": {
+    "SUM": 29,
+    "Sisyphus": 26,
+    "area": 25,
+    "local31": 28,
+    "model": 27
+   },
+   "h": {
+    "attempt": 0,
+    "family": "area26",
+    "id": "area26-1200-400-00",
+    "k": 400,
+    "n": 1200,
+    "rng": 5282993410553196369,
+    "sha": "b1fe9017200a3fcc6995152d8ea1b0a94166f07b9370971925c331478cf683a5"
+   },
+   "lane": 5,
+   "seed": 151226127,
+   "wave": 9
+  }
+ ],
+ "host": "common",
+ "seconds": 600
+}

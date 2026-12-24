@@ -1,0 +1,18 @@
+{
+  "by_panel": {
+    "15dec/fresh": 14,
+    "15dec/regular": 9,
+    "v1/common48": 109
+  },
+  "events": 231352,
+  "new_exact": 0,
+  "occurences_below_U": 1205,
+  "other": {
+    "no valid events": 65
+  },
+  "parents": 419,
+  "reread": 15618,
+  "tighter_parents": 132,
+  "tighter_rows": 135,
+  "usable": 15553
+}

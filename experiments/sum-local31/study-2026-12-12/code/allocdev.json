@@ -1,0 +1,3782 @@
+[
+  {
+    "id": "allocdev00000",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155068,
+    "n": 284,
+    "k": 88,
+    "r": 196,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "2": 32
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "4bff792d8bb24a89768a90601885fd336eae9a2e2c6c2388f76cd02327d3b87f",
+    "rref_sha256": "84087ff5396f4b88a88695bd41706d248cc92cf7f5f16302fd9e177c01090be7",
+    "rref": "84087ff5396f4b88a88695bd41706d248cc92cf7f5f16302fd9e177c01090be7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00010",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155078,
+    "n": 284,
+    "k": 126,
+    "r": 158,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "2": 32
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "c545155b739d9289758e8b541e8509fb1a6daa688703e85aa88c2cc04d124235",
+    "rref_sha256": "437a4fd877b8e408495bc32718b10ad1c9f59fafd885820fd0824a13f2e848e2",
+    "rref": "437a4fd877b8e408495bc32718b10ad1c9f59fafd885820fd0824a13f2e848e2",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00020",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155088,
+    "n": 284,
+    "k": 164,
+    "r": 120,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "2": 32
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "c6476164e3e438bc97d7e9501a075d5d18d189b4923977fef18fefbc6e6b94b8",
+    "rref_sha256": "15f0ae77235405676f8f1c361b108b04b94a9893ad12048200b2d24215edea87",
+    "rref": "15f0ae77235405676f8f1c361b108b04b94a9893ad12048200b2d24215edea87",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00100",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155168,
+    "n": 371,
+    "k": 116,
+    "r": 255,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 289,
+        "2": 41
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "13f024761ef5feeeff2acdc972a2a7a28d37efcedcbbf93a59b49625fac15d18",
+    "rref_sha256": "717628a0f53186ae5174242b71d2e9171cf24050e6559fe79f217f80ad0a93f1",
+    "rref": "717628a0f53186ae5174242b71d2e9171cf24050e6559fe79f217f80ad0a93f1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00110",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155178,
+    "n": 371,
+    "k": 165,
+    "r": 206,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 289,
+        "2": 41
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "16631c5e77d4445841ac0e51400e622dd8294ccdc51496613943c26e813641bc",
+    "rref_sha256": "0f89299f909c98dcf5d52a5ee4ea07e55ecbf71d83a3a827d755780c267cbf47",
+    "rref": "0f89299f909c98dcf5d52a5ee4ea07e55ecbf71d83a3a827d755780c267cbf47",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00120",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155188,
+    "n": 371,
+    "k": 214,
+    "r": 157,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 289,
+        "2": 41
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "2f9621bb99217694c9b941a110392a6d6ce80dc0a6b40a4ae1a525c2e1747b77",
+    "rref_sha256": "226e15aac6830c5f9ccf880b75233868fe1ce0f120fc616c1a4595cf78af4ff4",
+    "rref": "226e15aac6830c5f9ccf880b75233868fe1ce0f120fc616c1a4595cf78af4ff4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00200",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155268,
+    "n": 459,
+    "k": 143,
+    "r": 316,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 357,
+        "2": 51
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "8f07d77794667d1028d2d409676163267917e65fcb238adb810f234803905499",
+    "rref_sha256": "5d488cb05e788d6ba72481ff796bde99db4ba0f20ecbe9b45af933ed14877e84",
+    "rref": "5d488cb05e788d6ba72481ff796bde99db4ba0f20ecbe9b45af933ed14877e84",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00210",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155278,
+    "n": 459,
+    "k": 204,
+    "r": 255,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 357,
+        "2": 51
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "dc9bcc9260c55dacea6bcf47b69a97024e639dac9b1e64803c7beb83291dc1d6",
+    "rref_sha256": "7438927608672a570a4fd370507e4dcc12fa730dc697e9cccafe2a9163712b2c",
+    "rref": "7438927608672a570a4fd370507e4dcc12fa730dc697e9cccafe2a9163712b2c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev00220",
+    "stage": "allocdev",
+    "family": "thin",
+    "source": 394155288,
+    "n": 459,
+    "k": 265,
+    "r": 194,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 357,
+        "2": 51
+      },
+      "mults": [
+        [
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "ae479e1e6093b508558f339893877c79327da2df86f0f9dc0dad3cb94db733f9",
+    "rref_sha256": "b34bdc00e8b758b2d6009f2cc7b52ccfbec55c541a9ecc12f8413823e5fa7683",
+    "rref": "b34bdc00e8b758b2d6009f2cc7b52ccfbec55c541a9ecc12f8413823e5fa7683",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01000",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156068,
+    "n": 378,
+    "k": 88,
+    "r": 290,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "2": 126
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "05fd50ee65e9b0b640e8c803b605e507a5cd950eb16c976c1e537d4c03f56d9b",
+    "rref_sha256": "40cac2ddba841a7567933a8b3a111bebd113e7c5ec167bc79b667b2317c1130f",
+    "rref": "40cac2ddba841a7567933a8b3a111bebd113e7c5ec167bc79b667b2317c1130f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01010",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156078,
+    "n": 378,
+    "k": 126,
+    "r": 252,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "2": 126
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "71753698dcf2d8daec764a608e3ac9d39d0be2a864bd6514c0a2e9c5da280aa4",
+    "rref_sha256": "4c0dadd47aa368050dd92a8e2be085c9a19448403b63799e78c1565c6e1a3045",
+    "rref": "4c0dadd47aa368050dd92a8e2be085c9a19448403b63799e78c1565c6e1a3045",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01020",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156088,
+    "n": 378,
+    "k": 164,
+    "r": 214,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "2": 126
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "7f4c0ca224cb2615dd0681e47b1abd3ea8d2e738152e356ba44bc13e1d708f95",
+    "rref_sha256": "a02b3078c865a4e826959eefe6a3e3faf5c804e64248d21af665d6368d864625",
+    "rref": "a02b3078c865a4e826959eefe6a3e3faf5c804e64248d21af665d6368d864625",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01100",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156168,
+    "n": 495,
+    "k": 116,
+    "r": 379,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "2": 165
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "6c32a0bbff55f70ae6d7a48a5df544e5f081fc82ad6c42af5fa74879bddec66f",
+    "rref_sha256": "9b05645602968afc10066b747b927ca9a4419a7483e590742b9b45cbe1f09945",
+    "rref": "9b05645602968afc10066b747b927ca9a4419a7483e590742b9b45cbe1f09945",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01110",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156178,
+    "n": 495,
+    "k": 165,
+    "r": 330,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "2": 165
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "de3147584d12512d709dee7193563de73956c1b1fbbfb53570e0e9d0d297f0e8",
+    "rref_sha256": "a39a0e843623a84e7dbc349ebcbbe112faf63477bab1adec3336196a30266632",
+    "rref": "a39a0e843623a84e7dbc349ebcbbe112faf63477bab1adec3336196a30266632",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01120",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156188,
+    "n": 495,
+    "k": 214,
+    "r": 281,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "2": 165
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "06d8bf1608de66003638827da11e120032866b074329773a92dc832bf0af7dfc",
+    "rref_sha256": "4740dfd27172f2f18239717201e4d2bc231cb11c4efac9dcb1f5608269ee48b4",
+    "rref": "4740dfd27172f2f18239717201e4d2bc231cb11c4efac9dcb1f5608269ee48b4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01200",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156268,
+    "n": 612,
+    "k": 143,
+    "r": 469,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "2": 204
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "0f6a8a5a5efb5f34e1d477d40c5cc88bd103d39bff9ac9198ddee6e87163942a",
+    "rref_sha256": "e053923a42ca6fb8b344e8e74dd5f12ec07a1116126d650fe9d5ca1a41a1aec1",
+    "rref": "e053923a42ca6fb8b344e8e74dd5f12ec07a1116126d650fe9d5ca1a41a1aec1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01210",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156278,
+    "n": 612,
+    "k": 204,
+    "r": 408,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "2": 204
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "8b075c0676d1b0ede8fa9b82e03592f443fc2a8dec5540d7feafde4655450196",
+    "rref_sha256": "ddbf6a70ba7d2c5f0a2a0d698d8491532ee877c36949dbb153a1bd7859328d64",
+    "rref": "ddbf6a70ba7d2c5f0a2a0d698d8491532ee877c36949dbb153a1bd7859328d64",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev01220",
+    "stage": "allocdev",
+    "family": "pairs",
+    "source": 394156288,
+    "n": 612,
+    "k": 265,
+    "r": 347,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "2": 204
+      },
+      "mults": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "5e854c19980faed20ae08682c60fd66b318392aa0a75a622490d943c0880e4b2",
+    "rref_sha256": "86e12ede467546deadb5de08364babbd8aa343a1843a2e5b17cc80846a47af5a",
+    "rref": "86e12ede467546deadb5de08364babbd8aa343a1843a2e5b17cc80846a47af5a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02000",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157068,
+    "n": 441,
+    "k": 88,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 63,
+        "2": 189
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "de06efb943b74b39f00abc41fff9ca6e28c8ba410c83f0e8b40c394f4a674c35",
+    "rref_sha256": "1de374a53cc80313b5a65989aa3761e259631c400ededf9cf13723a659f959e7",
+    "rref": "1de374a53cc80313b5a65989aa3761e259631c400ededf9cf13723a659f959e7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02010",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157078,
+    "n": 441,
+    "k": 126,
+    "r": 315,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 63,
+        "2": 189
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "c69835bc1c4d56296b71fa98999b9a6f4bd90853b4abad0265a8393076381025",
+    "rref_sha256": "d1197080f898c0ccf143e38d21ec068c4454a3d7fc81708d5ef7cc3d02d23985",
+    "rref": "d1197080f898c0ccf143e38d21ec068c4454a3d7fc81708d5ef7cc3d02d23985",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02020",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157088,
+    "n": 441,
+    "k": 164,
+    "r": 277,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 63,
+        "2": 189
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "2fa5cd5f633b396914bf875c6b8dae36aa64657d2cf4b9148a7e97e4ea845914",
+    "rref_sha256": "45d9ac07a0497f8d1d35ec0edd7180b428c5022e112e57620c9b1c116600ca3c",
+    "rref": "45d9ac07a0497f8d1d35ec0edd7180b428c5022e112e57620c9b1c116600ca3c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02100",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157168,
+    "n": 578,
+    "k": 116,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 82,
+        "2": 248
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "f8e758d74bbcae987cf40a58c627e3cd50ffcb10718a7c2b73c1d8ec09c5d81a",
+    "rref_sha256": "9da87a83da983047fd596d40479d4be9e4958de4557cb60b3044319e337ee4d3",
+    "rref": "9da87a83da983047fd596d40479d4be9e4958de4557cb60b3044319e337ee4d3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02110",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157178,
+    "n": 578,
+    "k": 165,
+    "r": 413,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 82,
+        "2": 248
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "aeb2aa5075218b6a37a6fef7f7f19d6867e245cf208b7e8f48badfd9b776a74f",
+    "rref_sha256": "735891efc6f3d6db176bfa574d9bfe8b338c46b42d630c2f02bed6ba29a9126c",
+    "rref": "735891efc6f3d6db176bfa574d9bfe8b338c46b42d630c2f02bed6ba29a9126c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02120",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157188,
+    "n": 578,
+    "k": 214,
+    "r": 364,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 82,
+        "2": 248
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "6dbb9d7d635a5872a7dfb01ce29edd48e5ec52722a31642f0c1ef1925305d116",
+    "rref_sha256": "fa2300b722fac52317f3b444dffa5ef5d42e6f146e378f7c08cad6bda152736d",
+    "rref": "fa2300b722fac52317f3b444dffa5ef5d42e6f146e378f7c08cad6bda152736d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02200",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157268,
+    "n": 714,
+    "k": 143,
+    "r": 571,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 102,
+        "2": 306
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "dfaa48e352613ae8e367fb34af0426cd79e3f3597f0dcc6343f0e55d5c45b8e0",
+    "rref_sha256": "04c68146bb8edd7944c1eabe604002eff9166e9da16989fd7f23db908c4562a0",
+    "rref": "04c68146bb8edd7944c1eabe604002eff9166e9da16989fd7f23db908c4562a0",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02210",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157278,
+    "n": 714,
+    "k": 204,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 102,
+        "2": 306
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "e8376f5e1047012411c62abb68949dde6c524d2ed60c572d21c4075f58124fd1",
+    "rref_sha256": "2810b5bd9857166ff10b0e52dd83229a033b074fc6f36b753dd0e21ee372fd7a",
+    "rref": "2810b5bd9857166ff10b0e52dd83229a033b074fc6f36b753dd0e21ee372fd7a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev02220",
+    "stage": "allocdev",
+    "family": "crowded",
+    "source": 394157288,
+    "n": 714,
+    "k": 265,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 102,
+        "2": 306
+      },
+      "mults": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "sha256": "5b28db06ea6e43661701b59b4c5123891f6ad6119c1c169881978015ef79062f",
+    "rref_sha256": "aa3f89a8ce09a870fe27357c35f27a878e1f3819e1a072cd565d36cc0a2d8073",
+    "rref": "aa3f89a8ce09a870fe27357c35f27a878e1f3819e1a072cd565d36cc0a2d8073",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03000",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158068,
+    "n": 352,
+    "k": 88,
+    "r": 264,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 202,
+        "3": 50
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "1d5d1c3e866c4017378ffd114adb3b19e09cc79fcc8e7e836b9182cbcb9fe5bc",
+    "rref_sha256": "26ad7f8e8de8c5fd509894bc68a2ff688598c6bfbcd00d95ded9020fe5eb2f65",
+    "rref": "26ad7f8e8de8c5fd509894bc68a2ff688598c6bfbcd00d95ded9020fe5eb2f65",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03010",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158078,
+    "n": 352,
+    "k": 126,
+    "r": 226,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 202,
+        "3": 50
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "1553681b5d818a23b4cc9c46d0e663ca3c6da41dcf0cb62c032417ebd4e755ac",
+    "rref_sha256": "509e420421b66c19bb04b9a908f890d658658cb04f7f7718214c480e307f428b",
+    "rref": "509e420421b66c19bb04b9a908f890d658658cb04f7f7718214c480e307f428b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03020",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158088,
+    "n": 352,
+    "k": 164,
+    "r": 188,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 202,
+        "3": 50
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "8aeeebfd1f1caf4e25f1d089763efbe6fa702c6da9704ac2abd0946f29a9a727",
+    "rref_sha256": "a73e3df0c2641ee663463f4b424b609be3865c3dcc2e199cc817fc4180512d4e",
+    "rref": "a73e3df0c2641ee663463f4b424b609be3865c3dcc2e199cc817fc4180512d4e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03100",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158168,
+    "n": 462,
+    "k": 116,
+    "r": 346,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 264,
+        "3": 66
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "51dd11aa4837502ca51596e1e11dbd0554300205fc52dfdd892fcd1122d8d19f",
+    "rref_sha256": "105a51fddabb87148bbc73111fda96861451ab359f7429c266143563beba6b9e",
+    "rref": "105a51fddabb87148bbc73111fda96861451ab359f7429c266143563beba6b9e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03110",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158178,
+    "n": 462,
+    "k": 165,
+    "r": 297,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 264,
+        "3": 66
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "d38a10b823447cda629bffac138d4ec566e59b0e557e10dad81cd7b2aa85feed",
+    "rref_sha256": "1503979a5b7736852e3cdb4ed6cbd05e01dfffc685d4ebb86737dab8c5e43723",
+    "rref": "1503979a5b7736852e3cdb4ed6cbd05e01dfffc685d4ebb86737dab8c5e43723",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03120",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158188,
+    "n": 462,
+    "k": 214,
+    "r": 248,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 264,
+        "3": 66
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "683606584a201ec56439bce8a5e8f28e5765764b4e904d22a4b169905614b3de",
+    "rref_sha256": "65faf7b468f916c9a63f08bd09ffe615d087a3da7d759d85276fb88f5255c77c",
+    "rref": "65faf7b468f916c9a63f08bd09ffe615d087a3da7d759d85276fb88f5255c77c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03200",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158268,
+    "n": 572,
+    "k": 143,
+    "r": 429,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 326,
+        "3": 82
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "f7b3f62fcfa6cc357e03e6d4cec39022d4054ea5aa9a01f7657cdd7c512b2c10",
+    "rref_sha256": "5b95deffaafffc12b4a4e295bb75a9fc29095f45d6b16f986b4aff930cd47009",
+    "rref": "5b95deffaafffc12b4a4e295bb75a9fc29095f45d6b16f986b4aff930cd47009",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03210",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158278,
+    "n": 572,
+    "k": 204,
+    "r": 368,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 326,
+        "3": 82
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "f2d74e295c47cd5a2c2cce1b9d5933602e83b2f76a57d5562ef3483c53af3989",
+    "rref_sha256": "6748583184414ddfebfc2804df0459475f225c43dbe8ca577eb658dd74ace38c",
+    "rref": "6748583184414ddfebfc2804df0459475f225c43dbe8ca577eb658dd74ace38c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev03220",
+    "stage": "allocdev",
+    "family": "third",
+    "source": 394158288,
+    "n": 572,
+    "k": 265,
+    "r": 307,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 326,
+        "3": 82
+      },
+      "mults": [
+        [
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "5fdd0b2f4c062ec8578fd4e756ee81143b64c409358ac251e86d87b2483a1740",
+    "rref_sha256": "4d5bc67309ef353995157440a425bf3ad3d76a184ded08061f541159dc6e5338",
+    "rref": "4d5bc67309ef353995157440a425bf3ad3d76a184ded08061f541159dc6e5338",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04000",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159068,
+    "n": 420,
+    "k": 88,
+    "r": 332,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 168,
+        "3": 84
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "69f852520314d944b90a9f7d6ac92423cacb285b063be125a8c2f150167e75ab",
+    "rref_sha256": "8f3d99ff1c12891a7aa6b54c88a712cc581ab11502067536f42409b6ee3a1666",
+    "rref": "8f3d99ff1c12891a7aa6b54c88a712cc581ab11502067536f42409b6ee3a1666",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04010",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159078,
+    "n": 420,
+    "k": 126,
+    "r": 294,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 168,
+        "3": 84
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "76eaf869f5d5f0ff410bb00e69c396c8473df0cc7800587b800baf80e66880de",
+    "rref_sha256": "f8308784033d3cf6a2ff72220321b7a9a05fa334c5b534703280ba6f55097b4c",
+    "rref": "f8308784033d3cf6a2ff72220321b7a9a05fa334c5b534703280ba6f55097b4c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04020",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159088,
+    "n": 420,
+    "k": 164,
+    "r": 256,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 168,
+        "3": 84
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "f1ece512a0d75e439c67cfe9e07fee5d741edfbce96944201d724c0d8cc3f68a",
+    "rref_sha256": "607cf8b4f04524bee67c7e2feba994145fa7a6ce7268902372070199ae5a9498",
+    "rref": "607cf8b4f04524bee67c7e2feba994145fa7a6ce7268902372070199ae5a9498",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04100",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159168,
+    "n": 550,
+    "k": 116,
+    "r": 434,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "3": 110
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "382b737580209e12a8200fc0d5b5547278b34ef057a1d9bcd0770cb0e5d07f99",
+    "rref_sha256": "b418f5a510e0513cea0ff3e35de673dda796c6791329c5e51b1b5f24df49bf9a",
+    "rref": "b418f5a510e0513cea0ff3e35de673dda796c6791329c5e51b1b5f24df49bf9a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04110",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159178,
+    "n": 550,
+    "k": 165,
+    "r": 385,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "3": 110
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "3f348cc81f52d1361855df67a4295a73c9161b2aec9ce387220627454f8b49cf",
+    "rref_sha256": "799e7085db49762cffcb2de36e138050602451aed9136d2d55908ead0d35e9c8",
+    "rref": "799e7085db49762cffcb2de36e138050602451aed9136d2d55908ead0d35e9c8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04120",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159188,
+    "n": 550,
+    "k": 214,
+    "r": 336,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "3": 110
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "ff68f9a1a8a276b81d15f82120104092ff19926b80721696096414480f611d23",
+    "rref_sha256": "ea71395edeb6710f4a1d4da2e8fe061ed599d7bab195a3d7fc7e4bfffb8fe6e3",
+    "rref": "ea71395edeb6710f4a1d4da2e8fe061ed599d7bab195a3d7fc7e4bfffb8fe6e3",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04200",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159268,
+    "n": 680,
+    "k": 143,
+    "r": 537,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 272,
+        "3": 136
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "337b5b79749d7bdac5193e07b23b6d6ca4bea696ea7a96f128751a75aca6af2d",
+    "rref_sha256": "b3970fcdbc47a67f4e69abf7d393c6d5afbda601c28c029271386760768cdf63",
+    "rref": "b3970fcdbc47a67f4e69abf7d393c6d5afbda601c28c029271386760768cdf63",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04210",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159278,
+    "n": 680,
+    "k": 204,
+    "r": 476,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 272,
+        "3": 136
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "a2809dbc2af0d8f9153550594d3dd0ef9e337cb9782f3c13808ddee56ee20d89",
+    "rref_sha256": "b11b07f62766b671aa996dc7bbab7ca6fba334c86d90e81489119020eebcffce",
+    "rref": "b11b07f62766b671aa996dc7bbab7ca6fba334c86d90e81489119020eebcffce",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev04220",
+    "stage": "allocdev",
+    "family": "triple",
+    "source": 394159288,
+    "n": 680,
+    "k": 265,
+    "r": 415,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 272,
+        "3": 136
+      },
+      "mults": [
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "sha256": "a96740d6a6b3f199d5cf73e2dd9fd5442b58f1a053a2ba19b025d9ece58a3068",
+    "rref_sha256": "73fbcddb172f2260a0272900a3f5dea681bf8db415e4ac2a8cfce00b3a4e52c5",
+    "rref": "73fbcddb172f2260a0272900a3f5dea681bf8db415e4ac2a8cfce00b3a4e52c5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05000",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160068,
+    "n": 504,
+    "k": 88,
+    "r": 416,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "3": 126
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "54b698015ed492ce0ce318c34665b45ffb14af4b8415fa70c7653ab9d235aa98",
+    "rref_sha256": "925b8a5aebcba3212d57dc8499306a250c82e5ad9c63208884f4b5c4fb1f754e",
+    "rref": "925b8a5aebcba3212d57dc8499306a250c82e5ad9c63208884f4b5c4fb1f754e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05010",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160078,
+    "n": 504,
+    "k": 126,
+    "r": 378,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "3": 126
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "90531fb4b4fb0f294eb4e6b49ae2b88791597f98bfa55707ec428d8994fffcc4",
+    "rref_sha256": "65016fad64ce4e0811ab3dd9eee7725c8e595f45528dc47f1db45d81d918beb6",
+    "rref": "65016fad64ce4e0811ab3dd9eee7725c8e595f45528dc47f1db45d81d918beb6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05020",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160088,
+    "n": 504,
+    "k": 164,
+    "r": 340,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "3": 126
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "726e8333dae6c5a6b7f55177c91bc3054407ab2708cce91cbd7e5309d1d86090",
+    "rref_sha256": "4828e40236af8de14dc9237aa7bd9b5bdb6e2a48d0108b720bc39936611fbcbb",
+    "rref": "4828e40236af8de14dc9237aa7bd9b5bdb6e2a48d0108b720bc39936611fbcbb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05100",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160168,
+    "n": 660,
+    "k": 116,
+    "r": 544,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "3": 165
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "a11694b721fc47d64c9b18d755cd226fe8c7a8e1923d05a5d380824fb950f93e",
+    "rref_sha256": "0296d2648045e3da02df61ba867ffb04a2dd2d1e6e30162d91e2beaec4334180",
+    "rref": "0296d2648045e3da02df61ba867ffb04a2dd2d1e6e30162d91e2beaec4334180",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05110",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160178,
+    "n": 660,
+    "k": 165,
+    "r": 495,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "3": 165
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "ec803550385fe9bbd22e10e411535456e2868bb3b5623e272067eec28866c51f",
+    "rref_sha256": "b17fd31068f2ab13e1cd8715975673a18bd880042df2909f1455be3df6e27019",
+    "rref": "b17fd31068f2ab13e1cd8715975673a18bd880042df2909f1455be3df6e27019",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05120",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160188,
+    "n": 660,
+    "k": 214,
+    "r": 446,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "3": 165
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "79eb5a95ed824a5dc834ab8564d8cbf27c34f93e6c641eee0400355972efdb7e",
+    "rref_sha256": "0cf75426186d54956ca7cc14ca8589653c585cda9945e908121c7a2ceb6fa53b",
+    "rref": "0cf75426186d54956ca7cc14ca8589653c585cda9945e908121c7a2ceb6fa53b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05200",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160268,
+    "n": 816,
+    "k": 143,
+    "r": 673,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "3": 204
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "c0b89d01f66f3bb46199e138cfbb0b973e5fbe794f48ed3e9b63327074768762",
+    "rref_sha256": "b2aae6373584870500b61a17fe04d5f04043c6bd1e363afceccda608a60b75f7",
+    "rref": "b2aae6373584870500b61a17fe04d5f04043c6bd1e363afceccda608a60b75f7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05210",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160278,
+    "n": 816,
+    "k": 204,
+    "r": 612,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "3": 204
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "7f517b11898bcf2a90da3992dcaab1e757d1975c50bfe794b3ab11eb34f094ae",
+    "rref_sha256": "565325d4cc4ee69d5eee85e63e0120aae96bc14f6a3bc0cfa752fc3122b2a040",
+    "rref": "565325d4cc4ee69d5eee85e63e0120aae96bc14f6a3bc0cfa752fc3122b2a040",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev05220",
+    "stage": "allocdev",
+    "family": "balance",
+    "source": 394160288,
+    "n": 816,
+    "k": 265,
+    "r": 551,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "3": 204
+      },
+      "mults": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "sha256": "1b89e82bfcd330a683b5c7c33798a80617be8ec0d59cb531d7bda5bd6f0c1142",
+    "rref_sha256": "cfb91e6085c6e52c0f0c080dc5a3668dec958d051c201cdce92a385f6f075adf",
+    "rref": "cfb91e6085c6e52c0f0c080dc5a3668dec958d051c201cdce92a385f6f075adf",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06000",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161068,
+    "n": 441,
+    "k": 88,
+    "r": 353,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 189,
+        "4": 63
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "097ebe08be315e3980f4f238751143425bf83b51f2d9472c68c913ce6d0b0d57",
+    "rref_sha256": "4a114d0c1f8d73369b213ae607280cd6ae78ecec1d6592a5cc634baf10785ed7",
+    "rref": "4a114d0c1f8d73369b213ae607280cd6ae78ecec1d6592a5cc634baf10785ed7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06010",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161078,
+    "n": 441,
+    "k": 126,
+    "r": 315,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 189,
+        "4": 63
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "c94880867bd341bdc5f82a39444dac0c19b9a94a6ccc99e83005e216a72ac3d5",
+    "rref_sha256": "08dd98c3f52eb29900ea1d8c1136d21902edff508d565e1cbeacef5f3cbb9d36",
+    "rref": "08dd98c3f52eb29900ea1d8c1136d21902edff508d565e1cbeacef5f3cbb9d36",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06020",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161088,
+    "n": 441,
+    "k": 164,
+    "r": 277,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 189,
+        "4": 63
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "d67b9ceac16538ec5917040049c25babac7888cc1e16d4de7038e943b92684ba",
+    "rref_sha256": "538cda29b72eb445995fe91fcd6171ff15e319a4720a8c13f44e1b270bf996ac",
+    "rref": "538cda29b72eb445995fe91fcd6171ff15e319a4720a8c13f44e1b270bf996ac",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06100",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161168,
+    "n": 576,
+    "k": 116,
+    "r": 460,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 248,
+        "4": 82
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "71830b8ab43fc12f6449ccf38d52a13f8068168b83487acc46f3c0b1596a75dc",
+    "rref_sha256": "5644dd490b8ed3f2cc617c90ca0d1592ae126f7f1eb9e32eef64fe3dbf6a1ea4",
+    "rref": "5644dd490b8ed3f2cc617c90ca0d1592ae126f7f1eb9e32eef64fe3dbf6a1ea4",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06110",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161178,
+    "n": 576,
+    "k": 165,
+    "r": 411,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 248,
+        "4": 82
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "58e76c0dc283f9030d7ada347050c5460508abe5710f683b42104b8b3beb115b",
+    "rref_sha256": "d7930a7990aceafa9f240c73d4495b35f881fbd495750b56a5f20ed839630c01",
+    "rref": "d7930a7990aceafa9f240c73d4495b35f881fbd495750b56a5f20ed839630c01",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06120",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161188,
+    "n": 576,
+    "k": 214,
+    "r": 362,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 248,
+        "4": 82
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "eee405f4456e75ddae238833148197ae742d765fe9015a6d52ade17719f6e15a",
+    "rref_sha256": "9893c8ae5290926c1e14d2110c1cc5f6f249965c6ae754c18c805d2a6c345ecb",
+    "rref": "9893c8ae5290926c1e14d2110c1cc5f6f249965c6ae754c18c805d2a6c345ecb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06200",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161268,
+    "n": 714,
+    "k": 143,
+    "r": 571,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 306,
+        "4": 102
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "656d0644023c815f9fd00d41a51b95fb5ad744ebcb28ec799ca5106824197b87",
+    "rref_sha256": "72c46fd142bdbd38896e5ef56c94175437929112c1f0401521e93179ba746b96",
+    "rref": "72c46fd142bdbd38896e5ef56c94175437929112c1f0401521e93179ba746b96",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06210",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161278,
+    "n": 714,
+    "k": 204,
+    "r": 510,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 306,
+        "4": 102
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "81d2aece9e34eb38fb4d96250073caa19d3fd35ab40a57016b0d3445635fd1a9",
+    "rref_sha256": "e063f2b477a79a155bff443593a585b2ffb8cf61ee3b4e9e27320c368103ed69",
+    "rref": "e063f2b477a79a155bff443593a585b2ffb8cf61ee3b4e9e27320c368103ed69",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev06220",
+    "stage": "allocdev",
+    "family": "quad",
+    "source": 394161288,
+    "n": 714,
+    "k": 265,
+    "r": 449,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 306,
+        "4": 102
+      },
+      "mults": [
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "sha256": "57cd37b0f7f16205449a36c08f229aac66cd7e2d66bf0b3bfe66e1c661092e7f",
+    "rref_sha256": "a79296702a4de3477e4f8cdb5e623642f6dc843743f1fc43adbc86005ea42ff7",
+    "rref": "a79296702a4de3477e4f8cdb5e623642f6dc843743f1fc43adbc86005ea42ff7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07000",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162068,
+    "n": 380,
+    "k": 88,
+    "r": 292,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "5": 32
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "a434e9365c76105e27e0325688591ad7102e7e32243b220932822aac7efda02e",
+    "rref_sha256": "a83d56619177886d487f6a71e2cfa1e39c101efd542a2f2c8e057c1c2ea8aabb",
+    "rref": "a83d56619177886d487f6a71e2cfa1e39c101efd542a2f2c8e057c1c2ea8aabb",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07010",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162078,
+    "n": 380,
+    "k": 126,
+    "r": 254,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "5": 32
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "89544c7eae34075fc174ed5495b0f582ad9154e4ff5c785bbbd895704b109c14",
+    "rref_sha256": "ba86a7d0022361661da9a5ad3abef3eaec071c4095fbfb0228ddc079f735bb14",
+    "rref": "ba86a7d0022361661da9a5ad3abef3eaec071c4095fbfb0228ddc079f735bb14",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07020",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162088,
+    "n": 380,
+    "k": 164,
+    "r": 216,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 220,
+        "5": 32
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "2ab333fa69189756a60b7b392871ce6ca37dc0192ce35a7d582f0ba6926a44c7",
+    "rref_sha256": "64407d9762f902ce8ea247b3f8f11c7f2c70d4794288b5787454d6b8ffabe012",
+    "rref": "64407d9762f902ce8ea247b3f8f11c7f2c70d4794288b5787454d6b8ffabe012",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07100",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162168,
+    "n": 494,
+    "k": 116,
+    "r": 378,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 289,
+        "5": 41
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "de043140294a783512b5b1ca2d050f51349672f9d5d8748a1b3c66fdc5fb2147",
+    "rref_sha256": "9cf0adadb6be89d5b839b14537ddbc6ec2440c68a80d0ee84757017fd1bf6dd8",
+    "rref": "9cf0adadb6be89d5b839b14537ddbc6ec2440c68a80d0ee84757017fd1bf6dd8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07110",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162178,
+    "n": 494,
+    "k": 165,
+    "r": 329,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 289,
+        "5": 41
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "5ca0ecab9d21bb4fc5ff358275fc71613bf62a334a9e5823c21025be044a95ce",
+    "rref_sha256": "e1d60519d391d54769c1abb38c2d48b8b35523ba0f9790221b9b4e57951f42d8",
+    "rref": "e1d60519d391d54769c1abb38c2d48b8b35523ba0f9790221b9b4e57951f42d8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07120",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162188,
+    "n": 494,
+    "k": 214,
+    "r": 280,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 289,
+        "5": 41
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "35d21e85053a5c43d2f9530ed05f151e5213f22f39135d9dc23564c8c5f48124",
+    "rref_sha256": "c50a896098a8d77cf8aeb7bfe783f68c01396de394c29e23b38c4fa3fb931131",
+    "rref": "c50a896098a8d77cf8aeb7bfe783f68c01396de394c29e23b38c4fa3fb931131",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07200",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162268,
+    "n": 612,
+    "k": 143,
+    "r": 469,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 357,
+        "5": 51
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "2a5e5e57c543a5959b29730b2b8cb03318588ebdce12b7a5171bb1dfcb5514fc",
+    "rref_sha256": "da0e59a721bc7b1788ce1aa3c35771da397aaae91a5ac1d2a8f0aa08fd06d70d",
+    "rref": "da0e59a721bc7b1788ce1aa3c35771da397aaae91a5ac1d2a8f0aa08fd06d70d",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07210",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162278,
+    "n": 612,
+    "k": 204,
+    "r": 408,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 357,
+        "5": 51
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "99390acb2066bca7145412e8130a9bb277a4f4988fbec3434cc756fee875359f",
+    "rref_sha256": "8faa62a717fabc2806f0e469823ff428c70a3abd6081cdaf250430657962b780",
+    "rref": "8faa62a717fabc2806f0e469823ff428c70a3abd6081cdaf250430657962b780",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev07220",
+    "stage": "allocdev",
+    "family": "five",
+    "source": 394162288,
+    "n": 612,
+    "k": 265,
+    "r": 347,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 357,
+        "5": 51
+      },
+      "mults": [
+        [
+          5,
+          1,
+          8
+        ]
+      ]
+    },
+    "sha256": "37d68c72a09ad7cc70cf0636c252782b10c823504484a016ef0130d705f98abc",
+    "rref_sha256": "5d858b4f5efc5af48a482bca3b0fe3cf21fd3c7da4585a525f7de54aa2089a03",
+    "rref": "5d858b4f5efc5af48a482bca3b0fe3cf21fd3c7da4585a525f7de54aa2089a03",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08000",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163068,
+    "n": 462,
+    "k": 88,
+    "r": 374,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 210,
+        "6": 42
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "1c700ef121aac3497cd027afe98295e641c6bda804d14491ac4c61bf424d7624",
+    "rref_sha256": "9955c40bb2995925ea292352810a14c1a7fd791eee370c8d8e8d498dabaed10e",
+    "rref": "9955c40bb2995925ea292352810a14c1a7fd791eee370c8d8e8d498dabaed10e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08010",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163078,
+    "n": 462,
+    "k": 126,
+    "r": 336,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 210,
+        "6": 42
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "4cceeaa03e41203b240c2044f82bafaf3c9f465d794e6827de970d8d4e248bba",
+    "rref_sha256": "80eba8382fbf6057d3b8e08defc5ca9124cf70fe3b685a95fbca8e088a2ceab8",
+    "rref": "80eba8382fbf6057d3b8e08defc5ca9124cf70fe3b685a95fbca8e088a2ceab8",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08020",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163088,
+    "n": 462,
+    "k": 164,
+    "r": 298,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 210,
+        "6": 42
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "445fb668ef32cfc221831522fbdf1bd24abee633f95c8502180c5600c6e011b9",
+    "rref_sha256": "f7ffc84d2b734e5b29a58d69b35418b6348e11516d561e2dc17d941fb745e452",
+    "rref": "f7ffc84d2b734e5b29a58d69b35418b6348e11516d561e2dc17d941fb745e452",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08100",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163168,
+    "n": 605,
+    "k": 116,
+    "r": 489,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 275,
+        "6": 55
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "5509612855155b6f52ef230af3afb7bbeefa10fad87321036d13f43a34fe27f4",
+    "rref_sha256": "2381d83186e1ace964ded44f8825547a62cf027f95c90e8c38320d59106e0243",
+    "rref": "2381d83186e1ace964ded44f8825547a62cf027f95c90e8c38320d59106e0243",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08110",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163178,
+    "n": 605,
+    "k": 165,
+    "r": 440,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 275,
+        "6": 55
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "a6a95873c113e8729f73edce0973663e07d03f1c98270ebd3b0e1ac5eeffef83",
+    "rref_sha256": "4a8c8feca4ce74dccf1fffb61ec6f4dfe43faacdb41c5804a6118dc8985b3f13",
+    "rref": "4a8c8feca4ce74dccf1fffb61ec6f4dfe43faacdb41c5804a6118dc8985b3f13",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08120",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163188,
+    "n": 605,
+    "k": 214,
+    "r": 391,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 275,
+        "6": 55
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "1795ccfa2709d9c29bba933fc08e79b8c698a7117874793d5b796c4eb3ae175a",
+    "rref_sha256": "79df42a2552df897e2cd66b32fa57f76c7d93306ad97baf40c6886980df17b6e",
+    "rref": "79df42a2552df897e2cd66b32fa57f76c7d93306ad97baf40c6886980df17b6e",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08200",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163268,
+    "n": 748,
+    "k": 143,
+    "r": 605,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 340,
+        "6": 68
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "c834c2fae25b74e5fe1ff887d2d3b5652df0e7c57e7dcbf32c9b5c4a6d65dd3f",
+    "rref_sha256": "3035b6e3d827151f5ab9fda459a031e9b4ef77fe80af1f1954fd994a72fb627c",
+    "rref": "3035b6e3d827151f5ab9fda459a031e9b4ef77fe80af1f1954fd994a72fb627c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08210",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163278,
+    "n": 748,
+    "k": 204,
+    "r": 544,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 340,
+        "6": 68
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "bce0f813acc668b0cedd34d712a3fd03382eb239a2f9551c0809f004a7b9dc9c",
+    "rref_sha256": "a1f3a6c30ad8e9b7076e8d64b10bdbc680646243217b284baec60355bad4e735",
+    "rref": "a1f3a6c30ad8e9b7076e8d64b10bdbc680646243217b284baec60355bad4e735",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev08220",
+    "stage": "allocdev",
+    "family": "six",
+    "source": 394163288,
+    "n": 748,
+    "k": 265,
+    "r": 483,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 340,
+        "6": 68
+      },
+      "mults": [
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "sha256": "4689081fc8b8b00f41a359f680a81ae02bdd3b9aadf3768ee58ba3a67deefa03",
+    "rref_sha256": "12af6120477a241bb880f425e347926c08601b5b5ed9afe383b49516453654b1",
+    "rref": "12af6120477a241bb880f425e347926c08601b5b5ed9afe383b49516453654b1",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09000",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164068,
+    "n": 465,
+    "k": 88,
+    "r": 377,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 139,
+        "2": 63,
+        "4": 50
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "17523c326be1e58a4968ca482f04d929d4c10bb1460463297e092bfa6a685eba",
+    "rref_sha256": "d8e3ad0b94fabf5229bf07fe0868ef8dbdb86b6b5bd9cd84e0600020cb7fed62",
+    "rref": "d8e3ad0b94fabf5229bf07fe0868ef8dbdb86b6b5bd9cd84e0600020cb7fed62",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09010",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164078,
+    "n": 465,
+    "k": 126,
+    "r": 339,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 139,
+        "2": 63,
+        "4": 50
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "8bc4a250363b5d7217056b35d22033624044565cf39d3f058e0b39e39216d0f0",
+    "rref_sha256": "83df3846ee6e37f732c25621b82d362c618ee0dc2e07779a0d23a2dc6aa0c5c6",
+    "rref": "83df3846ee6e37f732c25621b82d362c618ee0dc2e07779a0d23a2dc6aa0c5c6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09020",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164088,
+    "n": 465,
+    "k": 164,
+    "r": 301,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 139,
+        "2": 63,
+        "4": 50
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "74ea0b65ee0c9eb6d375834c68e10121956a322a82d695849b2b0678b1f7c041",
+    "rref_sha256": "dea77cef3c51db0b16e6c5fc92ff827b9774158d0fb267d82b71a96597d805da",
+    "rref": "dea77cef3c51db0b16e6c5fc92ff827b9774158d0fb267d82b71a96597d805da",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09100",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164168,
+    "n": 610,
+    "k": 116,
+    "r": 494,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 182,
+        "2": 82,
+        "4": 66
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "433f9488e16d18d50febb695b0223c8300079f62960454859b8a9999a488a70d",
+    "rref_sha256": "52d74d3f9e312f1beed03ed47c6e20a42241a7499cf87cc341558983291c0b88",
+    "rref": "52d74d3f9e312f1beed03ed47c6e20a42241a7499cf87cc341558983291c0b88",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09110",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164178,
+    "n": 610,
+    "k": 165,
+    "r": 445,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 182,
+        "2": 82,
+        "4": 66
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "e1701911c5e417a1ac7fcff74526e2ee6d916547e54bb5c085469cbfbc48dac3",
+    "rref_sha256": "aca24423c19eb36cda21dc00e9fb7012b676f712fde706518d5016e55cac7fdd",
+    "rref": "aca24423c19eb36cda21dc00e9fb7012b676f712fde706518d5016e55cac7fdd",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09120",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164188,
+    "n": 610,
+    "k": 214,
+    "r": 396,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 182,
+        "2": 82,
+        "4": 66
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "dafd2234ca030d650a824d03eb737e35158617818cc5eb7a35d7738ff6417482",
+    "rref_sha256": "8fd7ee02f9d9b0c0930a079f8b466998aea8a37cf668dd3c5a2f7a8877bc4930",
+    "rref": "8fd7ee02f9d9b0c0930a079f8b466998aea8a37cf668dd3c5a2f7a8877bc4930",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09200",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164268,
+    "n": 756,
+    "k": 143,
+    "r": 613,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 224,
+        "2": 102,
+        "4": 82
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "99154a8157247ac22e73cac1486680d22bc647e3cf79cb793cb986755ebb6fe9",
+    "rref_sha256": "53fc7d58a5c19ef143f9bbd657ec36d155d25a0b12d4ec0ea0aeae24b917e579",
+    "rref": "53fc7d58a5c19ef143f9bbd657ec36d155d25a0b12d4ec0ea0aeae24b917e579",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09210",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164278,
+    "n": 756,
+    "k": 204,
+    "r": 552,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 224,
+        "2": 102,
+        "4": 82
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "aa83155f22ce69e53e8f2d78732d3c4a6b2cdfcb7e4ccb00b13704f6bab195ea",
+    "rref_sha256": "88ad8a52351c1ec390e398555adaaeb1318c8838c950bdd85cff23f455735203",
+    "rref": "88ad8a52351c1ec390e398555adaaeb1318c8838c950bdd85cff23f455735203",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev09220",
+    "stage": "allocdev",
+    "family": "mixA",
+    "source": 394164288,
+    "n": 756,
+    "k": 265,
+    "r": 491,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 224,
+        "2": 102,
+        "4": 82
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5
+        ]
+      ]
+    },
+    "sha256": "942c7fd9384f43f900a038eb96d8ddf26b723469562e908f0dbf058572353ed1",
+    "rref_sha256": "a924ff0090ea390050b17c76b9534fe17b0df206732bdf311c6f9e7679c1f1e6",
+    "rref": "a924ff0090ea390050b17c76b9534fe17b0df206732bdf311c6f9e7679c1f1e6",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10000",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165068,
+    "n": 480,
+    "k": 88,
+    "r": 392,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 100,
+        "2": 76,
+        "3": 76
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "0cfa4ab6c7e4bd9f627ee5a29d44aad04f5fff33c74d3e40b610dfeca1ccbe9d",
+    "rref_sha256": "2a8460fd5958345160d4902151d35e39e8db88ec6382e2638d0dbf21bbbcb384",
+    "rref": "2a8460fd5958345160d4902151d35e39e8db88ec6382e2638d0dbf21bbbcb384",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10010",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165078,
+    "n": 480,
+    "k": 126,
+    "r": 354,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 100,
+        "2": 76,
+        "3": 76
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "380b796330a91f0b9096e89bfae44fbcf7036748e5323b313fb516f9fec13bb7",
+    "rref_sha256": "c598980b2de4cf0e93558574598dfed4aa77f504bad7caa02ed205e321016560",
+    "rref": "c598980b2de4cf0e93558574598dfed4aa77f504bad7caa02ed205e321016560",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10020",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165088,
+    "n": 480,
+    "k": 164,
+    "r": 316,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 100,
+        "2": 76,
+        "3": 76
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "30d0f882fbb31f69910bf8f3973b551c96c133cf31ddcd2888e3fc850830f129",
+    "rref_sha256": "f843943bc9fde3ce6c7e77b09074655eac2e1905ea26f081df34e0e4b5c9a85c",
+    "rref": "f843943bc9fde3ce6c7e77b09074655eac2e1905ea26f081df34e0e4b5c9a85c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10100",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165168,
+    "n": 627,
+    "k": 116,
+    "r": 511,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 132,
+        "2": 99,
+        "3": 99
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "7efd4e4469ed969f57d4421a6ad994a3b24dd000f485e5e0461d44ebe5e08e4e",
+    "rref_sha256": "159d095e04ba2d8ac02c356416de0a867c0e18d1df32ec754ddd34cf2e43a8b5",
+    "rref": "159d095e04ba2d8ac02c356416de0a867c0e18d1df32ec754ddd34cf2e43a8b5",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10110",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165178,
+    "n": 627,
+    "k": 165,
+    "r": 462,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 132,
+        "2": 99,
+        "3": 99
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "74cbdf65d685c3ac6a6ba2b54cda09fafa421b1d7fc9de7cd7a000f5b6e3a4f2",
+    "rref_sha256": "406e667071377d3a15da82c6d01bc0e543ddd3ef4d61d7c7fc9b494eb04fa84b",
+    "rref": "406e667071377d3a15da82c6d01bc0e543ddd3ef4d61d7c7fc9b494eb04fa84b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10120",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165188,
+    "n": 627,
+    "k": 214,
+    "r": 413,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 132,
+        "2": 99,
+        "3": 99
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "ec46bbd1f2548866f1df4a94449bfc52ea0d8c4374354577e0b0e53de8313165",
+    "rref_sha256": "f105b0e10e370786fd5227d6f4696b34a85bf4e915c9576a665a97a4e354a82a",
+    "rref": "f105b0e10e370786fd5227d6f4696b34a85bf4e915c9576a665a97a4e354a82a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10200",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165268,
+    "n": 774,
+    "k": 143,
+    "r": 631,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 164,
+        "2": 122,
+        "3": 122
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "c608368bd28758e20651dad18adf1bf651455e1d4392ad28c0a02b18361552e9",
+    "rref_sha256": "7323deeabd9ec7e5fb6c196a8e2400821c06e4dc21ac92b4d5b2d6ffc3a20f76",
+    "rref": "7323deeabd9ec7e5fb6c196a8e2400821c06e4dc21ac92b4d5b2d6ffc3a20f76",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10210",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165278,
+    "n": 774,
+    "k": 204,
+    "r": 570,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 164,
+        "2": 122,
+        "3": 122
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "c70e96d17b353a0c6dc64e7530dfa23586b140f04b0860ea70cd0b19611a0776",
+    "rref_sha256": "45a5707579f39c5e22d7233ef5d3cd7701c5c884dd1e91220e5716125c8b502f",
+    "rref": "45a5707579f39c5e22d7233ef5d3cd7701c5c884dd1e91220e5716125c8b502f",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev10220",
+    "stage": "allocdev",
+    "family": "mixB",
+    "source": 394165288,
+    "n": 774,
+    "k": 265,
+    "r": 509,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 164,
+        "2": 122,
+        "3": 122
+      },
+      "mults": [
+        [
+          2,
+          3,
+          10
+        ],
+        [
+          3,
+          3,
+          10
+        ]
+      ]
+    },
+    "sha256": "739bb427942e1d52b9f3dc1d42a23e87ffd635ae8a18111fc2fe5b1b9684410d",
+    "rref_sha256": "6e1a114ac747a1990cc059dc6924d35151c4e13ed1c055bce0d06ed5b02ce14a",
+    "rref": "6e1a114ac747a1990cc059dc6924d35151c4e13ed1c055bce0d06ed5b02ce14a",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11000",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166068,
+    "n": 491,
+    "k": 88,
+    "r": 403,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "2": 63,
+        "3": 38,
+        "5": 25
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "27b28773ea7f95682aee8c1c4cfa2aa7f5838b7a196c7fc8b506951e86f78a9a",
+    "rref_sha256": "022a234449f74e337ca8dbc95ffe7eaa0a8b928c7e3d1f255a7ec99351a8b8ec",
+    "rref": "022a234449f74e337ca8dbc95ffe7eaa0a8b928c7e3d1f255a7ec99351a8b8ec",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11010",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166078,
+    "n": 491,
+    "k": 126,
+    "r": 365,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "2": 63,
+        "3": 38,
+        "5": 25
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "14f460ee90834466b005d2af6f8756dd4e7b338c17892bbbee4b0ea6965d00ce",
+    "rref_sha256": "031e9a295c3972d8bbf32c13c4e8fbe0f7821ba130f300983f01cac6ce46e563",
+    "rref": "031e9a295c3972d8bbf32c13c4e8fbe0f7821ba130f300983f01cac6ce46e563",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11020",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166088,
+    "n": 491,
+    "k": 164,
+    "r": 327,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 252,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 126,
+        "2": 63,
+        "3": 38,
+        "5": 25
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "dfa58b865743c2ec2d88eb4f01ea3e61956f9cfa7b3bc9f53f124de58ba18291",
+    "rref_sha256": "c6b06bd5814ded7dc08e8f51ba40097bc6db54bcc0bd90c45b9f9d2120c1347c",
+    "rref": "c6b06bd5814ded7dc08e8f51ba40097bc6db54bcc0bd90c45b9f9d2120c1347c",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11100",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166168,
+    "n": 644,
+    "k": 116,
+    "r": 528,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "2": 82,
+        "3": 50,
+        "5": 33
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "dc124698e2e47f86b3dabaf9c1f9559306dcc04f96554b28e101c5485b0fa091",
+    "rref_sha256": "1d6d87811e18222dcd6b6ff3a955156a3fd9f6d83530602588509af1d0e56360",
+    "rref": "1d6d87811e18222dcd6b6ff3a955156a3fd9f6d83530602588509af1d0e56360",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11110",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166178,
+    "n": 644,
+    "k": 165,
+    "r": 479,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "2": 82,
+        "3": 50,
+        "5": 33
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "5c7291330b022c8546e5a77d1fd86a30056ca9147d87b00fe708784cc921af2f",
+    "rref_sha256": "a666ce9a50005559acc5c80338db3c13e3654a6cd06a22961ca5cb4f78fdc346",
+    "rref": "a666ce9a50005559acc5c80338db3c13e3654a6cd06a22961ca5cb4f78fdc346",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11120",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166188,
+    "n": 644,
+    "k": 214,
+    "r": 430,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 330,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 165,
+        "2": 82,
+        "3": 50,
+        "5": 33
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "194792d4498619deb932d2cd97a6a2e97158ba71f4bdc002f26c9710d01072b9",
+    "rref_sha256": "333645a6f792b422bccd977683eb15d8df310a55257411925e98eb1b5e2a62ef",
+    "rref": "333645a6f792b422bccd977683eb15d8df310a55257411925e98eb1b5e2a62ef",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11200",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166268,
+    "n": 796,
+    "k": 143,
+    "r": 653,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 35,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "2": 102,
+        "3": 61,
+        "5": 41
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "adcae5017b4938281332cb2b3a5f7c1ac39d99567ac4aee3e99fd442f1ccf06a",
+    "rref_sha256": "04e4c5aece70c9e5c613310c698448c54223f51b3e969faab5dc17114f5ff16b",
+    "rref": "04e4c5aece70c9e5c613310c698448c54223f51b3e969faab5dc17114f5ff16b",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11210",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166278,
+    "n": 796,
+    "k": 204,
+    "r": 592,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 50,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "2": 102,
+        "3": 61,
+        "5": 41
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "2e6ce61280268f5be1ca1a7b23eff7434048ce9aeae6ef22b3477b42d36cb625",
+    "rref_sha256": "4471962f914dc20e4364272ec2a3018b426c0e9dc7a7b65de48ea3904fa0fae7",
+    "rref": "4471962f914dc20e4364272ec2a3018b426c0e9dc7a7b65de48ea3904fa0fae7",
+    "target": null,
+    "target_kind": "unlabeled"
+  },
+  {
+    "id": "allocdev11220",
+    "stage": "allocdev",
+    "family": "mixC",
+    "source": 394166288,
+    "n": 796,
+    "k": 265,
+    "r": 531,
+    "J": 0,
+    "L": 0,
+    "z": 0,
+    "params": {
+      "size": 408,
+      "rate": 65,
+      "repeat": 0,
+      "hist": {
+        "1": 204,
+        "2": 102,
+        "3": 61,
+        "5": 41
+      },
+      "mults": [
+        [
+          2,
+          1,
+          4
+        ],
+        [
+          3,
+          3,
+          20
+        ],
+        [
+          5,
+          1,
+          10
+        ]
+      ]
+    },
+    "sha256": "54325066a00b37f0071f6a2c0ba642ef352bedfdf5f523738a3cf20f08b55ded",
+    "rref_sha256": "95470b840bc73a08f188d9af97c90294607975f8a64a0801e067a531628217c6",
+    "rref": "95470b840bc73a08f188d9af97c90294607975f8a64a0801e067a531628217c6",
+    "target": null,
+    "target_kind": "unlabeled"
+  }
+]

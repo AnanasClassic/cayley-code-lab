@@ -1,0 +1,80 @@
+validated Counter({'scale': 720, 'web': 513, '960': 54}) 93621 549
+360 N 360 miss 0
+sum all 360 94 240 26 0.4403 0.2625 0.6444
+sum walk 360 125 217 18 1.8875 1.3361 2.4875
+sum pairs 360 157 201 2 2.7069 2.1431 3.3084
+sum rnd 360 183 176 1 6.0681 5.0569 7.1264
+sum evo 360 198 161 1 6.1722 5.2083 7.157
+sum32 all32 360 0 262 98 -0.7444 -0.9236 -0.5708
+sum32 walk32 360 99 100 161 -0.1097 -0.4792 0.2625
+sum32 rnd32 360 233 72 55 4.0903 3.3931 4.8251
+sum32 pairs32 360 65 99 196 -1.0792 -1.4153 -0.7444
+sum med wall ms, bases, checks,queries [2.00004352e+02 1.80920000e+04 9.81856000e+05 3.01124385e+07]
+evo med wall ms, bases, checks,queries [2.00032274e+02 2.69450000e+03 3.03723000e+05 0.00000000e+00]
+all med wall ms, bases, checks,queries [2.00009005e+02 1.07755000e+04 1.09705700e+07 1.56103400e+07]
+sum32 med wall ms, bases, checks,queries [6.88095111e-01 3.20000000e+01 1.71350000e+04 5.21760000e+04]
+all32 med wall ms, bases, checks,queries [9.43925697e-01 3.20000000e+01 4.38140000e+04 5.21760000e+04]
+960 N 18 miss 0
+sum all 18 8 7 3 0.7778 -0.1481 1.7593
+sum walk 18 10 5 3 3.7778 0.9444 7.0741
+sum pairs 18 12 5 1 7.1111 3.7037 10.6856
+sum rnd 18 12 5 1 16.6852 9.7773 23.7968
+sum evo 18 13 4 1 13.2593 7.9255 18.6116
+sum32 all32 18 0 9 9 -2.1296 -3.3889 -0.944
+sum32 walk32 18 8 1 9 4.2963 -1.1671 12.1667
+sum32 rnd32 18 15 1 2 12.0556 7.9259 16.5005
+sum32 pairs32 18 4 1 13 -3.3148 -5.8148 -1.0556
+sum med wall ms, bases, checks,queries [1.00007918e+03 4.95050000e+03 4.65459900e+06 2.02897380e+08]
+evo med wall ms, bases, checks,queries [  1000.35195798   1228.5        589680.              0.        ]
+all med wall ms, bases, checks,queries [1.00015235e+03 2.35450000e+03 4.62951840e+07 6.75270600e+07]
+sum32 med wall ms, bases, checks,queries [7.82390009e+00 3.20000000e+01 1.95914000e+05 9.17760000e+05]
+all32 med wall ms, bases, checks,queries [1.5297984e+01 3.2000000e+01 9.0576250e+05 9.1776000e+05]
+dense1 N 60 miss 0
+sum all 60 18 25 17 -0.1167 -0.525 0.2667
+sum evo 60 50 10 0 7.4833 5.9667 8.9667
+dense2 N 60 miss 0
+sum all 60 23 30 7 0.325 0.075 0.5667
+sum evo 60 49 11 0 6.1167 4.9833 7.2002
+dense3 N 60 miss 0
+sum all 60 27 32 1 0.5167 0.325 0.7417
+sum evo 60 40 20 0 3.4167 2.6 4.225
+regular1 N 60 miss 0
+sum all 60 17 42 1 1.15 0.5167 1.9167
+sum evo 60 36 24 0 12.1 8.7333 15.4833
+regular2 N 60 miss 0
+sum all 60 8 52 0 0.75 0.1833 1.5333
+sum evo 60 23 37 0 7.95 4.6496 11.5004
+regular3 N 60 miss 0
+sum all 60 1 59 0 0.0167 0.0 0.05
+sum evo 60 0 59 1 -0.0333 -0.1 0.0
+paper sum 390 24.0 389 0 390 0
+paper all 390 24.16 390 193 0 197
+paper walk 390 23.75 390 180 0 210
+paper pairs 390 24.32 390 241 0 149
+paper rnd 390 30.8 388 287 0 103
+paper evo 390 34.49 388 361 0 29
+exact sum 459 28.0 438 0 459 0
+exact all 459 28.61 432 235 20 204
+exact walk 459 28.08 436 212 18 229
+exact pairs 459 28.95 422 282 19 158
+exact rnd 459 39.62 407 334 20 105
+exact evo 459 45.75 405 408 20 31
+PROXIES
+scale checkfraction 0.16355375115062365 relativewall 1.3480256589099087 roundsratio 1.77287318277698 matched_checks 3.3319444444444444 equal_passes -0.7444444444444445
+large checkfraction 0.1763073068102601 relativewall 1.8496555163358317 roundsratio 3.2033299080995246 matched_checks 12.777777777777779 equal_passes -2.1296296296296298
+paper time first [('sum', 22.72), ('all', 22.76), ('walk', 22.43), ('pairs', 22.98), ('rnd', 22.63), ('evo', 25.34)]
+time distributions by matrix
+sum [  24.   109.7 1480. ] 382
+all [ 24.2  91.  283.1] 390
+walk [ 23.8  70.1 183.3] 390
+pairs [  24.3  161.8 1137.6] 384
+rnd [  30.8  842.6 8200.2] 357
+evo [  34.5  883.2 6949.8] 355
+exact time first [('sum', 25.64), ('all', 25.89), ('walk', 25.52), ('pairs', 25.74), ('rnd', 25.96), ('evo', 28.71)]
+time distributions by matrix
+sum [   28.   1168.2 10000. ] 410
+all [   28.6   677.8 10000. ] 416
+walk [   28.1  1051.8 10000. ] 411
+pairs [   28.9  2263.4 10000. ] 402
+rnd [   39.6 10000.  10000. ] 365
+evo [   45.8 10000.  10000. ] 363

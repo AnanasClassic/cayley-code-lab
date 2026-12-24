@@ -1,0 +1,175 @@
+\section{A parity of two positions can improve the exponent}\label{sec:gap}
+Use $B$ copies of a punctured, doubled simplex encoder. In each
+copy the ambient block is $\FF_2^4$ and the physical columns are
+two copies of every nonzero linear form except a fixed $v$.
+There are also $24B$ independent ambient bits, with one physical
+position each. Thus $M=28B$ and $n=52B$. Write
+\[
+ O=\{x:v(x)=1\}, \qquad
+ C=\{x\ne0:v(x)=0\}.
+\]
+The inner weights are zero at zero, $14$ on the eight points of
+$O$ and $16$ on the seven points of $C$. Set
+\[
+ P=\sqrt{2}-1,\qquad
+ r=\lgt 279-\frac{2064}{279}+24h(P),\qquad
+ K=\lfloor(28-r)B\rfloor ,
+\]
+where $h$ denotes binary entropy. Then $\lambda=1/2$ in
+\eqref{eq:nu}. Its law on the four-dimensional block has masses
+$256/279$ at zero, $2/279$ per point of $O$ and $1/279$ per
+point of $C$. An ordinary bit is one with probability $P$.
+Consequently
+\[
+ u_*=\frac{336}{279}+24P<14,\qquad
+ \frac{u_*}{52}=0.21433512\ldots .
+\]
+The generalized weights of the block are $14,22,26,28$. A
+$t$-space is annihilated by $2^{4-t}-1$ nonzero forms and can be
+chosen so that the missing form is not one of them for $t>0$.
+This gives the displayed support sizes after doubling. The lower
+convex envelope uses dimensions zero and four. Thus
+$\DD(0)=12+(7/2)(r-24)$.
+
+\begin{theorem}[Strict separation]\label{th:gap}
+The optimal exact-hit exponents per physical bit in this family
+satisfy
+\[
+\begin{aligned}
+ 0.00933788942948 &< E_{\Ph,*}/52 < 0.00933788942949 ,\\
+ 0.00933107181933 &< E_{\Ll,*}/52 < 0.00933107181934 .
+\end{aligned}
+\]
+The smaller exponent is attained using individual physical forms
+and sums of at most two physical forms within one block.
+\end{theorem}
+
+\begin{proof}
+Use certificates $z$ equal to $1,a,c$ on $0,O,C$ respectively,
+and $1,b-1$ on the ordinary bit. Choose only the singleton zero
+and the entire bit space for each ordinary bit, with mass
+$d_b=Pb/(b-1)$ on the latter. For the four-dimensional block let
+$f$ be the mass on the whole space and $w$ the mass on $O$, with
+the rest on the singleton zero. The following choices use $b$ as
+their only parameter.
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Parameter & $\Ph$ & $\Ll$\\
+\midrule
+$a$ & $2(b^4-1)/23$ & $b^3/8$\\
+$c$ & $(b^4-1)/23$ & $(b^4-1-b^3)/7$\\
+$f$ & $23 b^4/[279(b^4-1)]$ & $7b^4/[279(b^4-1-b^3)]$\\
+$w$ & $0$ & $16/279-f/b$\\
+\bottomrule
+\end{tabular}
+\caption{Matched primal masses and dual parameters. The two
+columns use separate roots of the same dimension equation.}
+\end{table}
+In each column choose $b$ by solving
+\begin{equation}\label{eq:broot}
+              4f+3w+24d_b=r .
+\end{equation}
+The left side is strictly decreasing on $[1.71,1.72]$ in both
+columns. For the second column use
+$4f+3w=48/279+(4-3/b)f$, and differentiate this rational
+function. The endpoints bracket each root. More precise intervals
+are
+\begin{align*}
+ 1.71518065879435 &< b_{\Ph} <1.71518065879436,\\
+ 1.71450081648517 &< b_{\Ll} <1.71450081648518.
+\end{align*}
+The masses are nonnegative, with $f+w<1$ and $0<d_b<1$.
+Set the conditional law on each used set equal to $z$ normalized
+there. The whole-space sum is $1+8a+7c=b^4$ in both columns.
+In the linear column $8a=b^3$. Substitution gives marginal
+probabilities $fc/b^4=1/279$ on each point of $C$ and
+$f a/b^4+w/8=2/279$ on each point of $O$. The ordinary bit has
+one-probability $d_b(b-1)/b=P$, as required.
+
+Here is a short check of every constraint. We have $0<c<a<1$
+and $1+a<b$. For a $t$-dimensional affine set with $t\ge1$
+meeting both halves $v=0$ and $v=1$, the sum of its entries is
+at most
+\[
+             (1-c)+2^t(a+c)/2 .
+\]
+At $2^t=2$ this is $1+a$ and at $2^t=16$ it is $b^4$.
+Concavity of $s\mapsto s^{\lgt b}$ gives the bound $b^t$ in
+between. A set in the zero half costs no more. In the other half
+the condition is $a\le(b/2)^t$. This holds up to $t=2$ since
+$a<b-1\le b^2/4$. For $t=3$ the only such set is $O$. It is
+unavailable with physical measurements, because a fiber of
+codimension one would require the missing physical form $v$.
+In the linear model its constraint is tight. Singleton constraints
+and both ordinary bit constraints follow directly.
+
+Both columns therefore attain their dual bounds. The exponent in
+each case, normalized by physical length, is
+\begin{equation}\label{eq:exp-formula}
+ \frac1{52}\left[
+ r(1-\lgt b)+
+ \frac{16\lgt a+7\lgt c}{279}
+       +24P\lgt(b-1)\right].
+\end{equation}
+The strict ordering can also be proved without computing logs of
+the final values. If the physical optimum were optimal for the
+linear model, its full-space conditional law would have to match
+the linear certificate by Proposition~\ref{prop:dual}. Its
+per-point ratio $a/c=2$ disagrees with that certificate, where
+$a/c<1.70$. The two relevant full spaces have positive mass.
+
+For the unrestricted construction it suffices to add the single
+form $v$ to the physical forms available in each block.
+Indeed $v=g+(g+v)$ for any present $g$, and both summands are
+present. Both the primal witness and the perturbations in the
+attainment proof can use this enlarged local system. All predicted
+parity values in the action $O$ are one.
+\end{proof}
+
+\paragraph{Numerical certification.}
+The accompanying \texttt{flatcert.py} encloses every displayed
+endpoint by rational interval operations. It bounds $\sqrt2$
+by an integer square root, bisects \eqref{eq:broot}, and computes
+natural logs after reducing the argument $y$ to $[1,2]$. It sums
+the first 41 terms of $2\sum_{j\ge0} t^{2j+1}/(2j+1)$ for
+$t=(y-1)/(y+1)$ with remainder bounded by
+$2t^{83}/[83(1-t^2)]$. The script also enumerates all $307$
+affine sets, of which $305$ are coordinate fibers, and evaluates
+the primal and dual expressions independently.
+
+\subsection{The same separation with distinct columns}
+Introduce one common ambient bit $y$ and one physical output $y$.
+Replace each repeated pair $(g,g)$ by $(g,g+y)$, using that same
+bit in every four-dimensional block. Keep the $24B$ ordinary bits.
+The larger ambient space has dimension $28B+1$ and length $52B+1$.
+Choose a uniform subcode of dimension $K+1$. All ambient columns
+are distinct and nonzero. The same holds for their restrictions to
+the random subcode with high probability by the union bound on
+one- and two-column relations.
+
+With high probability the $y=0$ section has dimension $K$ and is
+uniform in the original ambient space by symmetry. Words with
+$y=1$ have at least $14B+1$ ones. Since $u_*<14$, every minimum
+word is in the section with high probability. To attain each of
+the previous exponents, predict $y=0$ using its physical output
+and use the previous strategy for the other $K$ measurements.
+In the opposite direction any prescribed $K+1$ independent forms
+restrict to rank $K$ or $K+1$ on $y=0$. Drop at most one
+redundant or surplus form and project the list. This covers all
+possible minimum hits by a plan of the original kind that is
+independent of the uniform section. This proves equality of the
+two respective exponents after the extension.
+
+The common output can itself be located from the matrix. Its
+column is the sum of $14B$ unordered pairs of distinct columns.
+Any other column equals the sum of only a bounded number of
+pairs since at least one summand must use its local block and
+both must cancel all other block components. This property survives
+restriction with high probability by the three-column union bound.
+Restrict to the identified zero section and recover the original
+components as in Section~\ref{sec:model}. The extension is a
+deliberate global coupling, outside the fixed direct-product
+assumption, and the argument here is specific to it.

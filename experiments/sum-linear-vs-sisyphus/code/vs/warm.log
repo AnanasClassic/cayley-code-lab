@@ -1,0 +1,9 @@
+<Sisyphus-0.2.1: clock>:230: NumbaWarning: Code running in object mode won't allow parallel execution despite nogil=True.
+<Sisyphus-0.2.1: clock>:230: NumbaWarning: Code running in object mode won't allow parallel execution despite nogil=True.
+<Sisyphus-0.2.1: clock>:230: NumbaWarning: Code running in object mode won't allow parallel execution despite nogil=True.
+<Sisyphus-0.2.1: clock>:230: NumbaWarning: Code running in object mode won't allow parallel execution despite nogil=True.
+ready 0 147
+ready 2 147
+ready 3 147
+ready 1 147
+1 area26-4080-2448-02 151226091 Linear [4.429749, 699] 5.001655000000028

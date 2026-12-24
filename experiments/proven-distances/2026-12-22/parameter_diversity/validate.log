@@ -1,0 +1,6 @@
+{'Сравнение': 15, 'Параметры': 18, 'Квантили': 88, 'Пары': 5988, 'Длины': 38963, 'Пересечения': 33, 'Как считали': 15}
+Workbook checked; all 5984 n,d rows, full length table, summary, quantiles and intersections OK
+PDF page 1 text blocks checked 74
+PDF page 2 text blocks checked 99
+chart (1920, 1395)
+PASS

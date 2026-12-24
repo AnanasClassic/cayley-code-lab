@@ -1,0 +1,159 @@
+\section{End-to-end proof time}\label{sec:full}
+How much of the reduction in records survives in a complete solver?
+We study the cost of proving the minimum, starting with $H$ alone.
+Two separate test panels use the same sixteen equally represented
+strata as Section~\ref{sec:study}. Results refer to the distribution
+induced by these generators. The strata are not estimates of
+the prevalence of different codes in applications.
+
+\paragraph{Matched protocol.}
+For each matrix we drew three search seeds. Methods for each
+matrix and seed ran in random order on the same pinned logical CPU
+on an AMD EPYC 9554. The timer started before process creation and
+included reading $H$, constructing $G$, the randomized search for a
+first word, plan selection, verification and output. For a proof
+completed by six seconds the observation is elapsed wall time.
+All other trials contribute six seconds. We compare means of paired
+observations, averaging first over seeds and then over matrices.
+The geometric speed ratio is the exponential of the mean log control
+time minus the mean log treatment time. We resampled matrices within
+strata $20\,000$ times to obtain individual 95\% intervals. We also
+performed two-sided random sign tests on matrix differences with
+$200\,000$ draws and a Holm correction within each planned study.
+The comparisons were specified in local protocol files before
+launch. There was no external preregistration.
+
+\subsection{Diagnosing a constrained comparator}
+The first panel, \textsc{twinhold}, has 384 new matrices of length
+85--156 and dimension 29--97. The solver uses a common price model to
+choose a sequence of coordinate projections. It can use shift
+symmetries verified on $H$. A simple enumeration is retained when
+projected search looks too expensive. On every reached layer with
+$t\ge5$, the treatment chooses thresholds to minimize volume subject
+to a limit of five million records in the table built for one merge
+and a limit of eight positions per record on both sides. A shared price model
+chooses direction and storage. The control uses the same model with
+the tied restriction of Section~\ref{sec:study}. Both have the same
+specialized code on smaller layers.
+
+The initial weights and first plans agreed on all $1\,152$ pairs.
+The mean times were $123.60$ and $149.19$ ms. The saving was
+$25.58$ ms with interval $[14.46,38.14]$. The geometric speed ratio
+was $1.053$. The treatment was faster in 280 of 384 matrix averages.
+The adjusted $p$ was below $0.00002$ in a family of three tests.
+However, directly optimizing the estimated price with unrestricted
+ranks gave $122.05$ ms. The difference between the two flexible
+rules was inconclusive, with interval $[-1.26,4.35]$ ms.
+
+We then examined the $1\,146$ pairs where both completed on time.
+They used identical projection sequences and evaluated exactly
+$7\,464\,322\,785$ full weights in the projection merges on each
+side. List record totals were $2\,881\,183\,310$ and
+$6\,401\,033\,018$. For the $4\,327$ common layers of weight at least
+five we computed the theoretical minima of
+Theorem~\ref{th:checkpoints}, temporarily ignoring machine limits.
+The all-rank optimum totaled $2.849$ billion records. Allowing three
+ranks gave $3.364$ billion, achieved with consecutive ranks in every
+one of those layers. The tied control used $6.387$ billion on these
+layers. This observation motivated an independent test with fully
+independent interior thresholds.
+
+\subsection{Independent boundaries and equal planning costs}
+The second panel, \textsc{rankhold}, has 336 new matrices of length
+85--156 and dimension 29--104, with 21 instances per stratum. It used
+17 variants and $17\,136$ trials. Both members of each rank comparison
+run in the same binary and compute \emph{both} competing plans on every
+eligible layer. A switch determines which plan is executed. Either
+plan can use either orientation and either storage strategy.
+The restricted optimizer takes the best interval of at most three or
+four consecutive ranks, optimizing all its thresholds by dynamic
+programming. It can ignore an extreme rank by setting a threshold
+to an endpoint. This is a more flexible control than the tied one.
+The unrestricted optimizer still observes the same table and record
+limits. The two plans are compared under either a volume criterion
+or an estimated running cost. For the latter, ranks, thresholds,
+direction and storage are jointly priced. No override of the rank
+limit occurred. A separate integer recurrence checked the attained
+volume minima, and lower bounds for the price-based schedules, on
+$50\,994$ completed layers of weight at least five.
+
+\begin{table}[H]
+\centering\small
+\caption{Complete distance proofs on \textsc{rankhold}. Times and savings
+are in milliseconds, including timeouts. The last two columns give
+proof counts out of $1\,008$. The lower two rows are secondary tests
+that force the same storage and the short side in both programs.}
+\label{tab:rankhold}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Criterion and control & Free & Cap & Saving (95\% interval) &
+Geom. & Free done & Cap done\\
+\midrule
+Volume, 3 &134.55&151.05&$16.49\ [7.75,27.29]$&1.011&1007&1003\\
+Price, 3  &133.77&146.55&$12.78\ [4.23,24.41]$&1.013&1008&1003\\
+Volume, 4 &133.80&139.49&$5.69\ [2.48,9.57]$&1.005&1008&1006\\
+\midrule
+Incremental, 3 &220.56&239.49&$18.92\ [7.77,32.05]$&1.016&1001&995\\
+Histogram, 3   &145.90&173.07&$27.16\ [7.20,53.80]$&1.021&1007&1002\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The warm-start weight and first projection agreed in every pair.
+The first three rows of Table~\ref{tab:rankhold} have adjusted
+$p\le0.00131$. The fourth comparison in that testing family concerns
+filtering overlaps between different projections, a separate algorithm
+described below. For the first row, the $1\,003$ pairs completed by
+both solvers had identical layer sequences. The total number of
+weight checks within the merges was $4\,536\,805\,481$ on each side.
+The free optimizer generated $3\,270\,467\,994$ records versus
+$4\,534\,651\,256$. This is a reduction of $27.9\%$. Every one of
+the 544 completed pairs that used an eligible layer saved records.
+Total time within the merge kernels fell from $109.51$ to $95.31$ s.
+The respective planning times were $2.852$ and $2.851$ s. The remaining
+five pairs contribute to the main comparison but are excluded from
+these matched operation counts.
+
+\paragraph{Distribution of savings.}
+In the first row, 175 of 336 matrix averages favored the unrestricted
+rule. The median saving was only $0.0068$ ms. In an exploratory split
+the 186 matrices reaching a completed eligible layer at least once
+saved $29.82$ ms on average, while the other 150 lost $0.033$ ms.
+Dropping any one stratum left a mean saving between $9.24$ and
+$17.59$ ms. Dropping all three shift-based strata left $17.30$ ms
+with interval $[7.24,30.19]$. With the most favorable 5\% and least
+favorable 5\% of matrix differences removed, the mean saving shrank
+to $2.02$ ms. Thus the mean effect is concentrated on expensive
+proofs. A ratio of mean times would substantially overstate the
+speedup on a typical input. Figure~\ref{fig:rankfull} shows all inputs.
+
+\input{rank-figure}
+
+\paragraph{The fourth comparison.}
+When all surviving words must meet $|S\cap V|\ge q$ and the next
+projection $U$ is examined at weight $t$, each candidate of total
+weight at most $W$ must have $|S\cap U\cap V|\ge t+q-W$.
+Indeed $|S\cap(U\cup V)|\le W$. By reordering $U$, one or two such
+bounds can be imposed as restrictions on initial and final segments.
+For two bounds the implementation requires the two intersections
+to be disjoint or to cover $U$. It uses the restrictions at $t\ge4$
+when they retain less than $84\%$ of the uniform layer, outside the
+shift-based stages. Against the ordinary free volume optimizer with
+its own planning cost, mean proof time fell from $135.34$ to
+$116.02$ ms, a saving of $19.32$ ms with interval $[7.52,33.13]$,
+adjusted $p=0.00131$. Completions fell from $1\,008$ to $1\,004$.
+This comparison changes the set of checked weights. Its effect cannot
+be attributed to changing the rank budget.
+
+\paragraph{Audit.}
+A validation script stopped the first job after 75 completed groups.
+It had reused a dimension variable as a loop index when checking a
+later projection. We corrected the validator, replayed the example
+and retained the complete groups. Both jobs used the same binary
+digest. The corrected checks covered all returned words, ranks,
+coverage inequalities and counters. Dual enumeration verified counts
+on $213\,343$ complete unfiltered layers and provided upper bounds
+for $2\,568$ filtered layers. The independent small-code tests compare
+the actual filtered lifts to exhaustive enumeration. A counter or
+a weight spectrum by itself does not certify that the right supports
+were visited.

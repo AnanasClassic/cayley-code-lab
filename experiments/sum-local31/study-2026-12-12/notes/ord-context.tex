@@ -1,0 +1,77 @@
+\section{Relation to earlier work and limits}
+For a single type consisting of ordinary bits, $m=\ell=1$ and
+$h(\delta)=r$ with $\delta<1/2$. The only local affine sets are
+two singletons and the full bit space. The mass of the full
+space is $r$. The largest conditional entropy at marginal
+$\delta$ puts all ones in the full space, giving $r h(\delta/r)$.
+Indeed $h(\delta)>2\delta$. This recovers the binary covering-set
+exponent $r[1-h(\delta/r)]$ in \cite{dkp}. The counting bound
+in that work also treats larger alphabets. Searches using
+exponentially large lists, including variants of \cite{stern},
+lie outside the comparison in Theorem~\ref{th:main}.
+
+Search over permutations with the minimum row weight of a reduced
+generator as fitness is explicit in Cuéllar et al.~\cite{perm}.
+For any fixed binary code a minimum support is a circuit of the
+check matrix. All but one of its columns can be extended to a basis
+of the checks. The complementary information set meets the
+support once, so a systematic row gives this word. Independent
+uniform shuffles thus eventually find a minimum almost surely
+at fixed length. This fact alone gives no exponent as length
+grows. Theorem~\ref{th:ordgap} compares choices of orders in
+that growing-length regime. Genetic search that uses fitness
+feedback from the outer code need not fit that theorem.
+
+The random-subcode model uses fixed inner codes and a random binary
+outer subspace. Its distance calculation uses standard random-code
+counting \cite{barg} and the method of types \cite{types}.
+Concatenation with a single random inner code and conditions on the
+outer code is studied, for example, in \cite{doron}. The generalized
+weights in \eqref{eq:ghw} are those of Wei \cite{wei}. The
+optimization over a set containing a random symbol is related to
+graph entropy and entropy of convex corners \cite{corner}. Here
+allowed sets are affine and have a price determined by dimension.
+The argument requires both a bound for one global affine fiber and
+a proof of rank on a typical code conditional on a successful
+local assignment.
+
+The principal open question for this approach is how far the
+trade-off survives if each initial measurement set is followed by
+a long adaptive walk, or if exponentially many predicted patterns
+can be searched with shared computation. Neither is resolved by
+the size of the strict gap in Section~\ref{sec:gap}. Small inner
+dimensions are essential for the stated polynomial implementation
+of the universal sampler. No claim is made of a best general
+minimum-distance algorithm.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{dkp} I. Dumer, A. A. Kovalev and L. P. Pryadko.
+Distance verification for classical and quantum LDPC codes,
+Sec.~III.D. \arx{1611.07164}.
+\bibitem{stern} J. Stern. A method for finding codewords of small
+weight. In \emph{Coding Theory and Applications}, LNCS 388 (1989).
+\dlink{10.1007/BFb0019850}.
+\bibitem{perm} M. P. Cuéllar, J. Gómez-Torrecillas, F. J. Lobillo
+and G. Navarro. Genetic algorithms with permutation-based
+representation for computing the distance of linear codes.
+\arx{2002.12330}.
+\bibitem{barg} A. Barg and G. D. Forney, Jr.
+Random codes: minimum distances and error exponents.
+\emph{IEEE Trans. Inform. Theory} 48 (2002), 2568--2573.
+\href{https://user.eng.umd.edu/~abarg/reprints/rce.pdf}{Author copy}.
+\bibitem{types} I. Csiszár. The method of types.
+\emph{IEEE Trans. Inform. Theory} 44 (1998).
+\dlink{10.1109/18.720546}.
+\bibitem{doron} D. Doron, J. Mosheiff and M. Wootters.
+When do low-rate concatenated codes approach the Gilbert--Varshamov
+bound? APPROX/RANDOM 2024. \dlink{10.4230/LIPIcs.APPROX/RANDOM.2024.53}.
+\bibitem{wei} V. K. Wei. Generalized Hamming weights for linear
+codes. \emph{IEEE Trans. Inform. Theory} 37 (1991).
+\dlink{10.1109/18.133259}.
+\bibitem{corner} I. Csiszár, J. Körner, L. Lovász, K. Marton
+and G. Simonyi. Entropy splitting for antiblocking corners
+and perfect graphs. \emph{Combinatorica} 10 (1990), 27--40.
+\href{https://www.renyi.hu/~simonyi/csklms.pdf}{Author copy}.
+\end{thebibliography}
+\endgroup

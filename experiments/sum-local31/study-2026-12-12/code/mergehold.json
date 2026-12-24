@@ -1,0 +1,2222 @@
+[
+  {
+    "id": "mergehold00000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181327,
+    "params": {},
+    "sha": "8258c022e3f919975a23c081dc8b5c71eda4965d428ffe87d6120e4db9174947",
+    "rref": "2f4f1982aedb1b22c01f464decbeb3d6b6a8c281188dacafa76b4716c299846e"
+  },
+  {
+    "id": "mergehold00001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181328,
+    "params": {},
+    "sha": "b792d5d5efaa85c9ec6dfbe386351d0860494c50e14533d9ad9bc56c39fd6e5a",
+    "rref": "bbc25dab805f1646df1d56061ac87b593e4a274d0a06d22a850516f84693687f"
+  },
+  {
+    "id": "mergehold00002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181329,
+    "params": {},
+    "sha": "295a4fe9e93fb321e30c537f694949433e4a1efc1021edfbbd22584bdc2c622f",
+    "rref": "9fa167f5f3e6d2a1a3533e39ad496714c126b52200d04abbc307c0ccfae504bf"
+  },
+  {
+    "id": "mergehold00003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181330,
+    "params": {},
+    "sha": "35a0e385af4e7617f688972da592d7917dc8588f692b870852385e0ae046100d",
+    "rref": "b2089a3b5926aa0dd388b37e8627279b299c57874cae087189fda9ab0d343833"
+  },
+  {
+    "id": "mergehold00004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181331,
+    "params": {},
+    "sha": "2f834d19014177a839633c7669e4c8b95ecc325aa6d96fdb1ae1044821786f5c",
+    "rref": "312398ea85f76e026378a69e23f613f0b1f4058c1e701fe2dde4af5dceec8f70"
+  },
+  {
+    "id": "mergehold00005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181332,
+    "params": {},
+    "sha": "f2e7d7c8ea7d0925169156bb7925e5318555b7447c4b6616f9a4255b13614748",
+    "rref": "9092bddb0a1285e60bb0fd816ce56b5be8e3b76661ec54720d814fa582658a0c"
+  },
+  {
+    "id": "mergehold00006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181333,
+    "params": {},
+    "sha": "5f5fd36a0debf9bdb1d497f359285eef08a5eec072092177c3806ddc9c944a61",
+    "rref": "aba24e764ff2c30f078a5b6603c13fc6bc1dc24896c64e1843433398ed0bfd4d"
+  },
+  {
+    "id": "mergehold00007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181334,
+    "params": {},
+    "sha": "7a1f3d33cfd43480eb0acead41ce95a63f41344cfeb1c378029082b0e51d0a87",
+    "rref": "a96d9ce6f7a359660c453d77d3ec71ad07d9483bade797d8d37aea99f06c5ad0"
+  },
+  {
+    "id": "mergehold00008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181335,
+    "params": {},
+    "sha": "5ffed283703b0b081a2a6a0c3d0476ddfef3ca688f41b1f24bc65bf499c37971",
+    "rref": "65938e6391479ba187bc758823dfb60df93ead0cd1e1994fbaa9fbb09b10155e"
+  },
+  {
+    "id": "mergehold00009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "dense",
+    "seed": 75181336,
+    "params": {},
+    "sha": "861c5f72ee93e22ac2bd9c37b8b4a70c8861f9fe7f5a3b56a68fc36aadf86b62",
+    "rref": "617e6cd3646da3815e5f5883124f8e5aabbc8b149aa9fa06c021707a9a1b1afd"
+  },
+  {
+    "id": "mergehold01000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182327,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "fef8d8035ec30668246203168046b73509786a221ae74ace880c6cd422a466f6",
+    "rref": "11eb2bafacabd92c1cf049849e1071a3db94513d20fc167d8488016f5ea89c1b"
+  },
+  {
+    "id": "mergehold01001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182328,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "f6431c8f1f36f8b3e2c876b68397231e68564a46d6e8901964b6c4494ce77955",
+    "rref": "6ef1ac3f8f3082ecec05c224924da7a9088774c9f191ba10a2b2caa3bd99d11d"
+  },
+  {
+    "id": "mergehold01002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182329,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "ac82aa86b6384fe828d34844240f7adf762f59642e796a7641e2ca49b9b33e44",
+    "rref": "d4bbd64e74f3d928b1098d4f03959bb5fc92ee37f498f41ad536cd5b52127d12"
+  },
+  {
+    "id": "mergehold01003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182330,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "b0e49678d1a70c9d43ad397b81d4bcc97f0fb79d230ec3dc52c316f216d605c1",
+    "rref": "3fe5eed10bb9387aa7c20f603c62213654054c43cf5e4f20b30f997ec4774921"
+  },
+  {
+    "id": "mergehold01004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182331,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "e734834dc5eb479e1ee13784e05b23fc349626e98f4618e4ea752f496a196517",
+    "rref": "f0ea58983e51155d08fe9577c74fb4cb3ce90ff54ce419262bcfceeef2d91513"
+  },
+  {
+    "id": "mergehold01005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182332,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "814af3b86dccc283f8a68c7bac09ffd78beed48f84ba736297f4762c1c89fcfb",
+    "rref": "d6c7b6aaecc1bf724bd2574ac3d6826993b95f2755c0d60b2e04f04504ca2903"
+  },
+  {
+    "id": "mergehold01006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182333,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "6aea6e0a285ab84449ecba35f7baba55a5258020e1a12fbaf59fadfe78513a1a",
+    "rref": "35279d33cbb5b352bc33b6e815c005219ae5f65ae19096e97a5dc3c7c08e9c8c"
+  },
+  {
+    "id": "mergehold01007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182334,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "a439ea47db17d9b6fce12be037836ad68e3a4c21c1d87f8a86601fbe68839f56",
+    "rref": "0cefd60d7dc544aa754f45c023bf02e6cf8c00cbba26a5221f451257830c20ce"
+  },
+  {
+    "id": "mergehold01008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182335,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "3454e333f078feedeaba676ccfe4fea914f264e02e74346fd86c825c829cd9c7",
+    "rref": "728dcb61acc326af177bf982bca352c02150ddf822463c98eca0ccebd8134c3c"
+  },
+  {
+    "id": "mergehold01009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "bernoulli",
+    "seed": 75182336,
+    "params": {
+      "p": 0.18
+    },
+    "sha": "0a2140d04a1c8cc63900f0827953b118c0435d275b5ea9f2060a1d3a44673f95",
+    "rref": "972ba9572dad1d394dc0aa5e79499d66914a7def48547ce57d0a93652089daa6"
+  },
+  {
+    "id": "mergehold02000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183327,
+    "params": {
+      "inserted": 14
+    },
+    "sha": "6e8c30e4ca2c76847f60aeba96b1bc8cc0ffcff0ea86fe843b021a80e750f076",
+    "rref": "996f2a2ec388a17cc55f1c7efde70406844477d970115b6863e80d4c27a6a70c"
+  },
+  {
+    "id": "mergehold02001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183328,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "f340b5fb8074dfc1741aee5cefd4e1653a4a9eff73a947b298238333e70915f2",
+    "rref": "73668cb598cd0a6db1f5bf693e5d16287e9c0713b1bf140385e89c16e1fcb9c8"
+  },
+  {
+    "id": "mergehold02002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183329,
+    "params": {
+      "inserted": 6
+    },
+    "sha": "b1e54eb867a0431a25ee1e53ec56ba3c5ba8c653c2728467725cc4f53ef37410",
+    "rref": "c57a8a5fbba2baac9620bc16641628f674160d6b4727f1062be6bf39c5f64a2d"
+  },
+  {
+    "id": "mergehold02003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183330,
+    "params": {
+      "inserted": 13
+    },
+    "sha": "643232dbd96765fabb3b7c06850120ec0225432d573f0662ba2255ecd6f3903f",
+    "rref": "3248e744e639de558ef80e3fb07eb226a2ce54bdbeb6e42012da17152656d6af"
+  },
+  {
+    "id": "mergehold02004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183331,
+    "params": {
+      "inserted": 9
+    },
+    "sha": "37433313192d24ad6e60f042b5862f0364127231d199f2443f431e34316d8891",
+    "rref": "48055dc5462a7d81572bab48cbf7a534bde2f4c30c4d97b50c1bc3dfd94fd3f8"
+  },
+  {
+    "id": "mergehold02005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183332,
+    "params": {
+      "inserted": 12
+    },
+    "sha": "a89cfd7476599fd911de5ea089e6b461d8ed280ac2d6a28173d7c17eef385da8",
+    "rref": "e15a663acae73b5670dd9ad1a452d46407159213b2bcfc32a9c1d4b14b61b77d"
+  },
+  {
+    "id": "mergehold02006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183333,
+    "params": {
+      "inserted": 8
+    },
+    "sha": "0350cf48392bdf12f9fa99b352946c13b742e83dfd7d0e82a3bb569981a63892",
+    "rref": "01f429d7b9bb00d7c0e51de1a73cc2b469e0da8a34378ca62245532c97ac739c"
+  },
+  {
+    "id": "mergehold02007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183334,
+    "params": {
+      "inserted": 19
+    },
+    "sha": "1a6d900f4249edfb1c8ceb8412c5828c34dc4ed29105a65ac9407435c7d36390",
+    "rref": "24a7da3e6a5cf13e718459296b47c3635da288d55378d90ce815b33f028a7910"
+  },
+  {
+    "id": "mergehold02008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183335,
+    "params": {
+      "inserted": 11
+    },
+    "sha": "029593fa0e79186b9e40a737e017194b1494b46e70af10a7c02417b0187fcb33",
+    "rref": "3e3e523441aa45a16b6d203e8855e1c3f4701698830eeec6eb09aa28f7e628d8"
+  },
+  {
+    "id": "mergehold02009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "planted",
+    "seed": 75183336,
+    "params": {
+      "inserted": 15
+    },
+    "sha": "9a098900ead434fb12855e37f8f26b1f5bfdc29a30846c688787003335f4d666",
+    "rref": "0e82bd33a7102d906a8686fec3216898d2fda24200680ddd2537e5be5ddf7ada"
+  },
+  {
+    "id": "mergehold03000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "even",
+    "seed": 75184327,
+    "params": {},
+    "sha": "2d6e3c64107336a982077e326702c0adf84656000943ea1121e6675bdd8efff8",
+    "rref": "2186676da547f14178b28503e10fcce8d4d252a20e47d4dceed59e17b9805a21"
+  },
+  {
+    "id": "mergehold03001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "even",
+    "seed": 75184328,
+    "params": {},
+    "sha": "6bd90c74c949699e2c959cde3292d0acf0c8b8265b4df3499448007c185863db",
+    "rref": "8cdd5e1fb7789e6845a4ea91a30a6dcf33f1d7c677e6b20ec087fc4db8f2ddb3"
+  },
+  {
+    "id": "mergehold03002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "even",
+    "seed": 75184329,
+    "params": {},
+    "sha": "c6211c763d453a6a9f424f9f7a9db60c229b920b36a3d33b2ed01e3b593a9844",
+    "rref": "2fdbc44234399c2dc5d7bbaf73d08ae165c749cd02c2e27a1d7f347e44d71476"
+  },
+  {
+    "id": "mergehold03003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "even",
+    "seed": 75184330,
+    "params": {},
+    "sha": "6500fff6ba70bbac2cb673d17ba1809625f7ef45ad3e3a02d1ee0fa96042c303",
+    "rref": "a461c765b2e433c78f6117c3a4cb9acfc3c13d091adc2dbce863da4d414d9abf"
+  },
+  {
+    "id": "mergehold03004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "even",
+    "seed": 75184331,
+    "params": {},
+    "sha": "81a5e214d466d3c8b59d4640e20c0d7a81ee9d9372a60626d471cacaa72c0073",
+    "rref": "c14e77fdbc127576343519ffb5228eef72a188f0a4c51b4f335c89183352e872"
+  },
+  {
+    "id": "mergehold03005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "even",
+    "seed": 75184332,
+    "params": {},
+    "sha": "8f9e39848ab3132b6452efb8cb4d2f77fd81f0c8e7ec7457259e68674a9482a0",
+    "rref": "5890038e7600cca4c90c179706ed43569db8be9aa82af0d65160cbb4ef5e25cf"
+  },
+  {
+    "id": "mergehold03006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "even",
+    "seed": 75184333,
+    "params": {},
+    "sha": "45a7e86804a5d9972b0a37006cedcf943df0735877d03d361e997647280aff79",
+    "rref": "99f1755870df99092a7c494ed8392211b1a96508581b910cd439025682ec7a5e"
+  },
+  {
+    "id": "mergehold03007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "even",
+    "seed": 75184334,
+    "params": {},
+    "sha": "3d1e2cf1aef0075db31661e7445975113db2da1dec9ee981265c21a00f052b29",
+    "rref": "a6145de311a5336682c0b8a8dca8a0ec428f893ea8e422df2e03f1e7070caf25"
+  },
+  {
+    "id": "mergehold03008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "even",
+    "seed": 75184335,
+    "params": {},
+    "sha": "ac5c8b7c86745f1c391456c2c006cb251992a33e4d46dc6eb4a59504194bf9ad",
+    "rref": "cdf1d5cb8d0213a213bd3595cf908aee213a0da5fe04c38ae8255ba18f3f02c1"
+  },
+  {
+    "id": "mergehold03009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "even",
+    "seed": 75184336,
+    "params": {},
+    "sha": "5acbeb173eaedd2b03cd0b58236070a2e669e13281d00986304adae3b7304f82",
+    "rref": "37854df471d0b4d0745e7591c94f0bd5d904117585cae1b061449d873b97e521"
+  },
+  {
+    "id": "mergehold04000",
+    "n": 90,
+    "k": 45,
+    "r": 45,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185327,
+    "params": {},
+    "sha": "b4d462e860c5ea9e1b8b0107538d4edda478d001e413bfe3dec9bf0bd7226a93",
+    "rref": "732653f0175e90b1e7da2e3b56af5ae59ee05a49a48899a1ceb8ce3eca821c62"
+  },
+  {
+    "id": "mergehold04001",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185328,
+    "params": {},
+    "sha": "f427d6b6235d84d538dea6b1828be5ecb0f0a4724efa3c1363aeb0a1e497d938",
+    "rref": "d14ddcbf51d9feebb595189f2ea840e80338d474d7db87564828426f439657e9"
+  },
+  {
+    "id": "mergehold04002",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185329,
+    "params": {},
+    "sha": "519afd9a00829e741366245bf295bde0b428b02324884491dfda6b42e16a303e",
+    "rref": "7751d1ae72174f4b3a45b30a508890286e4923c2a239ae334a28dd09f8b23079"
+  },
+  {
+    "id": "mergehold04003",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185330,
+    "params": {},
+    "sha": "3a482c026247736a79c124acd5914087b3ceccfd5558579b07b6728c91a3fca3",
+    "rref": "aa1b72a02bf15ce84c91e2a01aa194f869ff42d28c2a41dc7ca0d6602e4c064b"
+  },
+  {
+    "id": "mergehold04004",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185331,
+    "params": {},
+    "sha": "826d58ada4374b75c85625ced23d678f98ed3e8d53440f7d71a083d23b748601",
+    "rref": "8f47d3b4e4e4c73a996923b0b3e9924f3329cf94e18ca012db08e96a9a723443"
+  },
+  {
+    "id": "mergehold04005",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185332,
+    "params": {},
+    "sha": "a609da7d2521978550c9aa66df2c759e0c8cdd24962e49c2f275a2d564ddc2f3",
+    "rref": "de6b0aab180f2a42d59f89a05e5b2f04b04bb6cde593b1a6cdf52af93a681839"
+  },
+  {
+    "id": "mergehold04006",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185333,
+    "params": {},
+    "sha": "41da74fef1d7dd6b19a1791afd9a0b64edc9eb07c6257c9f4b4ad9d86061c702",
+    "rref": "2753d9a93975dcd6f086c76625819130ec1f133b458c19bd1213af85ea16b725"
+  },
+  {
+    "id": "mergehold04007",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185334,
+    "params": {},
+    "sha": "32e838af4ffeb50aa003d2e4f070a99778d2eb6cf5e071dd9be933474f7927a3",
+    "rref": "55fb88ae2c07e2656799aec13b62ceb51397ac1dfdbb9b7df9e6dd7f88754cea"
+  },
+  {
+    "id": "mergehold04008",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185335,
+    "params": {},
+    "sha": "b7de712544b782ddd3b6279513cf4d3e40618df9ccd610054b461c8caa9df170",
+    "rref": "47dece855179be6f08cf18ef3f6aeee9197841ef49ba22f06c2bd8a7b438a43f"
+  },
+  {
+    "id": "mergehold04009",
+    "n": 130,
+    "k": 65,
+    "r": 65,
+    "w": -1,
+    "family": "self-dual",
+    "seed": 75185336,
+    "params": {},
+    "sha": "2d4345f8ce3b52b454a19b390c31a257eab6766e828f23c5877a84d1a412defb",
+    "rref": "730602d515d0fc903227f6785361282627977213f8606861efa73f574b4243c7"
+  },
+  {
+    "id": "mergehold05000",
+    "n": 90,
+    "k": 45,
+    "r": 45,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186327,
+    "params": {},
+    "sha": "93dde6a235cad1c8dd64b14176f7b654e34fd1672d83c6de0e2a327e36a6737b",
+    "rref": "eca18c8692aae5c86a42e172d397555a5a5b519c0746a0849612e43b675d7cab"
+  },
+  {
+    "id": "mergehold05001",
+    "n": 96,
+    "k": 48,
+    "r": 48,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186328,
+    "params": {},
+    "sha": "41e6fc65e4c3365f891aa454ae4cf4a5e3138b07e3fef11fe3d90e3ae1891009",
+    "rref": "d247993deefd5383692ba1c40f3f9a927183124c4443d90c4c1759c8755dc86e"
+  },
+  {
+    "id": "mergehold05002",
+    "n": 104,
+    "k": 52,
+    "r": 52,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186329,
+    "params": {},
+    "sha": "654d4f7eff42f1f559190003328a528ff0d1dbccf829fcb6c7ff94148bcd28d0",
+    "rref": "2a478a89579ce9d48b6d2cacd5b2433e6c0b74f3ec90b017d388ebf308f2fdef"
+  },
+  {
+    "id": "mergehold05003",
+    "n": 108,
+    "k": 54,
+    "r": 54,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186330,
+    "params": {},
+    "sha": "7f6d70be2d52d9c0f5a56e6de3789a670ec8b090a4bfba4444d30515a8f48732",
+    "rref": "d8c400802eb8d39f36db55ab70288672e4e050ad377df2b33ece1b85ff77a649"
+  },
+  {
+    "id": "mergehold05004",
+    "n": 112,
+    "k": 56,
+    "r": 56,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186331,
+    "params": {},
+    "sha": "be31e5c475019c9d348e16c2bc9c2b83822fac763f712d026f171c594754bbc8",
+    "rref": "7e12d475c0ac90aae807ee12fe660294748de7af45a48e8b535e039dd2ff6a1b"
+  },
+  {
+    "id": "mergehold05005",
+    "n": 116,
+    "k": 58,
+    "r": 58,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186332,
+    "params": {},
+    "sha": "852034ef924d83493b7b2c5446c72072d1ea9b827a6801f228966d0918a79efa",
+    "rref": "67ee5871b83399f0409fe57a170226ce0ecf9834a09585cf978e7752bd27fc41"
+  },
+  {
+    "id": "mergehold05006",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186333,
+    "params": {},
+    "sha": "17dbdcb809664b4d0a814319ed6b724d9a4d23addd1c9b8698c125fb53546695",
+    "rref": "9e03e0d4bdb7508ebd8617667e816798bc3c84b1421a89da7f40eed12eb72523"
+  },
+  {
+    "id": "mergehold05007",
+    "n": 124,
+    "k": 62,
+    "r": 62,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186334,
+    "params": {},
+    "sha": "de4c503a827611744060e21abcaff310983a6edb383ea2967ad6253e459abd17",
+    "rref": "e47dd2e89e9f4e4bb8581422339d1fd6369ba34b9f261102d3860d2a9ad96d39"
+  },
+  {
+    "id": "mergehold05008",
+    "n": 128,
+    "k": 64,
+    "r": 64,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186335,
+    "params": {},
+    "sha": "578d03e11528dc1fbdbd1cb6a2fa136f8a7757b7b3372e3763c7979ca13b321f",
+    "rref": "9d78dc15f470cac10a66f2251855c799282c1263958466cc1c148209f10fdaec"
+  },
+  {
+    "id": "mergehold05009",
+    "n": 130,
+    "k": 65,
+    "r": 65,
+    "w": -1,
+    "family": "circulant",
+    "seed": 75186336,
+    "params": {},
+    "sha": "60b4fb02ceb4b1384cc9e754855809048fbdbfd88211e730b9494506b8b46bc6",
+    "rref": "70edfe9daab341bc725a15c979148b6d708bf227fc68b0ee4239d33a1548fa40"
+  },
+  {
+    "id": "mergehold06000",
+    "n": 90,
+    "k": 54,
+    "r": 36,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187327,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 18
+    },
+    "sha": "b9238f96d9352ece70871f4ede9fd1757a9eaba66caa6e5abd76928ed1538e5a",
+    "rref": "d3c628e87e0d2e76dfbe56925894e1f3a6997a075324cdbdc6d90b4eb0c4c9b3"
+  },
+  {
+    "id": "mergehold06001",
+    "n": 95,
+    "k": 38,
+    "r": 57,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187328,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 19
+    },
+    "sha": "e26d90ea453199cbf716bfe1b8171b3d7731ecbaf97a1a9b485f25251c5705da",
+    "rref": "530fb9c812fbd918bf31ef82a3771bb0b4a8bc6b2707fbaaee2dfaccd18d7e49"
+  },
+  {
+    "id": "mergehold06002",
+    "n": 108,
+    "k": 72,
+    "r": 36,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187329,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 18
+    },
+    "sha": "44a412b21c2987440d5c6064ba348c7e8edefb737c2ec3695617b07205cc24a2",
+    "rref": "3d9480a38d9fcacc4d7103b9fc55f20e764fd073b6741679d9a32819e5f9b07a"
+  },
+  {
+    "id": "mergehold06003",
+    "n": 112,
+    "k": 64,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187330,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "024657063b938f04bab9e0b639e396a24437e45e7d7d872f161de565540cac95",
+    "rref": "9a5d24b0e8ccd842d0a50e9ab48ad4e6097ec106e49616a32c6ab2be421ff758"
+  },
+  {
+    "id": "mergehold06004",
+    "n": 112,
+    "k": 48,
+    "r": 64,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187331,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "6dbbcb781367ac1ce0c98186d70588e71acc6c588059db5e02708f7c36994dd6",
+    "rref": "5a79aa9284b7e5deaa45b879d7fc2f15fd25b8a9485c871e676c80f41ae20be2"
+  },
+  {
+    "id": "mergehold06005",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187332,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "d8c1e15f6046e482ce382267edcb7a068141978479b8ab38860912f6fb9e996d",
+    "rref": "9ed617af187e8f1c7981c0f3dfa7f868f23d2812fc529540718df9b6316fd182"
+  },
+  {
+    "id": "mergehold06006",
+    "n": 120,
+    "k": 72,
+    "r": 48,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187333,
+    "params": {
+      "j": 2,
+      "l": 5,
+      "z": 24
+    },
+    "sha": "d2cd370b44bb847803ca7ccde5ed121ea3173b29a413fcba3409343e4d1d8874",
+    "rref": "4f139f8060c5f28f8f7d2487611eb1ec2883eafeb9378c84891faecf0d99676c"
+  },
+  {
+    "id": "mergehold06007",
+    "n": 125,
+    "k": 50,
+    "r": 75,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187334,
+    "params": {
+      "j": 3,
+      "l": 5,
+      "z": 25
+    },
+    "sha": "0b836006f2424689201fd54cad75c4f6163ab27896510c63f62453e505653d22",
+    "rref": "ac82cc062ebb5cc316af44c9acd5a8bb6673478305a36aeb7d5285a644f3cc64"
+  },
+  {
+    "id": "mergehold06008",
+    "n": 126,
+    "k": 84,
+    "r": 42,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187335,
+    "params": {
+      "j": 2,
+      "l": 6,
+      "z": 21
+    },
+    "sha": "1307c87ac9d45f804bf298989ce3e07a85a279186f9ba0a42a50957725a758fc",
+    "rref": "90479722ee478d087629553ea0928db64a22ecbc17dc77c8d08a2e6f84c55042"
+  },
+  {
+    "id": "mergehold06009",
+    "n": 133,
+    "k": 76,
+    "r": 57,
+    "w": -1,
+    "family": "qc-dense",
+    "seed": 75187336,
+    "params": {
+      "j": 3,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "1f6da8be07a6b09d6e13905458f0328cbeb86fbbfd768b9e7b7432056f0f218b",
+    "rref": "c78852783b955e862e1b96e2b092623f170a8815bb50dfb712d255b86a4318e8"
+  },
+  {
+    "id": "mergehold07000",
+    "n": 90,
+    "k": 47,
+    "r": 43,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188327,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 15
+    },
+    "sha": "17b1e13949479aafa758a31a51c7d5270de856a5355af1a6754aeaae5e705bce",
+    "rref": "98cb3285b6a24fd33feb40541a25e6bd6da35a5c76ab09ad230d57a6bde5b2cb"
+  },
+  {
+    "id": "mergehold07001",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188328,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "37ee0e0f6487e436ab65e5ffbc21f450e4478ba07b85b3c24ca16523481cd608",
+    "rref": "db6f7c636b44f189f4366e980f135711c9d3514d9010c6f82dc58263997f7ea4"
+  },
+  {
+    "id": "mergehold07002",
+    "n": 104,
+    "k": 67,
+    "r": 37,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188329,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "377905ce024421d022839e2987bbf2007818441e303bc12c9ad822968d7304b5",
+    "rref": "1108e72470ead451fceae9481b3cf031424922051f06706abc29310785ce9679"
+  },
+  {
+    "id": "mergehold07003",
+    "n": 112,
+    "k": 51,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188330,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "705e0c7d94cc65d727455ce108ee5cf848b2acaa96d59993a481dba20764aca8",
+    "rref": "ac0f8fb8118a699fb6590e2845600bc40ef67b6505156e4e2f9983307079f0ae"
+  },
+  {
+    "id": "mergehold07004",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188331,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "d88f3ceb905cb4a37133e6b3cbd333261023611c16f90cf842dc55a7d50d7637",
+    "rref": "4aa1dd6d16d309ba642439dfd6ec4d39e6a97d6a19713453b666effff51db9be"
+  },
+  {
+    "id": "mergehold07005",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188332,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "6bbc87d91fcd515cca66071171e35f2c1227bc95d865d712a35b4b43936a3aef",
+    "rref": "5995351ea171955203389e7595596ee6e51c430e558bda44dadf18bcc5a2cd32"
+  },
+  {
+    "id": "mergehold07006",
+    "n": 120,
+    "k": 62,
+    "r": 58,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188333,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "78acddb0f7e2646212f6604819986fff3764436f078dfce1eedeacff02d1c0ea",
+    "rref": "215aa0af0659bceef79958a50da12a49f26c77cb28d5ff114ce0106ac01e873d"
+  },
+  {
+    "id": "mergehold07007",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188334,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "772346de1955cae67ebba886ff78df36dc78f55b0fe4f5dd6b6f4e4eaf90336a",
+    "rref": "19101a147e4c5eb66fdbba968027efbf1715cb2cc0143d36354b58567303d34f"
+  },
+  {
+    "id": "mergehold07008",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188335,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "0a9f967b06db9d398ddb20a2163a46afa61cdbb4f68ffab3f97c036415cf4167",
+    "rref": "656fcc90d9cbd6e4d8cdbb969ab7a047565e34572121ed82b0ca5af2b6f8cc6e"
+  },
+  {
+    "id": "mergehold07009",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "permutations",
+    "seed": 75188336,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "2c7f307ff26d015f6853ec37f022c1d20221ed56306ac030055a99d2ad300ae3",
+    "rref": "ddc3d65b4fbac542b3314f4fa246f010faf9d98cd3c8025a3015792360edd179"
+  },
+  {
+    "id": "mergehold08000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189327,
+    "params": {},
+    "sha": "22971d34409c34441aa36e0e286219f9dcc0d2b6578596f2fd0be38f8c65bdee",
+    "rref": "a7e1e3775268b4f448159dbcaf1a83f5aaf1438dac8cb8560d6e634e9c08cbac"
+  },
+  {
+    "id": "mergehold08001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189328,
+    "params": {},
+    "sha": "5b98affe38c055a4ed01009f45d9f3e68c37fff42da118bdf45100215823042a",
+    "rref": "0ee3ce0ba71612da9903d92631b06d8b702f1af586435868689fc401b6963342"
+  },
+  {
+    "id": "mergehold08002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189329,
+    "params": {},
+    "sha": "a09d1496cdfab0f73b85ccda056a5cbc6ed63a890650fb9d605d2ecfabb1cd18",
+    "rref": "e87432a03d43eec35b2756d819f5382c87ee44fee4c85aa99b571ec10aefbc8a"
+  },
+  {
+    "id": "mergehold08003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189330,
+    "params": {},
+    "sha": "ffa490e136e1a37e7efb0b89e267be9c18bd500daff3ca63965ff1e7d1057ca4",
+    "rref": "640da4444430de7546ef0acf91fb3527cb11b0c61f87a61339658a7d3fda5195"
+  },
+  {
+    "id": "mergehold08004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189331,
+    "params": {},
+    "sha": "e588ac923e6958b05beb22beb1f3e2bc69c81ffc8c425c18531f7b2f72eb2ea5",
+    "rref": "0bf242a0ef298b33019ac52c221a1d9c09ac8bd0c8e5422b7232f8dad531281a"
+  },
+  {
+    "id": "mergehold08005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189332,
+    "params": {},
+    "sha": "35a70388ee4513e26170c0a5258fad0e313b3a2fb67a411b553c77ca72b6096f",
+    "rref": "eab841e0f48b314734d2455d0dfd4b4d6a685cd44822850961d715848a30f98a"
+  },
+  {
+    "id": "mergehold08006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189333,
+    "params": {},
+    "sha": "13e43a19013f64676d32b99a20f4e74c17d3f421de0fc148e168ea8861496c46",
+    "rref": "066c7016059104396314a0a6b459c67742bd57c81aadeb2f0b33d3f07776a634"
+  },
+  {
+    "id": "mergehold08007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189334,
+    "params": {},
+    "sha": "ee97975e9e7314169081f31378a7269057d03e0a8e98b77ff985428543d00c1c",
+    "rref": "57adf25002b9aac00cb15d58ceae15b698c46159ec5bbfbe4812dbd2520cac8b"
+  },
+  {
+    "id": "mergehold08008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189335,
+    "params": {},
+    "sha": "9de804fc7043e57e17bd08a8d620ab5a8872f8d0e6324a7fabe4245168402c73",
+    "rref": "eaa3f4256b4dd49df748b1d889ce7e309f0c23b0b6dfea3481210d270eaabfec"
+  },
+  {
+    "id": "mergehold08009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "irregular",
+    "seed": 75189336,
+    "params": {},
+    "sha": "371481815c6616affdc5dabe453dd2371055d50c08941c17dba67343c6fd4b80",
+    "rref": "0f43c62c4428590660d00949844ea1d651bfce614fc30655f1929fe96e9ee3f7"
+  },
+  {
+    "id": "mergehold09000",
+    "n": 86,
+    "k": 30,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190327,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "886bec40ac245f3f503632b34f729df1679dd59d3c9cb5717450c8b8afd965aa",
+    "rref": "37646f4b14e0bd8772fd391c3514288b88f2aaa218fb8c6083d9d8c117d00c97"
+  },
+  {
+    "id": "mergehold09001",
+    "n": 105,
+    "k": 56,
+    "r": 49,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190328,
+    "params": {
+      "bch_t": 7,
+      "m": 7
+    },
+    "sha": "858973682b647f3fbca9970f7f04d5125d0d1352aa30f3d96f86fd8374cebf02",
+    "rref": "93edc3b31e507de8c6c8d6af20740ec942d0d168be1cc77cdd84d7ada468648b"
+  },
+  {
+    "id": "mergehold09002",
+    "n": 87,
+    "k": 52,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190329,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "3141cff1bfc588c770e0ff061dd24050171876338743f300eaa6d18ba0bb1708",
+    "rref": "67ddd6178fb216d876a16ec5f609c163db5acab9e28c4fd95303ddc237f67c84"
+  },
+  {
+    "id": "mergehold09003",
+    "n": 106,
+    "k": 50,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190330,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "d54cbafc15a34804497966d6db14a82a263e661518c5df00d47572397df48b9c",
+    "rref": "e4d98e5582c157440a2f535265156c75869352aa8d37bfa07028ace8979fb4ae"
+  },
+  {
+    "id": "mergehold09004",
+    "n": 88,
+    "k": 46,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190331,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "28923ab314786900a9bc6bd2a3f4ec65a101de92144b31926ff64cd6eefd0676",
+    "rref": "0359a3400f7b92ec4769c3b4ae54447a2cdb09dd09dec1ec01415fbefec762af"
+  },
+  {
+    "id": "mergehold09005",
+    "n": 107,
+    "k": 51,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190332,
+    "params": {
+      "bch_t": 8,
+      "m": 7
+    },
+    "sha": "d62d756c25dbcd98a281e9a9cfa359f21abd9f1b23c68128acd85c43f1fd6f3b",
+    "rref": "fcaddde9973b3e0d4cd9c02d471bdc4340ce1370ea190b26f1b4edda8ea50fdc"
+  },
+  {
+    "id": "mergehold09006",
+    "n": 89,
+    "k": 54,
+    "r": 35,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190333,
+    "params": {
+      "bch_t": 5,
+      "m": 7
+    },
+    "sha": "870ab310b51c004481c3f8c5b43d7f84059fecad8ad905754a725b41673ec604",
+    "rref": "b608e2dba7d533a117d5f53cced43a16cd04e560c4be300fde32f62ae10ce769"
+  },
+  {
+    "id": "mergehold09007",
+    "n": 108,
+    "k": 45,
+    "r": 63,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190334,
+    "params": {
+      "bch_t": 10,
+      "m": 7
+    },
+    "sha": "ce10f1e65e6e9b2ce6393a575eed314c82e54295357cf1db6afd017e58f48acd",
+    "rref": "32dda7a842f91690be3847a0ed918941cb5083ceb763ad56b927088705d31090"
+  },
+  {
+    "id": "mergehold09008",
+    "n": 90,
+    "k": 48,
+    "r": 42,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190335,
+    "params": {
+      "bch_t": 6,
+      "m": 7
+    },
+    "sha": "fb299f8b12577d6714bb2dcbbf216e53ec6325ae0effda6309eb016325a86e91",
+    "rref": "4f7ac2b7f062946fb96cc7f09a72bff1bdf194dbd93777f3e8e52cca82dce19c"
+  },
+  {
+    "id": "mergehold09009",
+    "n": 109,
+    "k": 53,
+    "r": 56,
+    "w": -1,
+    "family": "BCH-short",
+    "seed": 75190336,
+    "params": {
+      "bch_t": 9,
+      "m": 7
+    },
+    "sha": "f10a455cbf182829ada96ac3b188123ed0df0182df72415418dc880b3fe5316d",
+    "rref": "fe268f5b51184a85b2e864a813f25d3210d5f6e28da87c883fbc14f3e33642b1"
+  },
+  {
+    "id": "mergehold10000",
+    "n": 85,
+    "k": 29,
+    "r": 56,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191327,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "24a0228e940ea19c01da3eb4375860a0c1af308fbfa7ddab635ccfb20e2ccd1e",
+    "rref": "041942a7d65593ddbdc20b3fdc40c7bd3f0ebf85d6aee1d36491d2a7292eebde"
+  },
+  {
+    "id": "mergehold10001",
+    "n": 102,
+    "k": 64,
+    "r": 38,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191328,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "2a52b0e87e3ca43a4e544e83584176fb0647ef6b7681ddf4d9cc7f8e65a810d6",
+    "rref": "59a0cb1adfa01809023b183b59418723d37c4cc97c9885b386e3afad7855c764"
+  },
+  {
+    "id": "mergehold10002",
+    "n": 119,
+    "k": 64,
+    "r": 55,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191329,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "4abf1e0423af9c39edb467c487ce92f939371d5ac1acbf006e4de7e18f945e33",
+    "rref": "d21b8fe2de57ccfa82711456749f0732ed44b1a7f8cd7e39f6098d6c12de8e8d"
+  },
+  {
+    "id": "mergehold10003",
+    "n": 99,
+    "k": 29,
+    "r": 70,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191330,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "7d7c34b6ad7014bbf3577e3fd2bb6f100bf05aba435392a747bda8cf6fe50ad4",
+    "rref": "ad528161eeff8f9122e123323aaed778b9939842a628a0b01548b7c7fa497c0d"
+  },
+  {
+    "id": "mergehold10004",
+    "n": 116,
+    "k": 64,
+    "r": 52,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191331,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "d67e6057f954b56c6302f78cb5679930821d7ee0d0e0ac8e35c564ef9e8bc045",
+    "rref": "0be0317c2907e6756495427f25393a7f684c56a23b86de3eabd7f3ffba355212"
+  },
+  {
+    "id": "mergehold10005",
+    "n": 96,
+    "k": 64,
+    "r": 32,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191332,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "8b7778ea503b76583ba554e1113927364a142b0461ce95b722a82c2dd35a6f97",
+    "rref": "16f61c91882ae86112ed0124087be3e02b38262f6414cdb60ad9326b996d53d8"
+  },
+  {
+    "id": "mergehold10006",
+    "n": 113,
+    "k": 29,
+    "r": 84,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191333,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "de00ef1df2103024a7e05a0797cf375ad8c315c58851b75d81472dc542b3684e",
+    "rref": "60e534683352fd7c5746167edf3b8b04f16bd0d738802d3c7db12103d25406d6"
+  },
+  {
+    "id": "mergehold10007",
+    "n": 93,
+    "k": 64,
+    "r": 29,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191334,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "67260c975b6969e167865fc9c873de740dd4b6bcd9725685f148d6af057de199",
+    "rref": "ee0150a67c9e822740a685d5e896b4c7c0c1fdfab542d17a2ba89b87722bee81"
+  },
+  {
+    "id": "mergehold10008",
+    "n": 110,
+    "k": 64,
+    "r": 46,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191335,
+    "params": {
+      "m": 7,
+      "degree": 3
+    },
+    "sha": "af7dcdda60928f396aae08f40445d5d0a1ff5990e3aaaebfa060076d2940a518",
+    "rref": "936e4884edce8885b34c83d5cc444ac8a3f988c0e3a616cd3909dbfbe9d136b0"
+  },
+  {
+    "id": "mergehold10009",
+    "n": 90,
+    "k": 29,
+    "r": 61,
+    "w": -1,
+    "family": "RM-punctured",
+    "seed": 75191336,
+    "params": {
+      "m": 7,
+      "degree": 2
+    },
+    "sha": "59d5fe3434dd13ec35dec712cfd77fa1efa732a0f9205fd84f1ea319f18248e7",
+    "rref": "edab8f711696de4da330f4fda3077640c90f3f1492999dfdf4c1fa6e8b2c551f"
+  },
+  {
+    "id": "mergehold11000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192327,
+    "params": {},
+    "sha": "887cd09050bf205a686ce61149b8fd44649fbe7ed89d0d38987b30a9ca018f24",
+    "rref": "0030caca3bfccda54032544c83bf061b7cf5de6a5a6fbd7fb540e82675311cfe"
+  },
+  {
+    "id": "mergehold11001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192328,
+    "params": {},
+    "sha": "93be5197edfa0428e7f4dabddc87936e35d8c5b6c6a049e29c8343e55eb5ebea",
+    "rref": "8322a17fb9118a8bd465614fe17fe254ab42a5912e467af319b12bb6cea14ce4"
+  },
+  {
+    "id": "mergehold11002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192329,
+    "params": {},
+    "sha": "de412d6a88f9d04877008edf48e5a9757abfedd3cb6d528e0ab4869c6bb108d7",
+    "rref": "e735cb6d70768bcaa198afcc835ccda9a35377a984ef7252d88baeba51c72be4"
+  },
+  {
+    "id": "mergehold11003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192330,
+    "params": {},
+    "sha": "d343760be0124917d0235a852e5c6e4b7f7acaa3bb194ca2543a09a5bc45e973",
+    "rref": "b9155efd8324ca8df967d1354b15feb9d8b5dd9730bcb3d93b5563d361fab8bd"
+  },
+  {
+    "id": "mergehold11004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192331,
+    "params": {},
+    "sha": "6da8c79ae999bc5e276ce0fc32e3c6497c035c1bb4487faa4ac4fb48cd6b0a75",
+    "rref": "75b2f3bb81ed47540acd0da8decc3d70f76071fddea2574d8f6d39171bca2a95"
+  },
+  {
+    "id": "mergehold11005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192332,
+    "params": {},
+    "sha": "983c9b9e24bbf5b8f209e079d21714f0afcdaf76513ff5f3a9370a895cea9714",
+    "rref": "8888fdaa24095e9a3f8082ea11643944285cc9273259d8357277058a3cd279c0"
+  },
+  {
+    "id": "mergehold11006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192333,
+    "params": {},
+    "sha": "22d1a86f4a62023c0ec2517b8a1b2e4a81038ba8a08e6b73d12bc6b9121fb4be",
+    "rref": "e8b7939fe20ccd5a88fed457088082dfdf1751e7326f8b4a78675cd8edc7df0c"
+  },
+  {
+    "id": "mergehold11007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192334,
+    "params": {},
+    "sha": "c0911744b213b8ff7fef2f413140ea2ddf86c9b58915f70be3b9d006799a9415",
+    "rref": "93c62ff7eccf57a5659a041b2314c45a8841f64f152f96e97a4a3798ef003fbc"
+  },
+  {
+    "id": "mergehold11008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192335,
+    "params": {},
+    "sha": "b4e4b7dd4c61f4c2a81a6c63f2336124c29abbb9fca0b6cc8c7ac332dd72e287",
+    "rref": "b91bfc62d2da337e837b8e20482b24d028073b3d15a64257b8d02952f9f05b84"
+  },
+  {
+    "id": "mergehold11009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "direct-sum",
+    "seed": 75192336,
+    "params": {},
+    "sha": "dd5c10a85c9831f47b9174f1ccf6c1136d5fbc65b2c9d2beb9483e9fc44a2cf7",
+    "rref": "0bad89f3e08a1c017a0df4365b9bb70ceb57f1602ebf221b3c447982d969a316"
+  },
+  {
+    "id": "mergehold12000",
+    "n": 91,
+    "k": 32,
+    "r": 59,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193327,
+    "params": {},
+    "sha": "2091282c1625e5665f3f87c802d79a1ee8e2ba4139e9936bf96e1e6e631ffd36",
+    "rref": "45b150cc03c50021b89bcaf30094adb3a4b064f264eee35f959af53da93f0e52"
+  },
+  {
+    "id": "mergehold12001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193328,
+    "params": {},
+    "sha": "ce5ffabb5dd4072aad0e59b61507a5db022e6fe6a8a1294fd6d3b91d9ceff0a7",
+    "rref": "5d67b0a3cba083b071ec887a24b34f0e9f9945839fff60c571481df17633018a"
+  },
+  {
+    "id": "mergehold12002",
+    "n": 105,
+    "k": 66,
+    "r": 39,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193329,
+    "params": {},
+    "sha": "4c78c76fe672c0c791a11f52c5ebb49d4b9ce3b3dc31c1d6fcdb7857b1f2a787",
+    "rref": "b5e95e0cda5b694e3babf9baa3f0090f42f99c9c43a7d77f2c11fe3e33c13b6e"
+  },
+  {
+    "id": "mergehold12003",
+    "n": 109,
+    "k": 48,
+    "r": 61,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193330,
+    "params": {},
+    "sha": "8c966e256f170d551e08e1ca9eb2d3f7166af225b6e893700db8f714d7734349",
+    "rref": "e3bc0468f4b279120810acf65788babe585536623fe2cbb863de90a4fc405f8f"
+  },
+  {
+    "id": "mergehold12004",
+    "n": 113,
+    "k": 62,
+    "r": 51,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193331,
+    "params": {},
+    "sha": "cb58ee5e13801161ef7d2f581d427d3ce1f7c51fedb6c1a27bcd8f7c189f08a6",
+    "rref": "a5150bdd34fb5ab5eeea38dc287735463739e9f59c0c3d9111a8dab0451b1165"
+  },
+  {
+    "id": "mergehold12005",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193332,
+    "params": {},
+    "sha": "9d112401cfd9b1e0356893c8b6d5a5e43bf181a1789b270ea1fb59e03a44dda6",
+    "rref": "47cd891236837714ba507981db1750643bbe1a32c99a995218bd6130c0deb1da"
+  },
+  {
+    "id": "mergehold12006",
+    "n": 120,
+    "k": 71,
+    "r": 49,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193333,
+    "params": {},
+    "sha": "3ae20b216967535a9dfd1928a3f7eb9cb6c56832d37ecc2d9f8762f6259dd8fe",
+    "rref": "e395186427e3668f6bbe2a2a5dca7301ec6ac855cb410f6a9fd91e28c82a01ba"
+  },
+  {
+    "id": "mergehold12007",
+    "n": 125,
+    "k": 45,
+    "r": 80,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193334,
+    "params": {},
+    "sha": "21cb7c81551002be80edf12b3a0a93d89c9bbe266a760dec17d114374712ef64",
+    "rref": "8952bc68dc76b46c20746581665d29a70b100dbf5aae91e46ded8c52c3ee75c6"
+  },
+  {
+    "id": "mergehold12008",
+    "n": 128,
+    "k": 68,
+    "r": 60,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193335,
+    "params": {},
+    "sha": "29b250f3076d3a0997af97f046073e81919d1bb7d07d83ace804291b3a6e296a",
+    "rref": "edd44a4d7b1423d47b047d85c6ca99f93a1575c0437ed2e98209192492be59cd"
+  },
+  {
+    "id": "mergehold12009",
+    "n": 131,
+    "k": 59,
+    "r": 72,
+    "w": -1,
+    "family": "repeated",
+    "seed": 75193336,
+    "params": {},
+    "sha": "197b6830889500369f655d56f791633e2965cf0e0e3aac1e7183aa3181926de0",
+    "rref": "34d89915129dca8a978debae69e80adc79b187450d6c207e6626f0ce51f607c1"
+  },
+  {
+    "id": "mergehold13000",
+    "n": 90,
+    "k": 47,
+    "r": 43,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194327,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 15
+    },
+    "sha": "771576a4bc1c89696cd4f94ae0db0be79f09e1877e364877011e4a361a12fc11",
+    "rref": "ff948ab21ff52d684558d2d40dc052c1cdf7d42365bedda55ff07c279d13d78f"
+  },
+  {
+    "id": "mergehold13001",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194328,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "06c6bea5f03d165b7d8f682124823e3db7b37de722490fa6b7d02e682a179041",
+    "rref": "50624648cf69c75dbfcec7bf4262b31a98ff7af9fdf5595b5dc79ef4e7dd8543"
+  },
+  {
+    "id": "mergehold13002",
+    "n": 104,
+    "k": 67,
+    "r": 37,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194329,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "77fabb287a8e7619231d0fa9be577f214a38eeb2a2d28f0bde11f478a1ab928c",
+    "rref": "ccebde052053be070fcce8be8c4252dd96a7f3533fa54bc0614c4725c1601ab5"
+  },
+  {
+    "id": "mergehold13003",
+    "n": 112,
+    "k": 51,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194330,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "c8409c1d264ef26813ecd3e4698a48cd1f911f69a7cb9744e36ceeb7db8e4de3",
+    "rref": "ae9f2e04b3e3eb8f860243b6beae0fa32ad847879f7821807a2f28a9b6f7e529"
+  },
+  {
+    "id": "mergehold13004",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194331,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "9bc4777b90ee0c6683dc1b38e3fc615f276bc3851d30f84489e99c1022bc1333",
+    "rref": "20b5571074130cc6a790adb5bb7076fa966975dcbdefb65f23b70bc0d0478f9e"
+  },
+  {
+    "id": "mergehold13005",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194332,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "2a809b211b195dd1fb9b1f3d1645d6116c0b9054f5721bb6990056589c6bb644",
+    "rref": "288b4aa7e42787083c91f26ca4a33e4c7b19618f1a82cde714ccab8979c0835e"
+  },
+  {
+    "id": "mergehold13006",
+    "n": 120,
+    "k": 62,
+    "r": 58,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194333,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "8266a67a34af9d63ea42570449550bdbf375a728f1cde3a5f7cb0bf89f1e8d8f",
+    "rref": "6c1ef4ad8ad8f4b1eef397643c3df349f591b5aa655750959ff63978bd0b4452"
+  },
+  {
+    "id": "mergehold13007",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194334,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "231fe19c4fe26700c4889df1cce011cd01b9be99359505904e64a763bbed654d",
+    "rref": "a590894fe03eaaa8bd61ac42ada7832f3567dd912ce903f2c00863a882e97f8c"
+  },
+  {
+    "id": "mergehold13008",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194335,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "0ee06a502c9ae17b9c755f4939d10711e0074fbb0fc0d46e00aafa6860c42e24",
+    "rref": "939c81f99a2b9d3bac8e0dd7c61d24d70f0b9bf2ebc43476d3e98b94e754cca1"
+  },
+  {
+    "id": "mergehold13009",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "mixed-rows",
+    "seed": 75194336,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "38bcdb9302ac082d08109b6c550c0deda52b880d08d4187d2768058a1f88cc5a",
+    "rref": "7128600eaa563021797b3e0583581a777f61e8d98f985bf059a9c5fb06ada3fb"
+  },
+  {
+    "id": "mergehold14000",
+    "n": 90,
+    "k": 45,
+    "r": 45,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195327,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 15
+    },
+    "sha": "c13d4442b68e8596eaf0ab35155091cb5c9d1cdf23c2126b9dba87e6a142c0af",
+    "rref": "2ec4b574d4d192a69b24297b762f8775a410d8e7ef8974ff90e05ac2841bc209"
+  },
+  {
+    "id": "mergehold14001",
+    "n": 96,
+    "k": 49,
+    "r": 47,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195328,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "57bb6e125ea6ab45759f279e910ee15f598aa334cd558913649afd2d134abffe",
+    "rref": "7153a27888337a40e639ca731e74dd86a9a768de70a7994c268697bbae23ab56"
+  },
+  {
+    "id": "mergehold14002",
+    "n": 104,
+    "k": 65,
+    "r": 39,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195329,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "38eadc913af56e0e054f4ea49822caeb8344ee421a81aa78c9d50e6fd8828ae1",
+    "rref": "3aaea5e833d6caaa14c352e94de6def4ad0c4ebe3af5a67c9c22c4d919f58124"
+  },
+  {
+    "id": "mergehold14003",
+    "n": 112,
+    "k": 49,
+    "r": 63,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195330,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "67d73283bd328e252c36d9586150f8fc64147f54575e5c6bf0d791c8ae7318d2",
+    "rref": "c18c04c25b42e8e046ff6b78e813eaafb724213d3625536494dca05ad9f51982"
+  },
+  {
+    "id": "mergehold14004",
+    "n": 117,
+    "k": 52,
+    "r": 65,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195331,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "974ed5e88457acd13442b94db10d5a79dcd4112804432736ce739344dd48971e",
+    "rref": "7c8f5b2739d49c6796baeab035755834f95f8b1102a589a12c23de140f2228fe"
+  },
+  {
+    "id": "mergehold14005",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195332,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "da24d5db2cac6b7c16e5c0556277d10cf0b236149557eb6c19c921c76333487a",
+    "rref": "a313199b75820afdf9ea9947fb2732c57f9bd43fe0009b0526a431a20bd53e86"
+  },
+  {
+    "id": "mergehold14006",
+    "n": 120,
+    "k": 60,
+    "r": 60,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195333,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "7798517450a965f26f006ec180b5e66afb46f06ac7ebd9c0c60c6f71caad48ec",
+    "rref": "741ee3ee504ebf3624bbbbad286cf5dff5a7be24a443e5d5c7f91adb7c5776f7"
+  },
+  {
+    "id": "mergehold14007",
+    "n": 128,
+    "k": 65,
+    "r": 63,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195334,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "e6787f07b529a96f90f737e1445318f184bd41f7483ed95e1965b05b207cde71",
+    "rref": "16738be39b5c80920ce05a6224369d93c359ad9c9ea9039fb28a4cbd93202773"
+  },
+  {
+    "id": "mergehold14008",
+    "n": 128,
+    "k": 80,
+    "r": 48,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195335,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "d35dd1771ac2ef33bdee5cb307a57776c7c8059457f1b4bdc7ebaa8fa272f635",
+    "rref": "34defaae1601002ff2e1e2d19ef2ecd0dd319e8aeafa56db469af678b8bbd88a"
+  },
+  {
+    "id": "mergehold14009",
+    "n": 133,
+    "k": 58,
+    "r": 75,
+    "w": -1,
+    "family": "swaps",
+    "seed": 75195336,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "229e893012abb5b76801605a7babbb8f736ba320d518ccabb8517befd12efa07",
+    "rref": "e67b080f9a0f8086c98f0285ce96ec198a21f403952d993222859acebfb2d938"
+  },
+  {
+    "id": "mergehold15000",
+    "n": 90,
+    "k": 47,
+    "r": 43,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196327,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 15
+    },
+    "sha": "267109040b9601701b7d06e6d8c0efa0e27ec95968d3aa3e09ae4e4af0509705",
+    "rref": "9ea28231e77b9d4ac30829f284b852b03283f8a638b3fb14f537784087472263"
+  },
+  {
+    "id": "mergehold15001",
+    "n": 96,
+    "k": 51,
+    "r": 45,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196328,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 12
+    },
+    "sha": "74de451f6940cc85b8e362ffc46ab9314f6d1dfa7df17f4fc58042c6fadc83eb",
+    "rref": "e918cae2e9a1f3ad6070e57702d727826c2aeb8022f22edea7fcf0f440f9ef4a"
+  },
+  {
+    "id": "mergehold15002",
+    "n": 104,
+    "k": 67,
+    "r": 37,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196329,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 13
+    },
+    "sha": "25b1514b6d543642a96ddb9d4875174d27c81bcd54bda9b2e6b3d21f31aa97b2",
+    "rref": "bca10f4832b60599327e99f219878e65afc4e5276b77ee7945a40c83cace1a1d"
+  },
+  {
+    "id": "mergehold15003",
+    "n": 112,
+    "k": 51,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196330,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 16
+    },
+    "sha": "cbc99783b9f75b888d1947c7d003f5df4ca1041fb37a51ffb8efecf1245da281",
+    "rref": "ba15c424dd949268b64f0399252b6bd7083623654cb0407b7434f302cbb9d941"
+  },
+  {
+    "id": "mergehold15004",
+    "n": 117,
+    "k": 56,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196331,
+    "params": {
+      "j": 5,
+      "l": 9,
+      "z": 13
+    },
+    "sha": "8171dce433f963b0049229001d71fd4bcb0171e9567f17c085e90d111e5dc69b",
+    "rref": "20f8c7ce3420b9711e52d35d97479e40c959f6e046e86e6195c8cfb47f2706fc"
+  },
+  {
+    "id": "mergehold15005",
+    "n": 120,
+    "k": 64,
+    "r": 56,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196332,
+    "params": {
+      "j": 5,
+      "l": 10,
+      "z": 12
+    },
+    "sha": "73f7ef2f2bd95bdd470a364f3cf5013ec9d38239cbf9b670c7f5f1323e8dde76",
+    "rref": "183aeb773f8363488f53b4c54e1d4547c87f89cad485e74134a1a3757945c5a2"
+  },
+  {
+    "id": "mergehold15006",
+    "n": 120,
+    "k": 63,
+    "r": 57,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196333,
+    "params": {
+      "j": 3,
+      "l": 6,
+      "z": 20
+    },
+    "sha": "b6582cf281b33ca8bdc74238a32bcae5b3766b631669fd8ef107bb3e7b8cc8a5",
+    "rref": "a213d543305a72106f0c7ea1d6d6c26103a9092ce4f790bd0dcdf2937669d975"
+  },
+  {
+    "id": "mergehold15007",
+    "n": 128,
+    "k": 67,
+    "r": 61,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196334,
+    "params": {
+      "j": 4,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "e303f7a8d52ff86f85537ffa24b7a1aa6d3cc0f8bc006c3dddb2095517776508",
+    "rref": "88080a3b58a68357de214db0ae0dce9a59c7e07fb890ad24ab280dd9fbeb5a25"
+  },
+  {
+    "id": "mergehold15008",
+    "n": 128,
+    "k": 82,
+    "r": 46,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196335,
+    "params": {
+      "j": 3,
+      "l": 8,
+      "z": 16
+    },
+    "sha": "bc75ffc37cf223c7cd23868b32a761e68ba297e43dd15bb8f36421dd4b3357b1",
+    "rref": "9b484abc8f28949279af7f6425833c5fefba555289aab49ad850336ce9c87792"
+  },
+  {
+    "id": "mergehold15009",
+    "n": 133,
+    "k": 60,
+    "r": 73,
+    "w": -1,
+    "family": "qc-sparse",
+    "seed": 75196336,
+    "params": {
+      "j": 4,
+      "l": 7,
+      "z": 19
+    },
+    "sha": "d60dd36fb0c2a3ff4ec97b45f214b3985b647df9d0c2b46a741ccda2078d56c4",
+    "rref": "58b6f9315c8b806cee6ff01b9e78d435580e5843478e30e63c9fe056f8c32b33"
+  }
+]

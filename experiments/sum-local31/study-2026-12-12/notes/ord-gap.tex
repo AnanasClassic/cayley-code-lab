@@ -1,0 +1,100 @@
+\subsection{Why a single circuit suffices}
+\begin{proof}[Proof of Theorem~\ref{th:ordgap}]
+The weak comparisons with $\Ph$ follow by enlarging the action
+sets. The nonnegative cost in \eqref{eq:ordkl} gives the weak
+comparisons between order classes. We prove strictness.
+
+\paragraph{Entropy maximization with zero sets.}
+At positive marginals $P$ with
+$\sum_i\alpha_i\Exp_P d_i(X_i)<r<m$, Proposition~\ref{prop:dual}
+holds also for the restricted actions $\mathcal Z_i$. The domain
+in its supporting-plane argument now lies between that affine
+lower bound on dimension and $m$. The specified point is still
+in the relative interior.
+
+Suppose a maximizing law at these marginals and dimension has
+positive mass on every zero set. Then all the certificate
+constraints are tight. In particular
+\[
+  z_i(0)=1,\qquad
+  \sum_x z_i(x)=b^{p_i},\qquad
+  \sum_{x\in\ker S}z_i(x)=b^{p_i-j}
+\]
+for every independent set $S$ of $j$ physical forms in the
+block. The positive weights $z_i/b^{p_i}$ give a probability
+law on $V_i$. Under this law the evaluations on every such
+independent set are independent Bernoulli variables of common
+parameter $q=1-1/b$. Indeed each subcollection has probability
+$b^{-|S'|}$ of all zeros, and inclusion-exclusion determines the
+joint distribution. Strict positivity gives $0<q<1$.
+
+In the block containing a circuit of length $a+1\ge3$, one of
+its forms is the sum of the $a$ others, which are independent.
+Taking expectations of $(-1)$ raised to the evaluations gives
+\[
+                       1-2q=(1-2q)^a.
+\]
+The only solution in the open interval is $q=1/2$. Thus $b=2$,
+and an independent basis of physical forms in each block forces
+all the normalized laws to be uniform. The certificate gives
+$z_i(x)=1$ everywhere. Every conditional law on a used set is
+uniform, so $G=J=r$. This argument uses a common dimension price
+across types. A circuit in just one type suffices.
+
+\paragraph{Exact hits.}
+If the exponents agreed, a minimizing pair at $\nu$ for the
+clocks would have $\pi_i=L_{it}$ for each type and maximize $G$
+at the specified marginals. The interior condition was proved
+above. The conclusion $G=r=F$ would imply independence of $X_i$
+and $A_i$ in each type. This is impossible since both the
+singleton zero and the whole space have positive mass and their
+conditional laws differ. Hence $E_{\ZZ}<E_{\OO}$.
+
+\paragraph{Positive budgets.}
+For $E_{\ZZ}\le\tau<E_{\OO}$ strictness follows directly from
+the saturation criteria. Suppose $0<\tau<E_{\ZZ}$ and the weights
+agreed. A clock optimizer then attains the correlated minimum at
+a cost $D>u_*$. It must have $G=r-\tau$ and maximize $G$ at
+its $P$ and dimension $r$. Otherwise mix a better law at that
+weight with a small fraction of a feasible law at $\nu$, preserving
+the entropy constraints and reducing the weight. Hence $\pi_i=L_{it}$
+by \eqref{eq:ordkl}.
+
+In fact every allowed pair has positive mass at this optimizer.
+If a pair in a used set were missing, mix in a proportion
+$\epsilon$ of the full-support law at $\nu$ constructed above.
+In the identity $\HH(X_i\mid A_i)=\HH(X_i,A_i)-\HH(A_i)$ the
+first entropy gains a term of order $\epsilon\lgt(1/\epsilon)$
+from the missing pair. All set marginals are positive, so all
+losses are $O(\epsilon)$. This strictly raises $G$ for small
+$\epsilon$, preserves $F\ge r$ by concavity, and decreases $D$.
+The resulting contradiction proves positivity. In particular
+$(0,V_i)$ has positive mass and the lower dimension inequality
+is strict. The certificate argument now gives $G=r$, contrary
+to $\tau>0$.
+
+\paragraph{Subexponential budgets.}
+Remove zero columns locally and write $n_i'$ for the remaining
+number of positions. In a block with the circuit there are
+more than $p_i$ distinct nonzero forms. Some form $l$ therefore
+has multiplicity $c<n_i'/p_i$. A uniform word on $\ker l$
+has mean weight $(n_i'-c)/2$. The set $\ker l$ has positive
+probability at $t_0$. Replace every such occurrence in the
+reference law by $V_i$ with probability $(p_i-1)/p_i$ and by
+$\{0\}$ otherwise, retaining uniform conditional laws. The mean
+dimension stays fixed and the new mean on these occurrences is
+$(p_i-1)n_i'/(2p_i)$, strictly smaller. This is feasible in
+$\ZZ$ since $F\ge G=J=r$.
+\end{proof}
+
+\paragraph{Implementation consequence.}
+At a fixed point of the correlated optimization one needs few
+different sets. Fix an optimal law and its conditional distributions.
+Vary the masses of its sets under the constraints of preserving
+each $P_i$ and the total dimension. Maximizing $G$ now amounts
+to a linear program with at most $1+\sum_i 2^{p_i}$ independent
+equalities, including normalization. A vertex optimizer uses
+at most this many positive masses in total. Small perturbations
+for the rank proof are still permitted. Thus an optimized
+distribution on a few local zero sets and the universal sampler
+offer two different ways to choose the same kind of order.

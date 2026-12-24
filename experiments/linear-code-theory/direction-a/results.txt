@@ -1,0 +1,23 @@
+delta=0.110027864438 E=0.119865375401 kappa=0.288788095087
+Geometry before rank test. n d a t m log2(P_unif) P_tilt/P_unif
+256 30 31 4 23 -16.7086 0.91945886
+512 58 59 7 44 -43.1902 0.60873564
+1024 115 116 13 87 -101.2897 0.20823711
+2048 228 229 25 172 -220.4259 0.027779277
+4096 453 454 50 341 -461.5241 0.0010442113
+8192 904 905 100 679 -948.8806 1.3657423e-06
+explicit geometric identities: 252
+all [6,3] codes, s=1, q=1/2, tilt if 1<=a<=3, exact E[T]/E[T0]
+faster, same, slower 225 1110 60
+min/mean/max 88/91 0.9984975326635424 48/47
+pair law n=4 perfect matchings=3 subsets=6 density_max=1.7638889
+pair law n=6 perfect matchings=15 subsets=20 density_max=2.1710000
+pair law n=8 perfect matchings=105 subsets=70 density_max=2.6904979
+G=1.0682094569 G_mix=1.0341047285
+Exact middle m. n d a m argmax_t max_geom_ratio
+256 30 31 16 5 1.066917173
+512 58 59 30 8 1.068476691
+1024 115 116 58 13 1.059291920
+2048 228 229 115 27 1.068738706
+4096 453 454 227 51 1.065891510
+two planted words, matrices=4096 single=21/64 joint=21/128

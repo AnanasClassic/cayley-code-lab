@@ -1,0 +1,13 @@
+{
+  "cutoffs_per_method": 2241,
+  "events": {
+    "SUM": 29844,
+    "Sisyphus": 14938
+  },
+  "independent_hardware": false,
+  "rows_all_means_checked": 671,
+  "runs": {
+    "SUM": 2121,
+    "Sisyphus": 2121
+  }
+}

@@ -1,0 +1,78 @@
+\input{style}
+\renewcommand{\docname}{Two bases for hidden local codes}
+\renewcommand{\docsection}{Binary linear codes}
+\hypersetup{pdftitle={Two bases for hidden local codes and the cost of distance verification}}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\Exp}{\mathbb E}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\lgm}{\log_2}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\newcommand{\cl}{\operatorname{cl}}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace CODING THEORY}
+{\raggedright\fontsize{24pt}{27pt}\selectfont
+Two bases for hidden local codes\\and the cost of distance verification}
+{Adaptive column order, a sharp recovery threshold and exact certificates}
+
+\noindent\textbf{Abstract.}
+A binary code may have both local linear constraints and a set
+of global ones. Additional coordinates can couple all local codes.
+Given just the parity checks, we consider recovery of the local
+groups by inspecting short fundamental circuits of a generator.
+For connected groups of rank $p$, a separation condition on the
+global part suffices for deterministic recovery in two basis
+computations. The second order uses only the components seen in
+the first pass.
+
+For single-parity-check groups of length $N=p+1$ and a random
+global part, the best fixed orders need exactly
+$\floor{N/2}+1$ passes in a range of positive rates. Independent
+uniform orders have a logarithmic threshold, with a Poisson
+law in its transition window. We calculate the resulting
+exponent for an exact method that tabulates all boundary
+states. For two fixed orders it can be strictly larger than
+for the adaptive pair. We also obtain a sharp exponent
+over all explicit two-list covers based on the recovered
+equations. Here the advantage over two fixed orders can
+persist even when the table exponents coincide.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Order policy & Passes & Recovered & Hit minimum & Certified \\
+\midrule
+One permutation & 1 & 0 & 85 & 77\\
+Independent second & 2 & 27 & 121 & 115\\
+Reverse second & 2 & 149 & 128 & 123\\
+Second by component rank & 2 & 648 & 136 & 131\\
+Equally spaced rotations & 3 or 4 & 648 & 136 & 131\\
+\bottomrule
+\end{tabular}
+\caption{Recovery of all groups on 648 finite matrices.
+The last two columns concern a prescribed subset of 144
+matrices and a pruned dynamic program with common resource
+limits. A separate two-list procedure certified all 144
+distances. These columns count matrices.}
+\end{table}
+
+\paragraph{Scope.}
+The recovery threshold concerns the union of short fundamental
+circuits. An algorithm using other evidence to identify groups
+is outside that comparison. Full-table exponents measure the
+cost of one particular exact algorithm. The finite experiments
+also include a second family in which better recovery left
+the number of exact answers unchanged.
+
+\input{pass-model}
+\input{pass-orders}
+\input{pass-states}
+\input{pass-lists}
+\input{pass-cost}
+\input{pass-data}
+\end{document}

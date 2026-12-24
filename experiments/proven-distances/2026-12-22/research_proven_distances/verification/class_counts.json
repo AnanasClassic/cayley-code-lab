@@ -1,0 +1,34 @@
+{
+  "cells_by_status": {
+    "2..256 normal:count equal": 14810,
+    "2..256 normal:empty algebraically": 17072,
+    "252:count equal": 74,
+    "252:no row": 176,
+    "252:partial": 1,
+    "254:empty algebraically": 144,
+    "254:no row": 109,
+    "255:count equal": 109,
+    "255:no row": 50,
+    "255:partial": 95,
+    "257..263:count equal": 8,
+    "257..263:empty algebraically": 1256,
+    "257..263:no row": 539,
+    "257..263:partial": 10
+  },
+  "matches": 15156,
+  "meaning": "Not an independent proof of distinctness in the file; counting obstruction only.",
+  "orbits": {
+    "2..256 normal": 7855077,
+    "252": 204171873,
+    "254": 64573624,
+    "255": 2149134718,
+    "257..263": 59952
+  },
+  "rows": {
+    "2..256 normal": 7855077,
+    "252": 5220430,
+    "254": 0,
+    "255": 1943370,
+    "257..263": 155
+  }
+}

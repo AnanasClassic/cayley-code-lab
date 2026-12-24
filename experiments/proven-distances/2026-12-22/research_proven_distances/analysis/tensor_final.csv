@@ -1,0 +1,350 @@
+﻿row,id,panel,parent,n,k,L,U,multiple,contains_odd,grade,exact,all_d,hull,gram_rank,d_prior_to_transitivity,first_exclusion,detail,excluded,hull_square_rank,tensor_ruled_out,reason
+1,dup20077-base,15dec/cyclic,dup20077,255,54,24,72,2,0,B1,,30,28,26,,Gram rank or parity,,1,,1,Gram rank or parity
+5,dup20077-mix,15dec/cyclic,dup20077,255,54,24,72,2,0,B1,,30,28,26,,Gram rank or parity,,1,,1,Gram rank or parity
+6,dup20074-base,15dec/cyclic,dup20074,255,54,22,72,2,0,B1,,30,36,18,30,open,,0,254,1,hull square
+15,dup11644-base,15dec/cyclic,dup11644,195,64,14,30,2,0,B1,,6,,,,distance interval,,1,,1,distance interval
+16,dup20077-perm,15dec/cyclic,dup20077,255,54,24,72,2,0,B1,,30,28,26,,Gram rank or parity,,1,,1,Gram rank or parity
+18,dup23068-perm,15dec/cyclic,dup23068,255,56,26,68,2,0,B1,,18 30,32,24,30,open,,0,246,1,hull square
+19,dup15792-base,15dec/cyclic,dup15792,195,96,12,26,2,0,B1,,8,,,,distance interval,,1,,1,distance interval
+26,dup13673-mix,15dec/cyclic,dup13673,195,72,12,30,2,0,B1,,12,36,36,,Gram rank or parity,,1,,1,Gram rank or parity
+30,dup11660-mix,15dec/cyclic,dup11660,195,64,18,30,2,0,B1,,6,,,,distance interval,,1,,1,distance interval
+33,dup27729-perm,15dec/cyclic,dup27729,255,56,28,72,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+36,dup15780-mix,15dec/cyclic,dup15780,195,96,18,26,2,0,B1,,8,,,,distance interval,,1,,1,distance interval
+42,dup13673-perm,15dec/cyclic,dup13673,195,72,12,30,2,0,B1,,12,36,36,,Gram rank or parity,,1,,1,Gram rank or parity
+45,dup13673-base,15dec/cyclic,dup13673,195,72,12,30,2,0,B1,,12,36,36,,Gram rank or parity,,1,,1,Gram rank or parity
+48,dup13637-perm,15dec/cyclic,dup13637,195,72,14,26,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+49,dup13669-perm,15dec/cyclic,dup13669,195,72,14,30,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+51,dup13669-base,15dec/cyclic,dup13669,195,72,14,30,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+54,dup15792-mix,15dec/cyclic,dup15792,195,96,12,26,2,0,B1,,8,,,,distance interval,,1,,1,distance interval
+59,dup27702-perm,15dec/cyclic,dup27702,255,56,30,70,2,0,B1,,18 30,48,8,,Gram rank or parity,,1,,1,Gram rank or parity
+70,dup27716-mix,15dec/cyclic,dup27716,255,56,36,72,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+78,dup22956-perm,15dec/cyclic,dup22956,255,56,40,68,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+79,dup15792-perm,15dec/cyclic,dup15792,195,96,12,26,2,0,B1,,8,,,,distance interval,,1,,1,distance interval
+80,dup27702-base,15dec/cyclic,dup27702,255,56,30,70,2,0,B1,,18 30,48,8,,Gram rank or parity,,1,,1,Gram rank or parity
+89,dup23068-mix,15dec/cyclic,dup23068,255,56,26,68,2,0,B1,,18 30,32,24,30,open,,0,246,1,hull square
+91,dup15780-base,15dec/cyclic,dup15780,195,96,18,26,2,0,B1,,8,,,,distance interval,,1,,1,distance interval
+94,dup27691-mix,15dec/cyclic,dup27691,255,56,26,70,2,0,B1,,18 30,48,8,,Gram rank or parity,,1,,1,Gram rank or parity
+97,dup27702-mix,15dec/cyclic,dup27702,255,56,30,70,2,0,B1,,18 30,48,8,,Gram rank or parity,,1,,1,Gram rank or parity
+98,dup27729-base,15dec/cyclic,dup27729,255,56,28,72,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+102,dup11660-perm,15dec/cyclic,dup11660,195,64,18,30,2,0,B1,,6,,,,distance interval,,1,,1,distance interval
+103,dup13639-base,15dec/cyclic,dup13639,195,72,14,26,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+105,dup23068-base,15dec/cyclic,dup23068,255,56,26,68,2,0,B1,,18 30,32,24,30,open,,0,246,1,hull square
+108,dup11660-base,15dec/cyclic,dup11660,195,64,18,30,2,0,B1,,6,,,,distance interval,,1,,1,distance interval
+110,dup27691-base,15dec/cyclic,dup27691,255,56,26,70,2,0,B1,,18 30,48,8,,Gram rank or parity,,1,,1,Gram rank or parity
+115,dup27729-mix,15dec/cyclic,dup27729,255,56,28,72,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+116,dup13669-mix,15dec/cyclic,dup13669,195,72,14,30,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+122,dup13639-mix,15dec/cyclic,dup13639,195,72,14,26,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+123,dup13639-perm,15dec/cyclic,dup13639,195,72,14,26,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+127,dup20074-perm,15dec/cyclic,dup20074,255,54,22,72,2,0,B1,,30,36,18,30,open,,0,254,1,hull square
+128,dup15780-perm,15dec/cyclic,dup15780,195,96,18,26,2,0,B1,,8,,,,distance interval,,1,,1,distance interval
+130,dup13637-mix,15dec/cyclic,dup13637,195,72,14,26,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+131,dup22956-mix,15dec/cyclic,dup22956,255,56,40,68,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+136,dup20074-mix,15dec/cyclic,dup20074,255,54,22,72,2,0,B1,,30,36,18,30,open,,0,254,1,hull square
+140,dup27716-base,15dec/cyclic,dup27716,255,56,36,72,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+142,dup27716-perm,15dec/cyclic,dup27716,255,56,36,72,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+143,dup22956-base,15dec/cyclic,dup22956,255,56,40,68,4,0,B1,,18 30,,,,distance interval,,1,,1,distance interval
+146,dup13637-base,15dec/cyclic,dup13637,195,72,14,26,2,0,B1,,12,,,,distance interval,,1,,1,distance interval
+154,dup11644-mix,15dec/cyclic,dup11644,195,64,14,30,2,0,B1,,6,,,,distance interval,,1,,1,distance interval
+158,dup27691-perm,15dec/cyclic,dup27691,255,56,26,70,2,0,B1,,18 30,48,8,,Gram rank or parity,,1,,1,Gram rank or parity
+159,dup11644-perm,15dec/cyclic,dup11644,195,64,14,30,2,0,B1,,6,,,,distance interval,,1,,1,distance interval
+163,dup37256-base,15dec/high,dup37256,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+165,dup37254-base,15dec/high,dup37254,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+168,dup37250-base,15dec/high,dup37250,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+176,dup37252-base,15dec/high,dup37252,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+183,dup37269-base,15dec/high,dup37269,255,154,28,28,2,0,A2,28,4,,,,distance interval,,1,,1,distance interval
+184,dup37270-base,15dec/high,dup37270,255,154,28,28,2,0,A2,28,4,,,,distance interval,,1,,1,distance interval
+189,dup37255-base,15dec/high,dup37255,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+192,dup37272-base,15dec/high,dup37272,255,154,28,28,2,0,A2,28,4,,,,distance interval,,1,,1,distance interval
+193,dup37260-base,15dec/high,dup37260,255,144,10,32,2,0,B1,,6 8,,,,distance interval,,1,,1,distance interval
+194,dup37253-base,15dec/high,dup37253,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+196,dup37235-base,15dec/high,dup37235,255,99,47,47,1,1,A2,47,10 15,,,,distance interval,,1,,1,distance interval
+200,dup37258-base,15dec/high,dup37258,255,140,24,32,2,0,B1,,4,,,,distance interval,,1,,1,distance interval
+203,dup37271-base,15dec/high,dup37271,255,154,28,28,2,0,A2,28,4,,,,distance interval,,1,,1,distance interval
+205,dup37273-base,15dec/high,dup37273,255,154,28,28,2,0,A2,28,4,,,,distance interval,,1,,1,distance interval
+207,dup37251-base,15dec/high,dup37251,255,138,32,32,2,0,A2,32,4,,,,distance interval,,1,,1,distance interval
+212,q2-276-1-base,15dec/fresh,q2-276-1,552,276,4,82,2,0,C1,,4 8,4,272,,Gram rank or parity,,1,,1,Gram rank or parity
+219,q2-280-1-base,15dec/fresh,q2-280-1,560,280,4,84,2,0,C1,,4 6 8 12,8,272,,Gram rank or parity,,1,,1,Gram rank or parity
+220,q2-280-0-base,15dec/fresh,q2-280-0,560,280,4,82,2,0,C1,,4 6 8 12,4,276,,Gram rank or parity,,1,,1,Gram rank or parity
+221,q2-288-0-base,15dec/fresh,q2-288-0,576,288,3,87,1,1,C1,,4 8,2,286,,Gram rank or parity,,1,,1,Gram rank or parity
+224,q7-84-1-base,15dec/fresh,q7-84-1,588,252,3,84,1,1,C1,,4 6 8 9 10 12 16,2,250,,Gram rank or parity,,1,,1,Gram rank or parity
+225,q7-80-0-base,15dec/fresh,q7-80-0,560,240,3,100,1,1,C1,,4 6 8 12 16,2,238,,Gram rank or parity,,1,,1,Gram rank or parity
+226,q2-276-3-base,15dec/fresh,q2-276-3,552,276,3,81,1,1,C1,,4 8,,,,parity,,1,,1,parity
+233,q2-276-0-base,15dec/fresh,q2-276-0,552,276,3,82,1,1,C1,,4 8,,,,parity,,1,,1,parity
+236,q2-280-2-base,15dec/fresh,q2-280-2,560,280,3,85,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+237,q7-80-3-base,15dec/fresh,q7-80-3,560,240,3,100,1,1,C1,,4 6 8 12 16,0,240,,Gram rank or parity,,1,,1,Gram rank or parity
+238,q2-288-2-base,15dec/fresh,q2-288-2,576,288,3,87,1,1,C1,,4 8,12,276,,Gram rank or parity,,1,,1,Gram rank or parity
+239,q7-84-2-base,15dec/fresh,q7-84-2,588,252,3,84,1,1,C1,,4 6 8 9 10 12 16,2,250,,Gram rank or parity,,1,,1,Gram rank or parity
+241,q2-276-2-base,15dec/fresh,q2-276-2,552,276,3,84,1,1,C1,,4 8,,,,parity,,1,,1,parity
+243,q7-80-1-base,15dec/fresh,q7-80-1,560,240,4,100,2,0,C1,,4 6 8 12 16,2,238,,Gram rank or parity,,1,,1,Gram rank or parity
+244,q2-288-1-base,15dec/fresh,q2-288-1,576,288,4,88,2,0,C1,,4 8,16,272,,Gram rank or parity,,1,,1,Gram rank or parity
+245,q2-280-3-base,15dec/fresh,q2-280-3,560,280,3,85,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+246,q2-288-3-base,15dec/fresh,q2-288-3,576,288,3,87,1,1,C1,,4 8,0,288,,Gram rank or parity,,1,,1,Gram rank or parity
+250,q7-80-2-base,15dec/fresh,q7-80-2,560,240,3,60,1,1,C1,,4 6 8 12 16,6,234,,Gram rank or parity,,1,,1,Gram rank or parity
+254,q7-84-3-base,15dec/fresh,q7-84-3,588,252,3,106,1,1,C1,,4 6 8 9 10 12 16,0,252,,Gram rank or parity,,1,,1,Gram rank or parity
+255,q7-84-0-base,15dec/fresh,q7-84-0,588,252,4,108,2,0,C1,,4 6 8 9 10 12 16,6,246,,Gram rank or parity,,1,,1,Gram rank or parity
+256,regular-1024-256-0,15dec/regular,regular-1024-256-0,1024,256,4,190,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+257,regular-848-212-6,15dec/regular,regular-848-212-6,848,212,4,148,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+258,regular-808-202-0,15dec/regular,regular-808-202-0,808,202,4,128,2,0,C1,,4,4,198,,Gram rank or parity,,1,,1,Gram rank or parity
+259,regular-976-244-4,15dec/regular,regular-976-244-4,976,244,4,168,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+260,regular-808-202-7,15dec/regular,regular-808-202-7,808,202,4,118,2,0,C1,,4,4,198,,Gram rank or parity,,1,,1,Gram rank or parity
+261,regular-928-232-0,15dec/regular,regular-928-232-0,928,232,4,170,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+262,regular-848-212-4,15dec/regular,regular-848-212-4,848,212,4,136,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+263,regular-976-244-2,15dec/regular,regular-976-244-2,976,244,4,180,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+264,regular-608-152-6,15dec/regular,regular-608-152-6,608,152,4,82,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+265,regular-768-192-1,15dec/regular,regular-768-192-1,768,192,4,116,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+266,regular-608-152-0,15dec/regular,regular-608-152-0,608,152,4,76,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+267,regular-1024-256-2,15dec/regular,regular-1024-256-2,1024,256,4,196,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+268,regular-976-244-3,15dec/regular,regular-976-244-3,976,244,4,180,2,0,C1,,4,4,240,,Gram rank or parity,,1,,1,Gram rank or parity
+269,regular-848-212-8,15dec/regular,regular-848-212-8,848,212,4,140,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+270,regular-928-232-2,15dec/regular,regular-928-232-2,928,232,4,154,2,0,C1,,4,4,228,,Gram rank or parity,,1,,1,Gram rank or parity
+271,regular-808-202-9,15dec/regular,regular-808-202-9,808,202,4,132,2,0,C1,,4,2,200,,Gram rank or parity,,1,,1,Gram rank or parity
+272,regular-928-232-5,15dec/regular,regular-928-232-5,928,232,4,158,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+273,regular-888-222-3,15dec/regular,regular-888-222-3,888,222,4,146,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+274,regular-848-212-7,15dec/regular,regular-848-212-7,848,212,4,150,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+275,regular-768-192-0,15dec/regular,regular-768-192-0,768,192,4,112,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+276,regular-976-244-0,15dec/regular,regular-976-244-0,976,244,4,182,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+277,regular-808-202-4,15dec/regular,regular-808-202-4,808,202,4,126,2,0,C1,,4,4,198,,Gram rank or parity,,1,,1,Gram rank or parity
+278,regular-608-152-8,15dec/regular,regular-608-152-8,608,152,4,78,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+279,regular-888-222-4,15dec/regular,regular-888-222-4,888,222,4,158,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+280,regular-1024-256-1,15dec/regular,regular-1024-256-1,1024,256,4,188,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+281,regular-768-192-7,15dec/regular,regular-768-192-7,768,192,4,120,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+282,regular-928-232-8,15dec/regular,regular-928-232-8,928,232,4,160,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+283,regular-848-212-3,15dec/regular,regular-848-212-3,848,212,4,144,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+284,regular-1024-256-7,15dec/regular,regular-1024-256-7,1024,256,4,194,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+285,regular-608-152-3,15dec/regular,regular-608-152-3,608,152,4,78,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+286,regular-848-212-9,15dec/regular,regular-848-212-9,848,212,4,146,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+287,regular-768-192-9,15dec/regular,regular-768-192-9,768,192,4,118,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+288,regular-888-222-0,15dec/regular,regular-888-222-0,888,222,4,146,2,0,C1,,4 6 8,4,218,,Gram rank or parity,,1,,1,Gram rank or parity
+289,regular-808-202-3,15dec/regular,regular-808-202-3,808,202,4,116,2,0,C1,,4,2,200,,Gram rank or parity,,1,,1,Gram rank or parity
+290,regular-976-244-9,15dec/regular,regular-976-244-9,976,244,4,188,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+291,regular-888-222-7,15dec/regular,regular-888-222-7,888,222,4,138,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+292,regular-888-222-9,15dec/regular,regular-888-222-9,888,222,4,144,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+293,regular-1024-256-4,15dec/regular,regular-1024-256-4,1024,256,4,182,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+294,regular-768-192-3,15dec/regular,regular-768-192-3,768,192,4,116,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+295,regular-928-232-9,15dec/regular,regular-928-232-9,928,232,4,162,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+296,regular-848-212-5,15dec/regular,regular-848-212-5,848,212,4,146,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+297,regular-808-202-5,15dec/regular,regular-808-202-5,808,202,4,120,2,0,C1,,4,4,198,,Gram rank or parity,,1,,1,Gram rank or parity
+298,regular-976-244-8,15dec/regular,regular-976-244-8,976,244,4,176,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+299,regular-608-152-2,15dec/regular,regular-608-152-2,608,152,4,78,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+300,regular-768-192-4,15dec/regular,regular-768-192-4,768,192,4,120,2,0,C1,,4 6 8 12 16,4,188,,Gram rank or parity,,1,,1,Gram rank or parity
+301,regular-888-222-1,15dec/regular,regular-888-222-1,888,222,4,158,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+302,regular-888-222-8,15dec/regular,regular-888-222-8,888,222,4,150,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+303,regular-808-202-2,15dec/regular,regular-808-202-2,808,202,4,136,2,0,C1,,4,2,200,,Gram rank or parity,,1,,1,Gram rank or parity
+304,regular-808-202-6,15dec/regular,regular-808-202-6,808,202,4,128,2,0,C1,,4,2,200,,Gram rank or parity,,1,,1,Gram rank or parity
+305,regular-608-152-1,15dec/regular,regular-608-152-1,608,152,4,80,2,0,C1,,4,4,148,,Gram rank or parity,,1,,1,Gram rank or parity
+306,regular-768-192-6,15dec/regular,regular-768-192-6,768,192,4,104,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+307,regular-1024-256-9,15dec/regular,regular-1024-256-9,1024,256,4,190,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+308,regular-768-192-2,15dec/regular,regular-768-192-2,768,192,4,122,2,0,C1,,4 6 8 12 16,4,188,,Gram rank or parity,,1,,1,Gram rank or parity
+309,regular-608-152-7,15dec/regular,regular-608-152-7,608,152,4,76,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+310,regular-768-192-8,15dec/regular,regular-768-192-8,768,192,4,120,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+311,regular-1024-256-6,15dec/regular,regular-1024-256-6,1024,256,4,184,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+312,regular-608-152-4,15dec/regular,regular-608-152-4,608,152,4,68,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+313,regular-848-212-1,15dec/regular,regular-848-212-1,848,212,4,138,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+314,regular-848-212-0,15dec/regular,regular-848-212-0,848,212,4,146,2,0,C1,,4,2,210,,Gram rank or parity,,1,,1,Gram rank or parity
+315,regular-888-222-6,15dec/regular,regular-888-222-6,888,222,4,154,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+316,regular-928-232-1,15dec/regular,regular-928-232-1,928,232,4,166,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+317,regular-928-232-3,15dec/regular,regular-928-232-3,928,232,4,164,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+318,regular-808-202-8,15dec/regular,regular-808-202-8,808,202,4,126,2,0,C1,,4,2,200,,Gram rank or parity,,1,,1,Gram rank or parity
+319,regular-608-152-5,15dec/regular,regular-608-152-5,608,152,4,74,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+320,regular-976-244-6,15dec/regular,regular-976-244-6,976,244,4,182,2,0,C1,,4,4,240,,Gram rank or parity,,1,,1,Gram rank or parity
+321,regular-976-244-5,15dec/regular,regular-976-244-5,976,244,4,176,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+322,regular-768-192-5,15dec/regular,regular-768-192-5,768,192,4,108,2,0,C1,,4 6 8 12 16,2,190,,Gram rank or parity,,1,,1,Gram rank or parity
+323,regular-928-232-7,15dec/regular,regular-928-232-7,928,232,4,166,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+324,regular-808-202-1,15dec/regular,regular-808-202-1,808,202,4,134,2,0,C1,,4,2,200,,Gram rank or parity,,1,,1,Gram rank or parity
+325,regular-928-232-4,15dec/regular,regular-928-232-4,928,232,4,166,2,0,C1,,4,2,230,,Gram rank or parity,,1,,1,Gram rank or parity
+326,regular-1024-256-5,15dec/regular,regular-1024-256-5,1024,256,4,190,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+327,regular-848-212-2,15dec/regular,regular-848-212-2,848,212,4,138,2,0,C1,,4,4,208,,Gram rank or parity,,1,,1,Gram rank or parity
+328,regular-976-244-7,15dec/regular,regular-976-244-7,976,244,4,184,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+329,regular-1024-256-3,15dec/regular,regular-1024-256-3,1024,256,4,196,2,0,C1,,4,2,254,,Gram rank or parity,,1,,1,Gram rank or parity
+330,regular-1024-256-8,15dec/regular,regular-1024-256-8,1024,256,4,190,2,0,C1,,4,4,252,,Gram rank or parity,,1,,1,Gram rank or parity
+331,regular-888-222-2,15dec/regular,regular-888-222-2,888,222,4,150,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+332,regular-976-244-1,15dec/regular,regular-976-244-1,976,244,4,170,2,0,C1,,4,2,242,,Gram rank or parity,,1,,1,Gram rank or parity
+333,regular-928-232-6,15dec/regular,regular-928-232-6,928,232,4,148,2,0,C1,,4,4,228,,Gram rank or parity,,1,,1,Gram rank or parity
+334,regular-888-222-5,15dec/regular,regular-888-222-5,888,222,4,156,2,0,C1,,4 6 8,2,220,,Gram rank or parity,,1,,1,Gram rank or parity
+335,regular-608-152-9,15dec/regular,regular-608-152-9,608,152,4,70,2,0,C1,,4,2,150,,Gram rank or parity,,1,,1,Gram rank or parity
+337,common480601-mix,15dec/replay,common480601,560,240,3,80,1,1,C1,,4 6 8 12 16,4,236,,Gram rank or parity,,1,,1,Gram rank or parity
+344,common480601-perm,15dec/replay,common480601,560,240,3,80,1,1,C1,,4 6 8 12 16,4,236,,Gram rank or parity,,1,,1,Gram rank or parity
+347,common480600-perm,15dec/replay,common480600,468,312,3,32,1,1,C1,,4 8,,,,parity,,1,,1,parity
+349,common480600-mix,15dec/replay,common480600,468,312,3,32,1,1,C1,,4 8,,,,parity,,1,,1,parity
+351,common480501-perm,15dec/replay,common480501,560,280,3,40,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+352,common480501-mix,15dec/replay,common480501,560,280,3,40,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+353,common480601-base,15dec/replay,common480601,560,240,3,80,1,1,C1,,4 6 8 12 16,4,236,,Gram rank or parity,,1,,1,Gram rank or parity
+357,common480501-base,15dec/replay,common480501,560,280,3,40,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+359,common480600-base,15dec/replay,common480600,468,312,3,32,1,1,C1,,4 8,,,,parity,,1,,1,parity
+361,common482002,v1/common48,common482002,420,140,5,5,1,1,A2,5,4 6 8 10 12 14 16 18 20 24,,,,distance interval,,1,,1,distance interval
+365,common482303,v1/common48,common482303,280,86,4,14,2,0,C1,,4 6 8 16,6,80,,Gram rank or parity,,1,,1,Gram rank or parity
+377,common482901,v1/common48,common482901,504,151,3,70,1,1,C1,,6 9 12,79,72,,Gram rank or parity,,1,,1,Gram rank or parity
+383,common482700,v1/common48,common482700,340,136,3,49,1,1,C1,,4 8 12,,,,parity,,1,,1,parity
+385,common481100,v1/common48,common481100,460,198,3,32,1,1,C1,,8,,,,parity,,1,,1,parity
+386,common482102,v1/common48,common482102,460,185,3,71,1,1,C1,,4,,,,parity,,1,,1,parity
+388,common481801,v1/common48,common481801,512,372,3,31,1,1,C1,,4,,,,parity,,1,,1,parity
+394,common482601,v1/common48,common482601,688,312,3,75,1,1,C1,,4,,,,parity,,1,,1,parity
+397,common482300,v1/common48,common482300,576,218,4,14,2,0,C1,,4 8,8,210,,Gram rank or parity,,1,,1,Gram rank or parity
+398,common484302,v1/common48,common484302,440,159,4,42,2,0,C1,,4 8,95,64,,Gram rank or parity,,1,,1,Gram rank or parity
+401,common481303,v1/common48,common481303,504,219,4,44,2,0,C1,,4 6 8,1,218,,Gram rank or parity,,1,,1,Gram rank or parity
+402,common482302,v1/common48,common482302,564,190,4,22,2,0,C1,,4 8,6,184,,Gram rank or parity,,1,,1,Gram rank or parity
+404,common483902,v1/common48,common483902,480,151,3,50,1,1,C1,,4 6 8 12 16,,,,parity,,1,,1,parity
+405,common484002,v1/common48,common484002,540,189,3,50,1,1,C1,,4 6 8 10 12 16 20,,,,parity,,1,,1,parity
+410,common480703,v1/common48,common480703,504,255,4,34,2,0,C1,,4 6 8 10 12 16,3,252,,Gram rank or parity,,1,,1,Gram rank or parity
+411,common480501,v1/common48,common480501,560,280,3,40,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+415,common483402,v1/common48,common483402,294,154,4,28,2,0,C1,,4,2,152,,Gram rank or parity,,1,,1,Gram rank or parity
+417,common480801,v1/common48,common480801,432,242,3,10,1,1,C1,,4 8,,,,parity,,1,,1,parity
+420,common483201,v1/common48,common483201,500,210,4,62,2,0,C1,,4,0,210,,Gram rank or parity,,1,,1,Gram rank or parity
+425,common482301,v1/common48,common482301,360,122,4,4,2,0,A2,4,4 8 12 16 20,8,114,,Gram rank or parity,,1,,1,Gram rank or parity
+426,common480800,v1/common48,common480800,464,200,3,25,1,1,C1,,4,,,,parity,,1,,1,parity
+434,common483503,v1/common48,common483503,644,132,3,143,1,1,C1,,16 24 32,,,,parity,,1,,1,parity
+436,common484101,v1/common48,common484101,924,148,3,125,1,1,C1,,12 16 18 24,82,66,,Gram rank or parity,,1,,1,Gram rank or parity
+437,common482001,v1/common48,common482001,414,138,3,7,1,1,C1,,4 8,,,,parity,,1,,1,parity
+438,common480601,v1/common48,common480601,560,240,3,80,1,1,C1,,4 6 8 12 16,4,236,,Gram rank or parity,,1,,1,Gram rank or parity
+442,common483100,v1/common48,common483100,456,153,4,4,2,0,A2,4,4 8,1,152,,Gram rank or parity,,1,,1,Gram rank or parity
+444,common484003,v1/common48,common484003,612,122,3,121,1,1,C1,,6 8 9 12 16 24,2,120,,Gram rank or parity,,1,,1,Gram rank or parity
+449,common482602,v1/common48,common482602,688,301,3,54,1,1,C1,,4,,,,parity,,1,,1,parity
+455,common481601,v1/common48,common481601,616,333,3,83,1,1,C1,,4 8,,,,parity,,1,,1,parity
+459,common480901,v1/common48,common480901,462,264,47,50,1,1,C1,,4 8,,,,distance interval,,1,,1,distance interval
+467,common481400,v1/common48,common481400,360,225,6,6,2,0,A2,6,4 8,,,,distance interval,,1,,1,distance interval
+469,common483400,v1/common48,common483400,294,105,4,48,2,0,C1,,4 8 12 16,1,104,,Gram rank or parity,,1,,1,Gram rank or parity
+476,common482900,v1/common48,common482900,630,238,3,56,1,1,C1,,4 6 8 9 10 12 14 15 16 20,148,90,,Gram rank or parity,,1,,1,Gram rank or parity
+477,common483900,v1/common48,common483900,490,105,3,89,1,1,C1,,8 16,,,,parity,,1,,1,parity
+479,common484103,v1/common48,common484103,924,95,3,200,1,1,C1,,28,,,,parity,,1,,1,parity
+480,common483101,v1/common48,common483101,768,385,4,4,2,0,A2,4,4 8,1,384,,Gram rank or parity,,1,,1,Gram rank or parity
+487,common482003,v1/common48,common482003,372,124,3,7,1,1,C1,,4 8 12,,,,parity,,1,,1,parity
+493,common483903,v1/common48,common483903,680,122,3,143,1,1,C1,,8 20,,,,parity,,1,,1,parity
+495,common480600,v1/common48,common480600,468,312,3,32,1,1,C1,,4 8,,,,parity,,1,,1,parity
+499,common483800,v1/common48,common483800,500,129,3,79,1,1,C1,,4,,,,parity,,1,,1,parity
+501,common483601,v1/common48,common483601,792,222,4,112,2,0,C1,,4 6 8 12 16,222,0,4 6 8 12 16,open,,0,693,1,hull square
+503,common481700,v1/common48,common481700,440,105,3,109,1,1,C1,,8 16,,,,parity,,1,,1,parity
+506,common481300,v1/common48,common481300,440,224,4,38,2,0,C1,,4,4,220,,Gram rank or parity,,1,,1,Gram rank or parity
+507,common483200,v1/common48,common483200,320,103,4,52,2,0,C1,,4 8,1,102,,Gram rank or parity,,1,,1,Gram rank or parity
+516,common482100,v1/common48,common482100,531,236,4,64,2,0,C1,,4,0,236,4,projection,"[(0, 228), (0, 234)]",1,,1,projection
+517,common483700,v1/common48,common483700,522,112,3,89,1,1,C1,,12,,,,parity,,1,,1,parity
+522,common483202,v1/common48,common483202,324,153,4,30,2,0,C1,,4,1,152,,Gram rank or parity,,1,,1,Gram rank or parity
+529,common483602,v1/common48,common483602,552,174,4,60,2,0,C1,,4 8,174,0,4 8,open,,0,483,1,hull square
+532,common481901,v1/common48,common481901,576,324,3,71,1,1,C1,,4 8,2,322,,Gram rank or parity,,1,,1,Gram rank or parity
+534,common480103,v1/common48,common480103,578,208,3,122,1,1,C1,,12,,,,parity,,1,,1,parity
+537,common484600,v1/common48,common484600,688,126,3,71,1,1,C1,,16,,,,parity,,1,,1,parity
+539,common484601,v1/common48,common484601,924,220,3,63,1,1,C1,,6 8 10 12 16 18 20 24 32 48,4,216,,Gram rank or parity,,1,,1,Gram rank or parity
+542,common481302,v1/common48,common481302,360,184,4,30,2,0,C1,,4 6 8,2,182,,Gram rank or parity,,1,,1,Gram rank or parity
+543,common483600,v1/common48,common483600,496,107,4,92,2,0,C1,,8 12 16 20 24,107,0,8 12 16 20 24,open,,0,434,1,hull square
+546,common481502,v1/common48,common481502,492,248,4,24,2,0,C1,,4,4,244,,Gram rank or parity,,1,,1,Gram rank or parity
+547,common480301,v1/common48,common480301,568,318,4,70,2,0,C1,,4,0,318,,Gram rank or parity,,1,,1,Gram rank or parity
+551,common481402,v1/common48,common481402,336,145,3,32,1,1,C1,,4 6 8 12,,,,parity,,1,,1,parity
+552,area26-1200-400-00,area26,area26-1200-400-00,1200,400,3,304,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,399,,Gram rank or parity,,1,,1,Gram rank or parity
+553,area26-1200-400-00,area26,area26-1200-400-00,1200,400,3,304,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,399,,Gram rank or parity,,1,,1,Gram rank or parity
+554,area26-1200-400-01,area26,area26-1200-400-01,1200,400,3,302,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,399,,Gram rank or parity,,1,,1,Gram rank or parity
+555,area26-1200-400-01,area26,area26-1200-400-01,1200,400,3,302,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,399,,Gram rank or parity,,1,,1,Gram rank or parity
+556,area26-1200-400-02,area26,area26-1200-400-02,1200,400,3,308,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,2,398,,Gram rank or parity,,1,,1,Gram rank or parity
+557,area26-1200-400-02,area26,area26-1200-400-02,1200,400,3,308,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,2,398,,Gram rank or parity,,1,,1,Gram rank or parity
+558,area26-1200-480-00,area26,area26-1200-480-00,1200,480,3,266,1,1,C1,,4 6 8 10 12 14 16 20 24,2,478,,Gram rank or parity,,1,,1,Gram rank or parity
+559,area26-1200-480-00,area26,area26-1200-480-00,1200,480,3,266,1,1,C1,,4 6 8 10 12 14 16 20 24,2,478,,Gram rank or parity,,1,,1,Gram rank or parity
+560,area26-1200-480-01,area26,area26-1200-480-01,1200,480,3,271,1,1,C1,,4 6 8 10 12 14 16 20 24,1,479,,Gram rank or parity,,1,,1,Gram rank or parity
+561,area26-1200-480-01,area26,area26-1200-480-01,1200,480,3,271,1,1,C1,,4 6 8 10 12 14 16 20 24,1,479,,Gram rank or parity,,1,,1,Gram rank or parity
+562,area26-1200-480-02,area26,area26-1200-480-02,1200,480,3,267,1,1,C1,,4 6 8 10 12 14 16 20 24,2,478,,Gram rank or parity,,1,,1,Gram rank or parity
+563,area26-1200-480-02,area26,area26-1200-480-02,1200,480,3,267,1,1,C1,,4 6 8 10 12 14 16 20 24,2,478,,Gram rank or parity,,1,,1,Gram rank or parity
+564,area26-1200-600-00,area26,area26-1200-600-00,1200,600,3,218,1,1,C1,,4 6 8 10 12 14 16,0,600,,Gram rank or parity,,1,,1,Gram rank or parity
+565,area26-1200-600-00,area26,area26-1200-600-00,1200,600,3,218,1,1,C1,,4 6 8 10 12 14 16,0,600,,Gram rank or parity,,1,,1,Gram rank or parity
+566,area26-1200-600-01,area26,area26-1200-600-01,1200,600,3,218,1,1,C1,,4 6 8 10 12 14 16,1,599,,Gram rank or parity,,1,,1,Gram rank or parity
+567,area26-1200-600-01,area26,area26-1200-600-01,1200,600,3,218,1,1,C1,,4 6 8 10 12 14 16,1,599,,Gram rank or parity,,1,,1,Gram rank or parity
+568,area26-1200-600-02,area26,area26-1200-600-02,1200,600,3,217,1,1,C1,,4 6 8 10 12 14 16,2,598,,Gram rank or parity,,1,,1,Gram rank or parity
+569,area26-1200-600-02,area26,area26-1200-600-02,1200,600,3,217,1,1,C1,,4 6 8 10 12 14 16,2,598,,Gram rank or parity,,1,,1,Gram rank or parity
+570,area26-1200-720-00,area26,area26-1200-720-00,1200,720,3,163,1,1,C1,,4 6 8 10 12 14 16,1,719,,Gram rank or parity,,1,,1,Gram rank or parity
+571,area26-1200-720-00,area26,area26-1200-720-00,1200,720,3,163,1,1,C1,,4 6 8 10 12 14 16,1,719,,Gram rank or parity,,1,,1,Gram rank or parity
+572,area26-1200-720-01,area26,area26-1200-720-01,1200,720,3,164,1,1,C1,,4 6 8 10 12 14 16,1,719,,Gram rank or parity,,1,,1,Gram rank or parity
+573,area26-1200-720-01,area26,area26-1200-720-01,1200,720,3,164,1,1,C1,,4 6 8 10 12 14 16,1,719,,Gram rank or parity,,1,,1,Gram rank or parity
+574,area26-1200-720-02,area26,area26-1200-720-02,1200,720,3,165,1,1,C1,,4 6 8 10 12 14 16,1,719,,Gram rank or parity,,1,,1,Gram rank or parity
+575,area26-1200-720-02,area26,area26-1200-720-02,1200,720,3,165,1,1,C1,,4 6 8 10 12 14 16,1,719,,Gram rank or parity,,1,,1,Gram rank or parity
+576,area26-1200-800-00,area26,area26-1200-800-00,1200,800,3,133,1,1,C1,,4 6 8,1,799,,Gram rank or parity,,1,,1,Gram rank or parity
+577,area26-1200-800-00,area26,area26-1200-800-00,1200,800,3,133,1,1,C1,,4 6 8,1,799,,Gram rank or parity,,1,,1,Gram rank or parity
+578,area26-1200-800-01,area26,area26-1200-800-01,1200,800,3,132,1,1,C1,,4 6 8,2,798,,Gram rank or parity,,1,,1,Gram rank or parity
+579,area26-1200-800-01,area26,area26-1200-800-01,1200,800,3,132,1,1,C1,,4 6 8,2,798,,Gram rank or parity,,1,,1,Gram rank or parity
+580,area26-1200-800-02,area26,area26-1200-800-02,1200,800,3,127,1,1,C1,,4 6 8,0,800,,Gram rank or parity,,1,,1,Gram rank or parity
+581,area26-1200-800-02,area26,area26-1200-800-02,1200,800,3,127,1,1,C1,,4 6 8,0,800,,Gram rank or parity,,1,,1,Gram rank or parity
+582,area26-2400-1200-00,area26,area26-2400-1200-00,2400,1200,3,469,1,1,C1,,4 6 8 10 12 14 16 20 24,1,1199,,Gram rank or parity,,1,,1,Gram rank or parity
+583,area26-2400-1200-00,area26,area26-2400-1200-00,2400,1200,3,469,1,1,C1,,4 6 8 10 12 14 16 20 24,1,1199,,Gram rank or parity,,1,,1,Gram rank or parity
+584,area26-2400-1200-01,area26,area26-2400-1200-01,2400,1200,3,469,1,1,C1,,4 6 8 10 12 14 16 20 24,1,1199,,Gram rank or parity,,1,,1,Gram rank or parity
+585,area26-2400-1200-01,area26,area26-2400-1200-01,2400,1200,3,469,1,1,C1,,4 6 8 10 12 14 16 20 24,1,1199,,Gram rank or parity,,1,,1,Gram rank or parity
+586,area26-2400-1200-02,area26,area26-2400-1200-02,2400,1200,3,469,1,1,C1,,4 6 8 10 12 14 16 20 24,1,1199,,Gram rank or parity,,1,,1,Gram rank or parity
+587,area26-2400-1200-02,area26,area26-2400-1200-02,2400,1200,3,469,1,1,C1,,4 6 8 10 12 14 16 20 24,1,1199,,Gram rank or parity,,1,,1,Gram rank or parity
+588,area26-2400-1440-00,area26,area26-2400-1440-00,2400,1440,3,368,1,1,C1,,4 6 8 10 12 14 16,1,1439,,Gram rank or parity,,1,,1,Gram rank or parity
+589,area26-2400-1440-00,area26,area26-2400-1440-00,2400,1440,3,368,1,1,C1,,4 6 8 10 12 14 16,1,1439,,Gram rank or parity,,1,,1,Gram rank or parity
+590,area26-2400-1440-01,area26,area26-2400-1440-01,2400,1440,3,368,1,1,C1,,4 6 8 10 12 14 16,0,1440,,Gram rank or parity,,1,,1,Gram rank or parity
+591,area26-2400-1440-01,area26,area26-2400-1440-01,2400,1440,3,368,1,1,C1,,4 6 8 10 12 14 16,0,1440,,Gram rank or parity,,1,,1,Gram rank or parity
+592,area26-2400-1440-02,area26,area26-2400-1440-02,2400,1440,3,371,1,1,C1,,4 6 8 10 12 14 16,0,1440,,Gram rank or parity,,1,,1,Gram rank or parity
+593,area26-2400-1440-02,area26,area26-2400-1440-02,2400,1440,3,371,1,1,C1,,4 6 8 10 12 14 16,0,1440,,Gram rank or parity,,1,,1,Gram rank or parity
+594,area26-2400-1600-00,area26,area26-2400-1600-00,2400,1600,3,298,1,1,C1,,4 6 8,2,1598,,Gram rank or parity,,1,,1,Gram rank or parity
+595,area26-2400-1600-00,area26,area26-2400-1600-00,2400,1600,3,298,1,1,C1,,4 6 8,2,1598,,Gram rank or parity,,1,,1,Gram rank or parity
+596,area26-2400-1600-01,area26,area26-2400-1600-01,2400,1600,3,298,1,1,C1,,4 6 8,1,1599,,Gram rank or parity,,1,,1,Gram rank or parity
+597,area26-2400-1600-01,area26,area26-2400-1600-01,2400,1600,3,298,1,1,C1,,4 6 8,1,1599,,Gram rank or parity,,1,,1,Gram rank or parity
+598,area26-2400-1600-02,area26,area26-2400-1600-02,2400,1600,3,298,1,1,C1,,4 6 8,1,1599,,Gram rank or parity,,1,,1,Gram rank or parity
+599,area26-2400-1600-02,area26,area26-2400-1600-02,2400,1600,3,298,1,1,C1,,4 6 8,1,1599,,Gram rank or parity,,1,,1,Gram rank or parity
+600,area26-2400-800-00,area26,area26-2400-800-00,2400,800,3,649,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,0,800,,Gram rank or parity,,1,,1,Gram rank or parity
+601,area26-2400-800-00,area26,area26-2400-800-00,2400,800,3,649,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,0,800,,Gram rank or parity,,1,,1,Gram rank or parity
+602,area26-2400-800-01,area26,area26-2400-800-01,2400,800,3,649,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,799,,Gram rank or parity,,1,,1,Gram rank or parity
+603,area26-2400-800-01,area26,area26-2400-800-01,2400,800,3,649,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,799,,Gram rank or parity,,1,,1,Gram rank or parity
+604,area26-2400-800-02,area26,area26-2400-800-02,2400,800,3,649,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,0,800,,Gram rank or parity,,1,,1,Gram rank or parity
+605,area26-2400-800-02,area26,area26-2400-800-02,2400,800,3,649,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,0,800,,Gram rank or parity,,1,,1,Gram rank or parity
+606,area26-2400-960-00,area26,area26-2400-960-00,2400,960,3,574,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,959,,Gram rank or parity,,1,,1,Gram rank or parity
+607,area26-2400-960-00,area26,area26-2400-960-00,2400,960,3,574,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,959,,Gram rank or parity,,1,,1,Gram rank or parity
+608,area26-2400-960-01,area26,area26-2400-960-01,2400,960,3,574,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,959,,Gram rank or parity,,1,,1,Gram rank or parity
+609,area26-2400-960-01,area26,area26-2400-960-01,2400,960,3,574,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,1,959,,Gram rank or parity,,1,,1,Gram rank or parity
+610,area26-2400-960-02,area26,area26-2400-960-02,2400,960,3,574,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,0,960,,Gram rank or parity,,1,,1,Gram rank or parity
+611,area26-2400-960-02,area26,area26-2400-960-02,2400,960,3,574,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,0,960,,Gram rank or parity,,1,,1,Gram rank or parity
+612,area26-4080-1360-00,area26,area26-4080-1360-00,4080,1360,3,1088,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 30 32 36 42 48,1,1359,,Gram rank or parity,,1,,1,Gram rank or parity
+613,area26-4080-1360-00,area26,area26-4080-1360-00,4080,1360,3,1088,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 30 32 36 42 48,1,1359,,Gram rank or parity,,1,,1,Gram rank or parity
+614,area26-4080-1360-01,area26,area26-4080-1360-01,4080,1360,3,1088,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 30 32 36 42 48,1,1359,,Gram rank or parity,,1,,1,Gram rank or parity
+615,area26-4080-1360-01,area26,area26-4080-1360-01,4080,1360,3,1088,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 30 32 36 42 48,1,1359,,Gram rank or parity,,1,,1,Gram rank or parity
+616,area26-4080-1360-02,area26,area26-4080-1360-02,4080,1360,3,1088,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 30 32 36 42 48,1,1359,,Gram rank or parity,,1,,1,Gram rank or parity
+617,area26-4080-1360-02,area26,area26-4080-1360-02,4080,1360,3,1088,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 30 32 36 42 48,1,1359,,Gram rank or parity,,1,,1,Gram rank or parity
+618,area26-4080-1632-00,area26,area26-4080-1632-00,4080,1632,3,965,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 32,1,1631,,Gram rank or parity,,1,,1,Gram rank or parity
+619,area26-4080-1632-00,area26,area26-4080-1632-00,4080,1632,3,965,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 32,1,1631,,Gram rank or parity,,1,,1,Gram rank or parity
+620,area26-4080-1632-01,area26,area26-4080-1632-01,4080,1632,3,965,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 32,1,1631,,Gram rank or parity,,1,,1,Gram rank or parity
+621,area26-4080-1632-01,area26,area26-4080-1632-01,4080,1632,3,965,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 32,1,1631,,Gram rank or parity,,1,,1,Gram rank or parity
+622,area26-4080-1632-02,area26,area26-4080-1632-02,4080,1632,3,965,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 32,1,1631,,Gram rank or parity,,1,,1,Gram rank or parity
+623,area26-4080-1632-02,area26,area26-4080-1632-02,4080,1632,3,965,1,1,C1,,4 6 8 10 12 14 16 18 20 24 28 32,1,1631,,Gram rank or parity,,1,,1,Gram rank or parity
+624,area26-4080-2040-00,area26,area26-4080-2040-00,4080,2040,3,788,1,1,C1,,4 6 8 10 12 14 16 24 32,0,2040,,Gram rank or parity,,1,,1,Gram rank or parity
+625,area26-4080-2040-00,area26,area26-4080-2040-00,4080,2040,3,788,1,1,C1,,4 6 8 10 12 14 16 24 32,0,2040,,Gram rank or parity,,1,,1,Gram rank or parity
+626,area26-4080-2040-01,area26,area26-4080-2040-01,4080,2040,3,788,1,1,C1,,4 6 8 10 12 14 16 24 32,3,2037,,Gram rank or parity,,1,,1,Gram rank or parity
+627,area26-4080-2040-01,area26,area26-4080-2040-01,4080,2040,3,788,1,1,C1,,4 6 8 10 12 14 16 24 32,3,2037,,Gram rank or parity,,1,,1,Gram rank or parity
+628,area26-4080-2040-02,area26,area26-4080-2040-02,4080,2040,3,788,1,1,C1,,4 6 8 10 12 14 16 24 32,0,2040,,Gram rank or parity,,1,,1,Gram rank or parity
+629,area26-4080-2040-02,area26,area26-4080-2040-02,4080,2040,3,788,1,1,C1,,4 6 8 10 12 14 16 24 32,0,2040,,Gram rank or parity,,1,,1,Gram rank or parity
+630,area26-4080-2448-00,area26,area26-4080-2448-00,4080,2448,3,621,1,1,C1,,4 6 8 12 16,1,2447,,Gram rank or parity,,1,,1,Gram rank or parity
+631,area26-4080-2448-00,area26,area26-4080-2448-00,4080,2448,3,621,1,1,C1,,4 6 8 12 16,1,2447,,Gram rank or parity,,1,,1,Gram rank or parity
+632,area26-4080-2448-01,area26,area26-4080-2448-01,4080,2448,3,621,1,1,C1,,4 6 8 12 16,0,2448,,Gram rank or parity,,1,,1,Gram rank or parity
+633,area26-4080-2448-01,area26,area26-4080-2448-01,4080,2448,3,621,1,1,C1,,4 6 8 12 16,0,2448,,Gram rank or parity,,1,,1,Gram rank or parity
+634,area26-4080-2448-02,area26,area26-4080-2448-02,4080,2448,3,621,1,1,C1,,4 6 8 12 16,0,2448,,Gram rank or parity,,1,,1,Gram rank or parity
+635,area26-4080-2448-02,area26,area26-4080-2448-02,4080,2448,3,621,1,1,C1,,4 6 8 12 16,0,2448,,Gram rank or parity,,1,,1,Gram rank or parity
+636,area26-4080-2720-00,area26,area26-4080-2720-00,4080,2720,3,506,1,1,C1,,4 6 8 12 14 16,0,2720,,Gram rank or parity,,1,,1,Gram rank or parity
+637,area26-4080-2720-00,area26,area26-4080-2720-00,4080,2720,3,506,1,1,C1,,4 6 8 12 14 16,0,2720,,Gram rank or parity,,1,,1,Gram rank or parity
+638,area26-4080-2720-01,area26,area26-4080-2720-01,4080,2720,3,506,1,1,C1,,4 6 8 12 14 16,0,2720,,Gram rank or parity,,1,,1,Gram rank or parity
+639,area26-4080-2720-01,area26,area26-4080-2720-01,4080,2720,3,506,1,1,C1,,4 6 8 12 14 16,0,2720,,Gram rank or parity,,1,,1,Gram rank or parity
+640,area26-4080-2720-02,area26,area26-4080-2720-02,4080,2720,3,506,1,1,C1,,4 6 8 12 14 16,0,2720,,Gram rank or parity,,1,,1,Gram rank or parity
+641,area26-4080-2720-02,area26,area26-4080-2720-02,4080,2720,3,506,1,1,C1,,4 6 8 12 14 16,0,2720,,Gram rank or parity,,1,,1,Gram rank or parity
+642,area26-600-200-00,area26,area26-600-200-00,600,200,3,135,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,,,,parity,,1,,1,parity
+643,area26-600-200-00,area26,area26-600-200-00,600,200,3,135,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,,,,parity,,1,,1,parity
+644,area26-600-200-01,area26,area26-600-200-01,600,200,3,136,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,,,,parity,,1,,1,parity
+645,area26-600-200-01,area26,area26-600-200-01,600,200,3,136,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,,,,parity,,1,,1,parity
+646,area26-600-200-02,area26,area26-600-200-02,600,200,3,134,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,,,,parity,,1,,1,parity
+647,area26-600-200-02,area26,area26-600-200-02,600,200,3,134,1,1,C1,,4 6 8 10 12 14 16 20 24 28 32,,,,parity,,1,,1,parity
+648,area26-600-240-00,area26,area26-600-240-00,600,240,3,116,1,1,C1,,4 6 8 10 12 14 16 20,1,239,,Gram rank or parity,,1,,1,Gram rank or parity
+649,area26-600-240-00,area26,area26-600-240-00,600,240,3,116,1,1,C1,,4 6 8 10 12 14 16 20,1,239,,Gram rank or parity,,1,,1,Gram rank or parity
+650,area26-600-240-01,area26,area26-600-240-01,600,240,3,117,1,1,C1,,4 6 8 10 12 14 16 20,1,239,,Gram rank or parity,,1,,1,Gram rank or parity
+651,area26-600-240-01,area26,area26-600-240-01,600,240,3,117,1,1,C1,,4 6 8 10 12 14 16 20,1,239,,Gram rank or parity,,1,,1,Gram rank or parity
+652,area26-600-240-02,area26,area26-600-240-02,600,240,3,116,1,1,C1,,4 6 8 10 12 14 16 20,1,239,,Gram rank or parity,,1,,1,Gram rank or parity
+653,area26-600-240-02,area26,area26-600-240-02,600,240,3,116,1,1,C1,,4 6 8 10 12 14 16 20,1,239,,Gram rank or parity,,1,,1,Gram rank or parity
+654,area26-600-300-00,area26,area26-600-300-00,600,300,3,91,1,1,C1,,4 6 8 12 16,1,299,,Gram rank or parity,,1,,1,Gram rank or parity
+655,area26-600-300-00,area26,area26-600-300-00,600,300,3,91,1,1,C1,,4 6 8 12 16,1,299,,Gram rank or parity,,1,,1,Gram rank or parity
+656,area26-600-300-01,area26,area26-600-300-01,600,300,3,91,1,1,C1,,4 6 8 12 16,1,299,,Gram rank or parity,,1,,1,Gram rank or parity
+657,area26-600-300-01,area26,area26-600-300-01,600,300,3,91,1,1,C1,,4 6 8 12 16,1,299,,Gram rank or parity,,1,,1,Gram rank or parity
+658,area26-600-300-02,area26,area26-600-300-02,600,300,3,92,1,1,C1,,4 6 8 12 16,1,299,,Gram rank or parity,,1,,1,Gram rank or parity
+659,area26-600-300-02,area26,area26-600-300-02,600,300,3,92,1,1,C1,,4 6 8 12 16,1,299,,Gram rank or parity,,1,,1,Gram rank or parity
+660,area26-600-360-00,area26,area26-600-360-00,600,360,3,67,1,1,C1,,4 6 8 10 12,,,,parity,,1,,1,parity
+661,area26-600-360-00,area26,area26-600-360-00,600,360,3,67,1,1,C1,,4 6 8 10 12,,,,parity,,1,,1,parity
+662,area26-600-360-01,area26,area26-600-360-01,600,360,3,68,1,1,C1,,4 6 8 10 12,,,,parity,,1,,1,parity
+663,area26-600-360-01,area26,area26-600-360-01,600,360,3,68,1,1,C1,,4 6 8 10 12,,,,parity,,1,,1,parity
+664,area26-600-360-02,area26,area26-600-360-02,600,360,3,68,1,1,C1,,4 6 8 10 12,,,,parity,,1,,1,parity
+665,area26-600-360-02,area26,area26-600-360-02,600,360,3,68,1,1,C1,,4 6 8 10 12,,,,parity,,1,,1,parity
+666,area26-600-400-00,area26,area26-600-400-00,600,400,3,52,1,1,C1,,4 6 8,,,,parity,,1,,1,parity
+667,area26-600-400-00,area26,area26-600-400-00,600,400,3,52,1,1,C1,,4 6 8,,,,parity,,1,,1,parity
+668,area26-600-400-01,area26,area26-600-400-01,600,400,3,54,1,1,C1,,4 6 8,,,,parity,,1,,1,parity
+669,area26-600-400-01,area26,area26-600-400-01,600,400,3,54,1,1,C1,,4 6 8,,,,parity,,1,,1,parity
+670,area26-600-400-02,area26,area26-600-400-02,600,400,3,53,1,1,C1,,4 6 8,,,,parity,,1,,1,parity
+671,area26-600-400-02,area26,area26-600-400-02,600,400,3,53,1,1,C1,,4 6 8,,,,parity,,1,,1,parity

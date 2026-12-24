@@ -1,0 +1,68 @@
+\section{Model and statements}
+Let $G_i=\F^{p_i}$, $i=1,\ldots,h$, be a fixed finite collection of site alphabets. A site has cost $w_i(x)\in\mathbb Z_{\ge0}$ with unique zero at $0$. The main example is the physical Hamming weight under a fixed injective linear inner encoder
+$L_i:G_i\to\F^{n_i}$. Use $B_i$ sites of type $i$, with $\sum B_i=B$ and $B_i/B\to\alpha_i>0$. The product space is
+\[
+  \V_B=\prod_i G_i^{B_i},\quad M_B=\dim\V_B,\quad
+  m=\lim M_B/B=\sum_i\alpha_i p_i.
+\]
+Let $\mathcal C_B$ be a uniformly chosen $K_B$-dimensional binary subspace, where $K_B/B\to k\in(0,m)$ and $r=m-k$. Equivalently take a full-rank random system of outer parity checks. In the physical case this gives an ordinary binary linear code of length $n=\sum_i B_i n_i$ after inner encoding. Unless otherwise specified all entropies, weights and logarithmic costs are in base two units \emph{per site}. Divide rates by $\bar n=\sum_i\alpha_i n_i$ for units per physical bit.
+
+Write $P=(P_i)$ for a vector of single-site symbol laws or empirical distributions. Use the same notation $X$ for the random input symbol, with a separate law at each site type. Define
+\[
+   F(P)=\sum_i\alpha_i\HH_i(X),\qquad D(P)=\sum_i\alpha_i\E_i w_i(X).
+\]
+For $\lambda>0$ let $\nu_i(x)\propto 2^{-\lambda w_i(x)}$.
+Choose $\lambda$ by $F(\nu)=r$ and put $\delta=D(\nu)$. The solution is unique by differentiation, as each cost variance is positive. We take $p_i\ge1$. The type of a minimum word converges to $\nu$ and the minimum cost divided by $B$ tends to $\delta$ in probability. A proof appears below.
+
+\subsection{The cost model}
+A plan consists of the following choices made independently of the random outer code.
+\begin{enumerate}
+\item Choose a binary linear projection $T:\V_B\to\F^\ell$ of rank $\ell$. Its rows may mix any sites. Rank zero is allowed.
+\item Specify two nonempty lists of binary $\ell$-vectors. An admissible output set $S$ is any nonempty subset of their pairwise sums. In the constructions the two lists occupy disjoint sets of output coordinates and all pairwise sums are used.
+\item Process the entire plan, paying for the list lengths and for each nonzero word $x\in\mathcal C_B$ with $Tx\in S$. Such words are called lifts. Any of them may be reported. Duplicate lifts in different plans are charged again.
+\end{enumerate}
+A plan covers all ambient words in $T^{-1}S$. The lower bound grants arbitrary filtering of pairs by a \emph{prescribed} subset and charges a distinct lift just once within a plan. The implementation for the upper bound requires no such filtering. We measure the sum of list lengths and lift counts over plans. Polynomial factors do not affect exponents. A memory exponent $\mu\ge0$ permits lists of length at most $2^{\mu B+o(B)}$ each. Equivalent bounds follow with only the shorter list restricted and the longer streamed, as shown below. Visits to a repeated list still count.
+
+\paragraph{Schedules and stopping.}
+A schedule is an ordered sequence of plans. The search can stop at an arbitrary prefix, possibly selected after examining the code. It may also choose, after seeing the code, from at most $2^{o(B)}$ prescribed schedules. The lower bound allows arbitrary information to make these two choices, but a reported word must come from a completed plan. Random choices independent of the subspace can be conditioned on. No other candidates, early exits within a plan or reuse between plans are credited by this model. The upper bounds are constructive, with an explicit schedule and no menu advice. The general upper bound charges working storage with the same exponent as list storage.
+
+\paragraph{Three objectives.}
+A time exponent $e$ means a budget $2^{eB+o(B)}$. For a target $d\ge\delta$, search asks for one nonzero codeword of cost at most $(d+o(1))B$. Exact finding asks for a minimum word. Certification by cover asks in addition for coverage of every nonzero ambient vector strictly lighter than the word returned. This coverage is sufficient since all its lifts have been checked. Lower bounds exclude any success probability bounded away from zero at a smaller exponent. Upper bounds have probability tending to one. For an always correct certification algorithm one may continue beyond the typical budget on exceptional subspaces.
+
+\subsection{One local optimization}
+Choose for every site type a joint law of $(X,A)$, where $A$ ranges over full row rank linear maps on $G_i$ of all ranks, including zero. Use one representative per row space. Only the image partition is relevant. The marginal of $X$ is $P_i$. Write $Z=AX$ and put
+\begin{align*}
+ C&=\sum_i\alpha_i\HH_i(X\mid A),&
+ U&=\sum_i\alpha_i\HH_i(X\mid A,Z),\\
+ v&=\sum_i\alpha_i\E_i\rk A,&
+ I&=F(P)-C,\qquad \eta=C-U.
+\end{align*}
+Thus $I$ is the average mutual information between the input symbol and the chosen map. The construction realizes it through a collection of predetermined map assignments. No access to the unknown word is required. The output entropy conditioned on the chosen map is $\eta$. We always have $0\le U\le m-v$ because of the sizes of the fibers.
+
+\begin{theorem}[Weight at a time budget]\label{th:front}
+For each $d\ge\delta$, the sharp search exponent is
+\begin{equation}\label{eq:time}
+ T_\mu(d)=
+ \min_{\substack{\text{joint laws of }(X,A)\\ F(P)\ge r,\ D(P)\le d}}
+ \max\left\{ k-v,\ \frac{r-U}{2},\
+       r-\frac{C+U}{2},\ r-U-\mu,\ m-v-U\right\}.
+\end{equation}
+This is a finite-dimensional convex minimization. The same exponent holds when all measurements in the construction are confined to single sites.
+\end{theorem}
+
+For a fixed $P$ define the cost of covering its entire type by
+\begin{equation}\label{eq:full}
+ E_\mu(P)=\min_{A\mid X}
+ \left(I+\max\left\{\frac{\eta}{2},\ \eta-\mu,\ \eta+k-v\right\}\right).
+\end{equation}
+The three terms of the objective can equivalently be written as $F(P)-(C+U)/2$, $F(P)-U-\mu$ and $F(P)-U+k-v$ after adding $I$. Each is convex in the joint laws at fixed $P$ by concavity of conditional entropy. The same concavity proves the convexity in \eqref{eq:time}. Both minima are attained. The function $E_\mu$ is continuous in $P$ by compactness of the channel domain, which is independent of $P$.
+
+\begin{theorem}[Exact finding and universal coverage]\label{th:exact}
+The sharp exponents for finding a minimum word and for certifying it by ambient coverage, respectively, are
+\begin{equation}\label{eq:both}
+ \hint_\mu=E_\mu(\nu)=T_\mu(\delta),\qquad
+ \pint_\mu=\max_{P:\,D(P)\le\delta} E_\mu(P).
+\end{equation}
+If every site is a binary repetition group, these exponents are equal for one common repetition length. They are strictly different for any nonconstant set of positive repetition lengths of positive limiting frequencies, for all $0<k<1$ and all $\mu\ge0$.
+\end{theorem}
+The first identity uses the fact that $\nu$ is the unique feasible input law at $d=\delta$. In that case $C\le F(P)=r$ and \eqref{eq:time} reduces to \eqref{eq:full}. The strict inequality will follow in Section~\ref{sec:gap}.

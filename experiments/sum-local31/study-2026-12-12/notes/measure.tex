@@ -1,0 +1,163 @@
+\section{Minimum-distance application and timings}\label{sec:study}
+For a binary check matrix $H$, let $G$ have rows forming a basis of
+$\ker H$. Fix a set $U$ of $m$ coordinates and put $s_0=\operatorname{rank}
+G|_U$. Row reduction gives a parity check on $U$ with $c=m-s_0$ rows.
+A candidate support of weight $t$ in $U$ passes the check precisely
+when the two record labels, computed as sums in $\FF_2^c$, coincide.
+A passing support has $2^{k-s_0}$ lifts, where $k=\dim\ker H$.
+We evaluate the weight of the entire lifted word. For an even
+projection and even $t$ we may eliminate one check implied by
+the other checks and by parity.
+
+One application is to prove that a current solution is optimal.
+Suppose one has inspected all words with projected weight below
+$q_i$ in at least one of the sets $U_i$, and no coordinate is used
+more than $b$ times. An unseen word has total weight at least
+$\lceil\sum_i q_i/b\rceil$ by double counting. Hence the cost of
+a single merge and the choice of a collection of projections are
+separate questions. We isolate the former.
+
+\subsection{Protocol}
+We used 160 new parity checks of lengths 85--133 and dimensions
+29--84, ten in each of 16 groups. The generators included uniform
+and biased dense matrices, a planted support, even and self-dual
+codes, two dense circulant constructions, sparse lifts, irregular
+checks, shortened BCH and punctured Reed--Muller codes, direct sums,
+repeated coordinates, row mixtures, edge swaps and sparse
+quasi-cyclic lifts. The strata have equal weight by design.
+We checked absence of repeated reduced row spaces in the given
+coordinate order against the development suite. We did not test
+equivalence under permutations.
+
+For each matrix we took two independent sets of projections, with
+layers $t=5,6,7,8$ in each set, giving $1\,280$ fixed problems.
+Each projection contains an information set and additional coordinates.
+The order was randomized. For odd $t$ we excluded a projection
+known to have only even words. Layer sizes ranged from 38 to 104
+coordinates. For all methods, the projected generator and order were
+identical. The timer covered creation of the necessary tables,
+all label tests, lifting, weight evaluation and destruction of the
+tables. It excluded generating the common projection. Every merge
+completed, with no early stopping. A single stored table could
+contain at most $5\,000\,000$ records.
+
+We used one pinned logical CPU per comparison on an AMD EPYC 9554,
+GCC 11.5, \texttt{-O3 -march=native}. The second build disables
+compiler loop vectorization, AVX2 and AVX-512, retaining scalar
+population count. Each of three independently randomized rounds
+used the mean time per invocation over a batch ending after
+8 milliseconds or 350 invocations. We used the median of those
+three means. The complete comparison used 15 method variants,
+two builds and $115\,200$ timed batches.
+
+\paragraph{Matched controls.}
+A single-rank control chooses a split $j$. A second control allows
+up to three adjacent split ranks. With a fixed partition into two
+intervals at $\ell$, one uses a prefix merge when at least $p$
+positions lie in the first interval, and a reverse prefix merge
+when at least $t-p+1$ lie in the second. In the three-rank version
+one raises the second threshold by one and handles the intervening
+case by an ordinary rectangular merge. Both cases are special
+threshold vectors. The middle rectangle ties the two interior
+thresholds together. We call this the \emph{tied} control.
+The controls search the admissible breakpoints and orientations
+within this restriction. Section~\ref{sec:full} removes the tie.
+We also used the volume cut of
+Theorem~\ref{th:closed} and the dynamic program of
+Proposition~\ref{prop:dp}.
+
+For each admissible geometry a common cost model allowed either
+orientation and either of two tables per merge. One table is a
+histogram of bucket sizes followed by a contiguous array in order
+of increasing record maximum. The second uses linked lists,
+inserting each left record only when it first becomes compatible
+with the increasing minimum of the queries. Both perform all checks
+on the remaining label bits. Pricing used a robust nonnegative fit on
+$3\,075$ separate synthetic merges, with both layouts and three
+repeats. The features in~\eqref{eq:cost} include powers of two for
+table size, costs for the number of records and active buckets, and
+estimated frequencies of exact and truncated-label matches.
+The model is frozen across test matrices. It is specific to the
+training hardware. The test never selects a method by observed
+time on that input.
+
+\paragraph{Inference.}
+For each matrix average the eight logarithms of control time divided
+by method time. The reported ratio is the exponential of the mean
+across matrices. Confidence intervals are individual 95\% paired
+bootstrap intervals with $20\,000$ draws resampling matrices within
+their groups. Win counts use positive log averages. A ratio above
+one favours the stated method. The ratio of sums instead describes
+one pass through the entire suite at the measured median times.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Timing ratios for the volume cut. The first three rows
+exclude plan selection for both sides. The last three include it.
+The two tests marked $*$ were specified before the run.}
+\label{tab:merges}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Control & Native ratio [95\% interval] & Wins & Scalar & Sums\\
+\midrule
+Single rank                & $1.809\ [1.783,1.835]$ &160 &1.764&1.314\\
+Up to three ranks$^*$      & $1.102\ [1.094,1.109]$ &159 &1.095&1.073\\
+Priced dynamic program     & $0.989\ [0.984,0.995]$ &60  &0.990&1.000\\
+\midrule
+Up to three ranks         & $1.279\ [1.262,1.297]$ &160 &1.257&1.089\\
+Priced dynamic program    & $1.050\ [1.044,1.057]$ &143 &1.046&1.004\\
+Odd/even hybrid$^*$       & $1.006\ [0.998,1.013]$ &86  &1.004&1.243\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Interpretation.}
+Table~\ref{tab:merges} separates timing the selected plans from
+paying for their selection on every invocation. With plans ready,
+variable ranks outperform the restricted three-rank schedule in
+159 of 160 matrix averages. The paired sign-randomization test
+with $200\,000$ draws gives Holm-adjusted $p<0.00002$.
+The more expensive dynamic program gains roughly one percent
+on the volume cut with its planning time removed. This comparison
+reverses when planning is included. The cheap hybrid uses the volume
+cut on even layers and a two-case half split on odd layers, both with
+incrementally built lists. Against this rule the mean log effect
+is inconclusive (adjusted $p=0.164$). It shares the volume cut on
+half of the layers.
+
+On the repeated-coordinate stratum, the worst multiplicative prediction
+error comparing $1+\widehat A_t$ to $1+A_t$ fell from $819.27$ to
+$1.062$ with~\eqref{eq:predict}. The median fell from $26.31$ to
+$1.0005$. On all other matrices combined the two median errors were
+both about $1.019$. For the volume cut, accounting for coordinate
+equalities reduced the sum of median times from $9.828$ to $8.588$
+seconds. The geometric ratio was $0.999$ with interval $[0.995,1.003]$.
+This change helps a few expensive problems disproportionately.
+
+\input{layout-result}
+
+\paragraph{Verification and scope.}
+For every projection we independently computed the layer size by
+enumerating the dual code. If $B_i^\perp$ counts weight-$i$ dual
+words, character orthogonality gives
+\[
+ A_t=2^{-c}\sum_{i=0}^m B_i^\perp [z^t](1-z)^i(1+z)^{m-i}.
+\]
+Indeed averaging the signs $(-1)^{u\cdot x}$ over the dual gives
+one for $x$ in the code and zero otherwise. Multiplying the
+single-coordinate generating functions proves the formula.
+The reference total over the $1\,280$ layers was
+$1\,338\,003\,137$ passing supports. Per-layer counts agreed across
+all variants. We also checked recovered nonzero words on $H$, list
+sizes by integer arithmetic, and equality of the returned minimum on
+each layer. On small codes we compared the actual sets of all lifts
+against exhaustive enumeration, including noninjective projections.
+
+The layer experiment concerns a complete enumeration with a fixed
+choice of coordinates. It does not show that the same speed ratio
+holds for the complete distance calculation, for a different processor,
+or for a heuristic that can stop upon finding any improvement.
+The empirical controls are our implementations. The exact ordered
+optimum and the entropy bound concern mathematical models with
+explicit restrictions. Newness relative to all prior literature has
+not been independently established.

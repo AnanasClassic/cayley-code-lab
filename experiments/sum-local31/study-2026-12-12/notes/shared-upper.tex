@@ -1,0 +1,47 @@
+\section{Constructions with whole colors}
+For each target let
+\[
+  I_i=n_i L+\lambda k_i
+\]
+be the information of color $i$ with cost $k_i$. Then $n_i L\le I_i\le n_i(L+\lambda M)$ and $\sum I_i\le BF$. A record on a subset of colors is the restriction to those colors, extended by zeros elsewhere. Such rules preserve complete classes because zero cost forces the entire color to be zero.
+
+\paragraph{Counting records.}
+On a fixed subset $S$ the number of records of information at most $U$ is at most $2^U$. More precisely, if we also impose an event $E$ on their profiles,
+\begin{equation}
+ \#\{y:\operatorname{supp}_{\rm colors}(y)\subseteq S,\
+           \textstyle\sum_{i\in S} I_i(y)\le U,\ E(y)\}
+ \ \le\ 2^U \Prob_S(E).
+ \label{eq:pay}
+\end{equation}
+The probability refers to independent symbols of law $P_d$ only on $S$. Each counted record has probability at least $2^{-U}$. This refinement pays for some comparatively expensive records in Section~\ref{sec:equal}.
+
+\paragraph{A single cut.}
+Take the prefix of colors whose information is closest to half the total, allowing both endpoints. Use this prefix on one side and the suffix on the other. The difference is at most the largest color information. For equal sizes up to rounding we obtain
+\[
+ V(\mathbf n)\le 2m\,2^{BF/2+(b+1)(L+\lambda M)/2}+1 .
+\]
+This covers all prefixes and suffixes, including zero. It gives the first equal-size upper bound after changing a constant.
+
+\subsection{Geometrically decreasing sizes}
+The following argument avoids a dependence on the largest possible cost of a rare symbol in the leading constant. Assign each color in order to the side currently carrying less information, resolving ties arbitrarily. Consider either nonempty side, with last assigned index $i$ and earlier assigned set $S\subseteq\{1,\ldots,i-1\}$. Then
+\[
+ 2\sum_{j\in S} I_j\le\sum_{j<i} I_j.
+\]
+Use the usual law on $S$, but the law proportional to $z^{w/2}$ on the last color. Its information on this color is $I'_i=An_i+\lambda k_i/2$. Consequently
+\begin{align}
+ 2\Big(\sum_{j\in S} I_j+I'_i\Big)
+ &\le \sum_{j\le i} I_j+(2A-L)n_i \nonumber\\
+ &\le BF+(2A-L)n_i-L\sum_{j>i}n_j .
+ \label{eq:greedy}
+\end{align}
+For every such choice of $S,i$ admit all records satisfying the final bound in \eqref{eq:greedy}, and include zero. Product probability on the selected colors bounds the number for each choice. There are at most $2^m$ choices including the empty record.
+
+Starting with $R=B$ sites left, take $n_i=\ceil{LR/(2A)}$ at each step before the last and subtract it from $R$. Stop if $R=0$. Otherwise put all remaining sites in the last color. The excess term on the right of \eqref{eq:greedy} is $2A n_i-LR\le2A$ at every rounded step. At the final step it is at most $(2A-L)B\rho^{m-1}$ since each rounded step retains at most a fraction $\rho$. If the construction finishes early, refine arbitrarily to reach $m$ colors. This proves the claimed free-size bound.
+
+\paragraph{Enumeration.}
+Taking $m=O(\log B)$ at the threshold gives only polynomially many subsets. Each information test is a bound on a sum of integer multiples of $1/2$ after fixed offsets and scaling. For fixed computable parameters with efficient logarithms, one can round bounds outward by a constant in information. Depth-first generation prunes as soon as the remaining minimum cost would exceed the bound. There is a zero continuation after every surviving prefix. Thus even if duplicates are enumerated and removed, only polynomial factors are lost. For the existence theorem real bounds require no computation.
+
+\paragraph{Several fixed alphabets.}
+A useful extension allows finitely many kinds of independent sites with different groups and costs. Let $\alpha_j$ denote their proportions, each bounded away from zero, and normalize per physical array of $B$ sites. Suppose the prescribed mean is uniformly inside the interval between zero and the total uniform mean. Choose a common $z$ giving this prescribed mean on average. Replace $L$ by $\sum_j\alpha_j\lgm Z_j(z)$ and $F$ by $L+\lambda d$. The counting estimate holds by separately rounding the types. Take disjoint colors within each kind and run the preceding allocation on each kind, always counting a final record by its \emph{total} information bound. Summing \eqref{eq:greedy} over kinds gives $BF+O(1)$ on its right using $O(\log B)$ colors and polynomially many choices in total. This suffices for the unrestricted square-root rate with polynomial overhead.
+
+The logarithmic necessity still holds even if colors originally mix kinds using their total costs. Refine them by kind, producing at most a constant times as many colors. In \eqref{eq:reduce} use the local $f_j,L_j$ and center each coordinate at its own mean $d_j$ under $z$. In the sign choice replace $F\overline s$ by $\langle s,F_{\rm loc}\rangle$ with $F_{{\rm loc},i}=L_i+\lambda d_i$. The perturbation still has weighted mean zero. Include signs with $|\overline s|\le1-\delta$ for a fixed sufficiently small $\delta>0$. Their squared centered norms are bounded below. For excluded signs $\langle s,F_{\rm loc}\rangle$ is bounded away from zero since local entropies are bounded above and below by positive constants. The same proof gives a lower bound $cB\exp(-C m)-O(m\log(B+1))$ in excess log size. This extension makes no assertion about equal-sized mixed colors.

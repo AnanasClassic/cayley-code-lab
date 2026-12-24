@@ -1,0 +1,207 @@
+\section{What can be said for a fixed input?}
+\label{sec:fixedH}
+
+The exchange theorem of Section~\ref{sec:weighted} sums over
+affordable supports. For an individual code the supports that
+are actually present need not respect the exchange. There are
+two useful statements that require no ensemble assumption.
+
+\subsection{A coupling with a common observation set}
+
+Let $F$ and $F'$ be two ordered information sets of the same
+code $C$. Keep each common coordinate in the same position,
+and let $T=F'\setminus F$. Write $m_F(x)$ for the restriction
+of a word $x$ to $F$ in this order. A family $\mathcal I$ of
+information supports is a lower ideal if it contains all subsets
+of each member. For example, permit at most two ones in each
+of two parts, including zero on either part. A filter $\phi$
+is any Boolean function of coordinates outside $F\cup F'$.
+For this paragraph the search visits all nonzero words satisfying
+both the ideal and the filter.
+
+\begin{proposition}[Coverage of words vanishing on the new positions]
+\label{prop:couple}
+If $x|_T=0$, a visit to $x$ using $F$ implies a visit using $F'$.
+For a single exchange of coordinate $i$ for coordinate $j$ in
+slot $a$, let $\partial_a\mathcal I$ be the sets $S$ outside
+slot $a$ with $S\in\mathcal I$ and $S\cup\{a\}\notin\mathcal I$.
+For any prescribed target family of words, the net change in
+visits equals
+\[
+ \#\{x:\ x_i=1,\ x_j=0\}
+              -\#\{x:\ x_i=0,\ x_j=1\},
+\]
+where both counts are restricted to target words passing $\phi$
+with common information support in $\partial_a\mathcal I$.
+\end{proposition}
+\begin{proof}
+The aligned information support can only shrink when the arriving
+coordinates vanish. For a single exchange, membership changes
+precisely when the bit in the exchanged slot changes and the
+other bits are on the stated boundary. The filter has the same
+value. Counting gains and losses proves the result.
+\end{proof}
+
+After a split chosen uniformly at random the conclusion holds
+under the same split of the aligned slots. It holds also for any
+partition of the slots and any downward closed family of allowed
+part weights. For a pair table it is important to allow a record
+of size zero on one side. This can be done by testing the
+individual records on each side as well as the pairs of records
+across the split. Omitting both empty records among the joint
+queries is harmless because only the all-zero word has zero
+information support. The proposition does not cover a capped
+bucket, resampling different observation sets for the two bases,
+or suppressing the individual-record tests.
+
+\subsection{A computable bound including overflow}
+
+Fix one information set and any nonzero word $x$. Write $S$ for
+its information support, $t=|S|$, and $R$ for its support in the
+$r$ remaining coordinates, $b=|R|$. Choose a uniform permutation
+of the information slots, with $l=L-1$ slots on the active left
+and $m=R_{\rm labels}-1$ slots on the active right. The remaining
+slots are unused. Use all records of sizes one and two on the
+active slots of each side. Sample a uniform permutation of the
+remaining coordinates independently to obtain the address and
+signature. All ties are settled as specified below. The table
+is fresh and its capacity is $K$. Write $n_\delta$ for the
+number of prescribed offsets of weight $\delta$.
+
+If the information split is feasible, the true left support
+$U\subset S$ has $u=|U|$ and the right support has $t-u$ elements,
+each in $\{1,2\}$. For any \emph{specified} $U$ its probability is
+\[
+        \beta_U=\frac{\binom lu\binom m{t-u}}
+                         {\binom kt\binom tu}.
+\]
+The remaining $l-u$ left positions are a uniform subset of the
+$k-t$ outside $S$. The probability of passing the address and
+signature tests using offsets of weight $\delta$ is
+\[
+       \pi_\delta=
+       \frac{n_\delta}{\binom rb}
+           \sum_{v=0}^{\tau}\binom pv\binom{r-h-p}{b-\delta-v}.
+\]
+Only terms with $\beta_U\pi_\delta>0$ are used below.
+
+For an alternative left record $Y$ of size one or two, take
+$Y\ne U$ with $Y\cap S\subseteq U$. Denote the residual support
+of the message $Y\mathbin{\triangle}U$ by $D_Y$.
+Put $s_Y=|Y\setminus U|$, $a_Y=|D_Y\cap R|$ and
+$c_Y=|D_Y\setminus R|$, and define
+\[
+  f_Y =
+  \frac{\binom{l-u}{s_Y}}{\binom{k-t}{s_Y}}\,
+  \frac{\binom{b-a_Y}{\delta}}{\binom b\delta}\,
+  \frac{\binom{r-b-c_Y}{h-\delta}}{\binom{r-b}{h-\delta}} .
+\]
+Let $\nu_j=\sum_{Y:\,|Y|=j}f_Y$ for $j=1,2$, with the sum
+restricted as above. These two numbers depend on $U$ and $\delta$.
+
+\begin{theorem}[Fixed-code survival]\label{th:survive}
+For uniformly random order of the active slots and a last-in
+priority with singleton records after all pairs, put
+\[
+   \rho_1=(1-\nu_1/(2K))_+,\qquad
+   \rho_2=(1-(\nu_1+\nu_2/2)/K)_+ .
+\]
+Here the order within a size is lexicographic on the randomly
+permuted endpoints, or its reverse. Then
+\begin{equation}\label{eq:fixedprob}
+ \sum_{U,\delta}\beta_U\pi_\delta\rho_u
+    \ \le\ \Pr(x\text{ is visited})\
+    \le\sum_{U,\delta}\beta_U\pi_\delta .
+\end{equation}
+The right side is exact with no cap.
+If instead all left records are inserted in a uniform random order
+independent of the split and observations, replace $\rho_u$ by
+\[
+ f_K(y)=
+ \begin{cases}
+  1-(y-1)/(\sqrt K+\sqrt{K-1})^2,& 1\le y\le y_0,\\
+  K/y,&y\ge y_0,
+ \end{cases}
+ \quad y=1+\nu_1+\nu_2,\qquad y_0=K+\sqrt{K(K-1)} .
+\]
+\end{theorem}
+\begin{proof}
+Given $U$ and a passed offset of weight $\delta$, the address
+uses a uniform set of $\delta$ positions from $R$ and $h-\delta$
+from its complement. The signature test has a probability depending
+only on the remaining counts. It does not further bias those two
+sets. A competitor is in the left list if its outside positions
+were selected. It shares the address precisely when every chosen
+address position avoids $D_Y$. Multiplying the three probabilities
+gives $f_Y$. No independence across competitors is required.
+
+Among two records of the same size, an exchange of the positions
+in their symmetric difference swaps the records while preserving
+their shared positions. Their order is equally likely either way.
+A singleton has priority over every pair. The expected number
+of later arrivals in the target bucket is thus $\nu_1/2$ or
+$\nu_1+\nu_2/2$ respectively. Markov's inequality at $K$ gives
+the stated bounds. With a uniform record order and load $D$
+including the true record, the conditional survival probability
+is $\min(1,K/D)$. The function $f_K$ is its convex minorant obtained
+by drawing the tangent to $K/y$ from $(1,1)$, with the case $K=1$
+given by $1/y$. Jensen's inequality completes the proof.
+\end{proof}
+
+For a fixed target there are at most six possible choices of
+$U$ when $t\le4$ and none when $t>4$. Thus~\eqref{eq:fixedprob}
+requires only quadratically many residual sums in $k$ at fixed
+address width. For a prescribed sequence of bases with independent
+splits, observations and tie orders, the conditional probability of
+hitting $x$ at least once lies between $1-\prod_i(1-p_i^-)$ and
+$1-\prod_i(1-p_i^+)$ for the two bounds in~\eqref{eq:fixedprob}.
+One can condition on a random sequence of bases if this sequence
+is independent of the tests. This is a diagnostic for a specified
+word. It does not find an unknown target or certify a global distance.
+In particular a contiguous sample in a reused order with stale
+records does not meet these sampling assumptions.
+
+\subsection{A diagnostic on a public matrix}
+
+In an exhaustive check on 16 small generators the implementation
+compares the two bounds and the conditional collision counts with
+direct enumeration of the split and observation choices. It covers
+78\,307\,200 such choices counting multiplicities, with 5\,548
+positive conditioning events and four capacities apiece.
+
+A larger example uses one fixed weight-24 word of the public
+$[475,192]$ code AJ-95 of Webster, Jacob and Higgott~\cite{webster}.
+The word and the input are included with the verifier. Four
+separate random permutations give initial systematic generators.
+Between observations we perform four exchanges, choosing a random
+nonzero entry of the current residual matrix at each step. This
+is a diagnostic for one word, with 1\,024 observations per path.
+The exchange choices do not use that word. We calculate the
+conditional bounds along these four realized paths, taking
+$l=m=95$, $h=9$, $p=64$, $\tau=18$, $K=P=8$ and the eight
+lightest offsets in numerical tie order.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+Path & $t=2$ & $t=3$ & $t=4$ & Lex.\ lower & Random lower & Uncapped\\
+\midrule
+1 & 0 & 0 & 0  & 0       & 0       & 0\\
+2 & 0 & 2 & 14 & .47532 & .80934 & .998415\\
+3 & 0 & 7 & 28 & .89367 & .97452 & .9999998\\
+4 & 0 & 0 & 4  & 0       & .29406 & .743201\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The middle counts are numbers of eligible steps by information
+weight. The last three columns refer to hitting the specified
+word at least once. Rounding is to the displayed precision.
+The random and lexicographic lower bounds have different proofs.
+Their order does not determine the better implementation.
+On the first path no choice of retained pairs can return this word.
+The third path has a high conditional probability even allowing
+for overflow. These four paths illustrate conditioning, with no
+attempt to estimate typical behaviour on other words or codes.
+

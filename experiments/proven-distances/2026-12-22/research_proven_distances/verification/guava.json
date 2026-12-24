@@ -1,0 +1,26 @@
+{
+  "guava_lines": 1050,
+  "guava_nk": 1050,
+  "guava_refs": 95,
+  "guava_types": {
+    "BCHCode": 4,
+    "CheckMatCode": 11,
+    "ConstructionBCode": 2,
+    "ExtendedBinaryGolayCode": 1,
+    "ExtendedCode": 40,
+    "GeneratorMatCode": 81,
+    "GeneratorPolCode": 44,
+    "PuncturedCode": 3,
+    "QuasiCyclicCode": 2,
+    "false": 862
+  },
+  "matching_bounds": 7037,
+  "sample_nk": 297,
+  "sample_size": 2000,
+  "snapshot": 32896,
+  "snapshot_frame": 45,
+  "strict_sample": 35,
+  "strict_timeouts": 0,
+  "timeouts": 43,
+  "universe_odd_7_127": 46364
+}

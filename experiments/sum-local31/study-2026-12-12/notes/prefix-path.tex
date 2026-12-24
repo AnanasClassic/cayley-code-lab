@@ -1,0 +1,180 @@
+\section{Extremal paths}
+\label{sec:extreme}
+The following comparison retains the restriction on the unmarked side.
+It controls all prefix lengths under a common coupling. Put $u=|Y|$,
+$d=\rk_M Y$, $l=s-d$ and
+\[
+             v_0=|X\setminus\cl_M Y|.
+\]
+There are $v-v_0$ loops in the contraction $M/Y$. On $X$ form a matroid
+$P$ with these loops and $l$ independent parallel classes of sizes
+\[
+                    v_0-l+1,\ 1,\ldots,1.
+\]
+If $l=0$ then $v_0=0$ and all of $X$ consists of loops in $P$.
+
+\begin{theorem}[Sharp path bound]\label{th:extreme}
+Let $M^-=(M|Y)\oplus P$. There exists a coupling of the two uniform
+orders under which
+\[
+           |F_t(M^-)\cap X|\le |F_t(M)\cap X|
+                          \qquad(0\le t\le s)
+\]
+simultaneously. This is attained for the specified restriction $M|Y$,
+total rank, marked size and number of loops in $M/Y$, also within any
+field of representation of $M|Y$. Interchanging $X,Y$ and subtracting
+the resulting counts from $t$ gives the corresponding upper comparison.
+\end{theorem}
+\begin{proof}
+First compare counts at each time in the raw permutation, with no
+stopping at a prescribed rank. The number of unmarked elements taken
+in $M$ is at most the rank of the unmarked elements seen so far.
+That rank is precisely the unmarked count in the restriction.
+Every marked rank increase in $M/Y$ is also a marked increase in $M$,
+since the contraction makes even the unseen unmarked elements available
+for spanning. Thus $(M|Y)\oplus(M/Y)$ can only decrease marked counts
+and increase unmarked counts at every raw time for the same ordering.
+
+In $M/Y$ take a maximal chain of flats and colour the nonloops by
+successive set differences. Every transversal of the colours is
+independent. In increasing order of colour the next point is outside
+the flat containing the earlier ones. This is the standard flag
+colouring~\cite{colour}. Replacing each colour by a parallel class
+therefore gives a further lower bound on marked rank at every raw time,
+the number of colours seen. Unmarked counts stay fixed.
+
+Suppose two classes have sizes $a\ge c\ge2$. Condition on the locations
+of their union and on everything outside it. Among the first $j>0$
+locations in the union, the probability of seeing only one class is
+\[
+                 \frac{\binom aj+\binom cj}{\binom{a+c}j}.
+\]
+It increases weakly on changing $(a,c)$ to $(a+1,c-1)$ by Pascal's
+identity. The number of classes seen jumps from zero to one at the first
+location and then to two at the first appearance of the second colour.
+Couple that latter time by a common quantile, so it is delayed in
+the new distribution. Conditional on it, generate each ordering
+uniformly among compatible ones. This preserves the correct marginal
+laws. Iterating concentrates all excess in a single class and gives
+a coupling for the full paths of raw counts.
+
+Finally, if one path has weakly fewer marked and weakly more unmarked
+acceptances at every raw time, consider the instant when the original
+process reaches $t$. If the comparison process has already reached
+$t$, use its marked count at that instant as an upper bound on its
+earlier count. Otherwise its eventual unmarked count at $t$ is at
+least the original one. Both cases give the asserted order. Taking
+$M=M^-$ proves sharpness. Independent unit vectors in fresh dimensions,
+duplicates and zero columns realize $P$ over any field.
+\end{proof}
+
+\subsection{Computing the lower envelope}
+For $1\le h\le\min(t,l)$ write $g=t-h+1$.
+If $g>d$ then the marked count is at least $h$ with probability one.
+Otherwise let $I$ be the index of the $g$th rank increase in a uniform
+ordering of $Y$. Its CDF at $i$ is the fraction of $i$-subsets
+of $Y$ with rank at least $g$. Ignoring the marked loops leaves a
+uniform interleaving of $v_0$ positions with $u$ unmarked positions.
+The event of interest in $M^-$ is that the $h$th class appears
+before the $I$th unmarked position. Given $I=i$, the probability
+of exactly $j$ marked positions before it is
+\[
+ Q_i(j)=\frac{\binom{i+j-1}j\binom{u-i+v_0-j}{v_0-j}}
+                 {\binom{u+v_0}{v_0}} .
+\]
+Among these $j$ positions the probability of at least $h$ classes is
+\[
+ R_h(j)=\frac{\displaystyle
+ \sum_{a=0}^{l-1}\1\{a+\1\{a<j\}\ge h\}
+     \binom{l-1}a\binom{v_0-l+1}{j-a}}{\binom{v_0}j}.
+\]
+Here $a$ counts singletons. Consequently $\E\sum_j Q_I(j)R_h(j)$
+is the sharp lower bound. Replacing $I$ by $g$ gives a cheaper lower
+bound using only the two ranks and $v_0$. This last bound is attained
+if $M|Y$ is uniform of rank $d$. Such a uniform restriction need
+not be binary. For $h>l$ the lower envelope has zero tail.
+
+If $Y$ is a flat, the bound retaining the restriction is exact
+for $h=1$ on $M$ itself. Until the first marked arrival, the
+unmarked decisions are precisely those in the restriction and the
+first marked arrival always increases rank. For generator columns
+and a nonempty support of a word restricted to $T$, the complement
+$Y$ is a flat because a linear functional vanishes exactly there.
+
+\section{Bounds that use less information}\label{sec:slack}
+Write $\Hyp(N,a,t)$ for the number of successes in $t$ draws without
+replacement from $N$ objects of which $a$ are successes. Let
+$w=s-\rk_M X$. Then
+\begin{equation}\label{eq:hyp}
+      \Hyp(l+u,l,t)\ \le_{\rm st}\ Z_t\
+               \le_{\rm st}\ \Hyp(v+w,v,t).
+\end{equation}
+Indeed, for the lower comparison mark only one representative
+per class in Theorem~\ref{th:extreme}, ignore the other marks,
+and accept every unmarked arrival. This only decreases the
+marked path by the raw-time argument. Interchange the colours for
+the upper comparison. An even simpler upper bound, given only
+$s$ and an upper bound $V$ for $v$, is
+\begin{equation}\label{eq:safe}
+    \Pr(Z_t>a)\le\Pr(\Hyp(s,\min(s,V),t)>a).
+\end{equation}
+Here $v+w\ge s$. Removing failures until there are $s$ objects
+and converting any further needed objects to successes only makes
+the count larger, with the case $v\ge s$ immediate. This upper
+bound is sharp without further restrictions. Take $s$ independent
+columns and fill extra positions with loops, marking $\min(V,s)$
+of the independent ones. Their indicator is a word in the generator
+row space. This example does not require the word to be of minimum
+weight.
+
+\subsection{Refinement from support constraints}
+In the binary case put $\mathcal R=\ker J$ and let $\delta_X(x,y)$
+be the largest dimension $a$ of a subspace of $\mathcal R$
+whose projection to $X$ is injective and whose support meets
+$X$ in at most $x+a$ positions and $Y$ in at most $y$.
+The support of a subspace is the union of its word supports.
+Define $\delta_Y$ with the roles reversed. This uses two
+separate budgets on the two parts of the support.
+
+\begin{proposition}[One-step envelope]\label{prop:step}
+At a feasible state with $x$ marked and $y$ unmarked elements
+accepted and $x+y<s$, put
+\[
+ a=\max(0,v-x-\delta_X(x,y)),\qquad
+ c=\max(0,u-y-\delta_Y(y,x)).
+\]
+The conditional probability of accepting a marked element next,
+given the accepted prefix, lies between
+\[
+                     \frac a{a+u-y}
+                \quad\text{and}\quad
+                     \frac{v-x}{v-x+c}.
+\]
+If one colour is exhausted use the deterministic next colour.
+Iterating the two transitions separately gives stochastic lower
+and upper bounds on the path, refining \eqref{eq:hyp}.
+\end{proposition}
+\begin{proof}
+If $q$ unchosen marks are in the span of the accepted elements,
+express each as a sum of accepted columns. The resulting $q$
+relations project injectively to $X$ on their span, because each
+has a distinct unchosen mark absent from the other relations.
+They use at most $x+q$ marks and $y$ unmarked positions. Thus
+$q\le\delta_X(x,y)$ and at least $a$ marks are available.
+The other colour gives $c$ in the same way. All columns outside
+the current span are unseen and their order is uniform. Bounding
+the two counts gives the displayed fractions.
+
+Couple the count processes by using a shared uniform random number
+for each transition when counts agree. At unequal counts steps
+of size zero or one cannot cross. Use the same argument for the
+hypergeometric processes, since $\delta_X\le\rk K_X=v-l$ and
+$\delta_Y\le\rk K_Y=u-w$. Only states at which two coupled processes
+agree require comparison. The formulas also define transitions
+on intermediate states with nonnegative remaining counts.
+\end{proof}
+
+The support bounds need not be tight. They may discard important
+information about which particular sets are in the span. Enumerating
+all subspaces for this refinement is useful at low nullity. When
+available, the exact calculation takes precedence.

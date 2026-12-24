@@ -1,0 +1,127 @@
+\input{style}
+\renewcommand{\docname}{Information sets with local dependencies}
+\renewcommand{\docsection}{Minimum weight in binary codes}
+\hypersetup{pdftitle={Information sets with local dependencies in minimum-weight search}}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace THEORY AND EXPERIMENTS}
+{\raggedright\fontsize{23pt}{26pt}\selectfont
+Information sets with local dependencies\\in minimum-weight search}
+{Finite-list guarantees, a fixed-code diagnostic and controlled experiments}
+
+\noindent\textbf{Abstract.}
+Given a binary parity-check matrix, we seek a nonzero vector in its
+kernel of small Hamming weight. A search that uses only a few rows
+of a systematic generator cannot see a word with too many ones on
+its information positions. We study which positions to keep fixed
+during changes of basis and how to spend a bounded list budget.
+For repeated coordinates we give a computable approximation guarantee
+on a model of fresh systematic tables, valid for an arbitrary
+matroid of allowed information sets. A separate bound quantifies
+the survival of a specified word in a single fixed code. On 192
+new synthetic matrices, fixing independent representatives of
+repeated coordinates reduced mean weight from 57.93 to 53.65 at
+$10^8$ slot comparisons, at nearly identical throughput. This
+policy lost on all 16 examples designed to put a light word
+inside those coordinates. A complementary search in a projection
+addresses this failure. We extend the construction to local parity
+checks, including partial shortening and selection of inexpensive
+records. All large-input empirical results are upper bounds on
+distance. They do not prove global optimality.
+
+\paragraph{Related work.}
+The starting point is the information-set and collision method
+of Stern~\cite{stern}. Dumer, Kovalev and Pryadko~\cite{dkp}
+discuss several classical methods and their application to
+low-density codes. Probing several neighbouring buckets and
+searching with Hamming signatures are established ideas
+\cite{lv,norouzi}. The representation of linear codes by
+multisets of projective points is classical \cite{columns}.
+Greedy bases are central in matroid optimization \cite{edmonds}.
+Selecting a reliable independent set is a standard component of
+ordered-statistics decoding \cite{osd}. In the present problem
+there are no received symbols. Preference for an information
+coordinate comes from the cost of the other bits it determines.
+The rank of a set of locally dependent coordinates and shortening
+also occur in bounds on locally recoverable codes \cite{loc}.
+
+\paragraph{Scope.}
+The results concern the relation between these ingredients.
+The finite-table calculation includes overflow and duplicate
+messages, the exchange bound handles sampling profiles with
+missing low orders, and the fixed-input calculation conditions on
+the target passing both filters. The experiments distinguish the
+number of opportunities to hit a word from the speed of inspecting
+them. The order and allocation of work in an actual walk remain
+empirical questions.
+
+\input{fresh-table}
+\input{weighted-basis}
+\input{locked-fixed}
+\input{weighted-projection}
+\input{list-cost}
+\input{weighted-data}
+\input{local-data}
+
+\clearpage
+\section*{Reproduction guide}
+
+The accompanying archive contains 92\,322 test trajectories
+on 1\,344 matrices. Another 35\,672 trajectories belong to
+development. A trajectory is a run of one method on one input
+with one seed. Outcomes from the same matrix remain grouped.
+The five test panels investigate different questions. Pooling
+their trajectories would confuse different budgets and different
+incidences of the designed failure modes.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Panel & Matrices & Seeds & Arms & Seconds & Source file\\
+\midrule
+\texttt{bundlehold}  & 192 & 3 & 19 & 3.00 & \texttt{bundle.cpp}\\
+\texttt{guardhold}   & 270 & 3 & 14 & 1.50 & \texttt{guards.cpp}\\
+\texttt{localhold}   & 234 & 3 & 29 & 3.00 & \texttt{locks.cpp}\\
+\texttt{protecthold} & 360 & 3 & 22 & 1.75 & \texttt{protect.cpp}\\
+\texttt{costhold}    & 288 & 3 & 30 & 2.50 & \texttt{costrecords.cpp}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The manifests record the SHA-256 digest of each input and of
+its reduced row echelon form. Each compressed block contains
+the randomized order, parameters, work counters and the successive
+strict improvements with their one-based supports.
+Run \texttt{python3 verify.py} to check the plans, matrices,
+and witnesses. Adding \texttt{--full} recomputes all numerical
+tables using a temporary directory, including the small exact
+tests of the model. The \texttt{repeat.py} script compiles and
+reruns individual arms without changing the saved results.
+The development and test protocols are described in the archive.
+
+\begin{thebibliography}{11}
+\small
+\bibitem{columns} I. Bouyukliev, S. Bouyuklieva and S. Kurz.
+Computer classification of linear codes. \arx{2002.07826}.
+\bibitem{loc} V. Cadambe and A. Mazumdar.
+An upper bound on the size of locally recoverable codes. \arx{1308.3200}.
+\bibitem{dkp} I. Dumer, A. A. Kovalev and L. P. Pryadko.
+Distance verification for classical and quantum LDPC codes. \arx{1611.07164}.
+\bibitem{edmonds} J. Edmonds. Matroids and the greedy algorithm.
+\emph{Math. Programming} 1 (1971). \dlink{10.1007/BF01584082}.
+\bibitem{osd} M. P. C. Fossorier and S. Lin.
+Soft-decision decoding of linear block codes based on ordered statistics.
+\emph{IEEE Trans. Inform. Theory} 41 (1995). \dlink{10.1109/18.412683}.
+\bibitem{lv} Q. Lv, W. Josephson, Z. Wang, M. Charikar and K. Li.
+Multi-Probe LSH. Efficient indexing for high-dimensional similarity search.
+\href{https://www.vldb.org/conf/2007/papers/research/p950-lv.pdf}{VLDB 2007}.
+\bibitem{norouzi} M. Norouzi, A. Punjani and D. J. Fleet.
+Fast exact search in Hamming space with multi-index hashing. \arx{1307.2982}.
+\bibitem{stern} J. Stern. A method for finding codewords of small weight.
+In \emph{Coding Theory and Applications}, LNCS 388 (1989).
+\dlink{10.1007/BFb0019850}.
+\bibitem{webster} M. Webster, A. Jacob and O. Higgott.
+Distance-finding algorithms for quantum codes and circuits. \arx{2603.22532}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,103 @@
+﻿source,source_pairs,component_rule,operation,nk,pnk,rows
+C,140,all,direct,0,0,0
+C,140,all,tensor,1,1,1
+C,140,all,sum,12,12,82
+C,140,all,plotkin,0,0,0
+C,140,all,tensor_direct,1,1,1
+C,140,all,four,13,13,83
+C150,150,all,direct,0,0,0
+C150,150,all,tensor,1,1,1
+C150,150,all,sum,15,15,88
+C150,150,all,plotkin,0,0,0
+C150,150,all,tensor_direct,1,1,1
+C150,150,all,four,16,16,89
+Magma,130,all,direct,0,0,0
+Magma,130,all,tensor,1,1,1
+Magma,130,all,sum,5,5,27
+Magma,130,all,plotkin,0,0,0
+Magma,130,all,tensor_direct,1,1,1
+Magma,130,all,four,6,6,28
+D102,1183,all,direct,45,45,207
+D102,1183,all,tensor,4,4,26
+D102,1183,all,sum,57,61,69
+D102,1183,all,plotkin,1,1,1
+D102,1183,all,tensor_direct,46,46,208
+D102,1183,all,four,103,107,277
+CD102,1313,all,direct,45,45,207
+CD102,1313,all,tensor,22,24,95
+CD102,1313,all,sum,110,114,278
+CD102,1313,all,plotkin,1,1,1
+CD102,1313,all,tensor_direct,55,57,242
+CD102,1313,all,four,118,124,317
+CD102,1313,both k>1 and k<n,direct,45,45,207
+CD102,1313,both k>1 and k<n,tensor,22,24,95
+CD102,1313,both k>1 and k<n,sum,110,114,278
+CD102,1313,both k>1 and k<n,plotkin,1,1,1
+CD102,1313,both k>1 and k<n,tensor_direct,55,57,242
+CD102,1313,both k>1 and k<n,four,118,124,317
+C150D102,1323,all,direct,45,45,207
+C150D102,1323,all,tensor,22,24,95
+C150D102,1323,all,sum,122,128,300
+C150D102,1323,all,plotkin,1,1,1
+C150D102,1323,all,tensor_direct,55,57,242
+C150D102,1323,all,four,129,135,331
+MD102,1303,all,direct,45,45,207
+MD102,1303,all,tensor,22,24,95
+MD102,1303,all,sum,103,107,271
+MD102,1303,all,plotkin,1,1,1
+MD102,1303,all,tensor_direct,55,57,242
+MD102,1303,all,four,112,118,311
+D20,15107,all,direct,45,45,207
+D20,15107,all,tensor,124,129,413
+D20,15107,all,sum,152,156,329
+D20,15107,all,plotkin,52,56,64
+D20,15107,all,tensor_direct,148,153,508
+D20,15107,all,four,214,222,586
+CD20,15176,all,direct,45,45,207
+CD20,15176,all,tensor,130,135,440
+CD20,15176,all,sum,152,156,329
+CD20,15176,all,plotkin,52,56,64
+CD20,15176,all,tensor_direct,149,154,509
+CD20,15176,all,four,214,222,586
+CD20,14922,both k>1 and k<n,direct,45,45,207
+CD20,14922,both k>1 and k<n,tensor,118,123,423
+CD20,14922,both k>1 and k<n,sum,152,156,329
+CD20,14922,both k>1 and k<n,plotkin,51,54,60
+CD20,14922,both k>1 and k<n,tensor_direct,138,143,498
+CD20,14922,both k>1 and k<n,four,214,222,586
+C150D20,15185,all,direct,45,45,207
+C150D20,15185,all,tensor,130,135,440
+C150D20,15185,all,sum,210,220,451
+C150D20,15185,all,plotkin,52,56,64
+C150D20,15185,all,tensor_direct,149,154,509
+C150D20,15185,all,four,249,259,645
+MD20,15170,all,direct,45,45,207
+MD20,15170,all,tensor,130,135,440
+MD20,15170,all,sum,152,156,329
+MD20,15170,all,plotkin,52,56,64
+MD20,15170,all,tensor_direct,149,154,509
+MD20,15170,all,four,214,222,586
+S,10296,all,direct,0,0,0
+S,10296,all,tensor,98,103,349
+S,10296,all,sum,150,154,327
+S,10296,all,plotkin,45,49,57
+S,10296,all,tensor_direct,98,103,349
+S,10296,all,four,205,213,577
+S,10042,both k>1 and k<n,direct,0,0,0
+S,10042,both k>1 and k<n,tensor,86,91,332
+S,10042,both k>1 and k<n,sum,150,154,327
+S,10042,both k>1 and k<n,plotkin,41,43,47
+S,10042,both k>1 and k<n,tensor_direct,86,91,332
+S,10042,both k>1 and k<n,four,203,211,575
+C_A,38,all,direct,0,0,0
+C_A,38,all,tensor,0,0,0
+C_A,38,all,sum,0,0,0
+C_A,38,all,plotkin,0,0,0
+C_A,38,all,tensor_direct,0,0,0
+C_A,38,all,four,0,0,0
+CS,10316,all,direct,0,0,0
+CS,10316,all,tensor,102,107,369
+CS,10316,all,sum,150,154,327
+CS,10316,all,plotkin,45,49,57
+CS,10316,all,tensor_direct,102,107,369
+CS,10316,all,four,205,213,577

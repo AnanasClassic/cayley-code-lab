@@ -1,0 +1,45 @@
+\input{style}
+\renewcommand{\docname}{Symmetry in two-sum covers}
+\renewcommand{\docsection}{Minimum distance}
+\hypersetup{pdftitle={The price of symmetry in two-sum covers of a weight ball}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\V}{\mathcal V}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\Lcal}{\mathcal L}
+\newcommand{\lgm}{\log_2}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ind}{\boldsymbol 1}
+\begin{document}
+\color{ink}
+\paperhead{RESEARCH DRAFT \enspace / \enspace COMBINATORICS AND CODING}
+{\raggedright\fontsize{25pt}{28pt}\selectfont
+The price of symmetry in two-sum\\covers of a weight ball}
+{Sharp orders for the number of classes needed to approach the counting bound}
+
+\noindent\textbf{Abstract.}
+Consider a library of binary vectors. Every vector of weight at most $dB$ on $B$ coordinates must be the sum of two library entries. Suppose membership can depend only on weights in $m$ fixed parts of a partition. How many parts are needed to attain the square root of the number of targets, up to polynomial factors? For fixed $0<d<1/2$ we obtain
+\[
+  \begin{array}{lr}
+    \text{freely chosen part sizes} & \Theta(\log B),\\[2pt]
+    \text{sizes differing by at most one} & \Theta(\sqrt{B/\log B}).
+  \end{array}
+\]
+The lower bounds allow cancellations. The upper bounds partition the occupied positions. We prove both for a fixed finite abelian alphabet with integer costs and obtain an exact variational formula for any fixed number of parts. The equal-size construction uses a local limit estimate on typical profiles and separate covers for exceptional profiles.
+
+\medskip
+\noindent In a binary linear code this question arises when one checks for a word of small weight by matching partial sums of columns. We implement an exact solver with a shared table for disjoint even-parity groups discovered from the input. In a separate finite comparison on 288 matrices, the main three-count rule gives 706 proofs in 864 trials, compared with 667 for increasing weight under the same limits. Four counts give 722. An independent enumerator verifies all 288 distances. The experiment uses small fixed partitions. It tests a finite implementation, leaving the large-part constructions to the analysis.
+
+\paragraph{Scope.}
+The lower bounds concern covers that must represent every ambient target using explicit records and fixed part statistics. They say nothing about methods that exploit further equations to omit targets, or about all algorithms for computing minimum distance. The statements and proofs are offered for review. We make no priority claim.
+\input{shared-model}
+\input{shared-entropy}
+\input{shared-lower}
+\input{shared-upper}
+\input{shared-uniform}
+\input{shared-matching}
+\input{shared-study}
+\end{document}

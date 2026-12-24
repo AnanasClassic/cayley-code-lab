@@ -1,0 +1,118 @@
+\section{The random outer code}
+Fix a finite set of types indexed by $i$. There are $B_i$ blocks
+of type $i$, with $B=\sum_i B_i$ and $B_i/B\to\alpha_i>0$.
+A block holds $p_i\ge1$ independent binary symbols and has
+$q_i=2^{p_i}$ possible states. Its physical coordinates are all the
+nonzero binary linear forms on these symbols, each repeated $c_i$
+times. Every nonzero state has the same physical Hamming weight
+$w_i=c_iq_i/2$. In particular $p_i=1$ gives a repeated bit, and
+$p_i=2,c_i=1$ gives a single parity check on three bits.
+Equal types are merged. Write
+\[
+ V=\bigoplus_i(\FF_2^{p_i})^{B_i},\quad M=\dim V,\quad
+ n=\sum_i c_i(q_i-1)B_i,\quad
+ m=\lim M/B,\quad \ell=\lim n/B.
+\]
+Let $\Cc$ be a uniform $K$-dimensional binary subspace of $V$,
+with $K/M\to R\in(0,1)$, $K/B\to\kappa=Rm$ and
+$(M-K)/B\to r=(1-R)m$. Its image in $\FF_2^n$ is the kernel
+specified by $H$. For $x\in V$ let $U_i(x)$ count its nonzero
+blocks of type $i$. We seek a nonzero $x\in\Cc$ minimizing
+$\sum_i w_i U_i(x)$. Unless indicated otherwise, entropies and
+exponents use bits, and $\ln$ denotes the natural logarithm.
+
+\paragraph{Relation to known exponents.}
+For a single type, using whole blocks gives the classical
+$q$-ary covering-set exponent after conversion to bits
+\cite{dkp,cover}. Our outer code is only binary linear.
+The problem with $p_i=1$ is a weighted Hamming problem after
+compression, with established ball-volume and random-coding
+theory \cite{parallel,weighted}. A minimum-distance algorithm
+for a fixed code can also exploit its global structure, a separate
+source of information. Our question is how much a search can gain
+from its choice of linear measurements using just the inner
+structure, including cases with unequal inner dimensions.
+
+\begin{lemma}[Recovering the blocks]\label{lem:blocks}
+With probability tending to one exponentially in $B$, the types
+and block partition can be recovered in polynomial time from any
+parity-check matrix of the physical code, even after permuting its
+coordinates.
+\end{lemma}
+\begin{proof}
+Compute a full row rank generator by taking a basis of the kernel.
+Its columns represent restrictions of the physical coordinate
+forms to $\Cc$. Each fixed nonzero form on $V$ vanishes on $\Cc$
+with probability at most $2^{-K}$. A union bound over $O(n^3)$
+singles, sums of pairs and sums of triples shows that no extra
+equalities, zero columns or three-term relations arise with the
+stated probability. Merge equal nonzero columns, remembering their
+multiplicities. Connect two distinct remaining columns if their
+sum occurs among the columns. Within a block every pair is
+connected. Across blocks none is. A component of size $2^p-1$
+has dimension $p$, and a singleton represents a bit. Its full
+set of forms is recovered up to a change of basis inside the
+block. All tests are invariant under a change of generator rows.
+\end{proof}
+
+\subsection{Composition of the shortest words}
+Let $h$ denote binary entropy, with $0\logtwo 0=0$, and put
+\[
+ H_i(s)=h(s)+s\logtwo(q_i-1),\qquad
+ v_i=\frac{q_i-1}{q_i-1+2^{\lambda w_i}},\qquad u_i=\alpha_i v_i.
+\]
+There is a unique $\lambda>0$ satisfying
+\begin{equation}\label{eq:gibbs}
+               \sum_i\alpha_i H_i(v_i)=r .
+\end{equation}
+Indeed, the left side decreases continuously and strictly from
+$m$ to zero.
+
+\begin{lemma}[Typical minimum words]\label{lem:typical}
+With probability tending to one, every minimum word has
+$U_i(x)=u_iB+o(B)$ for each $i$, and the number of minimum words
+is $\subexp$. Consequently $d/n\to\sum_i w_i u_i/\ell$ in
+probability. There is a deterministic shrinking neighbourhood of
+$\uu$ containing all these compositions with high probability,
+and the expected number of nonzero codewords in it is $\subexp$.
+\end{lemma}
+\begin{proof}
+The type with $U_i=t_i B$ contains exactly
+$\prod_i\binom{B_i}{U_i}(q_i-1)^{U_i}$ vectors. Its logarithm
+divided by $B$ tends uniformly, up to rounding and the convergence
+of $B_i/B$, to $F(\mathbf t)=\sum_i\alpha_i H_i(t_i/\alpha_i)$.
+This strictly concave function has gradient $(\lambda w_i)_i$
+at $\uu$. Therefore the unique maximizer over
+$\sum_iw_i t_i\le\sum_i w_i u_i$ is $\uu$, with value $r$.
+On a closed set a fixed distance away from $\uu$ the maximum is
+strictly smaller, also after a sufficiently small relaxation of
+the weight limit.
+
+Generate $\Cc$ first as the kernel of $M-K$ independent fair
+binary rows of length $M$. The matrix has full row rank with
+probability $1-O(2^{-K})$. Membership of each fixed nonzero vector
+has probability $2^{K-M}$, and the events for distinct nonzero
+vectors are pairwise independent. There are only polynomially
+many types. Markov's inequality and the strict gap above exclude
+all lighter and atypical types outside any fixed tolerance.
+For the upper bound on the minimum, move slightly from $\uu$
+towards the unconstrained maximum. A nearby integral type has
+expected count exponential in $B$, with variance no larger than
+its mean. Chebyshev's inequality gives existence with high
+probability. Conditioning on full rank preserves both conclusions.
+Taking tolerances to zero sufficiently slowly gives the last
+assertion by type counting and continuity. A further application
+of Markov's inequality proves the claim on multiplicity.
+\end{proof}
+
+\paragraph{Two limits.}
+For a fixed code, any minimum word is a circuit in the column
+matroid of $H$. Removing a position from its support leaves an
+independent set of columns. Extend these columns to a basis of $H$.
+The complement is a coordinate information set intersecting the
+support exactly once, so a singleton row finds the word. Independent
+restarts with full support on such bases and an actual singleton
+sweep therefore hit distance $d$ almost surely as time tends to
+infinity. This argument alone gives no useful bound as $n$ grows.
+It need not apply to a locked basis or a filtered search that omits
+the singleton sweep.
